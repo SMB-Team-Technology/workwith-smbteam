@@ -1,0 +1,218 @@
+{
+  "confidence": "high",
+  "revenue_stated": 600000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 600000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 5,
+  "team_size_source": "research_notes",
+  "team_size_effective": 5,
+  "practice_areas_detected": [
+    "criminal defense",
+    "civil litigation (sean described \"criminal and",
+    "and civil\"",
+    "00:08:25). website also lists motor-vehicl",
+    "civil litigation"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (Jones Trial Attorneys; owner Sean Jones; San Diego)",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "AI Workforce Pro (tier not specified)"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 2",
+  "coaching_price_bundled": 5497,
+  "coaching_price_retail": 5997,
+  "coaching_savings": 500,
+  "law_tier": "AI Workforce Pro",
+  "law_name": "AI Workforce Pro",
+  "law_price_bundled": 1597,
+  "law_price_retail": null,
+  "law_seats": 5,
+  "total_bundled": 12091,
+  "total_savings": 1200,
+  "ad_spend_conservative": 8700,
+  "ad_spend_aggressive": 21000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $5,500 + $2,000 + $1,200 = $8,700",
+    "aggressive_basis": "20% rule: $1,200,000 goal × 20% ÷ 12 × 1.3 geo − $4,997 fee = $21,003 → reverse math: 8.3 cases/mo ÷ 15% close × $138 benchmark blended CPL = $7,665"
+  },
+  "selection_notes": [
+    "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 5).",
+    "AI Workforce Pro discussed on call: $1,597/mo for 5 users.",
+    "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
+    "Revenue $500K+, team 5: Managed Operations Tier 2 selected.",
+    "Total at conservative ad spend ($20,791/mo) is over the 35% cap ($17,500/mo on $600,000 revenue) — review with sales rep."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 3,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 2",
+        "charged": 5497,
+        "standalone": 5997
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro (5 seats)",
+        "charged": 1597,
+        "standalone": null
+      }
+    ],
+    "monthly_total": 12091,
+    "list_total": 13291,
+    "total_savings": 1200,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 146942,
+    "year_one_basis": "12 × $12,091/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 5500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 8700,
+      "aggressive": 21000,
+      "current_stated": null,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $5,500 + $2,000 + $1,200 = $8,700",
+      "aggressive_steps": [
+        "20% rule: $1,200,000 goal × 20% ÷ 12 × 1.3 geo − $4,997 fee = $21,003",
+        "reverse math: 8.3 cases/mo ÷ 15% close × $138 benchmark blended CPL = $7,665"
+      ],
+      "year_one_range": [
+        104400,
+        252000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team criminal defense cost-per-lead benchmarks ($138 blended, +20% on the low end), 15% close rate (assumed) and a $12,000 average case (said on the call).",
+      "case_value": 12000,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 138,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 8700,
+          "leads": 52.5,
+          "cases": 7.9,
+          "revenue": 94600,
+          "return_multiple": 10.9
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 21000,
+          "leads": 152.2,
+          "cases": 22.8,
+          "revenue": 274000,
+          "return_multiple": 13
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Criminal Defense",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 2,
+        "multiplier": 1.3,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 600000,
+      "revenue_goal": {
+        "value": 1200000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 12000,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": null,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [],
+    "alerts": []
+  }
+}
