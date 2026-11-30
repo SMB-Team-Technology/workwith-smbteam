@@ -1,0 +1,221 @@
+RESEARCH NOTES — Ortoli Rosenstadt LLP
+Friendly name: ortoli-rosenstadt
+Sales rep: Randy Gold
+Proposal call date: December 4, 2026 (Friday, 4:00 PM ET)
+Discovery call recorded: November 30, 2026 (49 min; Randy Gold for SMB Team; Richard Ortoli for the firm)
+Research run date: November 30, 2026
+
+RESEARCH LIMITS (read first)
+This run could use web search, page fetches and a local Lighthouse run only. It could NOT open Google Maps/Google Business Profile, Google search results (3-pack, Ads, LSAs; Google returned an error page) or the Meta Ad Library (HTTP 403). Everything that needs those is written "not observed" below and listed for the seller in STEP 9B. Google's PageSpeed API returned HTTP 429 "quota exceeded" on two tries, so PageSpeed scores come from a local Lighthouse 12.8.2 run (same engine as pagespeed.web.dev, run from a CI server, so numbers may differ a few points from the web tool). No figure here is estimated.
+
+======================================================================
+STEP 1 — WEBSITE RESEARCH
+======================================================================
+- URL from trigger: http://ortolirosenstadt.com — does NOT serve the firm's site: it returns HTTP 404 over HTTP and HTTPS, and the HTTPS certificate belongs to WP Engine (*.wpengine.com), not the firm. The firm's real site is https://www.orllp.legal/ (found by web search "Ortoli Rosenstadt LLP law firm Miami New York Singapore Hong Kong"; the contact email on the trigger, ro@orllp.legal, uses the same domain). All site observations below are from orllp.legal.
+- Website URL confirmed live: yes (orllp.legal returns HTTP 200; Next.js site). Trigger URL ortolirosenstadt.com: no (404).
+- Last redesign date or estimated age: not found. Footer reads copyright 2026. Homepage banner: "Ortoli Rosenstadt LLP celebrates 20 years of growth and a new Madison Avenue office." Actual redesign date not observed.
+- Mobile responsive: likely yes (modern Next.js build; Lighthouse mobile run completed normally); not tested on a physical phone — "not observed" on a real device.
+- Homepage headline: "A Global Law Firm Servicing Clients Worldwide"
+- CTA above fold: yes — two buttons, "Our practice areas" and "Meet the team". No phone-call or consultation button seen above the fold.
+- Contact form location: on the homepage in a "Speak with one of our partners" section (name, email, company, practice area, message); also a separate Contact page. Not above the fold.
+- Live chat present: no (not detected)
+- Attorney bio present: yes — individual attorney pages (e.g. orllp.legal/attorneys/richard-ortoli/)
+- Video present: no (not detected)
+- Blog present: yes — a news section of transaction announcements. Most recent post seen: September 15, 2026, "Ortoli Rosenstadt LLP Represents Poggipolini S.p.A. in its acquisition of Saturn Fasteners Inc."
+- Practice areas listed on site: Capital Markets, Corporate M&A, Real Estate, Cross-Border Transactions, Employment, Staffing Firms, Litigation/Arbitration, International Tax/Trusts/Estates
+- Offices listed: New York (366 Madison Ave, 9th Flr, New York, NY 10017 per the site's contact page; one search snippet says 3rd Flr, an older listing), Miami, Singapore, Hong Kong. Phone +1 212 588-0022. Email contact@orllp.legal.
+- PageSpeed mobile score: 78 (local Lighthouse 12.8.2, mobile emulation, run Nov 30, 2026; pagespeed.web.dev itself was unavailable — see Research Limits)
+- PageSpeed desktop score: 92 (local Lighthouse 12.8.2, desktop preset, run Nov 30, 2026)
+
+======================================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+======================================================================
+- GBP found: not observed — Google search and Maps could not be opened from this environment. Web search did not surface a Google listing for the firm.
+- Star rating: not observed
+- Total review count: not observed. (FindLaw listing shows no reviews [UNCONFIRMED — sourced from FindLaw via a search snippet, not independently confirmed via Google].)
+- Most recent review date: not observed
+- Primary category: not observed
+- Photos active: not observed
+- Posts active: not observed
+Note: the firm is referral-driven (client: "This is a word-of-mouth kind of thing"), so GBP is low priority for this proposal.
+
+======================================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+======================================================================
+Not observed. Google search results could not be opened, so no 3-pack searches were run for any practice area (M&A / corporate, capital markets, real estate, offshore structuring / cross-border, employment, litigation supervision). No competitor review counts are recorded. Seller should confirm whether local search matters to the firm at all (the client says leads are not a priority).
+
+======================================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+======================================================================
+Not found / not observed — Google listings could not be reached, so no competitor review counts or ratings are recorded (nothing is recorded without a [confirmed via Google] tag).
+Named firms that appear in the same space in web search (capital markets / securities counsel for Asia-based issuers, New York): Hunter Taubman Fischer & Li LLC; Ellenoff Grossman & Schole LLP; Loeb & Loeb LLP. Listed as peers only; review counts, ratings and ad activity not observed.
+
+======================================================================
+STEP 5 — DIRECTORY LISTINGS
+======================================================================
+- Chambers & Partners: listed (corporate/commercial spotlight; described as one of the most active capital markets groups for small- to mid-cap Asia-based issuers)
+- Super Lawyers: firm profile listed (search snippet says 5 attorneys on the Super Lawyers / Rising Stars lists — not independently confirmed)
+- Justia: individual attorney profiles found (William S. Rosenstadt, Richard Jean Ortoli, Aldo Panunzio)
+- FindLaw: firm profile found, categorized under Antitrust & Trade Regulation; no reviews shown
+- U.S. News law firm page: found (firm name misspelled "Ortoli Rosenstatdt LLP" in the page title)
+- LawInfo, Manta, PitchBook, LinkedIn: found
+- Avvo, Yelp, Legal 500, Martindale: not found in search results (not checked directly)
+- NAP: all search results show 366 Madison Ave and (212) 588-0022; suite/floor differs (3rd Flr in some listings, 9th Flr on the firm's current contact page) — likely an outdated floor after the new Madison Avenue office. Not independently verified.
+- Geo-targeting landing pages for surrounding cities: not found (the site has office pages, e.g. orllp.legal/hong-kong-office/; no city-service pages seen).
+- Name-spelling variance in directories: "Ortoli Rosenstatdt" (U.S. News).
+
+======================================================================
+STEP 6 — GOOGLE ADS
+======================================================================
+Not observed for any practice area (Google search results could not be opened). Nothing is claimed about whether the firm or any competitor runs ads. Client said: "we don't really invest a lot in marketing" (see STEP 9).
+
+======================================================================
+STEP 7 — LOCAL SERVICE ADS
+======================================================================
+- Firm appears in LSA: not observed
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+(LSAs are not a typical channel for this practice — international M&A / capital markets.)
+
+======================================================================
+STEP 8 — META ADS
+======================================================================
+Meta Ad Library returned HTTP 403 from this environment.
+- Firm has active ads: not observed
+- Named local competitor 1: not observed
+- Named local competitor 2: not observed
+
+======================================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+======================================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview)
+Note on tags: Fathom's speaker tags are shifted by a line in several places. Where a firm statement is tagged [SMB Team] (00:08:12, 00:12:44, 00:12:52, 00:13:09, 00:14:27, 00:18:26) content shows Richard Ortoli said it; written "[speaker tag says Randy Gold — read as Richard Ortoli]" where quoted. The Fathom AI summary differs from the transcript in a few places: it says "90% conversion rate from word-of-mouth referrals" (the client said "my success rate has got to be around 90%, but if somebody contacts me, they generally turn into a client"; no referral percentage was given) and "5–6 year billing bottleneck" (the client said the lack of time has been an issue "for the last five or six years at least"; billing is one part of it). The transcript is used below.
+
+- Practice areas confirmed: M&A and inbound work, offshore structuring, supervising litigation, licensing, real estate, employment agreements (Richard Ortoli, 00:00:38, 00:19:38, 00:19:52). Capital markets group run by his partners (flat fee per IPO). Estate planning / estate administration was listed by the rep only (00:01:00) — not confirmed by the client. Clients "mostly foreign… about 80%" (00:03:45–00:03:54).
+- Current lead sources: "I get a new inquiry once or twice a week, which is fine, and that's easy enough for me to handle" (Richard Ortoli (client), 00:10:00); "This is a word-of-mouth kind of thing." (Richard Ortoli (client), 00:48:04). Also: "the ad on whatever it was that I looked at" is how he found SMB Team (00:10:41).
+- Ads ever run: not stated. Closest: "we don't really invest a lot in marketing because we don't have a specific target of clients" (Richard Ortoli (client), 00:30:00); "I couldn't have got to that guy with advertising or social media or anything, it would never work." (Richard Ortoli (client), 00:47:56–00:48:04). No platform, budget or result given.
+- Firm identity check: matches (trigger "Ortoli Rosenstadt LLP" = website name and transcript "ORLLP"/"Bill Rosenstad[t]"). Note: the trigger URL ortolirosenstadt.com is not the firm's live site; real site is orllp.legal.
+- Team size: Richard's working group: himself, two associates and a paralegal ("Two associates, and a paralegal, yeah." 00:36:39), plus bookkeeper for billing (00:40:14). His group has three partners "more or less in the same area" (00:13:33). Firm: "about 30 lawyers, don't know, 25 to 30 lawyers, depends on the day" (00:00:38) across Miami, New York, Singapore, Hong Kong. Decision makers: "myself and Bill Rosenstad[t]. The two of us are kind of the firm leaders." (00:42:29); "There's three of us, basically, that make the decisions" [speaker tag says Randy Gold — read as Richard Ortoli] (00:08:13).
+- Team size (total headcount): 30
+  (Lawyers only, as stated; staff count not given. The pilot group is 4 people: Richard, 2 associates, 1 paralegal — seller to confirm number of AI Workforce Pro users.)
+- Annual revenue (gross / case value): firm "we gross about $9 million, I think" (Richard Ortoli (client), 00:01:09); his own book "around $2 million" per partner (00:01:09); "I gross 2 million" (00:12:04).
+- Annual revenue (net / take-home / collected): his own, "probably I'm netting a million dollars, something like that" [speaker tag says Randy Gold — read as Richard Ortoli] (00:12:52), after "I charge a thousand dollars an hour… I work maybe 1,200 hours, but bill 1,200 hours is a million too, I don't know" [transcript unclear — read as roughly 1,200 billed hours at $1,000/hr] (00:12:35–00:12:52). Firm-level net not stated.
+- Revenue (annual, best estimate): $9,000,000
+  (Firm gross as stated, hedged "I think"; Richard's own book is about $2,000,000 gross / about $1,000,000 net. Both are over $1M, so package gates are the same.)
+- Fee structure: mixed — mostly hourly: "most of my billing is on a time basis, with a few exceptions. I had a big litigation, which I took on a flat fee basis. The Capital Markets Group works on purely flat fees. [They] charge 500,000 per IPO." (Richard Ortoli (client), 00:14:42–00:14:52); "I charge a thousand dollars an hour." (00:12:35). Partners run their own practices ("you eat what you kill", 00:12:04) and share matters for "between a quarter and a third" (00:33:41).
+- Revenue goal: not stated, use 2x current revenue — but the client did not ask for growth; his goal is time (see DBM).
+- Average case value: not stated (matters are long-running time-and-billing; capital markets flat fee "500,000 per IPO", 00:14:52).
+- Current close rate: "my success rate has got to be around 90%, but if somebody contacts me, they generally turn into a client" (Richard Ortoli (client), 00:10:27)
+- Number of locations: 4 (Miami, New York, Singapore, Hong Kong — 00:00:26)
+- Spanish campaign needed: no (clients are mostly foreign; no Spanish-language marketing mentioned; Richard speaks Spanish himself, 00:47:43)
+- Dominant buying motive: time back. "I have too much work… I don't have a lot of free time… But it's become overwhelming." (Richard Ortoli (client), 00:04:19–00:04:29); "Do that, give people solutions, give clients solutions, but also have a little bit of free time for myself. So that's the dilemma here." (00:05:01–00:05:07); "Anything that will save me time is fine." (00:43:36). Bucket (1): a firm that runs itself so he has more time.
+- Any profitability claims made by prospect: "we run a pretty lean operation" (Richard Ortoli (client), 00:12:01); "probably I'm netting a million dollars, something like that" [speaker tag says Randy Gold — read as Richard Ortoli] (00:12:52). No other claims.
+- Any claims about case types or practice areas: "I handle M&A, inbound work, I do offshore structuring for various people worldwide, I supervise litigation… I do licensing." (Richard Ortoli (client), 00:00:38); "My partners in the capital markets area have approximately 65 deals underway, IPO deals." (00:03:13); "I have maybe 20 or 30 active matters at any time" (00:03:06).
+- Stated call focus / product interest: AI efficiency, NOT marketing or intake growth. The client said leads are not a priority ("I don't think leads and intake of the leads is that important", 00:10:00). The rep demoed AI Workforce Pro (second opinion mode, legal research, templates, projects, AI governance, enterprise security / BAA, AI skills incl. Unbilled Time Audit, AI employees) and recommended AI Workforce Pro plus a Fractional CTO (Randy Gold [SMB Team], 00:44:36). Client wants a pilot for himself first: "I can't sell this necessarily to the whole firm. I've got to use it and figure out if it's working for me" (00:41:14). Price not quoted on the call ("custom priced"; pricing to be covered on the Friday call).
+- Primary engagement: AI
+- Products discussed on call: AI Workforce Pro, Fractional CTO
+- Lead-gen gap stated: no — "I don't think leads and intake of the leads is that important, because for us… I get a new inquiry once or twice a week, which is fine" (Richard Ortoli (client), 00:10:00)
+- Existing marketing/SEO/ad vendor engagements: none stated
+- Budget constraints stated: none stated. (Current AI spend: Harvey "a couple thousand dollars" a month for the whole firm — "I don't remember… It's X per lawyer, and I don't know what the X is", 00:17:36–00:17:54. Seller said AI Workforce Pro could replace research tools; client confirmed the firm also has LexisNexis and Westlaw, 00:18:24–00:18:27.)
+- Bookkeeping volume: not stated; trust account: not stated. (Firm uses QuickBooks, "because QuickBooks integrates with Clio", 00:40:28. A new bookkeeper is on leave; the old bookkeeper is "still with us temporarily", 00:13:33–00:13:50.)
+- Financial goals stated (for the ProfitOS slides): none stated
+
+Investment inputs
+- Ad spend practice area: Business Law — source note: closest category to M&A / corporate; no paid ads were asked for or recommended (Richard Ortoli, 00:10:00, 00:30:00).
+- Geo market tier: Tier 1 (New York City metro; headquartered there; the Miami office is Tier 2)
+- Market competitiveness: Low — source note: placeholder only. Google/Meta competitor data was not observed (see Research Limits), and no paid-ads package is recommended; seller should ignore this line unless marketing is added.
+- Current monthly ad spend (stated): not stated — source note: "we don't really invest a lot in marketing" (Richard Ortoli, 00:30:00); no figure given.
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): not stated — source note: capital markets group "500,000 per IPO" flat fee (Richard Ortoli, 00:14:52) is a fee for one practice group, not an average case value.
+- Close rate (stated): 90% — source note: Richard Ortoli, 00:10:27, "around 90%… if somebody contacts me, they generally turn into a client".
+- Referral share of cases (stated): not stated — source note: "word-of-mouth" only, no percentage (Richard Ortoli, 00:48:04).
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes (all Richard Ortoli (client), verbatim; cuts marked "…"):
+1. 00:04:19 — "I have too much work." (overwork)
+2. 00:04:29 — "But it's become overwhelming." (overwork)
+3. 00:09:35 — "I have difficulty getting my bills out because I'm too busy working…" [from 00:09:27] (billing)
+4. 00:09:53 — "So the thing that seems to go by the wayside is billing." (billing)
+5. 00:14:00 — "It's not a simple operation, you know, because there are bills that have to be adjusted, and there are clients that need stroking, and, you know, it's not just sending out a bill." (why billing can't be delegated)
+6. 00:13:20 — "Probably for the last five or six years at least, yeah." (how long the time problem has run)
+7. 00:06:06 — "I'm not 100% sure how confidential it is and whether or not it meets the ethical requirements of the rules of professional conduct." (AI confidentiality / ethics block)
+8. 00:43:36 — "Anything that will save me time is fine." (buying motive)
+9. 00:41:14 — "I can't sell this necessarily to the whole firm. I've got to use it and figure out if it's working for me, and then I can sell it to the rest of the firm if that's the case." (pilot approach)
+10. 00:44:07 — "We don't have a lot of repetitive tasks. That's the issue." (objection)
+11. 00:10:00 — "I don't think leads and intake of the leads is that important…" (lead sources)
+12. 00:48:27 — "Maybe the answer is to retire." … "I don't want to do that because I don't know what else I would do." (goals / cost of inaction)
+
+======================================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+======================================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: AI — AI Workforce Pro + Fractional CTO (the Unbilled Time Audit skill / a daily billable-time AI employee, an email-drafting AI employee, and hands-on build-out because the client lacks the bandwidth)
+Headline KPI: Years the time and billing problem has run — "five or six years at least" — said by client, 00:13:20 — "Probably for the last five or six years at least, yeah."
+  KPI status: none usable — qualitative pain point used. The client gave no hours-per-week, billing-delay days or unbilled-dollar figure. Pain point: "So the thing that seems to go by the wayside is billing." (Richard Ortoli (client), 00:09:53)
+  Why this KPI: Unbilled Time Audit and a daily billable-time AI employee target the billing that slips; the Fractional CTO builds it because Richard says he lacks the bandwidth.
+Supporting figures (0–3):
+  - "$1,000 an hour" billing rate — client, 00:12:35 — "I charge a thousand dollars an hour."
+  - About 1,200 billed hours a year, "a million" — client, 00:12:44 [speaker tag says Randy Gold — read as Richard Ortoli; transcript unclear] — "I work maybe 1,200 hours, but bill 1,200 hours is a million too, I don't know."
+  - Seller figure, illustrative only: "13.5 hours per week" saved by five example AI employees — seller, 00:39:06 — "these are just five examples, and this is like 13.5 hours per week. It's illustrative…" (do not use as the firm's result)
+Client-stated goal for this KPI: none stated — "Do that, give people solutions, give clients solutions, but also have a little bit of free time for myself." (00:05:01)
+KPI quotes (2–4, verbatim, client only):
+  - Richard Ortoli (client), 00:09:53 — "So the thing that seems to go by the wayside is billing." (billing)
+  - Richard Ortoli (client), 00:14:00 — "there are bills that have to be adjusted, and there are clients that need stroking, and, you know, it's not just sending out a bill." (billing can't be delegated)
+  - Richard Ortoli (client), 00:13:20 — "Probably for the last five or six years at least, yeah." (duration)
+  - Richard Ortoli (client), 00:14:17 — "neither of them knows enough to be able to look at my bills and make a decision about what to bill and what not to bill." (the associates can't take it) [from "Unless I can get one of the associates to, but she doesn't know enough… and neither of them knows enough…"]
+Client's why (verbatim, client only): Richard Ortoli (client), 00:05:01 — "…give clients solutions, but also have a little bit of free time for myself. So that's the dilemma here." — time for himself while still serving clients. Also Richard Ortoli (client), 00:48:33 — "I don't want to do that [retire] because I don't know what else I would do."
+Cost of inaction (verbatim, client only): Richard Ortoli (client), 00:04:29 — "But it's become overwhelming." and 00:48:27 — "Maybe the answer is to retire."
+Legacy Staircase discussed: no
+Diagnosis (3–4 causes, biggest first):
+  1. Billing needs his personal review and keeps slipping; nobody else can take it — evidence: "I can't let other people bill for me… there are bills that have to be adjusted, and there are clients that need stroking" (00:13:50–00:14:09) and "neither of them knows enough" (00:14:17) — source: call: Richard Ortoli (client), 00:09:53, 00:14:00 — fixed by: AI Workforce Pro "Unbilled Time Audit" skill plus an AI employee that summarizes billable time from calendar, email and documents each day (shown by Randy Gold, 00:32:32 and 00:36:00)
+     Target basis: none — flag for seller
+  2. Email and follow-up load eats his day — evidence: "I've got a bunch of emails that come in" (00:06:00); on the inbox assistant: "that's what I've been working on with ChatGPT for the last few days because I realized that I need help in that respect" (00:37:40); "I got hit with three emergencies" this morning (00:09:42) — source: call: Richard Ortoli (client) — fixed by: AI inbox and email drafting assistant, matter and meeting prep, daily matter priorities
+     Target basis: none — flag for seller
+  3. He can't use AI on client data with confidence — evidence: "I'm not 100% sure how confidential it is and whether or not it meets the ethical requirements… So I'm a little stuck on that at the moment." (00:06:06–00:06:20); picked AI Governance as the area of interest (00:32:00) — source: call: Richard Ortoli (client), 00:06:06, 00:25:17 ("With Claude, I don't know.") — fixed by: AI Workforce Pro governance skills (AI usage policy, state bar / court-order lookup, attorney review acknowledgement log) and the enterprise-level agreements the seller described on the call
+     Target basis: none — flag for seller
+  4. A split software stack and no bandwidth to join it up — evidence: "we're still running… TimeSolve because we haven't quite finished billing there… Clio, TimeSolve, and then… Claude, ChatGPT, and Harvey. And then we have Microsoft 365." (00:28:21–00:28:35); on building integrations and AI employees: "I'm pretty busy, so I don't know." (00:42:50); "follow up with the associates, follow up with the paralegal, a centralized list of the matters we're working on and the progress" (00:44:11) — source: call: Richard Ortoli (client) — fixed by: Fractional CTO (connect Clio / QuickBooks / OneDrive, build AI employees and workflows, dashboards) and weekly implementation sessions
+     Target basis: none — flag for seller
+Plan inputs (for each non-marketing product the call points to):
+  - Fractional CTO / AI Workforce Pro tasks the client named, most painful first: (1) billing — "the thing that seems to go by the wayside is billing" (00:09:53); (2) email flow — "a bunch of emails that come in. Are you able to check my email flow?" (00:06:00); (3) follow-ups and matter tracking — "follow up with the associates, follow up with the paralegal, a centralized list of the matters we're working on and the progress" (00:44:11); (4) recurring documents — "M&A documents… share purchase agreements… Employment agreements" (00:19:39–00:19:52); (5) AI governance — "AI Governance" (00:32:00). Caveat: "We don't have a lot of repetitive tasks. That's the issue." (00:44:07)
+  - Managed Operations: none stated
+  - FCFO / bookkeeping: none stated (books/QuickBooks not discussed beyond integration; a bookkeeper is on leave)
+Alternate KPI (if the seller changes the package): none
+Seller should confirm on the next call:
+  - Hours a week Richard spends on billing review, and how many days late invoices go out (no figure on the call).
+  - Amount of unbilled time / WIP, and how it affects cash flow ("directly affects cash flow" is in the Fathom summary, not the transcript).
+  - Hours a day on email (the transcript has only the seller's story about someone else).
+  - How many AI Workforce Pro users the pilot is: the transcript names Richard, 2 associates, 1 paralegal (4) — and whether the bookkeeper and Bill Rosenstadt would be added. Headcount line above says 30 (firm lawyers).
+  - Which Fractional CTO level the client wants (not named on the call; price not quoted).
+  - The Harvey, Lexis and Westlaw monthly costs (client: Harvey "a couple thousand dollars", could not recall) if consolidation is part of the pitch.
+  - Whether ChatGPT Business / Claude are already on enterprise terms (client unsure, 00:25:17–00:25:37).
+  - Whether the firm's real revenue figure for the proposal is the $9M firm or Richard's $2M book (notes use $9M).
+  - Google Business Profile, Google Ads/LSA, Meta ads, and competitor review counts were not observed in this run (not needed for an AI proposal; only if marketing is added).
+  - ortolirosenstadt.com (the trigger URL) does not serve the firm's site; confirm the correct domain is orllp.legal in HubSpot.
+
+======================================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+======================================================================
+Score: 3 (low confidence — Google, Maps and ad-library data could not be observed, and the call says the firm gets work by word of mouth, so competitor marketing barely matters here)
+Basis: the firm's site is live and maintained (last news post Sept 15, 2026, copyright 2026, PageSpeed mobile 78 / desktop 92), and it is listed in Chambers, Super Lawyers, Justia, FindLaw and U.S. News. Competitor activity was not observed.
+Named peer firms (reasons are from web search only, not from observed marketing): Hunter Taubman Fischer & Li LLC (New York securities counsel for Asia-based issuers); Ellenoff Grossman & Schole LLP (New York capital markets counsel); Loeb & Loeb LLP (large firm with Asia offices). None is confirmed as running ads or having more reviews.
+Dynamic sentence: "A score of 3 means no single competitor is dominating your market yet — but that will not last forever. The firms that win markets do so by moving first. Getting your systems in place now means you set the standard before someone else does."
+
+======================================================================
+PASS 2 — VERIFICATION CHECKLIST (completed)
+======================================================================
+- Every number in the notes matches observed data or the transcript; no estimates. PageSpeed numbers are from local Lighthouse and labelled as such.
+- No competitor review counts are recorded (none observed); no review number appears without a tag (the only mention, FindLaw "no reviews", is tagged UNCONFIRMED).
+- Annual revenue is split into gross and net with fee structure recorded.
+- Ad sections cover all practice areas as "not observed"; nowhere does it say the firm is not running ads.
+- No profitability claims beyond the transcript's.
+- No generic competitor labels; peers named are specific New York firms, marked as peers only.
+- DBM recorded; revenue goal flagged not stated; close rate 90% stated; average case value not stated with note.
+- Call focus flagged as AI / Fractional CTO, not marketing. Primary engagement, Products discussed (catalog names), Lead-gen gap are in the exact format.
+- Revenue best estimate is one figure; headcount is one whole number.
+- Firm identity check filled in (matches; trigger URL is wrong).
+- Vendors and budget constraints recorded as "none stated".
+- Investment inputs all filled in the exact format.
+- STEP 9B filled in with verbatim client quotes, no computed figures; KPI status "none usable" with qualitative pain point.

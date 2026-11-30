@@ -1,0 +1,217 @@
+{
+  "confidence": "high",
+  "revenue_stated": 1000000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 1000000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 2,
+  "team_size_source": "research_notes",
+  "team_size_effective": 2,
+  "practice_areas_detected": [
+    "criminal defense only — \"the practice is 100% criminal.",
+    "criminal defense (100% of the practice, incl. dui, misdemeanor, felony)",
+    "criminal defense / dui"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (Brevard Law Firm is the website brand; Chang & Pyles is",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "AI",
+    "products_discussed": [
+      "AI Workforce Pro (tier not specified)"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 5697,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 0,
+  "coaching_name": null,
+  "coaching_price_bundled": null,
+  "coaching_price_retail": null,
+  "coaching_savings": null,
+  "law_tier": "AI Workforce Pro – Starter",
+  "law_name": "AI Workforce Pro – Starter",
+  "law_price_bundled": 700,
+  "law_price_retail": null,
+  "law_seats": 2,
+  "total_bundled": 6397,
+  "total_savings": null,
+  "ad_spend_conservative": 8700,
+  "ad_spend_aggressive": 25000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $5,500 + $2,000 + $1,200 = $8,700",
+    "aggressive_basis": "20% rule: $2,000,000 goal × 20% ÷ 12 × 1 geo − $5,697 fee = $27,636 → reverse math: 66.7 cases/mo ÷ 15% close × $138 benchmark blended CPL = $61,322 → capped at the $25,000 the package manages"
+  },
+  "selection_notes": [
+    "AI-led call, but prospect stated a lead-gen need — marketing included.",
+    "AI-led call with no coaching discussed — coaching left out (revenue rule would add Managed Operations Tier 1; add it back if the seller wants it).",
+    "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro – Starter (team of 2).",
+    "AI Workforce Pro – Starter discussed on call: 2 seats × $350/mo.",
+    "Revenue $1M–$2M: Growth tier.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings.",
+    "AI Workforce Pro – Starter does not count toward bundle pricing.",
+    "Seller override: switched marketing to Full Service Marketing — Starter, keeping AI Workforce Pro – Starter (2 seats), per Slack request on 2026-11-30."
+  ],
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 5697,
+        "standalone": 5697
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro – Starter (2 seats)",
+        "charged": 700,
+        "standalone": null
+      }
+    ],
+    "monthly_total": 6397,
+    "list_total": 6397,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 78614,
+    "year_one_basis": "12 × $6,397/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 5500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 8700,
+      "aggressive": 25000,
+      "current_stated": 3000,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $5,500 + $2,000 + $1,200 = $8,700",
+      "aggressive_steps": [
+        "20% rule: $2,000,000 goal × 20% ÷ 12 × 1 geo − $5,697 fee = $27,636",
+        "reverse math: 66.7 cases/mo ÷ 15% close × $138 benchmark blended CPL = $61,322",
+        "capped at the $25,000 the package manages"
+      ],
+      "year_one_range": [
+        104400,
+        300000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team criminal defense cost-per-lead benchmarks ($138 blended, +20% on the low end), 15% close rate (assumed) and a $2,500 average case (said on the call).",
+      "case_value": 2500,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 138,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 8700,
+          "leads": 52.5,
+          "cases": 7.9,
+          "revenue": 19700,
+          "return_multiple": 2.3
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 25000,
+          "leads": 181.2,
+          "cases": 27.2,
+          "revenue": 67900,
+          "return_multiple": 2.7
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Criminal Defense",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 4,
+        "multiplier": 1,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "High",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 1000000,
+      "revenue_goal": {
+        "value": 2000000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 2500,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": 3000,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 5697,
+      "ad_spend_cap": 25000
+    },
+    "flags": [
+      "Reverse math ($61,322) is well above the 20% rule ($27,636) — the goal may be aggressive for the budget (paid ads team review).",
+      "Goal-based ad spend ($61,322) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
+    ],
+    "alerts": []
+  }
+}
