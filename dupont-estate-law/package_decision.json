@@ -45,17 +45,19 @@
   "law_seats": null,
   "total_bundled": 3797,
   "total_savings": null,
-  "ad_spend_conservative": 6700,
-  "ad_spend_aggressive": 7500,
+  "ad_spend_conservative": 2000,
+  "ad_spend_aggressive": 2000,
   "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $1,000,000 goal × 20% ÷ 12 × 1.15 geo − $3,797 fee = $15,370 → reverse math: 29.8 cases/mo ÷ 90% close × $84 benchmark blended CPL = $2,785 → capped at the $7,500 the package manages"
+    "conservative_basis": "set by the seller (Seller via Slack 2026-11-30: minimum for a small firm, starting at $2K on Local Services Ads only, scaling up later) — computed range was $6,700–$7,500",
+    "aggressive_basis": "20% rule: $1,000,000 goal × 20% ÷ 12 × 1.15 geo − $3,797 fee = $15,370 → reverse math: 29.8 cases/mo ÷ 90% close × $84 benchmark blended CPL = $2,785 → capped at the $7,500 the package manages → replaced by the seller's range $2,000–$2,000"
   },
   "selection_notes": [
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "Revenue $500K+, team 7: Managed Operations Tier 2 selected.",
     "Seller override: Full Service Marketing — Essentials only (no Managed Operations) per Slack request on 2026-11-30. Essentials is normally hidden for multi-practice-area firms; seller chose it anyway.",
-    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings.",
+    "Seller override: Video Ads Express Bootcamp setup fee waived per Slack request on 2026-11-30.",
+    "Seller override: ad spend set to $2,000/mo to start, Local Services Ads only, to scale up later, per Slack request on 2026-11-30."
   ],
   "pricing_mode": "standalone",
   "bundle_eligible_count": 1,
@@ -67,11 +69,11 @@
       "label": "Video Ads Express Bootcamp",
       "amount": 497,
       "waivable": true,
-      "waived": false,
-      "charged": 497
+      "waived": true,
+      "charged": 0
     }
   ],
-  "setup_total": 497,
+  "setup_total": 0,
   "investment": {
     "version": 1,
     "products": [
@@ -91,13 +93,13 @@
         "product": "Full Service Marketing — Essentials",
         "label": "Video Ads Express Bootcamp",
         "amount": 497,
-        "charged": 497,
-        "waived": false
+        "charged": 0,
+        "waived": true
       }
     ],
-    "setup_total": 497,
-    "year_one_total": 46061,
-    "year_one_basis": "12 × $3,797/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 0,
+    "year_one_total": 45564,
+    "year_one_basis": "12 × $3,797/mo in fees. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -113,24 +115,28 @@
           "minimum": 1200
         }
       ],
-      "conservative": 6700,
-      "aggressive": 7500,
+      "conservative": 2000,
+      "aggressive": 2000,
       "current_stated": 2000,
       "cap": 7500,
       "overage": null,
-      "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+      "conservative_basis": "set by the seller (Seller via Slack 2026-11-30: minimum for a small firm, starting at $2K on Local Services Ads only, scaling up later) — computed range was $6,700–$7,500",
       "aggressive_steps": [
         "20% rule: $1,000,000 goal × 20% ÷ 12 × 1.15 geo − $3,797 fee = $15,370",
         "reverse math: 29.8 cases/mo ÷ 90% close × $84 benchmark blended CPL = $2,785",
-        "capped at the $7,500 the package manages"
+        "capped at the $7,500 the package manages",
+        "replaced by the seller's range $2,000–$2,000"
       ],
       "year_one_range": [
-        80400,
-        90000
+        24000,
+        24000
       ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
+      "seller_set": true,
+      "computed": {
+        "conservative": 6700,
+        "aggressive": 7500
+      },
+      "needs_seller_review": false
     },
     "return": null,
     "inputs": {
@@ -179,7 +185,7 @@
     ],
     "return_held": {
       "method": "benchmark_cpl",
-      "basis": "SMB Team estate planning cost-per-lead benchmarks ($84 blended, +20% on the low end), 90% close rate (said on the call) and a $2,800 average case (said on the call).",
+      "basis": "SMB Team estate planning cost-per-lead benchmarks ($84 blended), 90% close rate (said on the call) and a $2,800 average case (said on the call).",
       "case_value": 2800,
       "case_value_stated": true,
       "cost_per_case": null,
@@ -188,19 +194,11 @@
       "blended_cpl": 84,
       "scenarios": [
         {
-          "label": "Conservative",
-          "ad_spend": 6700,
-          "leads": 66.3,
-          "cases": 59.7,
-          "revenue": 167100,
-          "return_multiple": 24.9
-        },
-        {
-          "label": "Aggressive",
-          "ad_spend": 7500,
-          "leads": 89.1,
-          "cases": 80.1,
-          "revenue": 224400,
+          "label": "Recommended",
+          "ad_spend": 2000,
+          "leads": 23.7,
+          "cases": 21.4,
+          "revenue": 59800,
           "return_multiple": 29.9
         }
       ],
@@ -208,5 +206,13 @@
       "peak_multiple": 29.9,
       "ceiling": 20
     }
+  },
+  "setup_fee_waived": [
+    "Full Service Marketing — Essentials"
+  ],
+  "ad_spend_override": {
+    "conservative": 2000,
+    "aggressive": 2000,
+    "note": "Seller via Slack 2026-11-30: minimum for a small firm, starting at $2K on Local Services Ads only, scaling up later"
   }
 }
