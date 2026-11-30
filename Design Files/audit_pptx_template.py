@@ -907,6 +907,98 @@ _SCALE_ATTRS = {"off": ("x", "y"), "chOff": ("x", "y"), "ext": ("cx", "cy"), "ch
 _FOOTER_NUM = re.compile(r"(LeadsOS for Law Firms\s*·\s*\d{4})\s*·\s*\d+\s*$")
 
 
+# A source slide's title and body placeholders take their font, weight, size
+# and color from its own deck's layout and master, which aren't copied (the
+# slide lands on this deck's blank layout). So that inherited text style is
+# written onto each run first, and the slide keeps its look.
+_A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+_RPR_ORDER = ("ln", "noFill", "solidFill", "gradFill", "blipFill", "pattFill", "grpFill", "effectLst",
+              "effectDag", "highlight", "uLnTx", "uLn", "uFillTx", "uFill", "latin", "ea", "cs", "sym",
+              "hlinkClick", "hlinkMouseOver", "rtl", "extLst")
+_FILLS = ("noFill", "solidFill", "gradFill", "blipFill", "pattFill", "grpFill")
+
+
+def _inherited_run_styles(sp):
+    """{level: merged defRPr} for a placeholder: master text style, then the
+    master's and the layout's placeholder list styles (later ones win)."""
+    import copy
+    from pptx.enum.shapes import PP_PLACEHOLDER
+    chain, ph = [], sp
+    for _ in range(2):   # slide → layout → master placeholder
+        try:
+            ph = ph._base_placeholder
+        except Exception:
+            ph = None
+        if ph is None:
+            break
+        chain.insert(0, ph._element)
+    try:
+        master = sp.part.slide_layout.slide_master._element
+        kind = sp.placeholder_format.type
+        style = ("titleStyle" if kind in (PP_PLACEHOLDER.TITLE, PP_PLACEHOLDER.CENTER_TITLE)
+                 else "bodyStyle" if kind in (PP_PLACEHOLDER.BODY, PP_PLACEHOLDER.SUBTITLE, PP_PLACEHOLDER.OBJECT)
+                 else "otherStyle")
+        chain.insert(0, master.find(".//{http://schemas.openxmlformats.org/presentationml/2006/main}txStyles/"
+                                    "{http://schemas.openxmlformats.org/presentationml/2006/main}" + style))
+    except Exception:
+        pass
+    out = {}
+    for lvl in range(1, 10):
+        merged = None
+        for src in chain:
+            if src is None:
+                continue
+            d = src.find(f".//{_A}lvl{lvl}pPr/{_A}defRPr")
+            if d is None:
+                continue
+            if merged is None:
+                merged = etree.Element(_A + "defRPr")
+            merged.attrib.update(d.attrib)
+            for child in d:
+                name = etree.QName(child).localname
+                drop = _FILLS if name in _FILLS else (name,)
+                for old in [c for c in merged if etree.QName(c).localname in drop]:
+                    merged.remove(old)
+                merged.append(copy.deepcopy(child))
+        if merged is not None:
+            out[lvl] = merged
+    return out
+
+
+def _bake_placeholder_styles(src_slide):
+    import copy
+    for sp in src_slide.placeholders:
+        if not sp.has_text_frame:
+            continue
+        styles = _inherited_run_styles(sp)
+        if not styles:
+            continue
+        for para in sp.text_frame._txBody.findall(_A + "p"):
+            ppr = para.find(_A + "pPr")
+            lvl = int(ppr.get("lvl", "0")) + 1 if ppr is not None else 1
+            base = styles.get(lvl)
+            if base is None:
+                continue
+            for rpr in para.findall(f"{_A}r/{_A}rPr") + para.findall(_A + "endParaRPr"):
+                for k, v in base.attrib.items():
+                    if rpr.get(k) is None:
+                        rpr.set(k, v)
+                have = {etree.QName(c).localname for c in rpr}
+                for child in base:
+                    name = etree.QName(child).localname
+                    if name in have or (name in _FILLS and have & set(_FILLS)):
+                        continue
+                    rpr.append(copy.deepcopy(child))
+                rank = {n: i for i, n in enumerate(_RPR_ORDER)}
+                kids = sorted(rpr, key=lambda c: rank.get(etree.QName(c).localname, len(rank)))
+                for c in kids:
+                    rpr.append(c)
+            for r in para.findall(_A + "r"):
+                if r.find(_A + "rPr") is None and lvl in styles:
+                    rp = copy.deepcopy(styles[lvl]); rp.tag = _A + "rPr"
+                    r.insert(0, rp)
+
+
 def copy_source_slide(prs, src_slide, scale, theme):
     """Append a copy of another deck's slide: its background, shapes and
     pictures (links kept), scaled to this deck's size. Speaker notes are not
@@ -923,6 +1015,7 @@ def copy_source_slide(prs, src_slide, scale, theme):
             rid[old] = dst.part.relate_to(rel.target_ref, rel.reltype, is_external=True)
         elif kind == "image":
             rid[old] = dst.part.get_or_add_image_part(io.BytesIO(rel.target_part.blob))[1]
+    _bake_placeholder_styles(src_slide)
     csld = copy.deepcopy(src_slide._element.cSld)
     for el in csld.iter():
         if not isinstance(el.tag, str):
