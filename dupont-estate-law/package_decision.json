@@ -1,0 +1,215 @@
+{
+  "confidence": "high",
+  "revenue_stated": 500000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 500000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 7,
+  "team_size_source": "research_notes",
+  "team_size_effective": 7,
+  "practice_areas_detected": [
+    "estate planning and probate (\"my practice area has always been estate planning and probate\"",
+    "greg dupont (client)",
+    "00:07",
+    "estate planning",
+    "probate / trust and estate administration"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (trigger \"Dupont Estate Law\"; website \"DuPont Estate Law\", also \"DuPont Law Group\"; transcript and summary \"DuPont Law Group\" / Greg Dupont's estate planning and probate firm)",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 2",
+  "coaching_price_bundled": 5497,
+  "coaching_price_retail": 5997,
+  "coaching_savings": 500,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 10494,
+  "total_savings": 1200,
+  "ad_spend_conservative": 6700,
+  "ad_spend_aggressive": 14000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+    "aggressive_basis": "20% rule: $1,000,000 goal × 20% ÷ 12 × 1.15 geo − $4,997 fee = $14,170 → reverse math: 29.8 cases/mo ÷ 90% close × $84 benchmark blended CPL = $2,785"
+  },
+  "selection_notes": [
+    "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
+    "Revenue $500K+, team 7: Managed Operations Tier 2 selected.",
+    "Total at conservative ad spend ($17,194/mo) is over the 35% cap ($14,583/mo on $500,000 revenue) — review with sales rep."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 2",
+        "charged": 5497,
+        "standalone": 5997
+      }
+    ],
+    "monthly_total": 10494,
+    "list_total": 11694,
+    "total_savings": 1200,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 127778,
+    "year_one_basis": "12 × $10,494/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6700,
+      "aggressive": 14000,
+      "current_stated": 2000,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+      "aggressive_steps": [
+        "20% rule: $1,000,000 goal × 20% ÷ 12 × 1.15 geo − $4,997 fee = $14,170",
+        "reverse math: 29.8 cases/mo ÷ 90% close × $84 benchmark blended CPL = $2,785"
+      ],
+      "year_one_range": [
+        80400,
+        168000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": null,
+    "inputs": {
+      "practice_area": {
+        "value": "Estate Planning",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 3,
+        "multiplier": 1.15,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 500000,
+      "revenue_goal": {
+        "value": 1000000,
+        "source": "stated on the call"
+      },
+      "case_value": {
+        "value": 2800,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.9,
+        "source": "stated on the call",
+        "stated": 0.9
+      },
+      "referral_share": null,
+      "current_ad_spend": 2000,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [
+      "Return table held off the deck: it projects 29.9× (above the 20× ceiling) from a $2,800 average case (stated) × 90% close rate. Confirm the average fee and close rate, then reply \"confirm the 29.9× return\" to show it, or correct the inputs."
+    ],
+    "alerts": [
+      "Return table held off the deck: it projects 29.9× (above the 20× ceiling) from a $2,800 average case (stated) × 90% close rate. Confirm the average fee and close rate, then reply \"confirm the 29.9× return\" to show it, or correct the inputs."
+    ],
+    "return_held": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team estate planning cost-per-lead benchmarks ($84 blended, +20% on the low end), 90% close rate (said on the call) and a $2,800 average case (said on the call).",
+      "case_value": 2800,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.9,
+      "blended_cpl": 84,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 6700,
+          "leads": 66.3,
+          "cases": 59.7,
+          "revenue": 167100,
+          "return_multiple": 24.9
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 14000,
+          "leads": 166.2,
+          "cases": 149.6,
+          "revenue": 418900,
+          "return_multiple": 29.9
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast.",
+      "peak_multiple": 29.9,
+      "ceiling": 20
+    }
+  }
+}
