@@ -1,0 +1,246 @@
+DELDAR LEGAL — GROWTH AUDIT RESEARCH NOTES
+Sales Rep: Dan Bryant (dan.bryant@smbteam.com)
+Contact: David Cienfuegos, Partner / Trial Attorney (dcienfuegos@deldar.com, 310-270-7514) — HubSpot contact 151181786295, company 41550197577
+Discovery call: November 30, 2026, ~60 minutes (Fathom recording 207982246). Proposal call: December 14, 2026, 2:00 PM Pacific (trigger proposal_call_date 2026-12-14T22:00:00Z)
+Research Date: November 30, 2026
+Friendly name: deldar-legal
+URL: https://deldarlegal.com (trigger URL; loads and resolves to the live firm site — see STEP 1)
+
+============================================================
+READ FIRST — SELLER FLAGS
+============================================================
+1. CALL DATE CONFLICT. The Fathom AI summary says the solution call is "Dec 17, 2:00 PM PT". In the full transcript David first leans toward the 17th, then agrees to the 14th at 2:00 PM Pacific ("Yeah, great", 00:59:40; Dan: "I'll see you the 14th", 01:00:09). The trigger's proposal_call_date also says Dec 14 at 2 PM PT. The full transcript wins: December 14.
+2. THE CALL WAS NOT STANDARD MARKETING DISCOVERY. David came in asking about a "fractional CTO". Dan explained SMB Team's Fractional CTO is AI implementation, not a marketing/web strategy lead, then pitched OmniSocial AI 360 (video + social ads). David asked for three things in writing: (1) OmniSocial AI 360, (2) the Fractional CTO as his "AI director", (3) fractional recruiting for a pre-lit attorney. See STEP 9 "Stated call focus".
+3. PRODUCTS NOT IN THE CATALOG ALIAS TABLE. OmniSocial AI 360 ($3,244/mo said by the seller = Content Standard $2,297 + Ads Starter $1,297 − $350 bundle discount; add-on pricing in audit-write.md) and Fractional Recruiting ($3K/mo membership said by the seller) have no entry in the "Products discussed on call" alias table, so "Products discussed on call" lists only Fractional CTO. Pass 2 / the seller must add OmniSocial AI 360 by hand. OmniSocial AI needs sales-ops approval (72-hour turnaround), a 12-month term and a $1,850 setup fee, and its stated minimum revenue is $500K+. Revenue was NOT stated on the call — seller should confirm before promising terms.
+4. FRACTIONAL CTO LEVEL not named on the call. Seller described it as 1–3 working sessions a month, "sprints per month, skills, AI employees" (00:41:55, 00:43:13); no level or price was quoted.
+5. REVENUE, CASE VALUE, CLOSE RATE, CASE VOLUME, LEAD COSTS, BUDGET: none stated on the call (see STEP 9). Do not estimate.
+6. GOOGLE AD SPEND UNITS ARE UNCLEAR. David said "probably just between, I don't know, 50 or 60 and 100 a month" (00:17:18) and "on the low end, 50 to 60, on the high end, about 100" (00:21:10) — no unit was spoken. The seller then said "let's just say we cut that in middle, $75,000 a month" (00:22:04) and David answered "that ad spend I just mentioned, that's only for Google" (00:22:12) without correcting it. Recorded as $50,000–$100,000 a month [transcript unclear — read as thousands]. SELLER SHOULD CONFIRM THE EXACT MONTHLY GOOGLE SPEND.
+7. NOT OBSERVED (tools or access unavailable in this environment): Google Business Profile / Google Maps (direct), local 3-pack results, Google Ads results pages, Local Service Ads results pages, Meta Ad Library, PageSpeed scores (API returned HTTP 429 RESOURCE_EXHAUSTED for mobile and desktop). All are written "not observed" below and listed in STEP 9B.
+8. EVERY REVIEW FIGURE BELOW IS UNCONFIRMED. No Google listing could be opened, so each count and rating is tagged UNCONFIRMED and must not be printed as a specific figure in the client deck.
+9. SELLER FIGURES ARE NOT FIRM FIGURES. On the call Dan quoted another PI client's results ($6,400 → $3,400 a case), national benchmarks ($134 cost per click, 18.6% landing-page conversion, $70–$100 per Meta lead vs $600–$700 per PPC lead) and a SEMrush traffic estimate (955 organic visitors; "This is a third party tool. This is not gospel", 00:20:48). None of these is David's number and none is used as the firm's figure.
+10. FIRM NAME: the trigger says "Deldar Legal"; the site footer says "Copyright © 2026 Deldar LLP"; the BBB lists "Deldar Legal, A Professional Law Corporation". HubSpot email domain is deldar.com while the website domain is deldarlegal.com. Seller may want to confirm the legal name used on the proposal.
+
+============================================================
+STEP 1 — WEBSITE RESEARCH
+============================================================
+Source: live fetch of https://deldarlegal.com, /team/, /locations/, /blog/ on November 30, 2026 (fetch tool summarizes pages, so exact wording below is as returned by the tool).
+- Website URL confirmed live: yes
+- Last redesign date or estimated age: not found. WordPress confirmed from /wp-content/ image paths. David said the site is "built on WordPress", "an old platform", on a build with "a lot of guardrails" (00:12:38–00:13:00), and an in-house developer "is building out a new website for us" (00:10:34). Footer copyright shows 2026. Staying on WordPress for the rebuild (00:13:23).
+- Mobile responsive: likely yes — mobile menu structure present in the page code; not tested on a device (not observed)
+- Homepage headline: "YOUR INJURY, OUR FIGHT!" (page title in search: "Top California Personal Injury Attorneys")
+- CTA above fold: yes — "BOOK A FREE CONSULTATION" button
+- Contact form location: near the bottom of the page and in the footer area (not above the fold)
+- Live chat present: not detected on the homepage by the fetch tool (chat widgets often load by script — not observed)
+- Attorney bio present: yes — Mona Deldar (Partner / Managing Attorney; J.D. University of San Francisco School of Law 2003; fluent in Farsi) and P. David Cienfuegos (Partner / Trial Attorney; J.D. USF School of Law; master's from Harvard; fluent in Spanish, conversational Farsi) at /team/
+- Video present: yes — a "Deldar Video Library" section with three videos on the homepage
+- Blog present: yes — active, 35+ pages of posts; latest titles seen: "Can You Still Get a Settlement if You Weren't Wearing a Seatbelt?", "Negligent Security: Suing California Venues for Assaults and Shootings", "Rideshare Assaults: Holding Uber and Lyft Accountable for Passenger Safety", "Suing Caltrans or Private Contractors for Roadwork Accidents", "Passenger Rights in Single-Vehicle Crashes (Can You Sue the Driver?)". Exact last-post date: not observed (homepage tool summary said posts dated 2025–2026).
+- Spanish version: yes — "Español" language toggle in the header
+- Practice areas on the site: 19 listed, including auto accidents, motorcycle accidents, truck / big rig accidents, pedestrian accidents, bicycle accidents, bus accidents, rideshare, aviation accidents, construction accidents, dog bites, drunk driving accidents, premises liability, brain injuries, wrongful death, class action
+- Offices on the site (8): Los Angeles — 10866 Wilshire Blvd., Suite 740, LA 90024; Campbell (labeled "San Jose") — 1999 S. Bascom Ave., Suite 700, Campbell 95008 (also shown as "Corporate Office"); West Covina — 1050 Lakes Drive, Suite 225, 91790; Riverside — 11801 Pierce Street, Suite 200, 92505; Irvine — 19800 MacArthur Blvd., Suite 300, 92612; San Francisco — 425 Market Street, Suite 2200, 94105; Sacramento — 1215 K Street, 17th Floor, 95814; San Diego — 402 West Broadway, Suite 400, 92101. Everything except Los Angeles and Campbell is "By Appointment Only". Main phone (844) 335-3271 plus per-office numbers.
+- Geo landing pages: yes — each of the 8 offices has its own city page (e.g. /locations/sacramento/). Pages for surrounding suburbs (beyond the 8 cities): not observed.
+
+PageSpeed:
+- pagespeed.web.dev could not be opened from this environment; the PageSpeed Insights API returned HTTP 429 RESOURCE_EXHAUSTED for both mobile and desktop.
+- PageSpeed mobile score: not observed
+- PageSpeed desktop score: not observed
+(No estimate is recorded. David himself said the rebuild is meant to "make it faster", 00:13:04.)
+
+============================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+============================================================
+Google Maps / Google Business Profile could not be read directly (Maps fetch returned no listing data).
+- GBP found: not observed (direct). David said the firm has about eight primary listings across its geos: Dan asked "do you have eight Google listings now? Eight primary geos you're optimizing for?" and David answered "Yeah, I think that sounds about right" (00:12:23–00:12:29).
+- Star rating: 4.9 [UNCONFIRMED — sourced from the rosefall.ai "Best Personal Injury Lawyers in Los Angeles" ranking (data dated Nov 6, 2026, says it was read from Google Maps; the listing shown is "Deldar", LA), not independently confirmed via Google]
+- Total review count: 166 [UNCONFIRMED — same rosefall.ai ranking, rank 140 of 333 LA firms, not independently confirmed via Google]. A second search snippet (source page not opened) showed 145 reviews, so the two sources disagree — seller should read the live count.
+- Most recent review date: not observed
+- Primary category: not observed
+- Photos active: not observed
+- Posts active: not observed
+Other review sites (not Google):
+- Avvo (Mona Deldar): client reviews 4.6/5 from 32 reviews [UNCONFIRMED — sourced from Avvo, a directory; not a Google figure]; Avvo rating 10.0 "Superb"; claimed profile (PRO).
+- Yelp: "Deldar Legal Injury Attorneys", 10866 Wilshire Blvd, LA — 14 reviews, "Updated August 2026" [UNCONFIRMED — taken from the search-result title; the Yelp page itself returned HTTP 403, rating not read].
+- BBB: accredited since March 17, 2025; in business 16 years (BBB listing).
+- Trustpilot has a page for deldar.com (not opened).
+
+============================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+============================================================
+Google search results pages and the local pack could not be loaded from this environment (a fetch of a Google results page returned only an error page). No 3-pack position was observed for any search.
+Practice Area 1: Personal injury / auto accidents (Los Angeles, plus the other 7 office cities)
+- Search 1 "los angeles car accident lawyer": firm appears not observed — competitors in pack: not observed
+- Search 2 "personal injury lawyer los angeles": firm appears not observed — competitors in pack: not observed
+- Search 3 "motorcycle accident lawyer los angeles": firm appears not observed — competitors in pack: not observed
+(Seller should run these searches for LA, plus San Diego, Sacramento, San Francisco, Irvine, Riverside, West Covina, Campbell.)
+Practice Area 2: Class actions (David said low-spend Meta ads run for "two class actions that are not PI", 00:22:26) — not searched; not a local-pack category.
+
+============================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+============================================================
+Direct Google listings could not be reached; counts below come from third-party ranking pages that say they were read from Google Maps, so all are UNCONFIRMED.
+- Competitor 1: Wilshire Law Firm (Los Angeles) — reviews: 2,527 [UNCONFIRMED — sourced from lawleaderboard.com via a search summary, not independently confirmed via Google] — rating: 4.9 [UNCONFIRMED — same source]
+- Competitor 2: Moseley Collins Law (Los Angeles) — reviews: 1,259 [UNCONFIRMED — sourced from rosefall.ai ranking dated Nov 6, 2026, rank 1 of 333, not independently confirmed via Google] — rating: 5.0 [UNCONFIRMED — same source]
+- Competitor 3: Custodio & Dubey (CD Law, Los Angeles) — reviews: 1,004 [UNCONFIRMED — sourced from rosefall.ai ranking dated Nov 6, 2026, not independently confirmed via Google] — rating: 5.0 [UNCONFIRMED — same source]
+- Not cited as "dominating": Downtown LA Law Group — 127 reviews, 4.4 [UNCONFIRMED — sourced from a search summary of a ranking page, not independently confirmed via Google]. That is FEWER than Deldar's 166 [UNCONFIRMED], so it must not be used as a firm that out-reviews the prospect.
+- Morgan & Morgan (408 LA reviews, 4.8 [UNCONFIRMED — search summary]) is a national firm and is not used as a competitor.
+
+============================================================
+STEP 5 — DIRECTORY LISTINGS
+============================================================
+Checked (listing found or search-result page seen): Avvo, Yelp, BBB, Martindale-Hubbell, FindLaw ("Deldar Legal - San Francisco"), Trustpilot, Lawyerpages, Lexinter, Lawzana, attorneyatlaw.com, findattorneyorlawyer.com, trustanalytica.org (West Covina, 5-star listing). Justia: not checked.
+NAP observations:
+- Phone numbers differ by source: site main (844) 335-3271; per-office numbers on /locations/ (e.g. LA (866) 535-0781, Campbell (866) 516-7847); Avvo shows (855) 425-1935 for the Campbell address; the HubSpot contact phone is 310-270-7514. Multiple tracking numbers are normal for a firm this size but should be matched to GBPs.
+- Campbell is called "San Jose" in the site's office list but its address is Campbell, CA 95008; Avvo lists Campbell as Mona Deldar's primary address while Yelp and search results center on the LA Wilshire Blvd office.
+- Recovery claims differ across sources ("more than $500 million" in a search summary of the firm vs "more than $250 million" in a review-site snippet). Not used.
+- Geo-targeting landing pages: yes for the 8 office cities (see STEP 1).
+
+============================================================
+STEP 6 — GOOGLE ADS
+============================================================
+Google results pages could not be loaded. Nothing was observed live. What the call establishes (ground truth from the client): the firm runs Google Ads; David said his Google person "just manages the Google ads, the PPC" (00:10:19) and "we have LSA" (00:46:47). Not running YouTube / Performance Max / display / Gmail ads: "No, we're not doing that. We're not doing anything with videos" (00:47:04).
+Practice Area 1: Personal injury (LA and 7 other offices)
+- Firm ads observed: not observed (live search not possible). The firm DOES run paid Google search and LSA per David.
+- Named local competitors running ads: not observed
+Practice Area 2: Class actions — not searched (no Google Ads campaign mentioned).
+
+============================================================
+STEP 7 — LOCAL SERVICE ADS
+============================================================
+- Firm appears in LSA: not observed live. David confirmed "Yeah, we have LSA" (00:46:47).
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+
+============================================================
+STEP 8 — META ADS
+============================================================
+The Meta Ad Library fetch failed ("socket hang up"), so no library check was made.
+- Firm has active ads: per the call, yes but very small. Dan: "Some are running, it looks like" (00:20:09); David: "Yeah, that's for a class action we have going. It's a very low spend" (00:20:20–00:20:24), and later "just one campaign, I think… or might even be two, for some class actions, two class actions that are not PI" (00:22:26). Counts, formats and run dates: not observed.
+- Named local competitor 1: not observed
+- Named local competitor 2: not observed
+
+============================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+============================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview)
+Speaker note: David Cienfuegos is the only prospect speaker, tagged [Prospect]; Dan Bryant is [SMB Team]. A few of Dan's lines in the file are garbled by speech-to-text.
+
+- Practice areas confirmed: personal injury (website lists auto, motorcycle, truck, pedestrian, wrongful death, brain injury, dog bite, premises and more); class actions (non-PI) with small Meta campaigns. David: "we're business attorneys who now do PI" (David Cienfuegos (client), 00:37:26)
+- Current lead sources: Google Ads PPC and LSA; ChatGPT ads ("We've been advertising on GPT for probably five or six months", David Cienfuegos (client), 00:47:25); organic search ("I'm really interested in kind of is the, you know, the SEO, the optimization", 00:08:12). Referral share and intake source mix: not stated.
+- Ads ever run: yes — Google Ads (PPC + LSA, roughly $50,000–$100,000 a month, see below), ChatGPT ads for about five or six months, and low-spend Meta ads for class actions. Social ads otherwise: "Nothing" (David Cienfuegos (client), 00:20:08). No YouTube, Performance Max, display or Gmail ads. Results: none stated.
+- Firm identity check: matches (trigger "Deldar Legal"; website "Deldar Legal" / footer "Deldar LLP"; transcript: partners David Cienfuegos and Mona Deldar)
+- Team size: about 27–28 people. David: "we're only 27, 28 people, we have a big firm mentality" (David Cienfuegos (client), 00:38:13). Partners David Cienfuegos (trial attorney) and Mona Deldar; litigation attorneys; a pre-lit department under reorganization ("I'm reorganizing my entire pre-lit department", 00:42:30); a full-stack developer; a "Google guy" who runs PPC; an HR manager who "reach[es] out like a recruiter would" (00:56:11). A past marketing hire was let go ("We had someone else. We got rid of them", 00:09:25).
+- Team size (total headcount): 27
+- Annual revenue (gross / case value): not stated
+- Annual revenue (net / take-home / collected): not stated (not distinguished from gross — no revenue figure was given)
+- Revenue (annual, best estimate): not stated
+- Fee structure: not stated on the call. Website says "Free Consultation | No Fees Until We Win" (contingency); Avvo lists contingency fees of 25%–45% for Mona Deldar.
+- Revenue goal: not stated (no goal figure on the call; do not use 2x without revenue)
+- Average case value: not stated
+- Current close rate: not stated — default to 15%
+- Number of locations: 8 (website lists 8 offices; David agreed to "eight Google listings… eight primary geos", 00:12:29)
+- Spanish campaign needed: not discussed on the call — no for now (website has an Español toggle and David is fluent in Spanish; seller to confirm)
+- Dominant buying motive: David Cienfuegos (client), 00:09:38–00:09:48: "I'm the one that has to kind of architect and develop what we're going to do and how we're going to do it. And for me to do that, it takes away from the litigation and what I should be focusing on." Also (00:17:06) "that's exactly why I'm trying to figure out how to delegate a lot of these functions." Category: (1) a firm that runs without the owner having to architect everything, so he can try cases. His definition of the goal: "It's all about case acquisition… and handling the cases in most proficient way that we can" (00:09:00).
+- Any profitability claims made by prospect: none stated
+- Any claims about case types or practice areas: David Cienfuegos (client), 00:37:26: "we're business attorneys who now do PI." 00:22:26: "two class actions that are not PI."
+- Stated call focus / product interest: The call was framed around "fractional CTO" — David said he went to SMB Team's site "trying to look for, like, more information about a CTO" and "didn't see much" (00:04:19–00:04:27). It is NOT a standard marketing/growth discovery. Dan explained SMB Team's fractional CTO is an AI-implementation role (sprints, skills, AI employees, automations), "not a marketing-heavy role" (00:42:03), and that SMB Team has not provided a fractional CTO/CMO who directs strategy for an in-house team (00:19:03). David's own priorities were SEO and being found on AI platforms (00:08:12) and delegating work he does himself (00:17:06). Dan then pitched OmniSocial AI 360 (20 short-form videos, 1 long-form video, 10 images a month, posted to Facebook/Instagram/YouTube/TikTok, Meta ads focused on remarketing to site visitors and the client database; seller quote "$3,244 a month on the actual payment to SMB team" plus "ad spend of somewhere between $1,500 to $5,000 a month", 00:54:00–00:54:14). Free Google Ads and SEO/AEO audits were offered by the seller (00:15:18). David asked for written proposals and said "give me about two weeks" (00:57:06–00:57:11). Dan will send: (1) the video/social plan, (2) the Fractional CTO (David's "AI director"), (3) fractional recruiting (about $3K/month membership said by the seller; typical per-hire cost "$12,000 to $18,000 or maybe $20,000" said by the seller, 00:58:04). Follow-up call: Dec 14, 2:00 PM Pacific.
+- Primary engagement: mixed
+- Products discussed on call: Fractional CTO
+- Lead-gen gap stated: yes — "It's all about case acquisition, being in the most cases we can" (David Cienfuegos (client), 00:09:00) [transcript unclear — "being in" likely "getting in"]; and "I'm really interested in kind of is the, you know, the SEO, the optimization, and also like getting on the AI platforms for search results" (00:08:12)
+- Existing marketing/SEO/ad vendor engagements: none stated. All named work is in-house (Google Ads/PPC person, full-stack developer building the new website). The ChatGPT ads vendor, if any, was not named.
+- Budget constraints stated: none stated. David asked for pricing and terms ("the pricing, the terms, all of that, that really helps me make a decision", 00:38:42) and did not object to any price quoted.
+- Bookkeeping volume: not stated
+- Financial goals stated (for the ProfitOS slides): none stated
+
+Investment inputs
+- Ad spend practice area: Accident/Injury — personal injury ads on Google PPC/LSA (call: 00:10:19, 00:46:47)
+- Geo market tier: Tier 1 (Los Angeles metro; 8 California offices incl. LA, San Francisco, San Diego, Sacramento, Irvine, Riverside)
+- Market competitiveness: High — Tier 1 market and 500+ review LA competitors (counts UNCONFIRMED, STEP 4). Ad-space and LSA saturation were not observed, so this rests on market size and review counts; seller to confirm.
+- Current monthly ad spend (stated): $50,000 — David Cienfuegos (client), 00:17:18 / 00:21:10: "on the low end, 50 to 60, on the high end, about 100" [transcript unclear — no unit spoken; read as thousands; $75,000 midpoint said by seller 00:22:04 and not corrected]. Google only; low end used. Total range recorded: $50,000–$100,000.
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): not stated
+- Close rate (stated): not stated
+- Referral share of cases (stated): not stated
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes (all David Cienfuegos (client)):
+1. 00:08:12 "What I'm really interested in kind of is the, you know, the SEO, the optimization, and also like getting on the AI platforms for search results." — goals / search visibility
+2. 00:09:00 "It's all about case acquisition, being in the most cases we can, and handling the cases in most proficient way that we can." — goals [transcript unclear — "being in" likely "getting in"]
+3. 00:09:31 "My team is fine if they're given instruction." — team
+4. 00:09:38 "I'm the one that has to kind of architect and develop what we're going to do and how we're going to do it. And… for me to do that, it takes away from the litigation and what I should be focusing on." — DBM / owner time (00:09:38–00:09:48)
+5. 00:11:02 "it literally took me like six weeks just to go and look at the architecture and figure out how the best way to build it" — team / strategy gap (Microsoft vs Claude decision)
+6. 00:16:17 "You spent two weeks doing this, it should have taken you two days." — accountability (00:16:08–00:16:17)
+7. 00:16:24 "Someone who's experienced, who could come in and knows and has the time to monitor what they're doing and to set the agenda for us to continue our growth." — what he wants
+8. 00:17:28 "Our social media is pretty much non-existent because I've gone through… about four or five social media hires and they just, they all say they could do everything and you come in here and their work is just… and they don't know what they're doing." — social / hiring
+9. 00:18:05 "It's been problematic for years." — social media
+10. 00:32:14 "There's a stigma attached to personal injury." — hiring objection (talent market)
+11. 00:40:22 "What I need to hire is, again, a CTO, and honestly, I would love to hire an AI director." — AI / CTO interest
+12. 00:38:42 "If you could send me a proposal of some sort so I could see exactly what it is, the pricing, the terms, all of that, that really helps me make a decision." — next step
+
+============================================================
+KPI AND DIAGNOSIS (STEP 9B)
+============================================================
+Product focus this supports: mixed — Fractional CTO (David's "AI director") plus OmniSocial AI 360 (video and social/Meta ads); fractional recruiting also requested. OmniSocial AI 360 and Fractional Recruiting are not in the catalog alias table (see seller flag 3).
+Headline KPI: Social media hires gone through — "about four or five" — said by client, 00:17:28 — "I've gone through about four or five social media hires and they just, they all say they could do everything and you come in here and their work is just… and they don't know what they're doing."
+  KPI status: usable
+  Why this KPI: OmniSocial AI 360 is a done-for-you content and Meta-ads team (scripts, videos, posting, ads, with the client's approval) that replaces the hire-and-fire cycle; the number David himself gave shows why an in-house hire has not worked.
+Supporting figures (0–3):
+- Social media ads today: "Nothing" — client, 00:20:08 — "Nothing." (only a very low-spend class-action campaign: "It's a very low spend", 00:20:24)
+- Google Ads spend: "between… 50 or 60 and 100 a month" [unit unclear — read as thousands; confirm] — client, 00:17:18 — "It depends, probably just between, I don't know, 50 or 60 and 100 a month."
+- Time to choose a build platform: "like six weeks" — client, 00:11:02 — "it literally took me like six weeks just to go and look at the architecture and figure out how the best way to build it" (what a Fractional CTO would shorten)
+Client-stated goal for this KPI: none stated (he wants social media working but gave no number)
+KPI quotes (2–4, verbatim, client only):
+- David Cienfuegos (client), 00:17:28 "Our social media is pretty much non-existent because I've gone through… about four or five social media hires…" — social presence
+- David Cienfuegos (client), 00:18:05 "It's been problematic for years." — social media
+- David Cienfuegos (client), 00:40:04 "That's been one of our biggest problems is because we hire people, and then just the quality of their work is terrible." — hiring quality
+- David Cienfuegos (client), 00:20:24 "It's a very low spend." — social/class action ads
+Client's why (verbatim, client only): David Cienfuegos (client), 00:09:38–00:09:48 "I'm the one that has to kind of architect and develop what we're going to do and how we're going to do it. And… for me to do that, it takes away from the litigation and what I should be focusing on." — wants his time back for trials; also 00:17:06 "that's exactly why I'm trying to figure out how to delegate a lot of these functions."
+Cost of inaction (verbatim, client only): David Cienfuegos (client), 00:16:52 "So, then when I add that onto my list, you know, things just fall by the wayside because I have so many things that are…" — work stalls when he carries it; also 00:09:48 "it takes away from the litigation."
+Legacy Staircase discussed: no
+Diagnosis (3–4 causes, biggest first):
+  1. No senior owner for technology and marketing strategy, so David (the trial attorney) architects it himself and the team waits for instructions — evidence: "it literally took me like six weeks just to go and look at the architecture" (client, 00:11:02) and "You spent two weeks doing this, it should have taken you two days" (client, 00:16:17) — source: call, David Cienfuegos 00:11:02 and 00:16:17 — fixed by: Fractional CTO (AI Director): AI-first implementation, sprints/skills/AI employees/automations that take the architecture off David's plate (seller, 00:43:13). It is not a web/marketing strategy lead (seller, 00:19:03).
+     Target basis: none — flag for seller
+  2. No working social/video presence and no remarketing on the traffic the Google spend buys — evidence: social ads "Nothing" (client, 00:20:08); social "pretty much non-existent" after "about four or five" failed hires (client, 00:17:28); no YouTube/display/video ads (client, 00:47:04) — source: call, David Cienfuegos — fixed by: OmniSocial AI 360 — 20 short-form videos, 1 long-form video and 10 images a month, posted to Facebook/Instagram/YouTube/TikTok, plus Meta remarketing to site visitors and the client database (seller scope, 00:48:39–00:49:18; seller price "$3,244 a month", ad spend $1,500–$5,000, 00:54:00–00:54:14)
+     Target basis: none — flag for seller (the volume and spend are the seller's scope, not a client-stated goal)
+  3. Hard to attract A-player hires, and the pre-lit department is being rebuilt — evidence: "There's a stigma attached to personal injury" (client, 00:32:14); "I'm reorganizing my entire pre-lit department" (client, 00:42:30); past recruiters "don't really have any left" (client, 00:45:16) — source: call, David Cienfuegos — fixed by: Fractional Recruiting — seller said "3K a month" membership and a pre-lit attorney as the first search (seller, 00:57:41, 00:45:48). Not in the catalog alias table.
+     Target basis: none — flag for seller (seller said "place three A players in your firm over the next year", 00:57:29 — a seller benchmark, not a client goal)
+  4. Not yet visible in organic and AI search — evidence: client says this is his main interest ("the SEO, the optimization, and also like getting on the AI platforms for search results", 00:08:12); the current site is on an "old platform" being rebuilt (client, 00:13:00) — source: call, David Cienfuegos 00:08:12 / 00:13:00; no measured research figure (PageSpeed not observed) — fixed by: SEO / AEO work, free SEO and Google Ads audits offered by the seller (00:15:18); no SEO package was priced on the call
+     Target basis: none — flag for seller
+Plan inputs:
+  - Fractional CTO / AI Workforce Pro: David's own words on what an AI director would build: "Basically, everything that I'm trying to do, build out" (00:40:38); a dashboard ("we were starting to build out a dashboard", 00:10:50); "those are more of the workflows" (00:07:33), after Dan read back last call's wish list — fully automated dashboard, automated medical records and biometric report, pre-lit workflows, discovery drafting and responses (seller's recap, 00:06:58–00:07:17; David did not confirm each item). Platform decision: "ultimately we decided we're going to use Claude Enterprise" over Microsoft Copilot, which "doesn't have native OCR" (00:11:02–00:12:00). Also "Probably fractional to start" (00:42:18).
+  - Managed Operations: not discussed as a product. Related pain: "I'm reorganizing my entire pre-lit department" (00:42:30); "I have to manage the firm… so many things… fall by the wayside" (00:16:41–00:16:52).
+  - FCFO / bookkeeping: none stated
+Alternate KPI (if the seller changes the package): Fractional CTO → "like six weeks" to evaluate the Microsoft vs Claude architecture (client, 00:11:02) and "two weeks… should have taken you two days" (client, 00:16:17); Fractional Recruiting → pre-lit attorney opening, no number said by the client.
+Seller should confirm on the next call:
+- Exact monthly Google Ads spend and its unit ("50 or 60 and 100 a month") and how it splits between PPC and LSA
+- Annual revenue, revenue goal, average case value, close rate, monthly case/lead volume, cost per lead and cost per signed case — none stated
+- Whether any existing agency is on SEO, the ChatGPT ads or the website rebuild
+- Referral vs paid share of cases, and lead-to-consult and show rates
+- Which GBPs the 8 listings map to; Google review count and rating (166 vs 145 conflict, UNCONFIRMED)
+- Live Google 3-pack positions, Google Ads and LSA competitors, Meta Ad Library results, and PageSpeed mobile/desktop scores for deldarlegal.com — not observed
+- Whether Spanish-language paid campaigns are wanted
+- Fractional CTO level; whether to add OmniSocial AI 360 (sales-ops approval; revenue minimum $500K+) and Fractional Recruiting to the proposal
+- Confirm the proposal call is December 14, 2:00 PM PT (not December 17)
+
+============================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+============================================================
+Score: 6 (provisional)
+Basis: only the review-count gap, from UNCONFIRMED third-party ranking pages (STEP 4), and the Tier 1 market. Ads, LSA, 3-pack and Meta competitor activity could not be observed, so the score cannot be tied to competitor ad activity. Seller should confirm after checking live results.
+Named local competitor threats:
+1. Wilshire Law Firm (Los Angeles) — about 2,527 Google reviews at 4.9 [UNCONFIRMED] against Deldar's 166 [UNCONFIRMED]; far larger review base.
+2. Moseley Collins Law (Los Angeles) — 1,259 reviews at 5.0 [UNCONFIRMED]; ranked first of 333 LA firms in the Nov 6, 2026 ranking vs Deldar at rank 140.
+3. Custodio & Dubey / CD Law (Los Angeles) — 1,004 reviews at 5.0 [UNCONFIRMED]; also well ahead on reviews.
+Dynamic sentence: "A score of 6 means competitors have meaningful advantages in one or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap is narrowing. Every month without action is a month they extend their lead."
+
+============================================================
+VERIFICATION CHECKLIST — completed
+============================================================
+- Every review count and star rating carries [UNCONFIRMED — sourced from ...] (no Google listing could be read)
+- No competitor is cited as out-reviewing the prospect when the prospect has more (Downtown LA Law Group, 127, noted as below Deldar's 166 [UNCONFIRMED])
+- No ad claim says the firm is not running ads; Google PPC, LSA and ChatGPT ads are client-confirmed; social ads are client-confirmed as very low spend
+- PageSpeed: not observed (API 429) — no estimate recorded
+- No STEP 9B figure was calculated, converted or estimated; the Google spend unit uncertainty is tagged
+- Seller-stated figures (SEMrush traffic, national CPC/CPL benchmarks, another client's case costs) were not recorded as the firm's figures
+- Machine-read lines filled in the exact format: Primary engagement, Products discussed on call, Lead-gen gap stated, Team size (total headcount), Revenue (annual, best estimate), Investment inputs
