@@ -33,11 +33,11 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Growth",
-  "marketing_name": "Full Service Marketing — Growth",
-  "marketing_price_bundled": 7497,
-  "marketing_price_retail": 8997,
-  "marketing_savings": 1500,
+  "marketing_tier": null,
+  "marketing_name": null,
+  "marketing_price_bundled": null,
+  "marketing_price_retail": null,
+  "marketing_savings": null,
   "coaching_name": null,
   "coaching_price_bundled": null,
   "coaching_price_retail": null,
@@ -47,14 +47,11 @@
   "law_price_bundled": 4894,
   "law_price_retail": null,
   "law_seats": 5,
-  "total_bundled": 12391,
-  "total_savings": 2000,
-  "ad_spend_conservative": 6200,
-  "ad_spend_aggressive": 50000,
-  "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-    "aggressive_basis": "20% rule: $2,800,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $62,503 → reverse math: not possible (no case value) → capped at the $50,000 the package manages"
-  },
+  "total_bundled": 4894,
+  "total_savings": 500,
+  "ad_spend_conservative": null,
+  "ad_spend_aggressive": null,
+  "ad_spend_rationale": null,
   "selection_notes": [
     "AI-led call, but prospect stated a lead-gen need — marketing included.",
     "AI-led call with no coaching discussed — coaching left out (revenue rule would add Managed Operations Tier 1; add it back if the seller wants it).",
@@ -64,32 +61,17 @@
     "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings.",
     "AI Workforce Pro – Starter does not count toward bundle pricing.",
     "Seller override: law line changed to Fractional CTO Level 1 + AI Workforce Pro – Starter (4 seats = total headcount of 4 per research notes) per Slack request on 2026-11-30. Marketing left in place.",
-    "Seller override: AI Workforce Pro moved from Starter (4 seats) to AI Workforce Pro with 5 seats, bundled package pricing requested, per Slack request on 2026-11-30. Fractional CTO Level 1 and marketing left in place."
+    "Seller override: AI Workforce Pro moved from Starter (4 seats) to AI Workforce Pro with 5 seats, bundled package pricing requested, per Slack request on 2026-11-30. Fractional CTO Level 1 and marketing left in place.",
+    "Seller override: marketing dropped per Slack request on 2026-11-30. Fractional CTO Level 1 + AI Workforce Pro (5 seats) left in place."
   ],
   "pricing_mode": "bundled",
-  "bundle_eligible_count": 3,
+  "bundle_eligible_count": 2,
   "unpriced_products": [],
-  "setup_fees": [
-    {
-      "line": "marketing",
-      "product": "Full Service Marketing — Growth",
-      "label": "AI Avatar setup",
-      "amount": 1850,
-      "waivable": true,
-      "waived": false,
-      "charged": 1850
-    }
-  ],
-  "setup_total": 1850,
+  "setup_fees": [],
+  "setup_total": 0,
   "investment": {
     "version": 1,
     "products": [
-      {
-        "category": "marketing",
-        "name": "Full Service Marketing — Growth",
-        "charged": 7497,
-        "standalone": 8997
-      },
       {
         "category": "law",
         "name": "Fractional CTO Level 1 + AI Workforce Pro (5 seats)",
@@ -97,99 +79,18 @@
         "standalone": null
       }
     ],
-    "monthly_total": 12391,
-    "list_total": 14391,
-    "total_savings": 2000,
+    "monthly_total": 4894,
+    "list_total": 5394,
+    "total_savings": 500,
     "pricing_mode": "bundled",
-    "setup_fees": [
-      {
-        "product": "Full Service Marketing — Growth",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
-        "waived": false
-      }
-    ],
-    "setup_total": 1850,
-    "year_one_total": 150542,
-    "year_one_basis": "12 × $12,391/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
-    "ad_spend": {
-      "channels": [
-        {
-          "channel": "Google Search",
-          "minimum": 3000
-        },
-        {
-          "channel": "Local Services Ads",
-          "minimum": 2000
-        },
-        {
-          "channel": "Meta retargeting",
-          "minimum": 1200
-        }
-      ],
-      "conservative": 6200,
-      "aggressive": 50000,
-      "current_stated": 0,
-      "cap": 50000,
-      "overage": null,
-      "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-      "aggressive_steps": [
-        "20% rule: $2,800,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $62,503",
-        "reverse math: not possible (no case value)",
-        "capped at the $50,000 the package manages"
-      ],
-      "year_one_range": [
-        74400,
-        600000
-      ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
-    },
+    "setup_fees": [],
+    "setup_total": 0,
+    "year_one_total": 58728,
+    "year_one_basis": "12 × $4,894/mo in fees. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": null,
     "return": null,
-    "inputs": {
-      "practice_area": {
-        "value": "Other",
-        "source": "research notes"
-      },
-      "geo_tier": {
-        "value": 1,
-        "multiplier": 1.5,
-        "source": "research notes"
-      },
-      "competitiveness": {
-        "value": "Medium",
-        "source": "research notes"
-      },
-      "spanish_campaign": false,
-      "revenue_effective": 1400000,
-      "revenue_goal": {
-        "value": 2800000,
-        "source": "not stated — 2× current revenue (audit-write.md)"
-      },
-      "case_value": {
-        "value": null,
-        "source": "practice-area default (low end)"
-      },
-      "close_rate": {
-        "value": 0.15,
-        "source": "default 15%",
-        "stated": null
-      },
-      "referral_share": 1,
-      "current_ad_spend": 0,
-      "current_cost_per_case": null,
-      "current_cost_per_lead": null,
-      "max_ad_budget": null,
-      "management_fee": 7497,
-      "ad_spend_cap": 50000
-    },
-    "flags": [
-      "Goal-based ad spend ($62,503) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
-      "Ad spend over $25K — scoping approval required.",
-      "No case value (stated or default) — return projection left out."
-    ],
+    "inputs": {},
+    "flags": [],
     "alerts": []
   }
 }
