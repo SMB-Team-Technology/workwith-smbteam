@@ -222,6 +222,15 @@ PRODUCT_LINES = {
     "Full Service Marketing — Growth": "Website · SEO · Google Ads · LSA · Meta Ads · Google profile",  # FILL
 }
 
+# Each product's full catalog deliverables list, same keys as PRODUCT_LINES:
+# up to 10 items, ≤55 chars each, separated by " · ", most important first.
+# The slide shows it in place of PRODUCT_LINES when every product has one and
+# all of it fits (e.g. a single product with no ad spend panel); otherwise it
+# shows the short PRODUCT_LINES line. Leave a product out to always use its line.
+PRODUCT_DETAILS = {
+    "Full Service Marketing — Growth": None,    # FILL (or leave the dict empty)
+}
+
 # Why this ad spend, in one short payoff clause (≤90 chars), e.g. "to turn
 # high-intent divorce searches into signed cases". None when the package has
 # no paid ads (the engine then leaves the ad spend panel out).
@@ -1131,8 +1140,53 @@ def deck_quotes():
     return out
 
 
+_NUM_WORDS = {w: i for i, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen "
+    "fifteen sixteen seventeen eighteen nineteen".split())}
+_NUM_WORDS.update({w: 10 * (i + 2) for i, w in enumerate(
+    "twenty thirty forty fifty sixty seventy eighty ninety".split())})
+
+
+def _read_num(toks, i):
+    """A number at toks[i] ("5", "1.5", "twenty five", "two hundred"):
+    (value, index after it), or None."""
+    if i < len(toks) and re.fullmatch(r"\d+(?:\.\d+)?", toks[i]):
+        return float(toks[i]), i + 1
+    val, j = None, i
+    while j < len(toks) and (toks[j] in _NUM_WORDS or (toks[j] == "hundred" and val is not None)):
+        val = (val or 0) * 100 if toks[j] == "hundred" else (val or 0) + _NUM_WORDS[toks[j]]
+        j += 1
+    return (float(val), j) if val is not None else None
+
+
+def _thousands(toks):
+    """Spoken thousands as plain numbers, so a quote written "4,000–5,000"
+    matches the transcript's "four to five K" (and "5K", "five thousand")."""
+    out, i = [], 0
+    fmt = lambda v: str(int(v)) if v == int(v) else str(v)
+    while i < len(toks):
+        a = _read_num(toks, i)
+        if a:
+            b = None
+            if a[1] < len(toks) and toks[a[1]] in ("to", "or"):
+                b = _read_num(toks, a[1] + 1)
+            if b and b[1] < len(toks) and toks[b[1]] in ("k", "thousand"):
+                out += [fmt(a[0] * 1000), toks[a[1]], fmt(b[0] * 1000)]
+                i = b[1] + 1
+                continue
+            if a[1] < len(toks) and toks[a[1]] in ("k", "thousand"):
+                out.append(fmt(a[0] * 1000))
+                i = a[1] + 1
+                continue
+        out.append(toks[i])
+        i += 1
+    return out
+
+
 def _tokens(text):
-    return re.findall(r"[a-z0-9]+", str(text).lower().replace("’", "'").replace("'", ""))
+    text = str(text).lower().replace("’", "'").replace("'", "")
+    text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)      # 5,000 → 5000
+    return _thousands(re.findall(r"\d+(?:\.\d+)?|[a-z]+", text))
 
 
 def _found_in(segment, hay, slack=3):
@@ -1856,6 +1910,13 @@ def product_line(name):
     return line
 
 
+def product_detail(name):
+    """The product's full deliverables list from PRODUCT_DETAILS, or None."""
+    base = re.sub(r"\s*\(\d+ seats?\)$", "", name)
+    full = globals().get("PRODUCT_DETAILS") or {}
+    return full.get(name) or full.get(base)
+
+
 # Product names as the pricing sheet lists them. The package data keeps the
 # internal FCFO Advisor / Director / Partner names (the Managed Financials
 # slides key off them); anything a client reads shows the sheet's name.
@@ -1882,12 +1943,36 @@ def build_buys_card(slide, inv, x, w, top, bottom):
     rh_used = (bottom - card_top - 0.12) / max(1, len(rows))
     y = card_top + 0.06
     standalone_mode = inv.get("pricing_mode") == "standalone"
-    # Deliverables as a two-column list only when every row has room for it,
-    # so the rows always match.
+    def _split(line):
+        return [t.strip() for t in re.split(r"\s*[·•|]\s*", line or "") if t.strip()]
+
     def _items(p):
-        return [t.strip() for t in re.split(r"\s*[·•|]\s*", product_line(p["name"])) if t.strip()]
-    as_list = all(len(_items(p)) >= 3 and rh_used - 0.70 >= ((len(_items(p)) + 1) // 2) * 0.27
-                  for p in rows)
+        return _split(product_line(p["name"]))
+    col_w = (w - 0.36) / 2
+    box_h = rh_used - 0.70
+    list_size = 10 if len(rows) == 1 else 9
+
+    def _list_fits(items):
+        """Do all these items fit the two-column list at full size?"""
+        max_w = (col_w - 2 * _INSET_X - _BULLET_INDENT) * _WIDTH_SAFETY
+        avail = box_h - 2 * _INSET_Y
+        half = (len(items) + 1) // 2
+        for chunk in (items[:half], items[half:]):
+            if chunk:
+                n_lines = sum(len(wrap_lines(t, list_size, max_w)) for t in chunk)
+                if n_lines * line_height(list_size) + (len(chunk) - 1) * _BULLET_GAP_PT / 72 > avail:
+                    return False
+        return True
+    # The full deliverables list (PRODUCT_DETAILS) when every product has one
+    # and all of it fits; otherwise the short PRODUCT_LINES line.
+    details = [_split(product_detail(p["name"])) for p in rows]
+    if all(len(d) >= 3 and _list_fits(d) for d in details):
+        row_items, as_list = details, True
+    else:
+        row_items = [_items(p) for p in rows]
+        # Deliverables as a two-column list only when every row has room for
+        # it, so the rows always match.
+        as_list = all(len(it) >= 3 and box_h >= ((len(it) + 1) // 2) * 0.27 for it in row_items)
     for i, p in enumerate(rows):
         ry = y + i * rh_used
         if i:
@@ -1895,18 +1980,15 @@ def build_buys_card(slide, inv, x, w, top, bottom):
         name_w = w - 1.85
         add_text(slide, client_name(p["name"]), x + 0.18, ry + 0.06, name_w, 0.30, 10.5, NAVY, bold=True,
                  max_lines=1, min_size=8, cap_label=f"product {i+1} name")
-        items = [t.strip() for t in re.split(r"\s*[·•|]\s*", product_line(p["name"])) if t.strip()]
+        items = row_items[i]
         if as_list:
             # Room to spare: the deliverables as a two-column list, below the
             # price and its stand-alone note.
             half = (len(items) + 1) // 2
-            col_w = (w - 0.36) / 2
-            box_h = rh_used - 0.70
-            size = 10 if len(rows) == 1 else 9
             for c, chunk in enumerate([items[:half], items[half:]]):
                 if chunk:
                     add_bullets(slide, chunk, x + 0.14 + c * col_w, ry + 0.62, col_w, box_h,
-                                size, DARK_TEXT, OCEAN_BLUE, label=f"product {i+1} deliverables")
+                                list_size, DARK_TEXT, OCEAN_BLUE, label=f"product {i+1} deliverables")
         else:
             add_text(slide, " · ".join(items), x + 0.18, ry + 0.34, name_w, rh_used - 0.40,
                      8.5, BODY_TEXT, max_lines=2, min_size=7, cap_label=f"product {i+1} line")

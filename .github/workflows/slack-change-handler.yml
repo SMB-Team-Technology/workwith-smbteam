@@ -151,7 +151,7 @@ jobs:
                  package_decision.json and run 'node scripts/reprice.mjs <folder>'. It
                  recomputes the prices, totals, ad spend and return (the investment
                  slide reads them straight from package_decision.json — never type
-                 them). Then update PRODUCT_LINES (one line per product),
+                 them). Then update PRODUCT_LINES (one line per product), PRODUCT_DETAILS (the full list per product),
                  AD_SPEND_WHY (None if no paid ads) and the ROADMAP (phase 1 products =
                  the new package; phases 2-3 must not repeat a package product) in the
                  deck script, and the BUILD NOTES comment block to match.
