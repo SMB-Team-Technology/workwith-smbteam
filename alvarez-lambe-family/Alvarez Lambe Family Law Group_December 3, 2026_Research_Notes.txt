@@ -1,0 +1,271 @@
+ALVAREZ LAMBE FAMILY LAW GROUP — GROWTH AUDIT RESEARCH NOTES
+Sales Rep: Dan Bryant (dan.bryant@smbteam.com)
+Contact: Maricela Alvarez Lambe, CFLS, owner/attorney (mal.law.ca@gmail.com / 310-701-1394)
+Other call attendees: Tim DiDomenico (SMB Team, made the introduction); Thomas Hurt (SMB Team side, joined the waiting room at 01:00:15, not part of the discovery conversation)
+Proposal call (trigger proposal_call_date): 2026-12-04T00:00:00Z. On the call Dan set it for "Thursday from four to five Pacific" (seller, 01:08:15-01:08:19; client: "I only have from four until five", 01:07:01). Trigger date field says December 3, 2026 — Thursday Dec 3, 4-5 PM Pacific = 2026-12-04T00:00Z, so the two agree.
+Discovery call: recorded 2026-12-01 (Fathom recording 208543227, about 69 minutes).
+URL: https://alvarezlambefamilylawgroup.com/ (trigger) -> live. URL used: the trigger URL; no search needed.
+Research date: December 1, 2026
+HubSpot: company record unreadable (missing scope) per the trigger; firm name taken from the contact's company field. Two HubSpot contacts are named Maricela Lambe; the trigger says the one owned by Dan Bryant was used.
+
+============================================================
+NOTE ON RESEARCH METHOD AND WHAT COULD NOT BE OBSERVED
+============================================================
+This pass had web fetch, web search, plain HTTP requests and a local headless Chrome. It had no logged-in browser and could not render Google Maps, Google search results or the Meta Ad Library. These items are "not observed", not "none":
+- PageSpeed Insights (pagespeed.web.dev / API): returned HTTP 429 "Quota exceeded ... Queries per day" through both curl and the fetch tool (December 1, 2026). Not observed there. Substitute: Lighthouse 12.8.2 run locally in headless Chrome from the CI runner (see STEP 1). Those are lab scores from this runner's machine and network, not the pagespeed.web.dev figure; treat as approximate.
+- Google Business Profile, Google Maps 3-pack, review counts and ratings (firm and competitors): Google Maps cannot be read with these tools. Review figures below come from web-search summaries of third-party pages and are all tagged UNCONFIRMED.
+- Google Ads and Local Service Ads: the Google results page cannot be rendered. Not observed.
+- Meta Ad Library: facebook.com/ads/library returned HTTP 403 to the fetch tool. Not observed.
+- Yelp and Justia pages returned HTTP 403 to the fetch tool; only search-result snippets were read.
+All of these are listed under "Seller should confirm" in STEP 9B.
+
+============================================================
+STEP 1 — WEBSITE RESEARCH
+============================================================
+- Website URL confirmed live: yes (fetched December 1, 2026).
+- Last redesign date or estimated age: not observed. Footer copyright year is 2024. Built on GoDaddy Website Builder (per the fetched page).
+- Mobile responsive: viewport meta tag present and a responsive navigation menu (fetched page). Not tested on a device.
+- Homepage headline: "Family Law Expertise You Can Rely On"
+- CTA above fold: yes — "Click here for Free Consultation" (links to /contact-us)
+- Contact form location: separate /contact-us page (not on the homepage). Phone (818) 581-4333, text (424) 235-5191 and email options shown.
+- Live chat present: no (not observed)
+- Attorney bio present: yes — Maricela Alvarez Lambe, P.C.; Certified Family Law Specialist, 20+ years; bar roles: Family Law Executive Committee of the San Fernando Valley Bar Association and Beverly Hills Bar Association
+- Video present: no (not observed)
+- Blog present: no (not observed)
+- Practice areas on site: divorce, high-asset divorce, child custody, spousal/child support, property division, prenuptial agreements, business division
+- Service area on site: Los Angeles, Ventura and Orange Counties; primary office Calabasas, CA. The homepage shows no street address.
+- "About Us / Reviews" page (alvarezlambefamilylawgroup.com/about-us-/-reviews): the page has a "Reviews" heading but no reviews, star ratings or badges are shown. Footer links to Yelp and BBB.
+- Firm name on the site: "Maricela Alvarez Lambe, P.C."
+
+PageSpeed (see method note above):
+- PageSpeed mobile score: pagespeed.web.dev NOT OBSERVED (API quota 429). Local Lighthouse 12.8.2 (headless Chrome, CI runner, 2026-12-01T22:43Z), mobile performance: 66
+- PageSpeed desktop score: pagespeed.web.dev NOT OBSERVED (API quota 429). Local Lighthouse 12.8.2 (same run, desktop preset), performance: 98
+  Seller should re-run both at pagespeed.web.dev before quoting a score to the client.
+
+** SAVED: website section complete **
+
+============================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+============================================================
+- GBP found: not observed directly (Google Maps cannot be read). Expertise.com lists the firm with a Google rating, so a profile appears to exist.
+- Star rating: 5.0 [UNCONFIRMED — sourced from Expertise.com (as read in a web-search summary), not independently confirmed via Google]
+- Total review count: 5 [UNCONFIRMED — sourced from Expertise.com (as read in a web-search summary), not independently confirmed via Google]
+- Most recent review date: not observed
+- Primary category: not observed
+- Photos active: not observed
+- Posts active: not observed
+The client said on the call that recent negative reviews appeared on "Google or Yelp" and that "all of my five-star reviews" on Yelp are filtered (Maricela Alvarez Lambe (client), 00:11:17-00:11:25). No count was given.
+
+============================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+============================================================
+Not observed. Google's local pack cannot be rendered with the tools available, so the three searches per practice area could not be run.
+Practice Area 1: Family law (the firm's only practice area per the call and the site)
+- Search 1 "family law attorney Calabasas": firm appears: not observed — pack not observed. A plain web search returned these Calabasas-area family firms: Moradi Neufer LLP, Feinberg & Waller, Fernandez Law Group, Kraft Miles (A Law Corporation), Langlois Family Law, Diarian & Bociaga. The firm did not appear in that web-search list. That is an organic web result, not the local pack.
+- Search 2 "divorce lawyer Calabasas": not observed
+- Search 3 "child custody attorney Calabasas": not observed
+Seller should run these three searches live (and for Woodland Hills / Thousand Oaks, since the site claims LA, Ventura and Orange Counties).
+
+============================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+============================================================
+All figures below come from web-search summaries of third-party pages. None was read on Google directly.
+- Competitor 1: Fernandez Law Group (Calabasas) — reviews: 144 [UNCONFIRMED — sourced from a web-search summary of a Google-rating figure; source page not identified, not independently confirmed via Google] — rating: 4.9 [UNCONFIRMED — same source]
+- Competitor 2: Kraft Miles, A Law Corporation (6355 Topanga Canyon Blvd, Woodland Hills; serves Calabasas) — reviews: sources conflict — 12 and 47 [UNCONFIRMED — sourced from web-search summaries of aggregator pages, not independently confirmed via Google] — rating: 4.1 vs 5.0 [UNCONFIRMED — the same conflicting sources]. Other platforms (all UNCONFIRMED, aggregator snippets): Yelp 4.8 (60 reviews); Avvo 5.0 (45 reviews).
+- Competitor 3: Langlois Family Law, APC (23632 Calabasas Rd, Calabasas) — Google review count: not found. Other platforms (all UNCONFIRMED, aggregator snippets): Birdeye 4.3 (15 reviews); Lawyers.com 4.7 (6 reviews); FindLaw 4.4 (8 reviews); Yelp 3.7 (3 reviews).
+Not checked: Feinberg & Waller, Moradi Neufer LLP, Diarian & Bociaga.
+The prospect's own Google count (5, UNCONFIRMED) is below Competitor 1's (144, UNCONFIRMED); Competitor 2 and 3 Google counts are unresolved. No competitor is cited as "dominating" on review count with a confirmed figure.
+
+============================================================
+STEP 5 — DIRECTORY LISTINGS
+============================================================
+- Avvo (read directly): M. Maricela Alvarez Lambe — Avvo rating 6.5 ("Good"); 2 client reviews, 3.0/5.0 aggregate; one review praises her ("an amazing lawyer. Very thoughtful and compassionate"), the other complains of "years of delays, mounting legal fees, and a lack of effective legal strategy". Address 26565 Agoura Road, Suite 200, Calabasas, CA 91302; no phone shown; licensed in California since 2002; 100% family law. A web-search snippet instead gave "5.0 with 1 review"; the fetched page is used here, and the two sources conflict. This is an Avvo figure only (not Google).
+- Justia: listing exists (lawyers.justia.com/lawyer/m-maricela-alvarez-lambe-161388); page returned 403, so contents not read.
+- Yelp: listing exists, "Alvarez Lambe Family Law Firm", 26565 Agoura Rd, Calabasas. Page returned 403. Ratings from search snippets conflict: 4.0 with 3 reviews (Expertise.com) vs 3.0 with 4 reviews (Yelp search result, titled "Updated December 2025"). Both UNCONFIRMED for the current page.
+- BBB: A+ rated and accredited, per a web-search snippet [UNCONFIRMED — not read on bbb.org]. The website footer also links to BBB.
+- Martindale-Hubbell, Lawyers.com, Lawlink: listings exist (found in web search). Lawlink snippet: aggregate 4.4 with 65 reviews [UNCONFIRMED]. Not opened.
+- FindLaw: not checked. Facebook business page: not checked.
+- NAP consistency: phone on the website is (818) 581-4333 plus text (424) 235-5191. Directories show 26565 Agoura Rd, Suite 200, Calabasas 91302. The homepage shows no address. The firm appears under at least four names: "Maricela Alvarez Lambe, P.C." (website), "Alvarez Lambe Family Law Firm" (Yelp, MapQuest), "Alvarez Lambe Family Law" (Lawyers.com), "Alvarez Lambe Family Law Group" (domain and trigger). Phone not cross-checked on the directories (Avvo shows none).
+- Geo-targeting landing pages for surrounding cities: not observed (only the homepage, contact and about/reviews pages were read; the site names LA, Ventura and Orange Counties in text).
+
+** SAVED: GBP, local SEO and directory sections complete **
+
+============================================================
+STEP 6 — GOOGLE ADS
+============================================================
+Practice Area 1: Family law
+- Firm ads observed: not observed (the results page cannot be rendered by this pass). Do not read this as proof the firm is not advertising. The client said 90% of cases are referrals (see STEP 9); she did not say whether she has ever run ads.
+- Named local competitors running ads: not observed.
+Seller should run "family law attorney Calabasas", "divorce lawyer Calabasas" and "child custody lawyer Calabasas" live.
+
+============================================================
+STEP 7 — LOCAL SERVICE ADS
+============================================================
+- Firm appears in LSA: not observed
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+
+============================================================
+STEP 8 — META ADS
+============================================================
+- Firm has active ads: not observed (Meta Ad Library returned HTTP 403 to the fetch tool)
+- Named local competitor 1: Fernandez Law Group — not observed
+- Named local competitor 2: Kraft Miles — not observed
+The client thinks she first came across SMB Team via "Facebook or one of those" (see STEP 9). That is about SMB Team's ads, not hers.
+
+** SAVED: all ads sections complete (as not observed) **
+
+============================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+============================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview)
+
+Notes on the transcript: speaker tags look consistent. One line is tagged as the client but is the seller's question: "What's your revenue?" at 00:10:11 [speaker tag says client — read as seller]; the client's answer that follows ("This year, it's probably going to be close to eight", 00:10:15) is hers. Fathom's "Maricela Alvarez Lambe, CFLS [Prospect]" is the client throughout. Speech-to-text noise: "Thank you, Tom Girard" (00:09:00) is garbled and unused. Dan's opening recap said "around $50,000 a month" (seller, 00:02:56, repeating Tim's note); the client corrected it: "My gross revenue is significant. It's more than you were told." (00:10:05-00:10:09).
+
+- Practice areas confirmed: family law exclusively ("family law exclusively it looks like", seller recap at 00:03:00; client did not object). Certified Family Law Specialist, California.
+- Current lead sources: "90% referral." (Maricela Alvarez Lambe (client), 00:24:48). She has "joined specific networking groups" (client, 00:47:19) and is "starting to feel a bit of that, but I can't keep up with it on my own insofar as clients coming in" (client, 00:47:27). An Instagram account is run by her billing person (client, 00:04:08: "she does my Instagram primarily").
+- Ads ever run: not stated. Never asked. Only "90% referral" was said. Do not state she has not run ads.
+- Firm identity check: matches. The trigger says "Alvarez Lambe Family Law Group"; the website domain and brand line match, and the site's legal name is "Maricela Alvarez Lambe, P.C."; the transcript names Maricela Alvarez Lambe, CFLS, a California family-law owner. The firm appears under several name variants (see STEP 5); the trigger name is one of them.
+- Team size: owner/attorney (Maricela); a paralegal who is an independent contractor; a contract attorney for drafting (no client contact); a legal assistant; a billing person who also does some marketing/Instagram; a bookkeeper who manages the trust account. (client, 00:03:42-00:04:08 and 00:08:32-00:08:54.)
+- Team size (total headcount): 6 (the owner plus the five other roles above, including the two contractors; the client gave no headcount, this counts the roles she named; whether the billing person and bookkeeper are the same individual is not stated — she described them separately)
+- Annual revenue (gross / case value): "This year, it's probably going to be close to eight." (client, 00:10:15) — read as about $800,000; the seller's recap "if your revenue annual is 800K" (seller, 00:13:09) was not objected to, and the client then described the swings: "my highest month in August was 100,000 and then November was only 34" (client, 00:13:31). Trend: "about a 15% increase over three years" (client, 00:10:32), confirmed as 15% per year (client, 00:10:40: "Yes").
+- Annual revenue (net / take-home / collected): about $30,000 a month after taxes — "taxes of that is like 20. So I'm only earning about 30,000, I guess, a month." (client, 00:30:30-00:30:42) [transcript unclear — the sentence is internally inconsistent: 40 minus 20 is not 30. The seller then said "call it 480 a year" and the client said "Yeah" (00:30:48); $30,000 x 12 is $360,000, not $480,000. If $40,000 a month is the pre-tax figure, $480,000 is pre-tax. Read as: take-home between $360,000 and $480,000 a year; the seller should confirm]. Monthly cost to run the firm, as the client itemised it: paralegal "about six", legal assistant "probably about five after payroll taxes", contract attorney "about $2,000 a month", rent "about $2,500", about "$1,000" in software services (client, 00:29:05-00:29:41) — she totalled "16"; the seller said "about $18,000" (seller, 00:29:51), not confirmed by the client. [transcript unclear — "six" and "five" read as $6,000 and $5,000 a month.]
+- Revenue (annual, best estimate): $800,000
+- Fee structure: retainer plus monthly billing — "My average initial retainer is between $7,500 and $10,000." (client, 00:24:29); "I get my bills out monthly" (client, 00:12:19). "Hourly" was said by the seller ("hourly billing and wages", 00:58:03), not the client; the client never said hourly. Seller should confirm hourly vs flat.
+- Revenue goal: "a couple of million within five years, maybe faster" (client, 00:09:51-00:10:05) — $2,000,000
+- Average case value: "Most of my cases are billing at least $30,000 $150,000." (client, 00:24:34) [transcript unclear — read as "$30,000 to $150,000"]. Average initial retainer $7,500 to $10,000.
+- Current close rate: not stated — default to 15%. Intake process, consult volume and show rate were not discussed.
+- Number of locations: 1 (Calabasas office per directories; none mentioned on the call)
+- Spanish campaign needed: no — not discussed on the call. Avvo lists the attorney as Spanish-speaking. Seller may ask whether a Spanish campaign has any value.
+- Dominant buying motive: "I think I would say time freedom and more profit." (client, 00:09:23). Her own words about what it is for: "I would like to go see them do that" about her children's college running and baseball (client, 00:38:21-00:38:27); "If our take-home is closer to $1,000,000, then he doesn't need to work anymore." (client, 00:57:02) and "I can have him as an employee and he can help me run this business, which is what he wants to do" (client, 00:57:19). Closest DBM: a firm that runs itself without her (time freedom), with enough profit to replace her husband's income; build-to-sell is secondary and open-ended ("I wouldn't be opposed to creating a situation where I could sort of build a cell, as you say", client, 00:44:21 [transcript unclear — read as "sell"]).
+- Any profitability claims made by prospect: none stated beyond take-home figures above. No margin or profit percentage given.
+- Any claims about case types or practice areas: "Most of my cases are billing at least $30,000 $150,000." (client, 00:24:34); "many, many of these cases are prescriptive" (client, 00:59:06-00:59:15). Higher net worth clients: the seller said "some of your clients, if they're higher net worth..." and the client answered "A hundred percent." (00:40:06-00:40:22).
+- Stated call focus / product interest: not a marketing-only call. Primary ask is the firm's operations and a plan to hire an associate and stop being the bottleneck; marketing is a second need. Seller framing (Dan, 00:49:43-00:50:57 and 01:01:49-01:03:48): two options for the next call — (a) "help me run my business better" (playbook, plan, accountability, community, delegation, hiring) and (b) "also … fund and fuel this growth" with marketing to bring in "two or three additional cases". Phase one / phase two or a combined launch. Client: "I need a lot of help with how to go about growing." (client, 00:49:34) and "I think so. I think that's why I'm talking to you." when asked if she wants help making a plan (client, 00:21:10-00:21:11). Also AI came up only in the seller's service-line overview (00:05:00).
+- Primary engagement: mixed
+- Products discussed on call: none
+  (Reason: the seller named service lines in general terms (qualified leads, intake, "building the firm to run with or without you", "profits as you scale", "implement AI") and said the next call would present a plan; no named product, tier or price was said by either side. "Full marketing approach" and "playbook, plan, accountability, community" were described, not named. Pass 2 and the seller choose the products.)
+- Lead-gen gap stated: yes — "I only get like two, maybe three cases a month." (client, 01:01:19) and "So doubling that gives me enough for another person, I think." (client, 01:01:28). She also said "I can't keep up with it on my own" about networking-driven inquiries (00:47:27), and she answered "Probably the latter" to the seller's question of marketing first vs running the business first (00:47:17) [the seller's question was long; "the latter" = actively market first; the client then said she needs "a lot of help with how to go about growing" (00:49:34). Both needs are live.]
+- Existing marketing/SEO/ad vendor engagements: none stated. Only an Instagram contractor-style role held by the billing person (client, 00:04:00-00:04:08).
+- Budget constraints stated: no marketing budget or affordability statement. On hiring: "If I want to reduce my income and my money that I have available for me, then yeah, but I don't." (client, 00:20:22) and "I think it also is not something I'm willing to do without having a plan." (client, 00:20:53). Expected associate pay "about $180 to $230" (client, 00:25:13) and at least "$15,000" a month all-in (client, 00:26:24-00:26:34) [read as thousands]. The client did not state a limit on what she would spend on SMB Team services.
+- Bookkeeping volume: transactions/mo: not stated; trust account: yes (a bookkeeper "who makes sure that my trust is balanced", client, 00:08:48; strict California trust-accounting rules, client, 00:08:54). QuickBooks in use (client, 00:29:46). Bank, credit card and loan account counts not stated.
+- Financial goals stated (for the ProfitOS slides):
+  1. Build a plan and the numbers to hire an associate without cutting her own pay: "If I knew it, I would do it." (Maricela Alvarez Lambe (client), 00:25:50)
+  2. Fix slow billing and a large aged receivable: "my total accounts receivable over time is $314,000. But I can go off the top of my head of at least $150,000 that is like more than a year old." (client, 00:14:31-00:14:37)
+  3. Retirement savings and take-home target: "my goal in 10 years would be to have $10 million available between my husband and me." (client, 00:53:29) and "At least $100,000 a year" put away (client, 00:53:26)
+
+Investment inputs:
+- Ad spend practice area: Family Law
+- Geo market tier: Tier 1 (Los Angeles metro; office in Calabasas, serves LA, Ventura and Orange Counties)
+- Market competitiveness: High (Los Angeles is a Tier 1 market per the Scoping guide; a nearby Calabasas competitor appears to have far more reviews, though that figure is UNCONFIRMED; ad and LSA competition not observed)
+- Current monthly ad spend (stated): not stated (the client was not asked; she said 90% of cases come from referrals, not that she spends nothing)
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): $30,000 (low end of the client's "$30,000 to $150,000" range; the client, 00:24:34; read from an unclear transcript line)
+- Close rate (stated): not stated
+- Referral share of cases (stated): 90% ("90% referral.", client, 00:24:48)
+- Revenue goal (annual, one figure): $2,000,000 ("probably like a couple of million within five years", client, 00:09:51-00:10:05)
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes (verbatim, client only — Maricela Alvarez Lambe (client)):
+1. 00:06:20 "whenever I'm in litigation, the clients who need some of the day-to-day responses are feeling like they don't get the responses as quickly as they would like them." — client communication / coverage
+2. 00:07:41 "there are things that fall through the cracks." — organization / systems
+3. 00:09:23 "I think I would say time freedom and more profit." — goals / DBM
+4. 00:12:19 "I get my bills out monthly, but it usually takes the whole 30 days to finally get them all bills out monthly." — billing
+5. 00:15:51 "because I don't have another me is how I justify it." — owner bottleneck
+6. 00:19:43 "My perception that my clients need me or want me to do things." — what holds her back from delegating
+7. 00:21:00 "Because I don't have a plan. I haven't taken the time to make that plan." — hiring and planning
+8. 00:24:48 "90% referral." — lead sources
+9. 00:25:47 "That's why I'm calling you. If I knew it, I would do it." — hiring-readiness numbers
+10. 00:35:52 "I believe this can happen. I just don't know how. That's really what I'm looking for is the how." — what she wants from SMB Team
+11. 01:01:19 "I only get like two, maybe three cases a month." — lead volume
+12. 00:57:02 "If our take-home is closer to $1,000,000, then he doesn't need to work anymore." — goals / DBM
+
+============================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+============================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: mixed — operations first (owner bottleneck, hiring plan, delegation, systems) and marketing second (more cases a month to justify the first associate). No product was named on the call; the call points to Managed Operations and a marketing package, with finance help (FCFO / bookkeeping) as a possible third.
+Headline KPI: New cases a month — "two, maybe three" — said by client, 01:01:19 — "I only get like two, maybe three cases a month."
+  KPI status: usable
+  Why this KPI: she said "doubling that gives me enough for another person" (01:01:28), so more cases a month is the figure that unlocks the associate hire. Marketing adds cases; Managed Operations builds the plan and hiring readiness that makes the added capacity usable.
+Supporting figures (0–3):
+  - 90% of cases from referrals — client, 00:24:48 — "90% referral."
+  - About 50 hours a week — client, 00:31:11-00:31:16 — "It can be anywhere between 35 to 60 hours. … Well, more like 50."
+  - Monthly revenue swing, $100,000 in August to $34,000 in November — client, 00:13:31 — "my highest month in August was 100,000 and then November was only 34."
+Client-stated goal for this KPI: she said "doubling that gives me enough for another person, I think." (client, 01:01:28) — no figure stated beyond "doubling". The seller said "Three more cases a month." (seller, 01:01:33); the client did not repeat or confirm a number. Do not print "4–6 cases", which is derived.
+KPI quotes (2–4, verbatim, client only):
+  - Maricela Alvarez Lambe (client), 01:01:19 "I only get like two, maybe three cases a month." — lead volume
+  - Maricela Alvarez Lambe (client), 01:01:28 "So doubling that gives me enough for another person, I think." — hiring trigger
+  - Maricela Alvarez Lambe (client), 00:24:48 "90% referral." — one-channel dependence
+  - Maricela Alvarez Lambe (client), 00:25:47 "That's why I'm calling you. If I knew it, I would do it." — hiring plan
+Client's why (verbatim, client only):
+  - Maricela Alvarez Lambe (client), 00:38:21-00:38:27 "I anticipate that I have children who are going to run in college. I would like to go see them do that. … I anticipate that my son may play baseball in college. I would like to see him go do that without feeling like clients are feeling unchecked or feeling like I'm gone too much." — time with her children without clients suffering
+  - Maricela Alvarez Lambe (client), 00:57:02 "If our take-home is closer to $1,000,000, then he doesn't need to work anymore." — replace her husband's income so he can retire in about five years
+Cost of inaction (verbatim, client only):
+  - Maricela Alvarez Lambe (client), 00:38:38 "I don't ever want to have a client fire me because I was not available or they were not getting the right communication responses."
+  - Maricela Alvarez Lambe (client), 00:54:27 "my 13-year-old is like, mom works all the time." — children notice
+Legacy Staircase discussed: no. The seller said "the abyss" (00:36:25) and, in passing, "what we call here like step four small business manager to like law firm owner" (seller, 00:49:00); he did not show or walk the staircase and the client did not place herself. The Fathom summary calls her "Small Business Manager/Owner-Operator" (seller's characterization, not hers). Current stage: not placed by the client. Goal stage: not named.
+Diagnosis (3–4 causes, biggest first):
+  1. Every piece of client work and most client communication runs through the owner, so clients wait when she is in court and she cannot hire or take real time off — evidence: "I'm doing all of my own legal work." (client, 00:15:15) and about 50 hours a week (client, 00:31:16); "I work every vacation" (client, 00:17:54) — source: call: Maricela Alvarez Lambe (client), timestamps given — fixed by: Managed Operations (delegation, hiring plan, who answers clients, a leadership layer)
+     Target basis: client's ideal "a work day that goes from like 9 to 3, and then court as needed" (client, 00:19:07), but she also said cutting hours is "Not that important. I like working." (client, 00:31:56) — flag for seller: treat as a stated wish, not a hard target.
+  2. Too few new cases, nearly all from referrals, and they swing by season — evidence: "two, maybe three cases a month" (client, 01:01:19); "90% referral" (client, 00:24:48); "August was 100,000 and then November was only 34" (client, 00:13:31) — source: call: client — fixed by: marketing package (lead flow, reviews, intake) and a plan for consults and sign-up
+     Target basis: client: "doubling that gives me enough for another person" (01:01:28). No consult or close-rate data.
+  3. Monthly billing takes the whole month and a large receivable sits unpaid — evidence: "it usually takes the whole 30 days" (client, 00:12:19); "total accounts receivable over time is $314,000 … at least $150,000 … more than a year old" (client, 00:14:31-00:14:37) — source: call: client — fixed by: billing and collections process in Managed Operations, and Fractional CFO / bookkeeping if the seller adds it
+     Target basis: none — flag for seller. No target was stated for AR or bill-out time.
+  4. No written plan or hiring numbers, so the first associate hire is stuck — evidence: "Because I don't have a plan." (client, 00:21:00); "I don't know the answer to that. That's why I'm calling you." (client, 00:25:45-00:25:47); "I feel like I have a lot of tools … We probably don't get the most out of our customer management database program." (client, 00:08:12-00:08:22) — source: call: client — fixed by: quarterly plan, scorecard and hiring-readiness numbers in Managed Operations / Growth Academy; systems clean-up of the existing CRM and tasks
+     Target basis: the client's own goal of "three or four associates" (client, 00:09:43) and "a couple of million within five years" (client, 00:09:51-00:10:05).
+Plan inputs:
+  - Fractional CTO / AI Workforce Pro: tasks named as repetitive, manual or slow: reviewing bills "five to eight bills at a time" (client, 00:12:32); answering clients' day-to-day questions during litigation (client, 00:06:20); tasks and follow-up that "fall through the cracks" (client, 00:07:41); an under-used CRM and task system (client, 00:08:22); "many, many of these cases are prescriptive … the same thing happens each time" (client, 00:59:06-00:59:15). She already has "AI on my research" (client, 00:08:28). AI was not a stated priority.
+  - Managed Operations: she is the only decision-maker ("Nobody.", client, 00:28:14; husband is interested but "not a decision maker", 00:37:52); cannot delegate or train — "also my perception that I don't think I can train people very well" (client, 00:19:52); wants an experienced associate "not … a stepping stone to their own firm" (client, 00:23:48); "Definitely not homegrown." (client, 00:23:30); paralegal "won't give advice, which is the right thing to do" so clients wait for her (client, 00:07:23).
+  - FCFO / bookkeeping: "than it is for me to go and check how I'm doing financially" (client, 00:16:06); she has no plan for payroll cost of an associate; "I have no plan" (client, 00:29:02); AR $314,000; QuickBooks plus a trust bookkeeper already in place.
+Alternate KPI (if the seller changes the package): Managed Operations only -> hours a week "more like 50" (client, 00:31:16), goal "9 to 3, and then court as needed" (client, 00:19:07). FCFO / bookkeeping -> total accounts receivable "$314,000", over a year old "at least $150,000" (client, 00:14:31-00:14:37).
+Seller should confirm on the next call:
+  - Whether the firm has ever run paid ads, and any current monthly ad spend (not asked)
+  - Close rate, consultation volume and how consults are handled today (not asked)
+  - Take-home: the client said "about 30,000, I guess, a month" after taxes; the seller said $480,000 a year and she agreed (the figures conflict); also confirm the ~$800,000 revenue and that "hourly" is how she bills
+  - Current Google review count and star rating, Google Business Profile status, and whether recent negative Google/Yelp reviews are still up (all review figures here are UNCONFIRMED)
+  - Google local pack and ads for "family law attorney Calabasas" and related searches; Meta Ad Library for the firm and for Fernandez Law Group
+  - PageSpeed at pagespeed.web.dev (API was rate-limited; local Lighthouse gave 66 mobile, 98 desktop)
+  - Whether the billing person and the bookkeeper are separate people, and whether she wants a Spanish-language campaign
+  - What marketing budget she can commit (never discussed), and what the associate and marketing spend can be while her take-home stays steady
+
+============================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+============================================================
+Score: 6 (confidence low — based on directory and aggregator data only; the 3-pack, ads and LSA could not be observed)
+Named local competitor threats:
+1. Fernandez Law Group (Calabasas) — 144 Google reviews at 4.9 [UNCONFIRMED — web-search summary, not read on Google]; Certified Family Law Specialist founder; many testimonials on its own site. Would be a large review lead over the prospect's 5 reviews [UNCONFIRMED].
+2. Kraft Miles, A Law Corporation (Woodland Hills, serves Calabasas) — Yelp 4.8 (60 reviews) and Avvo 5.0 (45 reviews) [UNCONFIRMED aggregator snippets]; Google figures conflict (12 @ 4.1 vs 47 @ 5.0).
+3. Langlois Family Law, APC (Calabasas) — focuses on high-asset and complex divorce in LA and Ventura Counties, which overlaps the prospect's "higher quality cases" goal; Birdeye 4.3 (15 reviews) [UNCONFIRMED].
+Dynamic sentence: "A score of 6 means competitors have meaningful advantages in one or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap is narrowing. Every month without action is a month they extend their lead."
+
+** SAVED: final research notes **
+
+============================================================
+PASS 2 — VERIFICATION CHECKLIST (completed)
+============================================================
+[x] Numbers match observed data or the transcript; PageSpeed substitute is labelled as local Lighthouse, not pagespeed.web.dev
+[x] No competitor is cited as "dominating" with a confirmed figure; all competitor review counts carry UNCONFIRMED tags
+[x] Every review count and rating carries a verification tag ([UNCONFIRMED] throughout; none could be confirmed via Google). Avvo's 3.0 / 2 reviews was read directly on Avvo and is labelled an Avvo figure
+[x] Revenue split: gross ~ $800,000; take-home flagged as unclear; fee structure recorded
+[x] Ad sections cover the only practice area (family law); all "not observed"
+[x] No section says the firm is not running ads
+[x] No profitability claim beyond what the client said
+[x] Competitors are specific named local firms
+[x] PageSpeed: real Lighthouse numbers recorded, with the method stated; pagespeed.web.dev itself not observed
+[x] DBM recorded
+[x] Revenue goal recorded ($2,000,000)
+[x] Close rate: not stated — default 15%
+[x] Average case value recorded
+[x] Stated call focus recorded (operations first, marketing second)
+[x] Primary engagement, Products discussed (none) and Lead-gen gap filled
+[x] Revenue (best estimate) and headcount are single figures
+[x] Firm identity check filled
+[x] Existing vendor engagements and budget statements recorded
+[x] Investment inputs filled in format
+[x] Nothing fabricated; gaps listed for the seller
+[x] Client's why, cost of inaction and Legacy Staircase filled
+[x] STEP 9B headline KPI is a figure said by the client on the call
+[x] No STEP 9B figure was calculated, converted or UNCONFIRMED
+[x] Every cause has a source and a target basis
