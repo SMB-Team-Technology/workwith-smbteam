@@ -28,11 +28,11 @@
     "products_discussed": [],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
-  "marketing_price_retail": 5697,
-  "marketing_savings": 700,
+  "marketing_tier": "Essentials",
+  "marketing_name": "Full Service Marketing — Essentials",
+  "marketing_price_bundled": 3497,
+  "marketing_price_retail": 3797,
+  "marketing_savings": 300,
   "coaching_name": "Managed Operations Tier 1",
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
@@ -42,18 +42,19 @@
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 8294,
-  "total_savings": 900,
+  "total_bundled": 6794,
+  "total_savings": 500,
   "ad_spend_conservative": 7700,
-  "ad_spend_aggressive": 25000,
+  "ad_spend_aggressive": 7700,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $4,500 + $2,000 + $1,200 = $7,700",
-    "aggressive_basis": "20% rule: $2,000,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $28,336 → reverse math: 111.1 cases/mo ÷ 60% close × $89 benchmark blended CPL = $16,544 → capped at the $25,000 the package manages"
+    "aggressive_basis": "20% rule: $2,000,000 goal × 20% ÷ 12 × 1 geo − $3,497 fee = $29,836 → reverse math: 111.1 cases/mo ÷ 60% close × $89 benchmark blended CPL = $16,544 → capped at the $7,500 the package manages"
   },
   "selection_notes": [
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "Managed Operations Tier 1 selected (team 3 — Tier 2 needs 5+).",
-    "Total at conservative ad spend ($15,994/mo) is over the 35% cap ($14,583/mo on $500,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($15,994/mo) is over the 35% cap ($14,583/mo on $500,000 revenue) — review with sales rep.",
+    "Seller override: switched marketing to Full Service Marketing — Essentials per Slack request on 2026-12-01."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -61,23 +62,23 @@
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
-      "amount": 1850,
+      "product": "Full Service Marketing — Essentials",
+      "label": "Video Ads Express Bootcamp",
+      "amount": 497,
       "waivable": true,
       "waived": false,
-      "charged": 1850
+      "charged": 497
     }
   ],
-  "setup_total": 1850,
+  "setup_total": 497,
   "investment": {
     "version": 1,
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
+        "name": "Full Service Marketing — Essentials",
+        "charged": 3497,
+        "standalone": 3797
       },
       {
         "category": "coaching",
@@ -86,22 +87,22 @@
         "standalone": 3497
       }
     ],
-    "monthly_total": 8294,
-    "list_total": 9194,
-    "total_savings": 900,
+    "monthly_total": 6794,
+    "list_total": 7294,
+    "total_savings": 500,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
+        "product": "Full Service Marketing — Essentials",
+        "label": "Video Ads Express Bootcamp",
+        "amount": 497,
+        "charged": 497,
         "waived": false
       }
     ],
-    "setup_total": 1850,
-    "year_one_total": 101378,
-    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 497,
+    "year_one_total": 82025,
+    "year_one_basis": "12 × $6,794/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -118,19 +119,22 @@
         }
       ],
       "conservative": 7700,
-      "aggressive": 25000,
+      "aggressive": 7700,
       "current_stated": 1500,
-      "cap": 25000,
-      "overage": null,
+      "cap": 7500,
+      "overage": {
+        "above_cap": 200,
+        "fee_rate": 0.15
+      },
       "conservative_basis": "channel minimums $4,500 + $2,000 + $1,200 = $7,700",
       "aggressive_steps": [
-        "20% rule: $2,000,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $28,336",
+        "20% rule: $2,000,000 goal × 20% ÷ 12 × 1 geo − $3,497 fee = $29,836",
         "reverse math: 111.1 cases/mo ÷ 60% close × $89 benchmark blended CPL = $16,544",
-        "capped at the $25,000 the package manages"
+        "capped at the $7,500 the package manages"
       ],
       "year_one_range": [
         92400,
-        300000
+        92400
       ],
       "seller_set": false,
       "computed": null,
@@ -138,7 +142,7 @@
     },
     "return": {
       "method": "benchmark_cpl",
-      "basis": "SMB Team bankruptcy cost-per-lead benchmarks ($89 blended, +20% on the low end), 60% close rate (said on the call) and a $1,500 case value (assumed default).",
+      "basis": "SMB Team bankruptcy cost-per-lead benchmarks ($89 blended), 60% close rate (said on the call) and a $1,500 case value (assumed default).",
       "case_value": 1500,
       "case_value_stated": false,
       "cost_per_case": null,
@@ -147,19 +151,11 @@
       "blended_cpl": 89,
       "scenarios": [
         {
-          "label": "Conservative",
+          "label": "Recommended",
           "ad_spend": 7700,
-          "leads": 71.8,
-          "cases": 43.1,
-          "revenue": 64600,
-          "return_multiple": 8.4
-        },
-        {
-          "label": "Aggressive",
-          "ad_spend": 25000,
-          "leads": 279.8,
-          "cases": 167.9,
-          "revenue": 251900,
+          "leads": 86.2,
+          "cases": 51.7,
+          "revenue": 77600,
           "return_multiple": 10.1
         }
       ],
@@ -199,11 +195,12 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
+      "management_fee": 3497,
+      "ad_spend_cap": 7500
     },
     "flags": [
-      "Goal-based ad spend ($28,336) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Goal-based ad spend ($29,836) is above the $7,500 cap for Full Service Marketing — Essentials — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Current spend ($7,700) is above the $7,500 cap for Full Service Marketing — Essentials — the 15% overage fee applies above the cap.",
       "Case value assumed ($1,500, low end of the Bankruptcy default) — confirm the real fee per case."
     ],
     "alerts": []
