@@ -394,33 +394,65 @@ def _slide_title(slide):
     return " ".join(best.split())[:70]
 
 
-def load_leadsos():
-    """(source Presentation or None, [(her slide number, slide, title)], [held numbers], why-left-out)."""
-    if not load_decision().get("marketing_name"):
+def _package_names():
+    d = load_decision()
+    return " + ".join(str(d.get(k) or "") for k in ("marketing_name", "coaching_name", "law_name"))
+
+
+def load_source_deck(wanted, path, label, stop, hold=()):
+    """(source Presentation or None, [(source slide number, slide, title)], [held numbers], why-left-out).
+    Copies nothing unless the package wants this deck (`wanted`). Stops at
+    the first slide whose text starts with the `stop` divider word (None:
+    the whole deck)."""
+    if not wanted:
         return None, [], [], None
-    if not os.path.isfile(LEADSOS_DECK):
-        return None, [], [], (f"the LeadsOS source deck wasn't found at {LEADSOS_DECK} "
+    if not os.path.isfile(path):
+        return None, [], [], (f"the {label} source deck wasn't found at {path} "
                               "(the build downloads it from HubSpot: node scripts/fetch-source-deck.mjs)")
     try:
-        src = Presentation(LEADSOS_DECK)
+        src = Presentation(path)
     except Exception as e:  # a corrupt download must not stop the proposal
-        return None, [], [], f"the LeadsOS source deck couldn't be opened ({e})"
+        return None, [], [], f"the {label} source deck couldn't be opened ({e})"
     keep, held = [], []
     for n, slide in enumerate(src.slides, 1):
         text = _slide_text(slide)
-        if re.match(r"\s*SUPPLEMENTAL\b", text):
+        if stop and re.match(rf"\s*{stop}\b", text):
             break
-        if any(h in text for h in LEADSOS_HOLD):
+        if any(h in text for h in hold):
             held.append(n)
             continue
         keep.append((n, slide, _slide_title(slide)))
     return src, keep, held, None
 
 
+def load_leadsos():
+    return load_source_deck(bool(load_decision().get("marketing_name")), LEADSOS_DECK,
+                            "LeadsOS", "SUPPLEMENTAL", LEADSOS_HOLD)
+
+
 LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_MISSING = load_leadsos()
 
+# ── AI Workforce Pro / Fractional CTO slides (copied from the AIWP deck) ──
+# Any package with AI Workforce Pro (either tier) or a Fractional CTO level
+# gets the client-facing slides of the "AI Workforce Pro + FCTO" mini deck
+# after the cover (after the LeadsOS slides when both apply). Same handling
+# as LeadsOS: a private file in the HubSpot "Proposal Source Decks" folder,
+# downloaded by scripts/fetch-source-deck.mjs (newest .pptx with "Workforce"
+# in its name) to .source-decks/AIWP.pptx; slides copied as they are; speaker
+# notes go to the seller prep, never into the deck.
+#   - The whole deck goes in, its appendix too (the use-case slides and the
+#     closing slide): the deck owner asked for them (Dec 1).
+#   - A slide containing a phrase in AIWP_HOLD is left out until confirmed.
+AIWP_HOLD = ()
+AIWP_DECK = os.environ.get("AIWP_DECK") or os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".source-decks", "AIWP.pptx")
+AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_MISSING = load_source_deck(
+    bool(re.search(r"AI Workforce Pro|Fractional CTO", _package_names())),
+    AIWP_DECK, "AI Workforce Pro / FCTO", None, AIWP_HOLD)
+
 # Slide order. The staircase slide is optional (STAIRCASE in the FILL).
-SLIDE_ORDER = (["cover"] + [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] + ["priorities"] + (["staircase"] if STAIRCASE else []) +
+SLIDE_ORDER = (["cover"] + [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] +
+               [f"aiwp_{n}" for n, _, _ in AIWP_SLIDES] + ["priorities"] + (["staircase"] if STAIRCASE else []) +
                ["diagnosis", "plan", "strategy"] + (["rollout"] if SHOW_ROLLOUT else []) +
                ["investment", "roadmap"] + PROFITOS_SLIDES)
 PAGE = {key: i + 1 for i, key in enumerate(SLIDE_ORDER)}
@@ -877,6 +909,98 @@ _SCALE_ATTRS = {"off": ("x", "y"), "chOff": ("x", "y"), "ext": ("cx", "cy"), "ch
 _FOOTER_NUM = re.compile(r"(LeadsOS for Law Firms\s*·\s*\d{4})\s*·\s*\d+\s*$")
 
 
+# A source slide's title and body placeholders take their font, weight, size
+# and color from its own deck's layout and master, which aren't copied (the
+# slide lands on this deck's blank layout). So that inherited text style is
+# written onto each run first, and the slide keeps its look.
+_A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+_RPR_ORDER = ("ln", "noFill", "solidFill", "gradFill", "blipFill", "pattFill", "grpFill", "effectLst",
+              "effectDag", "highlight", "uLnTx", "uLn", "uFillTx", "uFill", "latin", "ea", "cs", "sym",
+              "hlinkClick", "hlinkMouseOver", "rtl", "extLst")
+_FILLS = ("noFill", "solidFill", "gradFill", "blipFill", "pattFill", "grpFill")
+
+
+def _inherited_run_styles(sp):
+    """{level: merged defRPr} for a placeholder: master text style, then the
+    master's and the layout's placeholder list styles (later ones win)."""
+    import copy
+    from pptx.enum.shapes import PP_PLACEHOLDER
+    chain, ph = [], sp
+    for _ in range(2):   # slide → layout → master placeholder
+        try:
+            ph = ph._base_placeholder
+        except Exception:
+            ph = None
+        if ph is None:
+            break
+        chain.insert(0, ph._element)
+    try:
+        master = sp.part.slide_layout.slide_master._element
+        kind = sp.placeholder_format.type
+        style = ("titleStyle" if kind in (PP_PLACEHOLDER.TITLE, PP_PLACEHOLDER.CENTER_TITLE)
+                 else "bodyStyle" if kind in (PP_PLACEHOLDER.BODY, PP_PLACEHOLDER.SUBTITLE, PP_PLACEHOLDER.OBJECT)
+                 else "otherStyle")
+        chain.insert(0, master.find(".//{http://schemas.openxmlformats.org/presentationml/2006/main}txStyles/"
+                                    "{http://schemas.openxmlformats.org/presentationml/2006/main}" + style))
+    except Exception:
+        pass
+    out = {}
+    for lvl in range(1, 10):
+        merged = None
+        for src in chain:
+            if src is None:
+                continue
+            d = src.find(f".//{_A}lvl{lvl}pPr/{_A}defRPr")
+            if d is None:
+                continue
+            if merged is None:
+                merged = etree.Element(_A + "defRPr")
+            merged.attrib.update(d.attrib)
+            for child in d:
+                name = etree.QName(child).localname
+                drop = _FILLS if name in _FILLS else (name,)
+                for old in [c for c in merged if etree.QName(c).localname in drop]:
+                    merged.remove(old)
+                merged.append(copy.deepcopy(child))
+        if merged is not None:
+            out[lvl] = merged
+    return out
+
+
+def _bake_placeholder_styles(src_slide):
+    import copy
+    for sp in src_slide.placeholders:
+        if not sp.has_text_frame:
+            continue
+        styles = _inherited_run_styles(sp)
+        if not styles:
+            continue
+        for para in sp.text_frame._txBody.findall(_A + "p"):
+            ppr = para.find(_A + "pPr")
+            lvl = int(ppr.get("lvl", "0")) + 1 if ppr is not None else 1
+            base = styles.get(lvl)
+            if base is None:
+                continue
+            for rpr in para.findall(f"{_A}r/{_A}rPr") + para.findall(_A + "endParaRPr"):
+                for k, v in base.attrib.items():
+                    if rpr.get(k) is None:
+                        rpr.set(k, v)
+                have = {etree.QName(c).localname for c in rpr}
+                for child in base:
+                    name = etree.QName(child).localname
+                    if name in have or (name in _FILLS and have & set(_FILLS)):
+                        continue
+                    rpr.append(copy.deepcopy(child))
+                rank = {n: i for i, n in enumerate(_RPR_ORDER)}
+                kids = sorted(rpr, key=lambda c: rank.get(etree.QName(c).localname, len(rank)))
+                for c in kids:
+                    rpr.append(c)
+            for r in para.findall(_A + "r"):
+                if r.find(_A + "rPr") is None and lvl in styles:
+                    rp = copy.deepcopy(styles[lvl]); rp.tag = _A + "rPr"
+                    r.insert(0, rp)
+
+
 def copy_source_slide(prs, src_slide, scale, theme):
     """Append a copy of another deck's slide: its background, shapes and
     pictures (links kept), scaled to this deck's size. Speaker notes are not
@@ -893,6 +1017,7 @@ def copy_source_slide(prs, src_slide, scale, theme):
             rid[old] = dst.part.relate_to(rel.target_ref, rel.reltype, is_external=True)
         elif kind == "image":
             rid[old] = dst.part.get_or_add_image_part(io.BytesIO(rel.target_part.blob))[1]
+    _bake_placeholder_styles(src_slide)
     csld = copy.deepcopy(src_slide._element.cSld)
     for el in csld.iter():
         if not isinstance(el.tag, str):
@@ -916,31 +1041,43 @@ def copy_source_slide(prs, src_slide, scale, theme):
     return dst
 
 
-def build_leadsos(prs):
-    if LEADSOS_MISSING:
-        note("cover", f"The LeadsOS marketing slides were left out: {LEADSOS_MISSING}.")
-        print(f"WARNING: LeadsOS marketing slides left out — {LEADSOS_MISSING}.")
+def build_source_slides(prs, src, slides, held, hold, missing, prefix, label, whose, skipped):
+    """Copy a source deck's kept slides into the deck, with seller-prep notes."""
+    if missing:
+        note("cover", f"The {label} slides were left out: {missing}.")
+        print(f"WARNING: {label} slides left out — {missing}.")
         return
-    if not LEADSOS_SLIDES:
+    if not slides:
         return
-    scale = prs.slide_width / LEADSOS_SRC.slide_width
-    theme = _source_theme_colors(LEADSOS_SRC)
-    for n, slide, title in LEADSOS_SLIDES:
+    scale = prs.slide_width / src.slide_width
+    theme = _source_theme_colors(src)
+    for n, slide, title in slides:
         copy_source_slide(prs, slide, scale, theme)
-        key = f"leadsos_{n}"
-        SLIDE_TITLES[key] = f"LeadsOS — {title}" if title else f"LeadsOS slide {n}"
+        key = f"{prefix}_{n}"
+        SLIDE_TITLES[key] = f"{label} — {title}" if title else f"{label} slide {n}"
         if slide.has_notes_slide:
-            her = " ".join(slide.notes_slide.notes_text_frame.text.split())
-            if her:
-                note(key, f"Vanessa's speaker notes (her slide {n}): {her}")
-    first = f"leadsos_{LEADSOS_SLIDES[0][0]}"
-    note(first, f"Slides {PAGE[first]}–{PAGE[f'leadsos_{LEADSOS_SLIDES[-1][0]}']} are Vanessa's LeadsOS "
-                "marketing slides, copied as they are. Her client results slides are left out."
-         + (f" Held until confirmed for every client deck: her slide(s) "
-            f"{', '.join(str(h) for h in LEADSOS_HELD)} ({' / '.join(LEADSOS_HOLD)})." if LEADSOS_HELD else ""))
-    print(f"LeadsOS: {len(LEADSOS_SLIDES)} marketing slides added (her slides "
-          f"{', '.join(str(n) for n, _, _ in LEADSOS_SLIDES)})"
-          + (f"; held: {', '.join(str(h) for h in LEADSOS_HELD)}" if LEADSOS_HELD else ""))
+            text = " ".join(slide.notes_slide.notes_text_frame.text.split())
+            if text:
+                note(key, f"{whose} speaker notes (source slide {n}): {text}")
+    first, last = f"{prefix}_{slides[0][0]}", f"{prefix}_{slides[-1][0]}"
+    note(first, f"Slides {PAGE[first]}–{PAGE[last]} are the {label} slides, copied as they are. {skipped}"
+         + (f" Held until confirmed for every client deck: source slide(s) "
+            f"{', '.join(str(h) for h in held)} ({' / '.join(hold)})." if held else ""))
+    print(f"{label}: {len(slides)} slides added (source slides "
+          f"{', '.join(str(n) for n, _, _ in slides)})"
+          + (f"; held: {', '.join(str(h) for h in held)}" if held else ""))
+
+
+def build_leadsos(prs):
+    build_source_slides(prs, LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_HOLD, LEADSOS_MISSING,
+                        "leadsos", "LeadsOS marketing", "Vanessa's",
+                        "Her client results slides are left out.")
+
+
+def build_aiwp(prs):
+    build_source_slides(prs, AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_HOLD, AIWP_MISSING,
+                        "aiwp", "AI Workforce Pro / FCTO", "The AIWP deck's",
+                        "Its appendix is included.")
 
 
 def write_notes(prs):
@@ -2512,6 +2649,7 @@ prs.slide_height = Inches(5.625)
 
 build_cover(prs)
 build_leadsos(prs)
+build_aiwp(prs)
 build_priorities(prs)
 if STAIRCASE:
     build_staircase(prs)
