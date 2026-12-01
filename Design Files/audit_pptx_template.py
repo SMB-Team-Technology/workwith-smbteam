@@ -1140,8 +1140,53 @@ def deck_quotes():
     return out
 
 
+_NUM_WORDS = {w: i for i, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen "
+    "fifteen sixteen seventeen eighteen nineteen".split())}
+_NUM_WORDS.update({w: 10 * (i + 2) for i, w in enumerate(
+    "twenty thirty forty fifty sixty seventy eighty ninety".split())})
+
+
+def _read_num(toks, i):
+    """A number at toks[i] ("5", "1.5", "twenty five", "two hundred"):
+    (value, index after it), or None."""
+    if i < len(toks) and re.fullmatch(r"\d+(?:\.\d+)?", toks[i]):
+        return float(toks[i]), i + 1
+    val, j = None, i
+    while j < len(toks) and (toks[j] in _NUM_WORDS or (toks[j] == "hundred" and val is not None)):
+        val = (val or 0) * 100 if toks[j] == "hundred" else (val or 0) + _NUM_WORDS[toks[j]]
+        j += 1
+    return (float(val), j) if val is not None else None
+
+
+def _thousands(toks):
+    """Spoken thousands as plain numbers, so a quote written "4,000–5,000"
+    matches the transcript's "four to five K" (and "5K", "five thousand")."""
+    out, i = [], 0
+    fmt = lambda v: str(int(v)) if v == int(v) else str(v)
+    while i < len(toks):
+        a = _read_num(toks, i)
+        if a:
+            b = None
+            if a[1] < len(toks) and toks[a[1]] in ("to", "or"):
+                b = _read_num(toks, a[1] + 1)
+            if b and b[1] < len(toks) and toks[b[1]] in ("k", "thousand"):
+                out += [fmt(a[0] * 1000), toks[a[1]], fmt(b[0] * 1000)]
+                i = b[1] + 1
+                continue
+            if a[1] < len(toks) and toks[a[1]] in ("k", "thousand"):
+                out.append(fmt(a[0] * 1000))
+                i = a[1] + 1
+                continue
+        out.append(toks[i])
+        i += 1
+    return out
+
+
 def _tokens(text):
-    return re.findall(r"[a-z0-9]+", str(text).lower().replace("’", "'").replace("'", ""))
+    text = str(text).lower().replace("’", "'").replace("'", "")
+    text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)      # 5,000 → 5000
+    return _thousands(re.findall(r"\d+(?:\.\d+)?|[a-z]+", text))
 
 
 def _found_in(segment, hay, slack=3):
