@@ -4,10 +4,12 @@ Sales Rep: Jacob Meissner
 Date: December 1, 2026 (proposal call 2026-12-01 21:00 UTC per the trigger)
 URL: https://zavalaw.com (trigger URL; fetched live, HTTP 200)
 Friendly name: zavala-associates
-Research run: November 24, 2026
+Research run: December 1, 2026 (run 2; supersedes the November 24, 2026 run 1 notes)
 URL source: trigger file URL; resolved and is live, no search needed. A web search confirmed that zavalaw.com is Zavala Law Offices, Inc. (Robert Zavala, 1541 Ocean Ave Suite 200, Santa Monica, CA 90401). A different firm, Zavala Law Firm, P.C. (zavalalawfirm.com, Burbank, sports and business law), also exists and is NOT this firm.
 
-RESEARCH TOOL LIMITS THIS SESSION (applies to every "not observed" below): no logged-in browser. Google Maps / Google Business Profile and Google results pages (local pack, ads, LSA) could not be read (Google returns a JavaScript shell page to a non-browser fetch). Yelp (HTTP 403) and the Meta Ad Library (HTTP 403) could not be read. The PageSpeed Insights API returned HTTP 429 (daily quota exceeded). Some page facts were read through a web-fetch tool that summarises pages, others from the raw page source. Review figures came from web-search summaries and aggregator pages, none read directly off Google, so every review figure below is tagged UNCONFIRMED. The firm's own Google review count and rating were NOT found.
+RUN 2 NOTE: the trigger's transcript field now holds a Fathom AI summary pulled from HubSpot internal notes (https://fathom.video/share/YxKHTw7BA36xKPRPPYw1i8Np9rn1UBnR). It is empty: "1 min - No highlights", "No Summary, Highlights, or Bookmarks". No verbatim transcript was available for this run. Website facts were re-read live on December 1, 2026 and are unchanged from run 1 (single page, no form, no blog, same headline and phone numbers). The seller has since recorded revenue and team size in package_decision.json (see STEP 9); those came from the seller, not from a call transcript.
+
+RESEARCH TOOL LIMITS THIS SESSION (applies to every "not observed" below): no logged-in browser. Google Maps / Google Business Profile and Google results pages (local pack, ads, LSA) could not be read (Google returns a JavaScript shell page to a non-browser fetch). Yelp (HTTP 403) and the Meta Ad Library (HTTP 403) could not be read. The PageSpeed Insights API returned HTTP 429 (daily quota exceeded) again on December 1, 2026. Some page facts were read through a web-fetch tool that summarises pages, others from the raw page source. Review figures came from web-search summaries and aggregator pages, none read directly off Google, so every review figure below is tagged UNCONFIRMED. The firm's own Google review count and rating were NOT found.
 
 ====================================================================
 STEP 1 — WEBSITE RESEARCH
@@ -31,11 +33,11 @@ STEP 1 — WEBSITE RESEARCH
 
 PageSpeed Insights:
 - pagespeed.web.dev / PageSpeed API: UNAVAILABLE — HTTP 429 quota exceeded.
-- Substitute measurement (NOT pagespeed.web.dev): local Lighthouse 12.8.2 (headless Chrome on a CI machine), run November 24, 2026 against https://zavalaw.com/
-  Mobile: performance 73 — FCP 1.6 s, LCP 6.8 s, Total Blocking Time 210 ms, CLS 0.014, Speed Index 1.6 s.
-  Desktop: performance 96 — FCP 0.4 s, LCP 1.3 s, Total Blocking Time 0 ms, CLS 0.031, Speed Index 0.4 s.
+- Substitute measurement (NOT pagespeed.web.dev): local Lighthouse 12.8.2 (headless Chrome on a CI machine), run December 1, 2026 against https://zavalaw.com/ (run 1 on November 24 gave mobile 73, desktop 96).
+  Mobile, three runs: 76 (FCP 1.5 s, LCP 6.8 s, TBT 0 ms, CLS 0.014, Speed Index 1.5 s), 76 (LCP 6.8 s, TBT 60 ms), and 93 (LCP 2.3 s, TBT 20 ms, CLS 0.13). The score moves between 73 and 93 across runs, driven by the largest contentful paint (the hero/background video area); 76 was the most common result (three of four runs counting November 24).
+  Desktop: performance 96 — FCP 0.5 s, LCP 1.4 s, Total Blocking Time 0 ms, CLS 0.031, Speed Index 0.5 s.
   Lab runs differ from pagespeed.web.dev; the seller should re-run pagespeed.web.dev before quoting these.
-- PageSpeed mobile score: 73 [local Lighthouse run, not pagespeed.web.dev]
+- PageSpeed mobile score: 76 [local Lighthouse, most common of four runs, range 73–93; not pagespeed.web.dev]
 - PageSpeed desktop score: 96 [local Lighthouse run, not pagespeed.web.dev]
 
 → Website section complete.
@@ -126,15 +128,15 @@ Meta Ad Library returned HTTP 403 from this environment.
 ============================================================
 STEP 9 — TRANSCRIPT EXTRACTION
 ============================================================
-Transcript source: full verbatim Fathom transcript (summary used only as overview). THE TRANSCRIPT CONTAINS NO PROSPECT STATEMENTS. Fathom recording 206108593 (dated 2026-11-23) holds only a few lines of talk between two SMB Team reps ("Anthony Marotta [SMB Team]" and "Jacob Meissner [SMB Team]", including "This meeting is being recorded.") and ends at about 00:01. The Fathom AI summary reads "No Summary, Highlights, or Bookmarks". Robert Zavala (or anyone from the firm) is not recorded speaking. The research notes therefore cannot say whether a discovery conversation took place; no firm fact, figure or quote from the prospect exists. Every field below is "not stated" unless it is marked as coming from the website. Website facts are NOT call statements.
+Transcript source: Fathom AI summary only (via HubSpot internal notes), not the client's own words, and it is EMPTY: "1 min - No highlights", "No Summary, Highlights, or Bookmarks". No verbatim transcript was available this run. (Run 1 on November 24 read Fathom recording 206108593, dated 2026-11-23, which held only a few lines of talk between two SMB Team reps and ended at about 00:01.) The recording is about one minute long. No statement from Robert Zavala (or anyone from the firm) is recorded. The research notes therefore cannot say whether a discovery conversation took place; no firm fact, figure or quote from the prospect exists. Every field below is "not stated" unless it is marked as coming from the website. Website facts are NOT call statements.
 
 - Practice areas confirmed: not stated on the call. Website lists employment law, personal injury and civil rights (see STEP 1).
 - Current lead sources: not stated
 - Ads ever run: not stated
 - Firm identity check: MISMATCH — trigger says "Zavala & Associates"; website and public listings say "Zavala Law Offices, Inc." (brand "Zavalaw"). Same person and domain (contact robert@zavalaw.com matches zavalaw.com; HubSpot company record not readable). Probably a naming variant of the same firm, but the seller should confirm the firm's name.
 - Team size: not stated on the call. Website lists one attorney, Robert Zavala, and no staff.
-- Team size (total headcount): 1
-- Annual revenue (gross / case value): not stated
+- Team size (total headcount): 1 [from the website; the seller later confirmed 3 (Robert + 2 paralegals) in package_decision.json — a seller statement, not a call statement]
+- Annual revenue (gross / case value): not stated on the call (package_decision.json records $3,500,000 as confirmed by the seller after run 1; not a call statement)
 - Annual revenue (net / take-home / collected): not stated (not distinguished from gross)
 - Revenue (annual, best estimate): not stated
 - Fee structure: not stated on the call. Website says contingency fee: "Clients do not pay us 'up front' but on a contingency fee (percentage) basis." (website, not the client's call statement). Percentage not given.
@@ -188,7 +190,7 @@ Legacy Staircase discussed: no
 Diagnosis (research-only, provisional — no call data; each cause rests on something measured or seen in STEP 1–8):
   1. The website gives a visitor no way to reach the firm except by phone — evidence: one-page site with no contact form, no blog, no practice-area or city pages, and a sitemap listing only the homepage — source: research, STEP 1 (page source and sitemap read directly) — fixed by: Web + SEO (multi-page site with contact/intake form, practice-area and city pages)
      Target basis: none — flag for seller
-  2. The site loads slowly on phones — evidence: mobile performance 73, largest contentful paint 6.8 s — source: research, STEP 1 (local Lighthouse 12.8.2, not pagespeed.web.dev) — fixed by: Web + SEO (site speed fixes as part of the rebuild)
+  2. The site loads slowly on phones — evidence: mobile performance 76 with largest contentful paint 6.8 s in most local runs (one run of four scored 93, LCP 2.3 s, so the score is inconsistent) — source: research, STEP 1 (local Lighthouse 12.8.2, not pagespeed.web.dev; seller to re-run pagespeed.web.dev) — fixed by: Web + SEO (site speed fixes as part of the rebuild)
      Target basis: none — flag for seller
   3. Contact details are inconsistent — evidence: website header shows both 855-420-0042 and (852) 520-0231, and HubSpot has 626-319-9297 for the contact, which is not on the site — source: research, STEP 1 and 5 (page source; trigger file) — fixed by: Web + SEO (Google Business Profile and directory clean-up)
      Target basis: none — flag for seller
@@ -198,14 +200,14 @@ Plan inputs (for each non-marketing product the call points to):
   - FCFO / bookkeeping: none stated
 Alternate KPI (if the seller changes the package): none
 Seller should confirm on the next call:
-  - What the Fathom-recorded call (2026-11-23) was: the transcript holds only rep chatter and no prospect speech. Was there a discovery conversation with Robert? If yes, the notes need to be redone from it; if not, a discovery call is needed before a package can be recommended.
+  - What the Fathom-recorded call (2026-11-23) was: the transcript holds only rep chatter and no prospect speech. Was there a discovery conversation with Robert? If yes, the notes need to be redone from it; the Fathom link in the trigger (1 minute, no highlights) holds no summary either; if not, a discovery call is needed before a package can be recommended.
   - What Robert wants (the Dominant Buying Motive), what he wants the firm to look like in 3–5 years, and what he said he wants help with (leads, operations, AI, books).
   - Firm name: "Zavala & Associates" (trigger) vs "Zavala Law Offices, Inc." (website, listings) — and whether there are other attorneys or staff (the website lists only Robert; headcount 1 is from the website).
   - Practice-area mix and which one he wants to grow (employment vs personal injury vs civil rights); fee percentages; average fee; revenue (annual); close rate; where cases come from today (referrals, ads, SEO); whether he has ever run ads and any current vendor (the site footer names Minimalist Moon).
   - Budget and monthly ad ceiling; whether he wants Spanish-language marketing.
   - His phone number: 855-420-0042 vs (852) 520-0231 (a Hong Kong country code, probably a typo) vs 626-319-9297 (HubSpot).
   - The one-star Avvo review (November 2023) — whether he knows about it and wants it handled.
-  - Google listing, review count and rating (not found), Google results for his services, competitor ads and Local Service Ads, Meta ads, and pagespeed.web.dev (API over quota; numbers here are local Lighthouse).
+  - Google listing, review count and rating (not found), Google results for his services, competitor ads and Local Service Ads, Meta ads, and pagespeed.web.dev (API over quota twice; numbers here are local Lighthouse and the mobile score varied 73–93).
 
 ============================================================
 STEP 10 — COMPETITIVE URGENCY SCORE
@@ -229,7 +231,7 @@ PASS 2 — VERIFICATION CHECKLIST (run before save)
 - Ad sections cover all three practice areas; no "you are not running ads" wording (all "not observed").
 - No profitability or business claim from the prospect (none was made).
 - Competitors are named Los Angeles-area firms only.
-- PageSpeed: real numbers from a local Lighthouse run, labelled as such (pagespeed.web.dev API was unavailable).
+- PageSpeed: real numbers from repeated local Lighthouse runs, labelled as such (pagespeed.web.dev API was unavailable).
 - DBM: not stated (flagged for the seller). Revenue goal: not stated, 2x default. Close rate: not stated, 15% default. Average case value: not stated. Call focus: UNKNOWN, flagged. Machine-read lines (Primary engagement "not stated", Products discussed "none", Lead-gen gap "not stated", Revenue best estimate "not stated", Team size headcount 1 from the website) and Investment inputs are filled in the required format.
 - Firm identity: MISMATCH recorded.
 - STEP 9B: no figure was said on the call, so KPI status is "none usable"; the three causes are research observations only, each with a source and a "Target basis: none — flag for seller"; no figure was calculated or UNCONFIRMED.
