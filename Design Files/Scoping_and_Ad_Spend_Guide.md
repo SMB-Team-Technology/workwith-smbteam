@@ -244,17 +244,14 @@ Check the ad spend against the maximum for their marketing tier:
 
 | Marketing Tier | Max Ad Spend Managed |
 |---|---|
-| Essentials (Full Service) | $7,500/month |
-| Essentials (Paid Ads only) | $7,500/month |
-| Starter (Full Service) | $25,000/month |
-| Starter (Paid Ads only) | $20,000/month |
+| Essentials | $7,500/month |
+| Starter | $25,000/month |
 | Growth | $50,000/month |
 | Dominate | $100,000/month |
-| Platinum | $150,000/month |
 
 If the calculated ad spend exceeds the tier cap, either:
 1. Recommend upgrading to the next marketing tier, OR
-2. Note that a 15% ad spend management fee applies to all ad spend above the cap (2026 pricing sheet)
+2. Note that a 15% ad spend management fee applies to all ad spend above the cap (2027 pricing sheet). Dominate is the top tier, so above $100,000 the 15% fee is the only option.
 
 ### Step 3I — Produce a Low-to-High Ad Spend Range
 
@@ -366,82 +363,39 @@ If found, extract the packages named after that phrase and skip all eligibility 
 Before selecting, remove ineligible packages:
 
 **Practice Area Filters:**
-- **Personal Injury firms:** Remove ALL Essentials marketing packages AND the LSA-only add-on. Minimum starting tier is Starter.
-- **Criminal Defense in High competitiveness markets:** Remove ALL Essentials marketing packages. LSA-only still permitted.
+- **Personal Injury firms:** Remove Essentials (2027 sheet: "no PI without approval"). Minimum starting tier is Starter unless the seller says Essentials was approved.
+- **Criminal Defense in High competitiveness markets:** Remove Essentials.
 
 **Scope Filters:**
 - **Multiple locations OR multiple practice areas:** Remove Essentials marketing tier regardless of revenue. Essentials requires a single location and single practice area.
 
 **Revenue Filters:**
 - **Over $750K revenue:** Remove ALL Essentials marketing products.
-- **Under $2M revenue:** Remove Dominate and Platinum marketing tiers.
-- **Under $3M revenue:** Remove Platinum marketing tier.
+- **Under $2M revenue:** Remove the Dominate marketing tier.
 - **Under $250K revenue:** Must verify client has funds to cover 4 months of services. If not verified, do not proceed.
 
-### Step 5B — Determine Marketing Package Type
+### Step 5B — Marketing Package Type
 
-Based on the firm's needs identified during the audit, determine which type of marketing package fits:
+The 2027 sheet sells four core marketing packages (Essentials, Starter, Growth, Dominate), and every one is full service: website, SEO, LSA, Google PPC and paid social / OmniSocial AI. They are written `Full Service Marketing — <Tier>`.
 
-**Full Service Marketing** (recommended for most firms) — includes Website, SEO, LSA, Google PPC, and Social. Best value, most comprehensive.
-
-**Web + SEO only** — for firms that only need organic presence and a website rebuild, not paid ads. Uncommon for audit recommendations since most firms need leads now.
-
-**Ads only (LSA+PPC, LSA+PPC+Social, LSA+Social)** — for firms that already have a strong website and SEO. CANNOT be sold standalone; must be paired with another core service (coaching/advisory).
+**Retired by the 2027 sheet:** the Platinum tier and the Paid Ads and Web + SEO sub-packages (ads-only, web + SEO only). Never recommend them. When notes or a seller name one, the code (`scripts/lib/pricing.mjs`) maps it to the core package at the same tier (Platinum → Dominate).
 
 ### Step 5C — Select the Tier by Revenue
 
-| Revenue Range | Default Tier | Full Service Price (Bundled) | Notes |
-|---|---|---|---|
-| Under $750K, single location + single practice area | Essentials | $3,497/mo | Hidden for PI, multi-location, or multi-practice-area firms; if hidden, move to Starter |
-| $500K–$1M (or under $750K but ineligible for Essentials on scope) | Starter | $4,997/mo | Most common starting point |
-| $1M–$2M | Growth | $7,497/mo | For firms with substantial growth goals |
-| $2M–$3M | Dominate | $10,497/mo | For firms wanting to dominate their market |
-| $3M+ | Platinum | $15,997/mo | Highest tier |
+| Revenue Range | Default Tier | Package Price | Stand-Alone Price | Ad Spend Cap | Notes |
+|---|---|---|---|---|---|
+| Under $750K, single location + single practice area | Essentials | $3,497/mo | $3,797/mo | $7,500 | Hidden for PI (unless approved), multi-location, or multi-practice-area firms; if hidden, move to Starter |
+| $500K–$1M (or under $750K but ineligible for Essentials on scope) | Starter | $4,997/mo | $5,697/mo | $25,000 | Most common starting point |
+| $1M–$2M | Growth | $7,497/mo | $8,997/mo | $50,000 | For firms with substantial growth goals |
+| $2M+ | Dominate | $10,497/mo | $12,497/mo | $100,000 | Highest tier |
 
 **Boundary decisions:** When a firm falls on the border between tiers, the deciding factor is:
 - If their calculated ad spend exceeds the lower tier's cap → must use higher tier
-- Otherwise, use the tier matching their revenue. Aggressive goals no longer bypass the Dominate/Platinum revenue floors — a firm must meet the revenue threshold to be eligible for those tiers.
+- Otherwise, use the tier matching their revenue. Aggressive goals don't bypass the Dominate revenue floor — a firm must meet the revenue threshold to be eligible.
 
-### Step 5D — Marketing Package Sub-Options by Tier
+### Step 5D — (retired)
 
-Each tier offers sub-packages. Default recommendation is Full Service Marketing unless there's a specific reason not to:
-
-The catalog now sells the ads-only and web+SEO-only sub-packages as "Paid Ads" and "Web + SEO" tiers (each also bundles OmniSocial AI); the old "LSA + PPC" / "LSA + Social" naming and prices below have been replaced with the current catalog figures.
-
-**Essentials Tier:** (single location + single practice area only, under $750K revenue)
-| Sub-Package | Stand-Alone Price | Bundled Price | Ad Spend Cap | Best For |
-|---|---|---|---|---|
-| Paid Ads Essentials | N/A | $1,997/mo | $7,500 | Firms that only need paid ads + have good website |
-| Web + SEO Essentials | N/A | $1,997/mo | N/A | Firms that only need a website and SEO |
-| Full Service Marketing Essentials | $3,797/mo | $3,497/mo | $7,500 | Everything (DEFAULT recommendation) |
-
-**Starter Tier:**
-| Sub-Package | Stand-Alone Price | Bundled Price | Ad Spend Cap | Best For |
-|---|---|---|---|---|
-| Paid Ads Starter | $3,497/mo | $2,497/mo | $20,000 | Ads-only with good existing website |
-| Web + SEO Starter | $3,997/mo | $3,497/mo | N/A | Website + SEO only |
-| Full Service Marketing Starter | $5,697/mo | $4,997/mo | $25,000 | Everything (DEFAULT recommendation) |
-
-**Growth Tier:**
-| Sub-Package | Stand-Alone Price | Bundled Price | Ad Spend Cap | Best For |
-|---|---|---|---|---|
-| Paid Ads Growth | $5,497/mo | $4,497/mo | $50,000 | All ads, strong existing website |
-| Web + SEO Growth | $5,897/mo | $4,897/mo | N/A | Website + SEO only |
-| Full Service Marketing Growth | $8,997/mo | $7,497/mo | $50,000 | Everything (DEFAULT recommendation) |
-
-**Dominate Tier:**
-| Sub-Package | Stand-Alone Price | Bundled Price | Ad Spend Cap | Best For |
-|---|---|---|---|---|
-| Paid Ads Dominate | $7,997/mo | $6,997/mo | $100,000 | All ads, strong existing website |
-| Web + SEO Dominate | $7,997/mo | $6,997/mo | N/A | Website + SEO only |
-| Full Service Marketing Dominate | $12,497/mo | $10,497/mo | $100,000 | Everything (DEFAULT recommendation) |
-
-**Platinum Tier:**
-| Sub-Package | Stand-Alone Price | Bundled Price | Ad Spend Cap | Best For |
-|---|---|---|---|---|
-| Paid Ads Platinum | $9,997/mo | $8,997/mo | $150,000 | All ads, strong existing website |
-| Web + SEO Platinum | $11,497/mo | $9,597/mo | N/A | Website + SEO only |
-| Full Service Marketing Platinum | $18,997/mo | $15,997/mo | $150,000 | Everything (DEFAULT recommendation) |
+The per-tier sub-package tables (Paid Ads, Web + SEO, Platinum) were removed with the 2027 sheet.
 
 ### Step 5E — Determine If Website Build Is Needed
 
@@ -449,11 +403,11 @@ Evaluate from the audit's website findings:
 - **Site needs rebuild if:** PageSpeed mobile score below 50, design is outdated (5+ years), not mobile responsive, poor messaging, no practice area pages, no attorney bios, significant trust signal gaps
 - **Site is acceptable if:** Modern design, mobile responsive, reasonable speed scores, clear messaging, practice area pages exist
 
-If the site needs a rebuild, the marketing package MUST include Web + SEO (Full Service or Web+SEO sub-package). If the site is acceptable, an ads-only sub-package is possible but Full Service is still preferred for comprehensive coverage.
+Every core marketing package includes the website build or redesign, so a rebuild doesn't change the package choice — note it for the deck.
 
 **Website contract timing rule:**
 - If existing website contract is up within 4 months OR site doesn't meet standards → build new site, sell Full Service Marketing
-- If existing contract is up in 5-12 months → sell "gateway plan" (coaching only or ads-only) until 3 months before renewal, then transition to Full Service
+- If existing contract is up in 5-12 months → sell a "gateway plan" (a non-marketing package such as Managed Operations) until 3 months before renewal, then transition to Full Service
 
 ---
 
@@ -504,53 +458,25 @@ QuickBooks Online only; Clio, MyCase, Lawmatics or Practice Panther. Level 2 and
 
 **Note:** Bookkeeping is typically a Phase 3 recommendation (growth roadmap), not Phase 1 — unless the firm's financials are in such poor shape that it's an immediate need.
 
-### Step 6E — LSA Add-On for Non-Marketing Clients
+### Step 6E — (retired) LSA Add-On for Non-Marketing Clients
 
-If a client is getting Managed Operations or Managed Financials only (no marketing package), they can add LSA management for $900/month. This gives them a basic lead generation channel while they build toward full marketing.
+The $900/mo LSA-only add-on isn't on the 2027 sheet. Don't offer it.
 
-### Step 6F — General Add-Ons
+### Step 6F — Marketing Add-Ons
 
-Standalone add-on line items available from the catalog. Most are one-time or per-unit purchases rather than recurring packages — quote them individually, never bundle their cost into a package's bundled price.
-
-**Marketing add-ons:**
+The add-ons on the 2027 sheet's Client Acquisition - Marketing tab. Quote them individually, never bundle their cost into a package's price. The full table, with what each is built for, is in `.claude/commands/audit-write.md` → "MARKETING ADD-ONS". 2026 add-ons that aren't listed (premium backlinks, brand video, photoshoot, eBooks, content transfer, GBP set-up, Essentials on-going SEO, the review generation add-on, coaching add-ons and workshop tickets, the AI Avatar / Virtual Video Growth products) are no longer sold.
 
 | Add-On | Price |
 |---|---|
 | Website Hosting & Maintenance | $500/mo |
-| Content creation | $0.22/word |
-| Content transfer over allotted package amount (incl. multi-site merges) | $300 per 50 pages |
-| Premium Backlink | $950/each |
-| GBP Set-Up | $500/each |
-| Brand Video | $4,997/each |
-| Social/Landing Page Videos (6) | $3,997/each |
-| Social/Landing Page Videos (12) | $7,497/each |
-| Photoshoot | $3,997/each |
-| Landing Page (1) | $1,497/each |
-| EBook, up to 1.5K words | $1,997/each |
-| EBook, up to 3K words | $2,997/each |
-| EBook, up to 5K words | $4,997/each |
-| Integrations (per platform, up to 5 landing pages, common CRMs only, requires approval) | $500 for approved partners / $150/hr for others (must be scoped) |
-| Essentials On-Going SEO (Local + Organic SEO + 10K words/year content) | $900/mo — add-on only, requires an existing Essentials Web/SEO or FSM Essentials client (including hosting-only clients) |
-| Ongoing GBP Management (Local SEO, quarterly optimizations) | $500/mo |
-| AI Video Avatar Expansion Pack (add-on to an active AI Avatar/Virtual Video Growth package) | $1,800 for an initial batch of 10 additional short-form (<2 min) videos + avatar, $600 per additional batch of 10 |
-| At-Home Film Equipment Option (camera + microphone kit, for clients who cannot attend a workshop) | $300 |
-| Done-For-You Review Generation, Level 1 (up to 250 Google review requests sent per month; law firm must supply the list) | Included in Full Service Marketing Starter and above; $500/mo add-on for Web + SEO and Paid Ads Starter and above; not available on Essentials |
+| Creation of New Content | $0.22/word |
+| Ongoing GBP Management (1 GBP setup + local SEO with quarterly optimizations) | $500/mo per GBP |
+| Landing Page | $1,497 per landing page |
+| Integrations (up to 5 landing pages, common CRMs only, requires approval) | $500 per platform for approved partners / $150/hr for others (must be scoped) |
+| AI Video Avatar Expansion Pack | $600 per 10 additional short-form (<2 min) videos (Essentials: $1,800 for the first 10 + avatar, then $600 per 10) |
+| At-Home Film Equipment Option | $300 |
 
-**Coaching add-ons:**
-
-| Add-On | Price |
-|---|---|
-| Bookkeeping Hourly Rate | $50/hr |
-| Course Bundle (8 courses) | $9,997 |
-
-**In-Person Workshop Ticket** (tiered by the client's existing package). The sheet still lists these under the retired coaching names. Managed Operations includes 1 in-person ticket to each quarterly workshop (2 at Tier 3), so check any extra-ticket price with Sales:
-
-| Client Type | Price |
-|---|---|
-| Elite Coach & Master's Circle clients | $697 |
-| FCOO & FCFO clients | $997 |
-| Coach Essentials / Coach Essentials Plus clients | $1,497 |
-| Non-coaching clients | $1,997 |
+Done-for-you review generation (up to 250 Google review requests a month) is included in Starter and above and not available on Essentials.
 
 ---
 
@@ -594,7 +520,6 @@ Always show savings from EVERY package combined, not just one.
 | Full Service Marketing Starter | $5,697 | $4,997 | $700 |
 | Full Service Marketing Growth | $8,997 | $7,497 | $1,500 |
 | Full Service Marketing Dominate | $12,497 | $10,497 | $2,000 |
-| Full Service Marketing Platinum | $18,997 | $15,997 | $3,000 |
 | Managed Operations Tier 1 | $3,497 | $3,297 | $200 |
 | Managed Operations Tier 2 | $5,997 | $5,497 | $500 |
 | Managed Operations Tier 3 | $7,997 | $7,497 | $500 |
@@ -738,17 +663,16 @@ During the digital presence audit, identify the top 2-3 local competitors. Evalu
 
 Each marketing tier includes different content allocations. Map the firm's needs to the right tier:
 
-Source: Core Marketing Services tab, 2026 SMB Team Pricing, Products & Packages sheet. Web + SEO and Full Service Marketing differ on content words; everything else is the same for both.
+Source: Client Acquisition - Marketing tab, 2027 SMB Team Pricing, Products & Packages sheet.
 
-| Tier | Initial SEO content at launch (Web + SEO / Full Service) | Ongoing SEO content per year after launch (Web + SEO / Full Service) | Year-2 bonus content | Content import | GBP locations (set-up & optimization) | Premium 30+ DR backlinks / year | Monthly website edits | Call tracking |
+| Tier | Initial SEO content at launch | Ongoing SEO content per year after launch | Year-2 bonus content | Content import | GBP locations (set-up & optimization) | Premium 30+ DR backlinks / year | Monthly website edits | Call tracking |
 |---|---|---|---|---|---|---|---|---|
-| Essentials | 10,000 / 20,000 words | Not included | +10,000 words | Up to 50 pages | 1 | — | 30 min | 2 local numbers / 150 min |
-| Starter | 20,000 / 30,000 words | 10,000 / 10,000 words | +10,000 words | Up to 250 pages | Up to 2 | 2 | 45 min | 5 local numbers / 250 min |
-| Growth | 40,000 / 50,000 words | 10,000 / 20,000 words | +10,000 words | Up to 500 pages | Up to 4 | 4 | 60 min | 5 local numbers / 500 min |
-| Dominate | 50,000 / 70,000 words | 20,000 / 20,000 words | +10,000 words | Up to 750 pages | Up to 6 | 8 | 90 min | 7 local numbers / 750 min |
-| Platinum | 70,000 / 90,000 words | 30,000 / 40,000 words | +10,000 words | Up to 1,000 pages | Up to 8 | 16 | 240 min | 15 local numbers / 2,000 min |
+| Essentials | 20,000 words | Not included | +10,000 words | Up to 50 pages | 1 | — | 30 min | 2 local numbers / 150 min |
+| Starter | 30,000 words | 10,000 words | +10,000 words | Up to 250 pages | Up to 2 | 2 | 45 min | 5 local numbers / 250 min |
+| Growth | 50,000 words | 20,000 words | +10,000 words | Up to 500 pages | Up to 4 | 4 | 60 min | 5 local numbers / 500 min |
+| Dominate | 70,000 words | 20,000 words | +10,000 words | Up to 750 pages | Up to 6 | 8 | 90 min | 7 local numbers / 750 min |
 
-Also by tier: Essentials gets a customized template WordPress site, Starter and up a custom WordPress build; marketing strategy reviews are monthly (Essentials) or monthly + quarterly (Starter+); intake process guidance and interactive website video chat setup are Starter+ only. Done-for-you review generation (up to 250 Google review requests a month; the firm supplies the list) is included in Full Service Marketing Starter and up, a $500/mo add-on for Web + SEO and Paid Ads Starter and up, and not available on Essentials. Every Full Service and Paid Ads package Starter and up includes an AI Avatar (via the $1,850 setup fee) and a complimentary coaching workshop ticket for non-coaching clients.
+Also by tier: Essentials gets a customized template website build or redesign, Starter and up a custom build (both on a prerendered site); marketing strategy reviews are monthly (Essentials) or monthly + quarterly (Starter+); intake process guidance and interactive website video chat setup are Starter+ only; AI search mention tracking is quarterly on Essentials and monthly on Starter+. Done-for-you review generation (up to 250 Google review requests a month; the firm supplies the list) and Connected TV ads (Hulu, ESPN, Disney+) are included in Starter and up and not available on Essentials. Every package Starter and up includes an AI Avatar (via the $1,850 setup fee) and a complimentary coaching workshop ticket for non-coaching clients.
 
 ### Step 9D — Match Content Needs to Tier
 
@@ -761,7 +685,7 @@ Also by tier: Essentials gets a customized template WordPress site, Starter and 
 
 **If the content needs push the firm into a higher marketing tier than their revenue suggests:**
 - Note this in the recommendation: "Based on your competitive landscape and [X] locations, we recommend the [Tier] level to ensure adequate content coverage."
-- Alternatively, recommend the Web+SEO sub-package at the higher tier paired with an ads-only sub-package at the appropriate revenue tier.
+- Or keep the revenue tier and add content with the Creation of New Content add-on ($0.22/word).
 
 ### Step 9E — GBP Optimization Scope
 
@@ -771,8 +695,7 @@ Also by tier: Essentials gets a customized template WordPress site, Starter and 
 | 2 | Starter tier minimum (includes up to 2 locations) |
 | 3-4 | Growth tier minimum (includes up to 4 locations) |
 | 5-6 | Dominate tier minimum (includes up to 6 locations) |
-| 7-8 | Platinum tier minimum (includes up to 8 locations) |
-| 9+ | Custom scoping required |
+| 7+ | Dominate plus Ongoing GBP Management ($500/mo per extra GBP), or custom scoping |
 
 ### Step 9F — AI Readiness Assessment
 
@@ -816,7 +739,7 @@ After completing all calculations, check the recommendation against these escala
 |---|---|
 | Ad spend below practice area minimums | Flag: "Ad spend below [practice area] minimum — paid ads team review" |
 | Revenue goal exceeds projected ad-generated revenue | Flag: "Revenue goal exceeds projection — paid ads team review" |
-| Any AI Virtual Video Growth package | Flag: "AI Video package — Alexis review required" |
+| Personal Injury on Essentials | Flag: "PI on Essentials — approval required" |
 | Ad spend under $3,000 with any paid ads component | Flag: "Ad spend under $3K — paid ads team review" |
 
 ---
@@ -853,11 +776,11 @@ If truly critical data is missing and cannot be estimated, flag it in the resear
 - Must verify client has funds to cover 4 months of services
 - If the transcript shows they're consistently generating $15K+/month, they likely qualify
 - Be conservative with ad spend recommendations — these firms have less margin for error
-- Consider Managed Operations Tier 1 ($3,497 stand-alone; approval and scoping required under $300K) + LSA add-on ($900) as an entry point
+- Consider Managed Operations Tier 1 ($3,497 stand-alone; approval and scoping required under $300K) as an entry point
 - The goal is to get them to $500K+ so they qualify for Starter tier
 
 **Firms Over $3M Revenue:**
-- Default to Platinum marketing tier
+- Default to the Dominate marketing tier (the top tier on the 2027 sheet; spend above $100,000 carries the 15% fee)
 - Managed Operations Tier 3 is the default (team of 10+), otherwise Tier 2
 - Consider Fractional CFO Director or Partner (not just Advisor)
 - Bookkeeping is likely needed at this size
@@ -1032,29 +955,15 @@ This section mirrors every key numeric value from the guide above in a clean, un
 | Full Service Marketing Starter | 4997 | 5697 | 700 |
 | Full Service Marketing Growth | 7497 | 8997 | 1500 |
 | Full Service Marketing Dominate | 10497 | 12497 | 2000 |
-| Full Service Marketing Platinum | 15997 | 18997 | 3000 |
-| Paid Ads Essentials | 1997 | — | — |
-| Web + SEO Essentials | 1997 | — | — |
-| Paid Ads Starter | 2497 | 3497 | 1000 |
-| Web + SEO Starter | 3497 | 3997 | 500 |
-| Paid Ads Growth | 4497 | 5497 | 1000 |
-| Web + SEO Growth | 4897 | 5897 | 1000 |
-| Paid Ads Dominate | 6997 | 7997 | 1000 |
-| Web + SEO Dominate | 6997 | 7997 | 1000 |
-| Paid Ads Platinum | 8997 | 9997 | 1000 |
-| Web + SEO Platinum | 9597 | 11497 | 1900 |
 
 ### Marketing Tier — Ad Spend Caps (USD/month)
 
-| Marketing Tier and Sub-Package | Max Ad Spend |
+| Marketing Tier | Max Ad Spend |
 |---|---|
-| Essentials Full Service | 7500 |
-| Essentials Paid Ads | 7500 |
-| Starter Full Service | 25000 |
-| Starter Paid Ads | 20000 |
+| Essentials | 7500 |
+| Starter | 25000 |
 | Growth | 50000 |
 | Dominate | 100000 |
-| Platinum | 150000 |
 
 ### Revenue Tier — Default Marketing Package Selection (USD/year)
 
@@ -1065,8 +974,7 @@ Essentials additionally requires single location + single practice area (scope f
 | 0 | 749999 | Essentials | 3497 |
 | 500000 | 999999 | Starter | 4997 |
 | 1000000 | 1999999 | Growth | 7497 |
-| 2000000 | 2999999 | Dominate | 10497 |
-| 3000000 | — | Platinum | 15997 |
+| 2000000 | — | Dominate | 10497 |
 
 ### Revenue Eligibility Thresholds (USD/year)
 
@@ -1074,8 +982,7 @@ Essentials additionally requires single location + single practice area (scope f
 |---|---|
 | Essentials removed at or above | 750000 |
 | Essentials also removed for multi-location or multi-practice-area firms | N/A — scope rule, not revenue |
-| Dominate and Platinum removed below | 2000000 |
-| Platinum removed below | 3000000 |
+| Dominate removed below | 2000000 |
 | Under this revenue — must verify 4 months of funds | 250000 |
 | Approval + scoping required below | 300000 |
 | Managed Operations Tier 1 minimum revenue | 250000 |
@@ -1100,7 +1007,6 @@ Essentials additionally requires single location + single practice area (scope f
 | FCFO Advisor (Managed Financials Level 1) | 3497 | 3997 | 500 |
 | FCFO Director (Managed Financials Level 2) | 5497 | 5997 | 500 |
 | FCFO Partner (Managed Financials Level 3) | 9997 | 10997 | 1000 |
-| LSA Add-On (non-marketing clients) | 900 | — | — |
 
 ### Non-Marketing Package — Revenue and Team Eligibility (USD/year)
 
@@ -1126,44 +1032,26 @@ Essentials additionally requires single location + single practice area (scope f
 
 | Product | Setup Fee |
 |---|---|
-| Paid Ads Essentials, Full Service Marketing Essentials (Video Ads Express Bootcamp) | 497 |
-| Paid Ads and Full Service Marketing Starter–Platinum (AI Avatar setup) | 1850 |
-| Web + SEO (all tiers), Managed Operations (all tiers), Growth Academy add-ons, AI Workforce Pro, Fractional CTO | 0 |
+| Full Service Marketing Essentials (Video Ads Express Bootcamp) | 497 |
+| Full Service Marketing Starter, Growth, Dominate (AI Avatar setup) | 1850 |
+| Managed Operations (all tiers), Growth Academy add-ons, AI Workforce Pro, Fractional CTO | 0 |
 | FCFO Advisor / Director / Partner (never waivable) | 1000 / 1500 / 2000 |
 | Bookkeeping Level 1 / 2 / 3 (never waivable) | 2000 / 3500 / 5000 |
 | OmniSocial AI (any package) | 1850 |
 
-### General Add-Ons (USD)
+### Marketing Add-Ons (USD, 2027 sheet)
 
 | Add-On | Price | Unit |
 |---|---|---|
 | Website Hosting & Maintenance | 500 | per month |
-| Content creation | 0.22 | per word |
-| Content transfer over allotted package amount | 300 | per 50 pages |
-| Premium Backlink | 950 | each |
-| GBP Set-Up | 500 | each |
-| Brand Video | 4997 | each |
-| Social/Landing Page Videos (6) | 3997 | each |
-| Social/Landing Page Videos (12) | 7497 | each |
-| Photoshoot | 3997 | each |
-| Landing Page (1) | 1497 | each |
-| EBook up to 1.5K words | 1997 | each |
-| EBook up to 3K words | 2997 | each |
-| EBook up to 5K words | 4997 | each |
+| Creation of New Content | 0.22 | per word |
+| Ongoing GBP Management | 500 | per month per GBP |
+| Landing Page | 1497 | each |
 | Integrations, approved partners | 500 | per platform |
 | Integrations, others (must be scoped) | 150 | per hour |
-| Essentials On-Going SEO | 900 | per month |
-| Ongoing GBP Management | 500 | per month |
-| AI Video Avatar Expansion Pack, initial batch of 10 | 1800 | one-time |
+| AI Video Avatar Expansion Pack, first batch of 10 + avatar (Essentials) | 1800 | one-time |
 | AI Video Avatar Expansion Pack, additional batch of 10 | 600 | one-time |
 | At-Home Film Equipment Option | 300 | one-time |
-| Done-For-You Review Generation, Level 1 | 500 | per month |
-| Bookkeeping Hourly Rate | 50 | per hour |
-| Course Bundle (8 courses) | 9997 | one-time |
-| Workshop Ticket — Elite Coach & Master's Circle clients (sheet not yet updated for Managed Operations — confirm with Sales) | 697 | each |
-| Workshop Ticket — FCOO & FCFO clients | 997 | each |
-| Workshop Ticket — Coach Essentials/Plus clients | 1497 | each |
-| Workshop Ticket — non-coaching clients | 1997 | each |
 
 ### Geographic Multipliers
 

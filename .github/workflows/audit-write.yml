@@ -458,7 +458,7 @@ jobs:
                   body_txt = body_txt[:3500].rsplit("\n", 1)[0] + "\n… (full prep in the email)"
               prep = "\n\n*Seller prep* (not in the deck):\n```" + body_txt + "```"
 
-          # Tag Leif when the built package includes marketing (FSM, Paid Ads, Web + SEO).
+          # Tag Leif when the built package includes marketing (any Full Service Marketing tier).
           marketing_tag = ""
           try:
               with open(f"{slug}/package_decision.json") as f:

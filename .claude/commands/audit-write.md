@@ -73,7 +73,7 @@ Apply all package eligibility and calculation logic in this step and the tables 
 `package_decision.json` is a deterministic revenue/team-size lookup. It cannot read the transcript and does not know what the call was actually about. Its `confidence` field reflects how sure the pipeline is about the *revenue number* — it says nothing about whether a marketing+coaching bundle is the right recommendation at all. Before touching the decision file or the eligibility tables, read the research notes' transcript extraction and DBM section and check for these four overrides. Any one of them supersedes `package_decision.json` and the eligibility tables below, regardless of `confidence` level, and regardless of whether a `PACKAGE INSTRUCTION` block is present:
 
 1. **Call-purpose override.** If the transcript or research notes state the discovery call's actual subject was something other than standard marketing/intake growth (e.g., explicitly framed as a Fractional CTO / AI automation engagement, an operations/coaching engagement, etc.), lead the recommendation with that stated category. Do not default to Full Service Marketing just because revenue qualifies for a tier — the firm did not ask about marketing. Check the LAW package table and the non-marketing package table first; only add a marketing package if the transcript shows an actual marketing/lead-gen gap alongside the stated need.
-2. **Existing-vendor override.** If the transcript states the firm has recently signed with, or is already paying, another marketing/SEO/ad/AEO vendor (an active or recent contract), exclude Full Service Marketing — every tier and every sub-package — from the recommendation entirely. A firm that just committed to a marketing engagement does not have a marketing gap; recommending one anyway ignores the client's actual, stated situation. Recommend the package(s) that match what the transcript says the firm still needs instead (coaching, ops, AI/FCTO, etc.).
+2. **Existing-vendor override.** If the transcript states the firm has recently signed with, or is already paying, another marketing/SEO/ad/AEO vendor (an active or recent contract), exclude marketing — every core package tier — from the recommendation entirely. A firm that just committed to a marketing engagement does not have a marketing gap; recommending one anyway ignores the client's actual, stated situation. Recommend the package(s) that match what the transcript says the firm still needs instead (coaching, ops, AI/FCTO, etc.).
 3. **Budget-reality override.** If the transcript or notes state, or strongly imply, that the client cannot afford or is not positioned to spend at the tier the revenue table implies (budget concerns, an explicit statement of financial limits, a stated preference for a smaller engagement), do not present the revenue-implied tier. Lead with the lowest-cost package that still addresses the transcript's stated need, and document the gap between the revenue table's suggestion and what you actually recommended in the BUILD NOTES (STEP 2) so sales can see the override was intentional.
 4. **Effective-revenue override.** If the research notes state a net/take-home/collected revenue figure distinct from a gross/case-value figure (common for contingency-fee practices — e.g. "$1.5–2M gross / ~$500k net"), tier and calculate against the **net** figure, not gross, regardless of what `revenue_effective` in `package_decision.json` says. `select-package.mjs` applies this automatically when both figures are parseable (check `net_revenue_stated` and `is_contingency_practice` in the decision file), but if the notes state a net figure the script's regex missed, run `node scripts/reprice.mjs [friendly-name] --revenue <net annual figure>` (it recomputes the ad spend range and return) and document the correction — including the 35%-cap check — in the BUILD NOTES (STEP 2).
 
@@ -113,12 +113,10 @@ Do not rely on memory for any price. If using package_decision.json, copy the pr
   - Bundled price (from table): $X,XXX/mo
   - Stand-alone price (from table): $X,XXX/mo
   - Savings (stand-alone minus bundled): $X,XXX/mo
-- AI Avatar / Video Growth add-on selected (if applicable): [name or "none"]
-  - Price (from table): $X,XXX one-time or $X,XXX/mo + $X,XXX setup
 - Total monthly investment (sum of all bundled/recurring prices): $X,XXX/mo
 - Total savings (sum of all savings): $X,XXX/mo
 
-**Bundle rule:** bundled prices apply only when the package has 2 or more bundle-eligible products. AI Workforce Pro – Starter does not count toward a bundle. With fewer than 2, every product is charged its stand-alone price and savings are $0. A product with no stand-alone price (Paid Ads Essentials, Web + SEO Essentials, Coach Essentials) cannot be sold on its own — if it ends up alone, stop and report it instead of building.
+**Bundle rule:** bundled prices apply only when the package has 2 or more bundle-eligible products. AI Workforce Pro – Starter does not count toward a bundle. With fewer than 2, every product is charged its stand-alone price and savings are $0. A product with no stand-alone price cannot be sold on its own — if it ends up alone, stop and report it instead of building.
 
 If any price you are about to write is not an exact match to a value in those tables, stop. Go back to the table and find the correct number. Do not round, interpolate, or estimate. Do not proceed to STEP 2 until these lookups are confirmed character-by-character against the tables in this file.
 
@@ -180,7 +178,9 @@ Follow `.claude/commands/audit-pptx.md` to fill every slide field from the resea
 
 ## PRICE INTEGRITY — CRITICAL
 
-The prices in the tables below are the ONLY approved prices. Do not estimate, round, interpolate, or use any number not listed here. Every dollar figure in the deck must come from one of the approved pricing tables below (Marketing, Non-Marketing, Legal AI Workforce, AI Avatar, Bookkeeping, General Add-Ons, OmniSocial AI, or Attorney Assistant). The example numbers in template comments are illustrative only — do not use them as actual prices.
+The prices in the tables below are the ONLY approved prices. Do not estimate, round, interpolate, or use any number not listed here. Every dollar figure in the deck must come from one of the approved pricing tables below (Marketing, Non-Marketing, Legal AI Workforce, Bookkeeping, Marketing Add-Ons, OmniSocial AI, or Attorney Assistant).
+
+**Source:** the 2027 SMB Team Pricing, Products & Packages sheet, except Legal AI Workforce, which still uses the AI Services tab of the 2026 sheet (the 2027 AI Workforce tab is not used yet). A product that isn't on the 2027 sheet is not sold, even if an older deck or research note names it. The example numbers in template comments are illustrative only — do not use them as actual prices.
 
 ---
 
@@ -191,7 +191,7 @@ Complete this entire section before starting STEP 2.
 ### ELIGIBILITY FILTERS — apply first, hide anything that fails
 
 **Practice Area:**
-- Personal Injury → hide ALL Essentials marketing packages AND the LSA-only add-on. Minimum tier is Starter.
+- Personal Injury → hide Essentials (the sheet: "no PI without approval"). Minimum tier is Starter unless the seller says Essentials was approved.
 - Criminal Defense + High competitiveness → hide ALL Essentials marketing packages. LSA-only still allowed.
 - Essentials marketing tier requires a single location AND a single practice area → hide Essentials for any firm with multiple locations or multiple practice areas, regardless of revenue.
 
@@ -201,8 +201,7 @@ Complete this entire section before starting STEP 2.
 - Under $500K → hide Managed Operations Tier 2 and all Fractional CFO products (FCFO Advisor needs $500K+).
 - Under $1M → hide Managed Operations Tier 3 and FCFO Director.
 - Under $2M → hide FCFO Partner. Over $4M → FCFO and bookkeeping need a custom agreement (Bookkeeping Level 4).
-- Under $2M → hide Dominate and Platinum marketing tiers.
-- Under $3M → hide Platinum marketing tier.
+- Under $2M → hide the Dominate marketing tier.
 - Over $750K → hide all Essentials marketing products.
 
 **Team:**
@@ -218,60 +217,43 @@ Complete this entire section before starting STEP 2.
 
 ### SELECT MARKETING PACKAGE
 
-Default to Full Service Marketing at the appropriate tier unless there is a specific reason to use a sub-package. Sub-packages (ads-only, web+SEO only) must be paired with another service (e.g. Managed Operations).
+The 2027 sheet has four core marketing packages, and every one is full service (SEO, PPC, LSA, paid social / OmniSocial AI and the website). They are written `Full Service Marketing — <Tier>` in `package_decision.json`.
 
-**Marketing Tiers — Full Service Bundled Prices:**
+**Retired by the 2027 sheet:** the Platinum tier and the Paid Ads and Web + SEO sub-packages (ads-only, web + SEO only). Never recommend them or write them in a deck. When research notes, a transcript or a seller names one, the code maps it to the core package at the same tier (Platinum → Dominate) and says so in the pricing notes.
 
-| Revenue | Tier | Bundled Price | Ad Spend Cap |
-|---|---|---|---|
-| Under $750K, single location + single practice area | Essentials | $3,497/mo | $7,500 |
-| $500K–$1M (or under $750K with multiple locations/practice areas) | Starter | $4,997/mo | $25,000 |
-| $1M–$2M | Growth | $7,497/mo | $50,000 |
-| $2M–$3M | Dominate | $10,497/mo | $100,000 |
-| $3M+ | Platinum | $15,997/mo | $150,000 |
+**Marketing Tiers — Package Prices:**
 
-Note: the Paid-Ads-only sub-package for Starter has a lower cap of $20,000 — $25,000 applies only to the Full Service Marketing Starter bundle above.
+| Revenue | Tier | Package Price | Stand-alone | Ad Spend Cap |
+|---|---|---|---|---|
+| Under $750K, single location + single practice area | Essentials | $3,497/mo | $3,797/mo | $7,500 |
+| $500K–$1M (or under $750K with multiple locations/practice areas) | Starter | $4,997/mo | $5,697/mo | $25,000 |
+| $1M–$2M | Growth | $7,497/mo | $8,997/mo | $50,000 |
+| $2M+ | Dominate | $10,497/mo | $12,497/mo | $100,000 |
 
-**Sub-packages — Paid Ads and Web + SEO** (from the Sub-Package tables in `Design Files/Scoping_and_Ad_Spend_Guide.md`; also in `scripts/lib/pricing.mjs`):
+**Ad spend above the cap:** a 15% ad spend management fee applies to all spend above the tier's cap (2027 pricing sheet). Ad spend is counted across all online and offline paid ads SMB Team manages.
 
-| Package | Bundled | Stand-alone |
-|---|---|---|
-| Paid Ads Essentials | $1,997/mo | none — can't be sold on its own (awaiting a price from Sales) |
-| Paid Ads Starter | $2,497/mo | $3,497/mo |
-| Paid Ads Growth | $4,497/mo | $5,497/mo |
-| Paid Ads Dominate | $6,997/mo | $7,997/mo |
-| Paid Ads Platinum | $8,997/mo | $9,997/mo |
-| Web + SEO Essentials | $1,997/mo | none — can't be sold on its own |
-| Web + SEO Starter | $3,497/mo | $3,997/mo |
-| Web + SEO Growth | $4,897/mo | $5,897/mo |
-| Web + SEO Dominate | $6,997/mo | $7,997/mo |
-| Web + SEO Platinum | $9,597/mo | $11,497/mo |
+**Ad platforms:** Essentials launches campaigns on up to 3 platforms (Google PPC, LSA, paid social), with paid social capped at $600/mo for retargeting · Starter up to 3 · Growth up to 4 · Dominate up to 5.
 
-**Stand-alone prices (for the savings calculation on slide 5):**
-Essentials $3,797 | Starter $5,697 | Growth $8,997 | Dominate $12,497 | Platinum $18,997
+**Revenue requirements and "primaries" (a primary is a location or a practice area):** Essentials under $750K, 1 primary location + 1 primary practice area (up to 2 primaries), no PI without approval · Starter $500K+, up to 4 · Growth $1M+, up to 6 · Dominate $2M+, up to 6 (the sheet's Requirements row says up to 8 — confirm with Sales before promising more than 6).
 
-**Ad spend above the cap:** a 15% ad spend management fee applies to all spend above the tier's cap (2026 pricing sheet).
+**Initial / ongoing SEO content:** Essentials 20,000 words at launch, no ongoing · Starter 30,000 / 10,000 · Growth 50,000 / 20,000 · Dominate 70,000 / 20,000. Every tier gets up to 10,000 bonus words in year 2.
 
-**Paid Ads Essentials and Full Service Marketing Essentials:** campaigns on up to 3 platforms (Google PPC, LSA, paid social); paid social is capped at $600/mo, retargeting only. Paid-ads-only marketing must be sold with another service.
-
-**Revenue requirements and "primaries" (a primary is a location or a practice area):** Essentials under $750K, 1 primary location + 1 primary practice area (up to 2 primaries) · Starter $500K+, up to 4 · Growth $1M+, up to 6 · Dominate $2M+, up to 6 · Platinum $3M+, up to 8.
-
-**Setup fees (one-time, mandatory — 2026 pricing sheet).** Set in code (`scripts/lib/pricing.mjs` → `setup_fees` / `setup_total` in `package_decision.json`), shown on the investment slide and included in the year-one total. Never type them by hand.
+**Setup fees (one-time, mandatory — 2027 pricing sheet).** Set in code (`scripts/lib/pricing.mjs` → `setup_fees` / `setup_total` in `package_decision.json`), shown on the investment slide and included in the year-one total. Never type them by hand.
 
 | Product | Setup fee |
 |---|---|
-| Paid Ads Essentials, Full Service Marketing Essentials | $497 Video Ads Express Bootcamp |
-| Paid Ads and Full Service Marketing Starter, Growth, Dominate, Platinum | $1,850 AI Avatar setup |
-| Web + SEO (every tier), Managed Operations (every tier), Growth Academy add-ons, AI Workforce Pro, Fractional CTO | none |
+| Full Service Marketing Essentials | $497 Video Ads Express Bootcamp |
+| Full Service Marketing Starter, Growth, Dominate | $1,850 AI Avatar setup |
+| Managed Operations (every tier), Growth Academy add-ons, AI Workforce Pro, Fractional CTO | none |
 | FCFO Advisor / Director / Partner (Managed Financials Level 1 / 2 / 3) | $1,000 / $1,500 / $2,000, never waivable |
 | Bookkeeping Level 1 / 2 / 3 / 4 | $2,000 / $3,500 / $5,000 / custom, never waivable |
 | OmniSocial AI (every package) | $1,850 |
 
 Setup fees can be waived for every package except bookkeeping and Managed Financials (FCFO) — that is the seller's call in the Slack review (`setup_fee_waived` in `package_decision.json`); a waived fee stays on the slide marked waived and is left out of year one.
 
-**Boundary rule:** If the firm's calculated ad spend exceeds the tier's cap, move to the higher tier. Aggressive goals alone no longer bypass the Dominate/Platinum revenue floors — a firm must meet the revenue threshold to be eligible.
+**Boundary rule:** If the firm's calculated ad spend exceeds the tier's cap, move to the higher tier. Aggressive goals alone don't bypass the Dominate revenue floor — a firm must meet the revenue threshold to be eligible. Above Dominate's $100,000 cap, the 15% overage fee applies.
 
-**Website rebuild needed if:** PageSpeed mobile below 50, design 5+ years old, not mobile responsive, no practice area pages, no attorney bios. If rebuild needed, must use Full Service (not ads-only).
+**Website rebuild needed if:** PageSpeed mobile below 50, design 5+ years old, not mobile responsive, no practice area pages, no attorney bios. Every core package includes the website build or redesign.
 
 ---
 
@@ -279,7 +261,7 @@ Setup fees can be waived for every package except bookkeeping and Managed Financ
 
 Non-marketing packages are the default recommendation alongside marketing. Recommend one when it genuinely fits the firm's stage and needs.
 
-Source of truth: the Managed Operations and Managed Financials tabs of the 2026 SMB Team Pricing, Products & Packages sheet (updated Nov 2026), and the ProfitOS Strategic Financial Proposal deck (Fractional CFO and bookkeeping wording). Prices and setup fees are set in code (`scripts/lib/pricing.mjs`). Never type them.
+Source of truth: the Managed Operations and Managed Financials tabs of the 2027 SMB Team Pricing, Products & Packages sheet (prices unchanged from the Nov 2026 update), and the ProfitOS Strategic Financial Proposal deck (Fractional CFO and bookkeeping wording). Prices and setup fees are set in code (`scripts/lib/pricing.mjs`). Never type them.
 
 **Managed Operations replaces coaching and Fractional COO (Nov 2026).** Elite Coach, Elite Coach Plus, Coach Essentials, Coach Essentials Plus, FCOO Advisor / Director / Partner, the Elite Coach / Master's Circle + FCOO pairs and Elite 360 are **retired**. Never recommend them or write them in a deck. When research notes, a transcript or a seller says one of these names, use Managed Operations. The code maps an old name to a tier on its own: FCOO Advisor, Elite Coach and Coach Essentials go to Tier 1, FCOO Director goes to Tier 2, and FCOO Partner goes to Tier 3. Pick the tier with the table below.
 
@@ -337,7 +319,7 @@ Every level's setup covers a financial architecture and historical baseline audi
 
 Legal AI Workforce (LAW) provides managed AI implementation for law firms — Claude Enterprise workspace, pre-built Law Firm AI Skills, and optional Fractional CTO leadership. Recommend alongside a marketing or coaching package when the firm shows AI readiness. LAW recurring fees count against the 35% cap.
 
-Source of truth for every price and requirement below: the AI Services tab of the 2026 SMB Team Pricing, Products & Packages sheet. Keep this section, `LAW_TIERS` in `scripts/select-package.mjs`, and the Slack bot prompts in `.github/workflows/slack-*.yml` in sync with it.
+Source of truth for every price and requirement below: the AI Services tab of the 2026 SMB Team Pricing, Products & Packages sheet. This tab is kept on purpose: the 2027 sheet's AI Workforce tab is not used yet. Keep this section, `LAW_TIERS` in `scripts/select-package.mjs`, and the Slack bot prompts in `.github/workflows/slack-*.yml` in sync with it.
 
 **Do NOT recommend LAW if:**
 - Revenue is under the tier's requirement (Fractional CTO tiers only; AI Workforce Pro and the Foundation Sprint have no revenue requirement — they're limited by user count / any size)
@@ -389,39 +371,6 @@ Fractional CTO setup fee: $0 at every level.
 
 ---
 
-### SELECT AI AVATAR / VIDEO GROWTH ADD-ON
-
-AI Avatar products pair with any active marketing package to drive social and video content using AI-generated avatar footage. Recommend when the firm is already investing in digital marketing and the owner expresses interest in video, social presence, or brand building.
-
-**Escalation: All AI Avatar / Virtual Video Growth packages require Alexis approval before including in a proposal.** Flag in the research notes.
-
-**AI Avatar Pricing:**
-
-| Product | Price | Contract |
-|---|---|---|
-| One-Time AI Avatar (kickoff + 5 videos) | $1,850 one-time | None |
-| Add-On: Virtual Video Growth Using AI Avatar | $1,950/mo + $2,997 setup fee | 12-month, auto-renewal |
-| Standalone: Virtual Video Growth Using AI Avatar (Qualified Firms Only) | $3,000/mo + $6,000 setup fee | 12-month, auto-renewal |
-
-**Add-On and Standalone recurring deliverables:** 1 long-form video/mo, 30 short-form videos/mo, YouTube optimization, 5 social media scripts/quarter, quarterly strategy meetings.
-
-**Standalone tier: firm must meet ALL of the following to qualify:**
-- $1M+ annual revenue
-- Established marketing budget
-- Running paid ads (paid social included)
-- Established organic social media presence
-- Studio setup with proper recording equipment
-- Strong intake system in place
-
-Note: Standalone setup fee ($6,000) may be waived if firm demonstrates a legitimate studio setup already in place.
-
-**When to recommend:**
-- **One-Time ($1,850):** Firm wants to test AI video content with no recurring commitment. Good for brand-aware firms not yet ready for ongoing video investment.
-- **Add-On recurring ($1,950/mo):** Firm is already on a marketing package and wants to accelerate social/video presence. Must have an active SMB marketing relationship.
-- **Standalone recurring ($3,000/mo):** Only for qualified firms meeting ALL six criteria above. Requires Alexis approval.
-
----
-
 ### SELECT BOOKKEEPING PACKAGE
 
 Bookkeeping pairs with any active package as a standalone recurring engagement. Recommend when the firm has no dedicated bookkeeper or financials are disorganized — typically a Phase 3 (Optimize) roadmap addition, not a Phase 1 recommendation, unless financials are in immediate crisis.
@@ -435,7 +384,7 @@ Bookkeeping pairs with any active package as a standalone recurring engagement. 
 | $2M–$4M, team up to 20 | Level 3 | $3,997/mo | $4,997/mo | $5,000 |
 | $4M+ | Level 4 | Custom | Custom | Custom |
 
-Bookkeeping goes on the coaching line (e.g. `Managed Operations Tier 1 + Bookkeeping Level 1`). The code prices it and adds its setup fee, which can never be waived. Level 4 is custom-scoped, so never quote a price for it.
+Bookkeeping goes on the coaching line (e.g. `Managed Operations Tier 1 + Bookkeeping Level 1`). The code prices it and adds its setup fee, which can never be waived. Level 4 is custom-scoped (the 2027 sheet: above $4M needs a custom agreement), so never quote a price for it.
 
 **Picking the level: transaction volume decides, and revenue is only a guide** (Jaime, Nov 2026). Level 1 covers up to 100 transactions/mo, Level 2 up to 250 and Level 3 up to 500. Above 500 is Level 4 (custom). When the research notes' "Bookkeeping volume" line gives a transaction count, it sets the level even if revenue points elsewhere. When it doesn't, use the revenue band as the best guess at volume, and add a note in `SELLER_NOTES` for the rep to confirm volume. A firm with a trust account to reconcile needs at least Level 2, because Level 1 has no trust reconciliation. Account counts also matter: Level 1 covers 2 bank accounts, 1 credit card and 1 loan account; Levels 2–3 cover 4 bank accounts, 2 credit cards and 2 loan accounts. `select-package.mjs` applies the volume and trust rules.
 
@@ -462,56 +411,27 @@ Add-on pricing is custom-scoped — never quote a dollar figure for it in the de
 
 ---
 
-### GENERAL ADD-ONS
+### MARKETING ADD-ONS
 
-Standalone add-on line items available from the catalog. Most are one-time or per-unit purchases rather than recurring packages — quote them individually, never bundle their cost into a package's bundled price.
+The add-ons on the 2027 sheet's Client Acquisition - Marketing tab. Quote them individually, never bundle their cost into a package's price. Add-ons from the 2026 sheet that aren't listed here (LSA-only management, premium backlinks, brand video, photoshoot, eBooks, Essentials on-going SEO, content transfer, GBP set-up, the review generation add-on, coaching add-ons and workshop tickets, the AI Avatar / Virtual Video Growth products) are no longer sold — never quote them.
 
-**Marketing add-ons:**
+| Add-On | Price | Built for |
+|---|---|---|
+| Website Hosting & Maintenance | $500/mo | Firms with an SMB-built site that need it kept fast, secure and current |
+| Creation of New Content | $0.22/word | Adding practice areas or locations beyond what the package includes |
+| Ongoing GBP Management (1 GBP setup + local SEO with quarterly optimizations) | $500/mo per GBP | Firms with multiple physical locations |
+| Landing Page | $1,497 per landing page | Dedicated pages for PPC, LSA or paid-social campaigns |
+| Integrations (up to 5 landing pages, common CRMs only, requires approval) | $500 per platform for approved partners / $150/hr for others (must be scoped) | Firms connecting intake, CRM or call tracking to their marketing |
+| AI Video Avatar Expansion Pack | $600 per 10 additional short-form (<2 min) videos (Essentials: $1,800 for the first 10 + avatar, then $600 per 10) | More AI avatar video than the package includes |
+| At-Home Film Equipment Option | $300 | Camera and microphone kit for a Starter+ client who can't attend a filming workshop |
 
-| Add-On | Price |
-|---|---|
-| Website Hosting & Maintenance | $500/mo |
-| LSA setup and ongoing management | $900/mo — add-on only, to a client with other services (marketing, Managed Operations, Managed Financials or AI) |
-| Content creation | $0.22/word |
-| Content transfer over allotted package amount (incl. multi-site merges) | $300 per 50 pages |
-| Premium Backlink | $950/each |
-| GBP Set-Up | $500/each |
-| Brand Video | $4,997/each |
-| Social/Landing Page Videos (6) | $3,997/each |
-| Social/Landing Page Videos (12) | $7,497/each |
-| Photoshoot | $3,997/each |
-| Landing Page (1) | $1,497/each |
-| EBook, up to 1.5K words | $1,997/each |
-| EBook, up to 3K words | $2,997/each |
-| EBook, up to 5K words | $4,997/each |
-| Integrations (per platform, up to 5 landing pages, common CRMs only, requires approval) | $500 for approved partners / $150/hr for others (must be scoped) |
-| Essentials On-Going SEO (Local + Organic SEO + 10K words/year content) | $900/mo — add-on only, requires an existing Essentials Web/SEO or FSM Essentials client (including hosting-only clients) |
-| Ongoing GBP Management (Local SEO, quarterly optimizations) | $500/mo |
-| AI Video Avatar Expansion Pack (add-on to an active AI Avatar/Virtual Video Growth package) | $1,800 for an initial batch of 10 additional short-form (<2 min) videos + avatar, $600 per additional batch of 10 |
-| At-Home Film Equipment Option (camera + microphone kit, for clients who cannot attend a workshop) | $300 |
-| Done-For-You Review Generation, Level 1 (up to 250 Google review requests sent per month; law firm must supply the list) | Included at no charge in Full Service Marketing Starter and above. $500/mo add-on for Paid Ads and Web + SEO Starter and above. Not available with Essentials packages |
-
-**Coaching add-ons:**
-
-| Add-On | Price |
-|---|---|
-| Bookkeeping Hourly Rate | $50/hr |
-| Course Bundle (8 courses) | $9,997 |
-
-**In-Person Workshop Ticket** (tiered by the client's existing package). The sheet's Add-Ons tab still lists these under the retired coaching names. Managed Operations already includes 1 in-person ticket to each quarterly workshop (2 at Tier 3), so only quote an extra-ticket price after checking it with Sales:
-
-| Client Type | Price |
-|---|---|
-| Elite Coach & Master's Circle clients | $697 |
-| FCOO & FCFO clients | $997 |
-| Coach Essentials / Coach Essentials Plus clients | $1,497 |
-| Non-coaching clients | $1,997 |
+**Included, not add-ons (Starter and above):** done-for-you review generation (up to 250 Google review requests a month; the firm sends the list), Connected TV ads (Hulu, ESPN, Disney+; spend counts toward the cap), the AI video avatar (in the $1,850 setup fee) and 1 complimentary coaching workshop ticket for filming (non-coaching clients). Essentials includes none of these.
 
 ---
 
 ### SELECT OMNISOCIAL AI ADD-ON
 
-OmniSocial AI covers paid and organic social/video content, separate from the Full Service Marketing package. Most tiers are upgrade-only for existing marketing clients — only the 360 bundle can be sold standalone to a new client. Requires a 12-month minimum term. Minimum revenue $500K+ (flexible if the firm is profitable).
+OmniSocial AI covers paid and organic social/video content, separate from the core marketing package (2027 sheet; prices unchanged). Most tiers are upgrade-only for existing marketing clients — only the 360 bundle can be sold standalone to a new client. Requires a 12-month minimum term. Minimum revenue $500K+ (flexible if the firm is profitable).
 
 **Escalation: every OmniSocial AI proposal requires sales-ops approval with a 72-hour turnaround.** Do not promise same-day terms — flag in research notes.
 
@@ -526,7 +446,7 @@ OmniSocial AI covers paid and organic social/video content, separate from the Fu
 | Ads – Dominate | $2,497/mo | $10K–$25K ad spend. Existing-client upgrade only |
 | Ads – Platinum | $3,997/mo | $25K–$50K ad spend. Existing-client upgrade only |
 | OmniSocial AI 360 (Content + Ads bundle) | Combined tier price minus $350/mo bundle discount | Sellable standalone to new clients |
-| "Omni Total Ads" | Concept — TBD/custom | Not yet a sellable product; do not offer |
+| OmniSocial Total | TBD (premium) — beta | Not yet a sellable product; do not offer |
 
 **When to recommend:** Firm is already an active SMB marketing client and wants a dedicated paid/organic social presence beyond what their Full Service Marketing package includes. For net-new prospects, only the 360 bundle is available — never offer a single Content or Ads tier standalone to a new client.
 
@@ -557,7 +477,7 @@ Attorney Assistant is a volume-priced AI intake agent (IA) product — priced pe
 **These rules are implemented in code — `scripts/lib/investment.mjs`, run by `select-package.mjs` and `reprice.mjs` — so the same inputs always give the same numbers. Never calculate ad spend or the return by hand; copy `package_decision.json` → `investment`. Keep this section and the code in sync.** Inputs come from the research notes' "Investment inputs" lines (audit-research.md STEP 9): figures the client stated on the call win over every default below.
 
 How the code applies these rules where they are silent or conflict:
-1. **Channels costed:** Full Service and Paid Ads packages are costed on Google PPC + LSA + Meta retargeting (the Scoping guide's worked example and "3 primary channels"). Web + SEO packages have no ad spend.
+1. **Channels costed:** every core marketing package is costed on Google PPC + LSA + Meta retargeting (the Scoping guide's worked example and "3 primary channels"). A package without marketing has no ad spend.
 2. **Today's spend:** when the client stated what they spend now, the low end is never below it ("held at launch"). The high end is never below the low end.
 3. **Stated budget ceiling:** when the client named the most they can spend a month, the high end stops there (not below the low end).
 4. **Tier cap:** product selection is never changed here. When the goal math exceeds the package's cap, the high end stops at the cap and the seller is flagged (tier upgrade or the 15% overage fee is the seller's call). When today's spend is already above the cap, the overage is flagged.
@@ -643,7 +563,7 @@ Note these in the BUILD NOTES block (STEP 2) for the sales team. Never put them 
 - Personal Injury in top 40 metro → approval required
 - Ad spend below practice area minimums → paid ads team review
 - Revenue goal exceeds projected ad revenue → paid ads team review
-- Any AI Virtual Video Growth / AI Avatar package → Alexis approval required (not the $1,850 AI Avatar setup fee that comes with Paid Ads / Full Service Marketing Starter and above)
+- Personal Injury on Essentials → approval required (2027 sheet: "no PI without approval")
 - A seller-waived setup fee → note which fee was waived (from `setup_fees`)
 - Any Legal AI Workforce (LAW) package → confirm with sales rep that LAW delivery has launched and capacity is available before including in proposal
 - Any OmniSocial AI package → sales-ops approval required, 72-hour turnaround

@@ -320,12 +320,14 @@ jobs:
                'Seller override: switched to Dominate tier per Slack request on <date>.'
                Then run \`node scripts/reprice.mjs $FRIENDLY_NAME\` to set the prices.
                - Product names: use the catalog names in scripts/lib/pricing.mjs (e.g.
-                 'Full Service Marketing — Starter', 'Paid Ads Starter', 'Web + SEO Growth',
+                 'Full Service Marketing — Starter', 'Full Service Marketing — Dominate',
                  'Managed Operations Tier 2', 'Managed Operations Tier 1 + FCFO Advisor',
                  'Fractional CTO Level 1 + AI Workforce Pro – Starter'). Products outside
-                 that file (AI Avatar, Bookkeeping, add-ons, OmniSocial, Attorney Assistant,
+                 that file (marketing add-ons, OmniSocial, Attorney Assistant,
                  Foundation Sprint) are priced in \`.claude/commands/audit-write.md\` — look
                  one up there before saying it isn't in the catalog, and never invent a price.
+                 The 2027 sheet retired the Platinum tier and the Paid Ads / Web + SEO
+                 sub-packages: use the Full Service Marketing tier instead (Platinum → Dominate).
                - Sellers use shorthand. Resolve it before looking up:
                  AIWP (any case, e.g. 'aiwp') / AI Workforce Pro / 'AI software' → AI Workforce Pro – Starter
                  (\$350/user/mo, 1–4 users) or AI Workforce Pro (\$1,597/mo for 5 users +

@@ -71,8 +71,6 @@ test('no paid-ads product → no ad spend or return, still a year-one total', ()
   assert.equal(inv.ad_spend, null);
   assert.equal(inv.return, null);
   assert.equal(inv.year_one_total, 3497 * 12);
-  const web = computeInvestment({ marketing_name: 'Web + SEO Starter', marketing_price_bundled: 3997, total_bundled: 3997, revenue_effective: 900_000 }, {});
-  assert.equal(web.ad_spend, null);
 });
 
 test('missing research inputs fall back to documented defaults and say so', () => {
@@ -161,14 +159,14 @@ test('setup fees: AI Avatar for FSM Starter+, $1,000 for FCFO Advisor, both in y
   assert.equal(inv.year_one_total, (7497 + 3497) * 12 + 2850);
 });
 
-test('setup fees: $497 bootcamp for Essentials, none for Web + SEO, AI Workforce Pro or Managed Operations', () => {
+test('setup fees: $497 bootcamp for Essentials, none for AI Workforce Pro, Fractional CTO or Managed Operations', () => {
   const ess = { marketing_name: 'Full Service Marketing — Essentials', revenue_effective: 400_000 };
   applyPricing(ess);
   assert.deepEqual(ess.setup_fees.map(f => [f.label, f.amount]), [['Video Ads Express Bootcamp', 497]]);
-  const pa = { marketing_name: 'Paid Ads Starter', coaching_name: 'Managed Operations Tier 1', law_name: 'AI Workforce Pro – Starter', law_seats: 2 };
+  const pa = { marketing_name: 'Full Service Marketing — Starter', coaching_name: 'Managed Operations Tier 1', law_name: 'AI Workforce Pro – Starter', law_seats: 2 };
   applyPricing(pa);
-  assert.deepEqual(pa.setup_fees.map(f => [f.product, f.amount]), [['Paid Ads Starter', 1850]]);
-  const web = { marketing_name: 'Web + SEO Starter', law_name: 'Fractional CTO Level 1' };
+  assert.deepEqual(pa.setup_fees.map(f => [f.product, f.amount]), [['Full Service Marketing — Starter', 1850]]);
+  const web = { coaching_name: 'Managed Operations Tier 1', law_name: 'Fractional CTO Level 1' };
   applyPricing(web);
   assert.equal(web.setup_total, 0);
   assert.equal(computeInvestment(web, {}).year_one_total, web.total_bundled * 12);
