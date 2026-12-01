@@ -172,7 +172,16 @@ SELLER_NOTES = {
 
 # ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
-    "Managed Operations Tier 1": "Quarterly planning · Core systems · Working sessions · Growth Academy",
+    "Managed Operations Tier 1": ("Quarterly planning with your Operations Team"
+                                  " · Project support: EOPs, scorecards, meeting rhythms"
+                                  " · Up to 2 × 60-min working sessions a month with you"
+                                  " · Growth Academy weekly group coaching calls"
+                                  " · 1 in-person ticket to each quarterly workshop"
+                                  " · Unlimited virtual access to workshops"
+                                  " · Practice area Masterminds with other firm owners"
+                                  " · Growth Academy Learning Portal and training reports"
+                                  " · 5 SMB-OS seats: meetings, goals, quarterly planning"
+                                  " · Private Facebook group of law firm owners"),
 }
 
 AD_SPEND_WHY = None
