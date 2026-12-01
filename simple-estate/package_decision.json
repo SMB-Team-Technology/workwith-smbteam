@@ -1,0 +1,86 @@
+{
+  "confidence": "medium",
+  "revenue_stated": null,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 180000,
+  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_label": "$0 - $180K",
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 3,
+  "team_size_source": "research_notes",
+  "team_size_effective": 3,
+  "practice_areas_detected": [
+    "estate planning (revocable living trust packages",
+    "integrated with financial planning). aaron: \"there's a little bit of b",
+    "estate planning"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (trigger \"Simple Estate\"; website \"Simple Estate Planning\" / Simple Estate, LLC, Maumee OH; the transcript does not say the firm name aloud but the contact and domain agree)",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "coaching/ops",
+    "products_discussed": [
+      "Managed Operations"
+    ],
+    "lead_gen_gap": false
+  },
+  "marketing_tier": null,
+  "marketing_name": null,
+  "marketing_price_bundled": null,
+  "marketing_price_retail": null,
+  "marketing_savings": null,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3497,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 0,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 3497,
+  "total_savings": null,
+  "ad_spend_conservative": null,
+  "ad_spend_aggressive": null,
+  "ad_spend_rationale": null,
+  "selection_notes": [
+    "Coaching/ops-led call with no lead-gen need stated — marketing left out (call-purpose rule).",
+    "Managed Operations Tier 1 usually needs $250,000+ revenue (using $180,000) — included because it was discussed on the call.",
+    "Revenue not in research notes — sourced from HubSpot (hubspot_annual_law_firm_revenue): \"$0 - $180K\" → $180,000",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
+  ],
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
+  "unpriced_products": [],
+  "setup_fees": [],
+  "setup_total": 0,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 1",
+        "charged": 3497,
+        "standalone": 3497
+      }
+    ],
+    "monthly_total": 3497,
+    "list_total": 3497,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
+    "setup_fees": [],
+    "setup_total": 0,
+    "year_one_total": 41964,
+    "year_one_basis": "12 × $3,497/mo in fees. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": null,
+    "return": null,
+    "inputs": {},
+    "flags": [],
+    "alerts": []
+  }
+}
