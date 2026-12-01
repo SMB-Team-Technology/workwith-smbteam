@@ -1,0 +1,220 @@
+{
+  "confidence": "low",
+  "revenue_stated": null,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 1980500,
+  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_label": "$961K - $3M",
+  "revenue_verified": false,
+  "needs_revenue_confirmation": true,
+  "team_size_stated": 4,
+  "team_size_source": "research_notes",
+  "team_size_effective": 4,
+  "practice_areas_detected": [
+    "cruise ship injuries and maritime. keith: cruise ship",
+    "\"blue water work",
+    "and it would be",
+    "um",
+    "brown water",
+    "too ... the t",
+    "cruise ship injury / maritime (national, non-geo strategy; keith, 00:22:07-00:23:48)",
+    "boating accident / parasailing (miami geo pages; keith, 00:23:57-00:24:10)",
+    "offshore / oilfield / commercial diving (texas; carra, 00:13:27; keith, 00:47:29-47:52)",
+    "cruise ship injury / maritime",
+    "boating accident / parasailing and practice area 3: offshore (texas)"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (trigger \"Brais Law Firm\"; website braislaw.com \"Brais Law\"; Avvo firm name \"Brais, Brais & Rusak\"; the transcript uses \"Brais Law Firm\" at 00:06:40 and \"Brais Law\" at 00:27:48)",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Growth",
+  "marketing_name": "Full Service Marketing — Growth",
+  "marketing_price_bundled": 7497,
+  "marketing_price_retail": 8997,
+  "marketing_savings": 1500,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 10794,
+  "total_savings": 1700,
+  "ad_spend_conservative": 10000,
+  "ad_spend_aggressive": 50000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200; personal injury high-competition floor $10,000",
+    "aggressive_basis": "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.3 geo − $7,497 fee = $78,325 → reverse math: 66 cases/mo ÷ 15% close × $303 benchmark blended CPL = $133,391 → capped at the $50,000 the package manages"
+  },
+  "selection_notes": [
+    "Revenue not stated on the call — HubSpot only has the range \"$961K - $3M\". Using the midpoint ($1,980,500) for this draft only; confirm actual revenue with the prospect before locking in.",
+    "Revenue $1M–$2M: Growth tier.",
+    "Managed Operations Tier 1 selected (team 4 — Tier 2 needs 5+)."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Growth",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Growth",
+        "charged": 7497,
+        "standalone": 8997
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
+      }
+    ],
+    "monthly_total": 10794,
+    "list_total": 12494,
+    "total_savings": 1700,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Growth",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 131378,
+    "year_one_basis": "12 × $10,794/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 6000
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 10000,
+      "aggressive": 50000,
+      "current_stated": null,
+      "cap": 50000,
+      "overage": null,
+      "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200; personal injury high-competition floor $10,000",
+      "aggressive_steps": [
+        "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.3 geo − $7,497 fee = $78,325",
+        "reverse math: 66 cases/mo ÷ 15% close × $303 benchmark blended CPL = $133,391",
+        "capped at the $50,000 the package manages"
+      ],
+      "year_one_range": [
+        120000,
+        600000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team accident/injury cost-per-lead benchmarks ($303 blended, +20% on the low end), 15% close rate (assumed) and a $5,000 case value (assumed default).",
+      "case_value": 5000,
+      "case_value_stated": false,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 303,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 10000,
+          "leads": 27.5,
+          "cases": 4.1,
+          "revenue": 20600,
+          "return_multiple": 2.1
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 50000,
+          "leads": 165,
+          "cases": 24.7,
+          "revenue": 123700,
+          "return_multiple": 2.5
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Accident/Injury",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 2,
+        "multiplier": 1.3,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "High",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 1980500,
+      "revenue_goal": {
+        "value": 3961000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 5000,
+        "source": "practice-area default (low end)"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": null,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 7497,
+      "ad_spend_cap": 50000
+    },
+    "flags": [
+      "Reverse math ($133,391) is well above the 20% rule ($78,325) — the goal may be aggressive for the budget (paid ads team review).",
+      "Goal-based ad spend ($133,391) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Ad spend over $25K — scoping approval required.",
+      "Case value assumed ($5,000, low end of the Accident/Injury default) — confirm the real fee per case."
+    ],
+    "alerts": []
+  }
+}
