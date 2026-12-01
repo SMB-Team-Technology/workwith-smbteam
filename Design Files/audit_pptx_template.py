@@ -459,9 +459,42 @@ AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_MISSING = load_source_deck(
     bool(re.search(r"AI Workforce Pro|Fractional CTO", _package_names())),
     AIWP_DECK, "AI Workforce Pro / FCTO", None, AIWP_HOLD)
 
+# ── Managed Operations slides (copied from the Managed Operations deck) ──
+# Any package with a Managed Operations tier gets the client-facing slides of
+# the Managed Operations proposal deck after the cover (after the LeadsOS and
+# AIWP slides when those apply). Same handling as LeadsOS: a private file in
+# the HubSpot "Proposal Source Decks" folder, downloaded by
+# scripts/fetch-source-deck.mjs (newest .pptx with "Managed" in its name) to
+# .source-decks/ManagedOps.pptx; slides copied as they are; speaker notes
+# (its talk tracks) go to the seller prep, never into the deck.
+#   - Of its three tier slides ("MANAGED OPERATIONS · TIER n"), only the
+#     proposed tier's goes in (all three when no tier is named); its tiers
+#     overview slide always goes in.
+#   - A slide containing a phrase in MO_HOLD is left out until confirmed.
+MO_HOLD = ()
+MO_DECK = os.environ.get("MO_DECK") or os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".source-decks", "ManagedOps.pptx")
+
+
+def load_managed_ops():
+    m = re.search(r"Managed Operations(?: Tier ([123]))?", _package_names())
+    src, keep, held, missing = load_source_deck(bool(m), MO_DECK, "Managed Operations", None, MO_HOLD)
+    tier = m.group(1) if m else None
+    other_tiers = []
+    if tier:
+        def slide_tier(slide):
+            t = re.search(r"MANAGED OPERATIONS\s*·\s*TIER\s*(\d)", _slide_text(slide))
+            return t.group(1) if t else None
+        other_tiers = [n for n, slide, _ in keep if slide_tier(slide) not in (None, tier)]
+        keep = [k for k in keep if k[0] not in other_tiers]
+    return src, keep, held, missing, tier, other_tiers
+
+
+MO_SRC, MO_SLIDES, MO_HELD, MO_MISSING, MO_TIER, MO_OTHER_TIERS = load_managed_ops()
+
 # Slide order. The staircase slide is optional (STAIRCASE in the FILL).
 SLIDE_ORDER = (["cover"] + [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] +
-               [f"aiwp_{n}" for n, _, _ in AIWP_SLIDES] + ["priorities"] + (["staircase"] if STAIRCASE else []) +
+               [f"aiwp_{n}" for n, _, _ in AIWP_SLIDES] + [f"mo_{n}" for n, _, _ in MO_SLIDES] + ["priorities"] + (["staircase"] if STAIRCASE else []) +
                ["diagnosis", "plan", "strategy"] + (["rollout"] if SHOW_ROLLOUT else []) +
                ["investment", "roadmap"] + PROFITOS_SLIDES)
 PAGE = {key: i + 1 for i, key in enumerate(SLIDE_ORDER)}
@@ -915,13 +948,14 @@ _SCALE_ATTRS = {"off": ("x", "y"), "chOff": ("x", "y"), "ext": ("cx", "cy"), "ch
                 "endParaRPr": ("sz", "spc", "kern"), "ln": ("w",),
                 "bodyPr": ("lIns", "tIns", "rIns", "bIns"), "spcPts": ("val",),
                 "outerShdw": ("blurRad", "dist"), "innerShdw": ("blurRad", "dist")}
-_FOOTER_NUM = re.compile(r"(LeadsOS for Law Firms\s*·\s*\d{4})\s*·\s*\d+\s*$")
+_FOOTER_NUM = re.compile(r"((?:LeadsOS for Law Firms|Managed Operations)\s*·\s*\d{4})\s*·\s*\d+\s*$")
 
 
-# A source slide's title and body placeholders take their font, weight, size
-# and color from its own deck's layout and master, which aren't copied (the
-# slide lands on this deck's blank layout). So that inherited text style is
-# written onto each run first, and the slide keeps its look.
+# A source slide's text takes whatever font, weight, size and color its runs
+# don't set from its own deck: the deck's default text style, and for title
+# and body placeholders its layout and master too. None of that is copied (the
+# slide lands on this deck's blank layout, under this deck's defaults), so the
+# inherited style is written onto each run first, and the slide keeps its look.
 _A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
 _RPR_ORDER = ("ln", "noFill", "solidFill", "gradFill", "blipFill", "pattFill", "grpFill", "effectLst",
               "effectDag", "highlight", "uLnTx", "uLn", "uFillTx", "uFill", "latin", "ea", "cs", "sym",
@@ -929,11 +963,15 @@ _RPR_ORDER = ("ln", "noFill", "solidFill", "gradFill", "blipFill", "pattFill", "
 _FILLS = ("noFill", "solidFill", "gradFill", "blipFill", "pattFill", "grpFill")
 
 
-def _inherited_run_styles(sp):
-    """{level: merged defRPr} for a placeholder: master text style, then the
-    master's and the layout's placeholder list styles (later ones win)."""
+def _inherited_run_styles(sp, deck_default):
+    """{level: merged defRPr} for a text shape: the deck's default text style,
+    then for a placeholder the master text style and the master's and the
+    layout's placeholder list styles (later ones win)."""
     import copy
     from pptx.enum.shapes import PP_PLACEHOLDER
+    own = sp.text_frame._txBody.find(_A + "lstStyle")   # the shape's own list style wins
+    if not sp.is_placeholder:
+        return _merge_levels([deck_default, own])
     chain, ph = [], sp
     for _ in range(2):   # slide → layout → master placeholder
         try:
@@ -953,6 +991,11 @@ def _inherited_run_styles(sp):
                                     "{http://schemas.openxmlformats.org/presentationml/2006/main}" + style))
     except Exception:
         pass
+    return _merge_levels([deck_default] + chain + [own])
+
+
+def _merge_levels(chain):
+    import copy
     out = {}
     for lvl in range(1, 10):
         merged = None
@@ -976,12 +1019,23 @@ def _inherited_run_styles(sp):
     return out
 
 
+def _text_shapes(shapes):
+    for sp in shapes:
+        if sp.shape_type == 6:   # group
+            yield from _text_shapes(sp.shapes)
+        elif getattr(sp, "has_text_frame", False):
+            yield sp
+
+
 def _bake_placeholder_styles(src_slide):
     import copy
-    for sp in src_slide.placeholders:
-        if not sp.has_text_frame:
-            continue
-        styles = _inherited_run_styles(sp)
+    try:
+        deck_default = src_slide.part.package.presentation_part._element.find(
+            "{http://schemas.openxmlformats.org/presentationml/2006/main}defaultTextStyle")
+    except Exception:
+        deck_default = None
+    for sp in _text_shapes(src_slide.shapes):
+        styles = _inherited_run_styles(sp, deck_default)
         if not styles:
             continue
         for para in sp.text_frame._txBody.findall(_A + "p"):
@@ -1044,8 +1098,13 @@ def copy_source_slide(prs, src_slide, scale, theme):
         if name == "schemeClr" and el.get("val") in theme:
             el.tag = "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
             el.set("val", theme[el.get("val")])
-        if name == "t" and el.text and _FOOTER_NUM.search(el.text):
-            el.text = _FOOTER_NUM.sub(r"\1", el.text)   # her page number won't match this deck
+        if name == "p":   # the source page number won't match this deck (it may span runs)
+            ts = el.findall(f"{_A}r/{_A}t")
+            joined = "".join(t.text or "" for t in ts)
+            if ts and _FOOTER_NUM.search(joined):
+                ts[0].text = _FOOTER_NUM.sub(r"\1", joined)
+                for t in ts[1:]:
+                    t.text = ""
     dst._element.replace(dst._element.cSld, csld)
     return dst
 
@@ -1087,6 +1146,14 @@ def build_aiwp(prs):
     build_source_slides(prs, AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_HOLD, AIWP_MISSING,
                         "aiwp", "AI Workforce Pro / FCTO", "The AIWP deck's",
                         "Its appendix is included.")
+
+
+def build_managed_ops(prs):
+    skipped = (f"Only the Tier {MO_TIER} slide of its tier slides is included (source slide(s) "
+               f"{', '.join(str(n) for n in MO_OTHER_TIERS)} left out)." if MO_OTHER_TIERS else
+               "No tier was named, so all three tier slides are included." if not MO_TIER else "")
+    build_source_slides(prs, MO_SRC, MO_SLIDES, MO_HELD, MO_HOLD, MO_MISSING,
+                        "mo", "Managed Operations", "The Managed Operations deck's", skipped)
 
 
 def write_notes(prs):
@@ -2732,6 +2799,7 @@ prs.slide_height = Inches(5.625)
 build_cover(prs)
 build_leadsos(prs)
 build_aiwp(prs)
+build_managed_ops(prs)
 build_priorities(prs)
 if STAIRCASE:
     build_staircase(prs)
