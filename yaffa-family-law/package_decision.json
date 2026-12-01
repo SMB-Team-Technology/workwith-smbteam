@@ -38,41 +38,42 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Growth",
-  "marketing_name": "Full Service Marketing — Growth",
-  "marketing_price_bundled": 7497,
-  "marketing_price_retail": 8997,
-  "marketing_savings": 1500,
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
   "coaching_name": "Managed Operations Tier 2",
   "coaching_price_bundled": 5497,
   "coaching_price_retail": 5997,
   "coaching_savings": 500,
-  "law_tier": "AI Workforce Pro",
-  "law_name": "AI Workforce Pro",
-  "law_price_bundled": 1717,
+  "law_tier": "Fractional CTO Level 1 + AI Workforce Pro",
+  "law_name": "Fractional CTO Level 1 + AI Workforce Pro",
+  "law_price_bundled": 5014,
   "law_price_retail": null,
   "law_seats": 6,
-  "total_bundled": 14711,
-  "total_savings": 2000,
+  "total_bundled": 15508,
+  "total_savings": 1700,
   "ad_spend_conservative": 10000,
-  "ad_spend_aggressive": 50000,
+  "ad_spend_aggressive": 25000,
   "ad_spend_rationale": {
     "conservative_basis": "current spend stated on the call ($10,000/mo) held at launch — above the $6,700 channel floor",
-    "aggressive_basis": "20% rule: $3,000,000 goal × 20% ÷ 12 × 1.15 geo − $7,497 fee = $50,003 → reverse math: 16.7 cases/mo ÷ 10% close × $83 benchmark blended CPL = $13,808 → capped at the $50,000 the package manages"
+    "aggressive_basis": "20% rule: $3,000,000 goal × 20% ÷ 12 × 1.15 geo − $4,997 fee = $52,503 → reverse math: 16.7 cases/mo ÷ 10% close × $83 benchmark blended CPL = $13,808 → capped at the $25,000 the package manages"
   },
   "selection_notes": [
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 6).",
     "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 1 extra × $120.",
     "Revenue $1M–$2M: Growth tier.",
-    "Revenue $500K+, team 6: Managed Operations Tier 2 selected (Tier 3 needs a team of 10+)."
+    "Revenue $500K+, team 6: Managed Operations Tier 2 selected (Tier 3 needs a team of 10+).",
+    "Seller override: swapped marketing to Full Service Marketing — Starter and added Fractional CTO Level 1 (kept AI Workforce Pro, 6 seats) per Slack request on 2026-12-01."
   ],
   "pricing_mode": "bundled",
-  "bundle_eligible_count": 3,
+  "bundle_eligible_count": 4,
   "unpriced_products": [],
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Growth",
+      "product": "Full Service Marketing — Starter",
       "label": "AI Avatar setup",
       "amount": 1850,
       "waivable": true,
@@ -86,9 +87,9 @@
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Growth",
-        "charged": 7497,
-        "standalone": 8997
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
       },
       {
         "category": "coaching",
@@ -98,18 +99,18 @@
       },
       {
         "category": "law",
-        "name": "AI Workforce Pro (6 seats)",
-        "charged": 1717,
+        "name": "Fractional CTO Level 1 + AI Workforce Pro (6 seats)",
+        "charged": 5014,
         "standalone": null
       }
     ],
-    "monthly_total": 14711,
-    "list_total": 16711,
-    "total_savings": 2000,
+    "monthly_total": 15508,
+    "list_total": 17208,
+    "total_savings": 1700,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Growth",
+        "product": "Full Service Marketing — Starter",
         "label": "AI Avatar setup",
         "amount": 1850,
         "charged": 1850,
@@ -117,8 +118,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 178382,
-    "year_one_basis": "12 × $14,711/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 187946,
+    "year_one_basis": "12 × $15,508/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -135,19 +136,19 @@
         }
       ],
       "conservative": 10000,
-      "aggressive": 50000,
+      "aggressive": 25000,
       "current_stated": 10000,
-      "cap": 50000,
+      "cap": 25000,
       "overage": null,
       "conservative_basis": "current spend stated on the call ($10,000/mo) held at launch — above the $6,700 channel floor",
       "aggressive_steps": [
-        "20% rule: $3,000,000 goal × 20% ÷ 12 × 1.15 geo − $7,497 fee = $50,003",
+        "20% rule: $3,000,000 goal × 20% ÷ 12 × 1.15 geo − $4,997 fee = $52,503",
         "reverse math: 16.7 cases/mo ÷ 10% close × $83 benchmark blended CPL = $13,808",
-        "capped at the $50,000 the package manages"
+        "capped at the $25,000 the package manages"
       ],
       "year_one_range": [
         120000,
-        600000
+        300000
       ],
       "seller_set": false,
       "computed": null,
@@ -173,10 +174,10 @@
         },
         {
           "label": "Aggressive",
-          "ad_spend": 50000,
-          "leads": 603.5,
-          "cases": 60.4,
-          "revenue": 905300,
+          "ad_spend": 25000,
+          "leads": 301.8,
+          "cases": 30.2,
+          "revenue": 452600,
           "return_multiple": 18.1
         }
       ],
@@ -216,12 +217,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 7497,
-      "ad_spend_cap": 50000
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
     },
     "flags": [
-      "Goal-based ad spend ($50,003) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
-      "Ad spend over $25K — scoping approval required."
+      "Goal-based ad spend ($52,503) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
     ],
     "alerts": []
   }
