@@ -338,10 +338,10 @@ jobs:
                  2026): Elite Coach, ECP, Coach Essentials, FCOO Advisor → Tier 1; FCOO
                  Director → Tier 2; FCOO Partner → Tier 3 — write the Managed Operations
                  name, never the retired one. MC / Master's Circle is NOT retired: Tier 3
-                 when it's part of a Managed Operations package, otherwise "Growth Academy
-                 Master's Circle" (ask the seller if it would be the only product). Growth
-                 Academy / MC Growth Academy → 'Growth Academy' / "Growth Academy Master's
-                 Circle" (add-ons, only with another core package, and they count toward the
+                 when it's part of a Managed Operations package, otherwise \"Growth Academy
+                 Master's Circle\" (ask the seller if it would be the only product). Growth
+                 Academy / MC Growth Academy → 'Growth Academy' / \"Growth Academy Master's
+                 Circle\" (add-ons, only with another core package, and they count toward the
                  bundle rule; not with a Managed Operations tier that already includes it);
                  FCFO / fractional CFO / Managed Financials → FCFO Advisor/Director/Partner
                  (= Level 1/2/3); bookkeeping → Bookkeeping Level 1/2/3 on the coaching line
@@ -371,12 +371,12 @@ jobs:
                  Slack <date>\"}, then run reprice.mjs; the return table goes back on the
                  deck. It only covers that multiple — if the numbers change, it's held
                  again. 'Hide the return' removes return_confirmed.
-                 A corrected average fee or close rate ('average fee is $9K', 'close
-                 rate on new leads is 25%'): edit that line in the "Investment inputs"
+                 A corrected average fee or close rate ('average fee is \$9K', 'close
+                 rate on new leads is 25%'): edit that line in the \"Investment inputs\"
                  block of the newest *_Research_Notes.txt in the firm folder (keep the
-                 format, source note "seller via Slack <date>"), then run reprice.mjs.
+                 format, source note \"seller via Slack <date>\"), then run reprice.mjs.
                  Commit the notes file together with package_decision.json (the one
-                 exception to "only that file" in step 2).
+                 exception to \"only that file\" in step 2).
                - Setup fees ('waive the AI Avatar setup', 'no setup fee for coaching'): never
                  edit setup_fees or setup_total — reprice.mjs sets them. Add the product's
                  exact name (as in marketing_name / coaching_name) to the setup_fee_waived
@@ -400,7 +400,7 @@ jobs:
                yet and ask for another product or tier. Then:
                'Reply again to: 🔒 lock it in / ❓ ask why / ✏️ propose more changes'
                Use the pre-resolved mention text verbatim (it's already a real Slack
-               tag or a visibly-flagged plain name) — do not substitute "@$SALES_REP".
+               tag or a visibly-flagged plain name) — do not substitute \"@$SALES_REP\".
             4. Do NOT modify \`$REVIEW_FILE\` — status stays 'pending' so the loop can
                continue until the seller locks it in.
 
