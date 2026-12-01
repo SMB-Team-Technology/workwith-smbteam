@@ -1,0 +1,238 @@
+BRAIS LAW FIRM — GROWTH AUDIT RESEARCH NOTES
+Sales Rep: Dan Bryant (dan.bryant@smbteam.com)
+Contact: Keith Brais, Partner (kbrais@braislaw.com / 305-416-2901)
+Other call attendees (firm side): Carra Miller (attorney, Texas; see identity note), Karina Miralda, Esq. (attorney, Florida / cruise)
+Proposal call (trigger proposal_call_date): 2026-12-08T18:00:00Z (Tuesday Dec 8, 1:00 PM Eastern, set on the discovery call at 01:13:19-01:16:50)
+Discovery call: recorded 2026-12-01 (Fathom recording 208504960, about 77 minutes). This was a second conversation; Dan, Carra and Keith had spoken "the other day" (Dan, 00:00:17; Carra, 00:17:29).
+URL: http://www.braislaw.com (trigger) -> live. URL used: the trigger URL; no search needed.
+Research date: December 1, 2026
+HubSpot: company record unreadable (missing scope) per the trigger; firm name taken from the contact's company field "Brais Law Firm". The website (braislaw.com), the Avvo listing (firm shown as "Brais, Brais & Rusak") and the transcript agree.
+
+============================================================
+NOTE ON RESEARCH METHOD AND WHAT COULD NOT BE OBSERVED
+============================================================
+This pass had web fetch, web search and plain HTTP requests only. It had no logged-in browser and could not render JavaScript pages. So these items are "not observed", not "none":
+- PageSpeed mobile and desktop scores: the PageSpeed Insights API returned HTTP 429 "Quota exceeded ... Queries per day" on every attempt (December 1, 2026; tried through the fetch tool and directly). Not observed.
+- Google Business Profile, Google Maps 3-pack, review counts and ratings (firm and competitors): Google Maps cannot be read with the tools available. Review figures below come from web-search snippets of third-party pages and are all tagged UNCONFIRMED.
+- Google Ads, Local Service Ads: the Google results page cannot be rendered. Not observed by this pass (the seller did show one Google ad on the call; see STEP 6).
+- Meta Ad Library: facebook.com/ads/library returned HTTP 403 to the fetch tool. Not observed by this pass (the seller showed the Ad Library on the call; see STEP 8).
+All of these are listed under "Seller should confirm" in STEP 9B.
+
+============================================================
+STEP 1 — WEBSITE RESEARCH
+============================================================
+- Website URL confirmed live: yes (fetched December 1, 2026). Plain HTTP request returned the full page (about 164 KB) but with status 403; a page-fetch tool also read it normally.
+- Last redesign date or estimated age: not observed (footer shows "© Brais Law Firm. All Rights Reserved" with no year). Platform: WordPress (theme path /wp-content/themes/braislaw/; plugin path /wp-content/plugins/megamenu seen in the page source). Dan told the firm WordPress "sites are like collapsing, they're getting targeted by attackers" (seller, 00:32:00); Keith answered "maybe you have a very good point with respect to WordPress, because WordPress maybe might be an exposure" (Keith Brais (client), 00:33:48).
+- Mobile responsive: not tested directly. Navigation supports multiple breakpoints, which suggests a responsive theme. Dan said on the call "the mobile speed user experience, it looks like it's really slow" (seller, 00:31:48) — the seller's observation, not a score.
+- Homepage headline: H1 "Maritime attorney"; main headline "You need Brais Law." Taglines: "Maritime Law is different from any other Injury Law." / "If you've been hurt or harmed on the water" / "You need an experienced maritime lawyer". Page title: "Maritime & Cruise Ship Accident Attorneys | Brais Law".
+- CTA above fold: yes — "Free & Confidential Consultation" button; also "Board Certified Expert in Maritime Law" and "No Cost or Fees Unless We Win".
+- Contact form location: not on the homepage; a dedicated "Contact Us" page is in the navigation (not opened).
+- Live chat present: not detected (none seen in the page or the page source). On the call Keith said he had not seen video greeting / live chat tools: "No." (Keith Brais (client), 01:05:02).
+- Attorney bio present: yes — Keith S. Brais (Founding Partner), Carra Miller (Of Counsel Partner), Karina Miralda (Attorney), David Mishael (Of Counsel), with photos and short descriptions.
+- Video present: yes — four client testimonial videos embedded on the homepage. Keith also said "the only thing that exists from that [CRISP campaign] is probably a video library on the website" (00:18:00).
+- Blog present: yes — a "Maritime & Boating Accident News" section; the latest post seen is dated 2024 ("$100 Million Recovered for Injured Maritime Clients in Under Nine Months").
+- Offices listed on the site: Miami (9300 S Dadeland Blvd, Suite 101; phones 800-499-0551 and 305-709-4117), Corpus Christi (555 N. Carancahua St., Suite 1400, Corpus Christi, TX 78401), Houston (801 Louisiana St., Suite 362, Houston, TX 77002), and a Goa, India office is also listed.
+- Practice areas on the site: maritime accidents, cruise ship injuries, boating accidents, Jones Act claims, offshore injuries, personal injury.
+- Tracking in the homepage source: one Google Analytics 4 tag (gtag id G-S7WLHPEG3C). No Meta/Facebook pixel script (no fbevents, no fbq call) and no Google Tag Manager container found in the page source. Facebook appears only as a link to facebook.com/braislawfirm/. This matches what Dan showed on the call: "there's no meta pixel code" (seller, 00:42:26-00:42:34). A pixel loaded some other way (for example by a plugin after page load) would not show in static HTML; seller to confirm with a pixel-checker tool in a browser.
+- Page weight observation: 17 <script> tags in the homepage HTML. This is an observation, not a speed score.
+- Geo pages seen in search results: /miami/cruise-ship-accident-lawyer/ and /texas/ ("Texas Maritime Lawyer"). Per the call, a Houston / Corpus Christi page set has not been built: "I don't think it's been set up yet" (Keith Brais (client), 00:29:25). Dan said the site has "I think, 1700 pages" (seller, 00:28:38); not independently counted.
+- PageSpeed mobile score: NOT OBSERVED (API quota exceeded; see method note)
+- PageSpeed desktop score: NOT OBSERVED (API quota exceeded; see method note)
+
+============================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+============================================================
+- GBP found: not observed (Google Maps cannot be read with the tools available). The call refers to the Google listing: Dan said the listing name is "maritime and cruise ship attorneys" (seller, 00:27:14, "kind of like your Google listing name right now") and that two new Google listings (Houston, Corpus Christi) are being rolled out: "the two addresses that Carra has kind of already moved forward with" (Keith Brais (client), 00:29:31). Seller to confirm the listing names.
+- Star rating: 5.0 [UNCONFIRMED — sourced from a web-search snippet of a third-party directory page (aggregator not identified), not independently confirmed via Google]
+- Total review count: 26 [UNCONFIRMED — same search snippet; the same snippet also says "24 reviews" in another sentence, so the count is unreliable; sourced from a third-party page, not confirmed via Google]
+- Most recent review date: not observed
+- Primary category: not observed
+- Photos active: not observed
+- Posts active: not observed
+
+============================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+============================================================
+The Google local 3-pack could not be read (see method note). No 3-pack position is recorded. The practice areas below come from the transcript.
+
+Practice Area 1: Cruise ship injury / maritime (national, non-geo strategy; Keith, 00:22:07-00:23:48)
+- Search "cruise ship accident attorney Miami", "maritime attorney", "cruise ship injury lawyer": firm appears: not observed — competitors in pack: not observed.
+- Per the call, the firm ranks "five or six, wherever you are" on some of these terms (Keith Brais (client), 00:52:51-00:53:00); the three firms ahead are Lipcon, Hickey and Gerson & Schwartz (Keith, 00:51:30). Keith's own wording, not a measured position.
+Practice Area 2: Boating accident / parasailing (Miami geo pages; Keith, 00:23:57-00:24:10)
+- Searches not run (Google results could not be rendered). Not observed.
+Practice Area 3: Offshore / oilfield / commercial diving (Texas; Carra, 00:13:27; Keith, 00:47:29-47:52)
+- Search "Houston maritime attorney offshore injury Jones Act" (web search, not a 3-pack): results returned Arnold & Itkin (Houston), Offshore Injury Firm (offshoreinjuryfirm.com), Offshore Accident Lawyer (offshoreaccidentlawyer.net). Brais Law was not among the results returned. Review counts: not observed.
+- On the call, Dan searched "maritime attorney" from a Galveston location with a map pack and one ad; Keith asked "Do you see Brais Law at all with that?" (00:27:47); the transcript does not record the answer. Carra predicted "It's going to be all Arnold Nitkin, I bet." (Carra Miller (firm), 00:24:56). Seller to confirm what showed.
+
+============================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+============================================================
+Named from the call (Keith, 00:51:30) and Texas search results. None could be read from Google; every figure below is UNCONFIRMED.
+- Competitor 1: Lipcon, Margulies & Winkleman, P.A. (Miami) — reviews: 176 [UNCONFIRMED — sourced from the firm's own site/search snippet ("5.0/5 based on 176 customer reviews on Google & Facebook", combined across two platforms), not independently confirmed via Google] — rating: 5.0 [UNCONFIRMED — same source]
+- Competitor 2: Gerson & Schwartz (Miami) — reviews: 258+ [UNCONFIRMED — sourced from a search snippet ("4.7-star Google rating based on more than 258 reviews"), not independently confirmed via Google] — rating: 4.7 [UNCONFIRMED — same source]
+- Competitor 3: Hickey Law Firm, P.A. (Jack Hickey, Miami) — reviews: not observed — rating: not observed (only a Martindale peer rating of 5.0/5.0 was seen; that is not a Google rating)
+- Texas competitor: Arnold & Itkin (Houston) — reviews: 1,100+ [UNCONFIRMED — sourced from a search snippet ("more than 1,100 clients have reviewed Arnold & Itkin on Google"), not independently confirmed via Google] — rating: not observed
+Brais Law's own count (26, UNCONFIRMED; see STEP 2) is below the three counts above where they exist, so no claim that Brais has more reviews than a competitor is made.
+
+============================================================
+STEP 5 — DIRECTORY LISTINGS
+============================================================
+- Avvo: profile for Keith S Brais exists (avvo.com/attorneys/33156-fl-keith-brais-1428827.html). Avvo rating 10.0 (Superb); 4 client reviews, 5.0 average; 6 peer endorsements received [UNCONFIRMED — sourced from Avvo, not Google; Avvo figures, not a Google rating]. Firm shown as "Brais, Brais & Rusak", 9300 S. Dadeland Blvd., Suite #101, Miami, FL 33156; phone not listed on the profile. Practice mix shown: Admiralty and Maritime 50%, Personal Injury 15%, Slip and Fall 15%, Brain Injury 10%, Wrongful Death 10%. The firm name differs from the website name ("Brais Law Firm"); seller may want to ask the firm which name it prefers listings to use.
+- Justia: lawyer profile for Keith S. Brais exists (lawyers.justia.com/lawyer/keith-s-brais-1488129); snippet shows "Top Rated Lawyer 10/10 Justia Lawyer Rating"; phone (800) 499-0551 [UNCONFIRMED — from a search snippet, not opened].
+- Super Lawyers: Keith Brais (Transportation & Maritime, Miami) and Carra Miller (Transportation & Maritime, Corpus Christi) have profiles (from search results; pages not opened).
+- Lawyers.com: listing for Keith Steven Brais, Miami (from search results; not opened).
+- FindLaw, Yelp: not opened. Not observed.
+- NAP consistency: Miami address and 800-499-0551 agree between the website, Avvo and Justia. Houston (Suite 362) and Corpus Christi (Suite 1400) suites came from a search snippet of the firm's own site; directory NAP for those two offices not checked. Not observed.
+- Geo-targeting landing pages for surrounding cities: a Miami page and a Texas state page seen; no Houston / Corpus Christi / Galveston page set observed (see STEP 1).
+
+============================================================
+STEP 6 — GOOGLE ADS
+============================================================
+Practice Area 1: Cruise ship injury / maritime
+- Firm ads observed: not observed by this pass (Google results could not be rendered). Per the ads framing rule: the firm may not be running paid search ads for these terms. The firm said only that "there is the possibility of a pay-per-click campaign" (Keith Brais (client), 00:21:41); no current Google Ads status or budget was stated.
+- Named local competitors running ads: not observed by this pass. On the call, Dan showed a Galveston-located search with an ad and said "that's an ad, by the way, for PPC" (seller, 00:25:03); the advertiser is not named in the transcript. Dan also said "competitors are bidding on your name" (seller, 00:43:33) — the competitor is not named in the transcript. Seller to confirm which firms.
+Practice Area 2: Boating accident / parasailing and Practice Area 3: Offshore (Texas)
+- Not observed.
+
+============================================================
+STEP 7 — LOCAL SERVICE ADS
+============================================================
+- Firm appears in LSA: not observed
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+(LSA is not a typical channel for a national maritime practice; not discussed on the call.)
+
+============================================================
+STEP 8 — META ADS
+============================================================
+- Firm has active ads: not observed by this pass (Ad Library returned HTTP 403). On the call, Dan showed the firm's Meta Ad Library page: "this page is not currently running ads ... There's no active advertising being paid for to meta directly. Your credit card does not say meta or Facebook or Instagram" (seller, 00:42:06-00:42:26). Keith said "we have Facebook and Instagram ... I don't think it's too active a campaign" (Keith Brais (client), 00:41:26-00:41:35). So the firm does not appear to be running Meta ads right now; this is the seller's check, and the client did not confirm that none exist.
+- Named local competitor 1: not observed (Lipcon, Hickey, Gerson & Schwartz were named by the client as the firms to beat; their ad activity was not checked)
+- Named local competitor 2: not observed
+
+============================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+============================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview)
+Summary-versus-transcript differences (the transcript wins):
+- The summary says the firm is "open to fractional CTO to orchestrate AI + integrations". In the transcript Dan raised fractional CTOs as "a kind of a second subject" (seller, 00:58:00-00:58:08) and later said "I don't want to focus too heavily there" (seller, 01:02:23). Keith never said he is open to it; he asked "In the world of Supio and Eve, which do you prefer?" (00:59:18) and Dan said he is not an expert in either (00:59:23).
+- The summary says "losing 90-95% of organic visitors who don't convert". That is the seller's pitch math with a hypothetical conversion rate ("which maybe it's 10%, but normally it's about 5%", seller, 00:44:07-00:44:26), not a measured firm figure. The ~6,000 visits a month is a SEMrush estimate the seller read out and called a third-party tool: "Don't take it as gospel" (seller, 00:44:05); Dan later said Benchmark "may give you reporting that says it's 10,000. I don't know what it is" (seller, 01:04:41).
+- The summary says "Keith targeting ~$12M settlement outcome". The transcript has "I'm trying to get 12 million out of somebody" (Keith, 01:01:16) about one case, and "a chunk full of money" (00:30:27). It is a case demand, not a firm revenue or goal figure.
+- The summary says Brais "Competitors bidding on brand" and "No meta pixel". Both are the seller's screen-share observations on the call, not client statements.
+- Fathom summary lists "Next Steps: SEO audit PDF". Dan said "I'll send you this PDF of our SEO audit" (seller, 00:40:31) and said it is free "regardless if you work with us or not" (00:31:39).
+Identity note: Carra Miller said "I have my own firm in Texas ... ultimately we'll become one entity, but we are still working out all of those details" (Carra Miller (firm), 00:05:46-00:06:00). The website lists her as Of Counsel Partner at Brais Law. When asked about the connection she said "just forget all of that ... it's not really a factor" (00:06:52). Her firm is in Houston and Corpus Christi (00:07:03).
+
+- Practice areas confirmed: cruise ship injuries and maritime. Keith: cruise ship, "blue water work, and it would be, um, Brown water, too ... the tugboat, the crew boat next to the A-frame, and the oil drinking, drilling" (00:47:29-00:47:42, garbled; read as offshore / oilfield work). Carra: cruise excursions, "a diving accident ... a commercial diver who's equipment failed" (00:13:27). Boating accident and parasailing pages with Miami in the name (Keith, 00:23:57-00:24:10). NOT handled: "we don't do the dry drownings" (Carra, 00:13:39); Airbnb drownings are premises liability (00:13:17).
+- Current lead sources: "On the Texas side of things, it's much more referrals from attorneys." (Carra Miller (firm), 00:09:52). Florida / cruise: "it's primarily consumers ... the bulk of it is just direct hits on our link" (Karina Miralda (firm), 00:09:40-00:09:52). Web and SEO "has brought you a good amount of clients historically" was the seller's line (00:17:00); Keith: Isaac at Benchmark "took a website that was destroyed by another company, and he really did a pretty good job. Things continue to get busy here." (00:31:10-00:31:18).
+- Ads ever run: Meta — "we have Facebook and Instagram. Something. I don't think it's too active a campaign" (Keith Brais (client), 00:41:26-00:41:35); platform detail, budget and result: not stated. Google — no figure or history stated; "there is the possibility of a pay-per-click campaign" (Keith, 00:21:41). Past video: "we did a couple campaigns way back when with CRISP" (Keith, 00:17:53); "I don't think it was a really great project" (00:19:45). Retargeting: Keith "did play with it a bit" back when Facebook had a right-hand column (Keith, 00:45:00); no current retargeting: "I don't believe that my people do any of that" (Keith, 01:03:41).
+- Firm identity check: matches (trigger "Brais Law Firm"; website braislaw.com "Brais Law"; Avvo firm name "Brais, Brais & Rusak"; the transcript uses "Brais Law Firm" at 00:06:40 and "Brais Law" at 00:27:48)
+- Team size: 4 attorneys listed on the website (Keith S. Brais, Carra Miller, Karina Miralda, David Mishael — Of Counsel). Staff not stated; paralegals exist ("we answer to our paralegals", Keith, 01:11:55, said as a joke). Carra Miller also runs her own Texas firm (see identity note). Keith plans to hand leadership to Carra and Karina within three years (00:49:23-00:49:33).
+- Team size (total headcount): not stated
+- Annual revenue (gross / case value): not stated
+- Annual revenue (net / take-home / collected): not stated (not distinguished from gross; no figure of either kind given)
+- Revenue (annual, best estimate): not stated
+- Fee structure: not stated on the call. The website says "No Cost or Fees Unless We Win" (contingency; website claim, not a call statement).
+- Revenue goal: not stated, use 2x current revenue (current revenue is also not stated, so no figure can be computed). Stated growth goals are qualitative: "build out the Gulf" and "build out the cruise ship stuff" (Keith Brais (client), 00:50:52-00:50:54).
+- Average case value: not stated. Keith said one current case is "probably the highest value cruise ship case in 50 years" (00:53:22, "if all things go well"); that is one case, not an average. Case value falls when the firm ranks below the top three ("retreads", 00:53:00).
+- Current close rate: not stated — default to 15% (Keith: "on a good case scenario, should see 10%" at 00:52:42 was a reply to the seller's earlier 10% line and is not clearly a firm rate; not used)
+- Number of locations: 3 per the website (Miami, Corpus Christi, Houston). On the call the Texas offices are new: Keith said the Texas build-out "is just starting now" (00:24:20) and Carra's offices are in "Houston and Corpus Christi" (00:07:03). A Goa, India office is also listed on the site (not discussed).
+- Spanish campaign needed: no — Keith: the firm had a Spanish site and took it down: "the whole separate website in a different language ... it didn't really create a lot" (Keith Brais (client), 01:08:24); intake in Spanish handles crew members (01:08:09-01:08:24). Dan suggested a translation plug-in through Benchmark (01:08:33-01:09:00); no commitment.
+- Dominant buying motive: "I'm going to get these two off and running." (Keith Brais (client), 00:49:31) plus "I really, really like the camaraderie and stuff like that. [It] means a lot to me at my age." (00:50:46-00:50:50) and "We really, we want efficiency and profitability and we want to build from where we currently are." (00:21:09). Business goal: "the three that we need to surpass, or equal, or get them close to, are the LipCon Firm, the Jack Hickey Firm, and the Gerson Swartz." (00:51:30) and "build out the Gulf" (00:50:52). Closest category: scale and dominate, with a handover of leadership to Carra and Karina. Carra's motive: "just kind of keeping up with the Joneses ... We don't want to fall behind with the technology that other, our competitors are using" (Carra Miller (firm), 00:08:49-00:08:54).
+- Any profitability claims made by prospect: "We really, we want efficiency and profitability" (Keith, 00:21:09) is a goal, not a result. "Things continue to get busy here." (Keith, 00:31:18) and "a year ago, I'm sure our volume was not anywhere near where it is" (Keith, 01:03:50). No margin or profit figure.
+- Any claims about case types or practice areas: "98% of our clients are not in Miami." (Keith Brais (client), 00:22:41); "A huge percentage fly here from Timbuktu." (00:22:48); "we're dealing with clients from all across the nation, all across Europe, all across Central and South America" (Keith, 00:57:35).
+- Stated call focus / product interest: Carra opened with "the social media push ... the AI videos and being able to post, you know, very, very frequently" (Carra Miller (firm), 00:04:00-00:04:07); Keith agreed it is an opportunity (00:17:24). The seller's pitch covered, in order: Meta retargeting of site visitors, the firm's database and attorney lists (00:11:13, 00:46:19); AI-avatar video content for social with Carra as spokesperson (00:06:09, 01:05:06); Google Maps and city-level site silos for the new Houston and Corpus Christi offices (00:25:49-00:27:46); and an on-site video greeting / live chat tool (Intaker) (01:04:47). Dan told the firm to keep Benchmark on web and SEO: "keep that rolling and let us focus on something that's more of a blue ocean strategy" (seller, 00:41:02) and "I also don't want to focus too heavily on the web and SEO" (01:02:26). AI and fractional CTO were a brief "second subject" (00:58:00); the seller then said he did not want to focus there (01:02:23). Next step is a proposal and agreement walk-through covering "the ad spend you'd want to have", cost per lead and recommended ad budget (01:02:55-01:03:00, 01:12:11). This is a marketing call (social, retargeting, local maps), not an AI-led or coaching call.
+- Primary engagement: marketing
+- Products discussed on call: Fractional CTO
+- Lead-gen gap stated: yes — "we just got to rank higher" (Keith Brais (client), 00:53:59); "we need to get something way better for that sort of thing" (Keith, 00:48:27, about video); "That seems to be a really, really significant thing we should look at." (Keith, 01:04:20, about retargeting)
+- Existing marketing/SEO/ad vendor engagements: Benchmark (Isaac) does web and SEO; the relationship is long-standing and the client is happy with it. "he took a website that was destroyed by another company, and he really did a pretty good job." (Keith Brais (client), 00:31:10); replacing them "would be kind of a slap in the face" (Keith, 00:31:22). Contract term and fee: not stated. Keith found Benchmark by comparing ranking sites across cities (00:35:58-00:36:46). Past video vendor: CRISP, "a couple campaigns way back when" (Keith, 00:17:53).
+- Budget constraints stated: none stated
+- Bookkeeping volume: not stated; trust account: not stated
+- Financial goals stated (for the ProfitOS slides): none stated
+
+Investment inputs (client-stated only):
+- Ad spend practice area: Accident/Injury (cruise ship and maritime injury)
+- Geo market tier: Tier 2 (Miami–Fort Lauderdale DMA, the firm's headquarters; Houston, a new office, would be Tier 1, and Corpus Christi is smaller)
+- Market competitiveness: High (basis: the client names three firms ahead of it in cruise ship cases — Lipcon, Hickey, Gerson & Schwartz — and says the firm gets "retreads" below the top three (00:53:00); competitors appear to bid on the firm's name (seller observation, 00:43:33); Houston is dominated by large firms such as Arnold & Itkin (Carra, 00:24:56). No ad, review or 3-pack data was observed, so confidence is moderate.)
+- Current monthly ad spend (stated): not stated
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): not stated
+- Close rate (stated): not stated
+- Referral share of cases (stated): not stated (Texas is "much more referrals from attorneys" and Florida is "primarily consumers", but no percentage was said)
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes (verbatim with filler trimmed; "(firm)" = other attendee from the firm):
+1. Carra Miller (firm), 00:04:07 — "…the, like the AI videos and being able to post, you know, very, very frequently, more frequently than we would be able to just, given, given how many hours there are in a day." — social/video
+2. Carra Miller (firm), 00:08:49 — "…just kind of keeping up with the Joneses, you know, so to speak. We don't want to fall behind with the technology that other, our competitors are using…" — motive
+3. Keith Brais (client), 00:21:09 — "We really, we want efficiency and profitability and we want to build from where we currently are." — goals/DBM
+4. Keith Brais (client), 00:49:31 — "I'm going to get these two off and running." — goals/DBM (leadership handover)
+5. Keith Brais (client), 00:51:30 — "…the three that we need to surpass, or equal, or get them close to, are the LipCon Firm, the Jack Hickey Firm, and the Gerson Swartz." — goals
+6. Keith Brais (client), 00:53:45 — "…if you rank higher, you get a higher value case and you don't have to deal with cases that are what I'll call the retreads." — case value
+7. Keith Brais (client), 01:03:41 — "I don't believe that my people do any of that, our people do any of that." — retargeting gap
+8. Keith Brais (client), 01:04:20 — "That seems to be a really, really significant thing we should look at." — retargeting
+9. Keith Brais (client), 00:57:35 — "…we're dealing with clients from all across the nation, all across Europe, all across Central and South America. We're getting calls from everywhere at all times." — intake / after hours (the second sentence is at 00:57:42)
+10. Keith Brais (client), 00:50:19 — "I told Carra her biggest problem is going to be in the next two to three years is going to be hiring people." — team
+11. Keith Brais (client), 00:19:29 — "I don't think that there was enough homework done in advance…" — past video vendor
+12. Keith Brais (client), 00:41:31 — "I don't think it's too active a campaign, I can tell you that." — social ads
+
+============================================================
+STEP 9B — KPI AND DIAGNOSIS
+============================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: marketing — Meta retargeting plus AI-avatar video for social, Google Maps / local strategy for the Houston and Corpus Christi offices, and an on-site video-greeting / live-chat tool. Fractional CTO / AI was named briefly and not priced.
+Headline KPI: Monthly organic site visitors — "6,000 visitors a month" (SEMrush estimate) — said by seller, 00:44:07 — "…with SEMrush here, or SEMrush, you're getting 6,000 visitors a month, 95% of those people, if your website has an average conversion rate, which maybe it's 10%, but normally it's about 5%…"
+  KPI status: usable (seller's third-party estimate; the seller said "Don't take it as gospel" at 00:44:05 and that Benchmark "may give you reporting that says it's 10,000" at 01:04:41. The client repeated the figure and took it as useful: "you just told us we get 6,000 visitors a month, that was kind of good news" (Keith, 00:51:01). The conversion and non-conversion percentages are the seller's hypothetical benchmark, not the firm's results, and are not recorded as firm figures.)
+  Why this KPI: Meta retargeting and an on-site video chat both act on visitors who already reach the site and leave without contacting the firm; without the firm's own analytics there is no measured conversion rate.
+Supporting figures (0–3):
+  - "98% of our clients are not in Miami" — client, 00:22:41 — "Okay, 98% of our clients are not in Miami." (why a national, non-geo audience suits retargeting and social)
+  - "10,000" — seller, 01:04:41 — "Benchmark may give you reporting that says it's 10,000. I don't know what it is." (alternate traffic figure; unverified)
+Client-stated goal for this KPI: none stated (the client's stated goal is rank: "the three that we need to surpass, or equal, or get them close to, are the LipCon Firm, the Jack Hickey Firm, and the Gerson Swartz." (00:51:30))
+KPI quotes (2–4, verbatim, client only):
+  - Keith Brais (client), 01:03:41 — "I don't believe that my people do any of that, our people do any of that." — retargeting
+  - Keith Brais (client), 01:04:20 — "That seems to be a really, really significant thing we should look at." — retargeting
+  - Keith Brais (client), 00:53:45 — "…if you rank higher, you get a higher value case and you don't have to deal with cases that are what I'll call the retreads." — case value
+  - Carra Miller (firm), 00:04:07 — "…the, like the AI videos and being able to post, you know, very, very frequently…" — social/video
+Client's why (verbatim, client only):
+  - Keith Brais (client), 00:49:31 — "I'm going to get these two off and running." and 00:50:46 "I really, really like the camaraderie and stuff like that." (00:50:50 "means a lot to me at my age.") — handing leadership to Carra and Karina and enjoying the team
+  - Keith Brais (client), 00:21:09 — "We really, we want efficiency and profitability and we want to build from where we currently are."
+Cost of inaction (verbatim, client only):
+  - Keith Brais (client), 00:53:02 — "So case value dwindles because Lipcon, Hickey, and Gerson Swartz have said no." (and 00:53:12 "Tier two picks up the cases that have lesser value")
+  - Keith Brais (client), 01:04:00 — "…to lose a high percentage of that because you're not doing the last component…" [transcript unclear — read as: losing a high share of visitors because the retargeting step is missing]
+Legacy Staircase discussed: no — it was not shown or mentioned.
+Diagnosis (3–4 causes, biggest first):
+  1. Visitors leave the site and are never followed up (no retargeting) — evidence: no Meta pixel in the homepage source (STEP 1, plain HTTP fetch December 1, 2026: only a GA4 tag); the seller's screen share showed "no meta pixel code" and no active Meta ads (seller, 00:42:19-00:42:34); Keith: "I don't believe that my people do any of that" (01:03:41) — source: research STEP 1 and call, seller + Keith Brais (client) — fixed by: Meta retargeting (site visitors, the firm's database, attorney referral lists)
+     Target basis: none — flag for seller (no stated conversion or case target; the 6,000-visitor figure is the seller's estimate)
+  2. Social and video presence is inactive and the earlier video work missed — evidence: "I don't think it's too active a campaign" (Keith, 00:41:31); past video "wasn't really that spectacular" (Keith, 00:19:53); "this is pathetic" about a 15-second clip with no audio (Keith, 00:47:14) — source: call, Keith Brais (client) — fixed by: AI-avatar video content for Facebook, Instagram and YouTube with Carra as the first spokesperson (Carra, 00:06:24; Keith, "Carra does a lot of speaking engagements", 01:05:35)
+     Target basis: none — flag for seller
+  3. The new Houston and Corpus Christi offices have no local footprint yet — evidence: "I don't think it's been set up yet" (Keith, 00:29:25); "We need to have footprints. Corpus Christi and Houston will be a really, really big head start in that regard" (Keith, 00:54:20-00:54:24); the website has a Texas state page but no city page set (STEP 1) — source: call + research STEP 1 — fixed by: Google Maps / business profile strategy for the two Texas offices, with the city-level page silos the seller described (the seller said Benchmark can build the pages if the firm prefers; 00:28:12-00:28:33)
+     Target basis: none — flag for seller (client wants "to rank higher" but gave no number)
+  4. Calls and visitors arrive at all hours and there is no on-site way to catch them — evidence: "some of our people going home, they don't always have the luxury of answering phones after hours ... We're getting calls from everywhere at all times" (Keith, 00:57:21-00:57:42); Keith had not seen video greeting / live chat: "No." (01:05:02) — source: call, Keith Brais (client) — fixed by: on-site video greeting / live chat (Intaker) using the same AI avatar
+     Target basis: none — flag for seller
+Plan inputs (for each non-marketing product the call points to):
+  - Fractional CTO / AI Workforce Pro: after-hours intake — "who's going to do the after hours? Is it going to be AI? Is it going to be Smith, which offers the AI and the in-person" (Keith, 00:57:08-00:57:15); connecting the case-management system to the AI tools — "I think we made a mistake by going with ... Smart Advocate ... I'm not sure that that's going to integrate as well as we [hoped] with Supio" (Keith, 00:56:47-00:57:00); federal-court memos — "10, 20, 30 hours worth of work" (Keith, 00:55:41-00:55:48, said about work AI now speeds up). Seller held this as a possible second subject only.
+  - Managed Operations: none stated beyond hiring pressure — "her biggest problem is going to be in the next two to three years is going to be hiring people" (Keith, 00:50:19)
+  - FCFO / bookkeeping: none stated
+Alternate KPI (if the seller changes the package): Fractional CTO / AI Workforce Pro → after-hours calls: "We're getting calls from everywhere at all times." (Keith, 00:57:42); no figure given
+Seller should confirm on the next call:
+  - The firm's own monthly site visitors (Google Analytics) and conversion rate — only the SEMrush estimate of about 6,000 (Benchmark may report about 10,000) was discussed
+  - Current annual revenue, signed cases a month and average case value (none given), and the firm's budget for ads and for this engagement (none given)
+  - Whether the firm runs any Google Ads or Meta ads now (Keith said "something ... not too active"; the seller's check showed none on Meta); and who is bidding on the firm's name (the seller said "competitors are bidding on your name" but no competitor was named in the transcript)
+  - Whether the firm has a Meta pixel or retargeting installed in a way the page source would not show (pixel checker in a browser)
+  - Which Google listings exist for Houston and Corpus Christi, their names and verification status, and whether they are under Brais Law or Carra's firm (Carra said the two firms "will become one entity" but are not yet one; 00:06:00)
+  - How Carra's Texas firm relates to Brais Law for contracts, billing and ad accounts (she said it is "not really a factor", 00:06:52; the proposal still needs a named client entity)
+  - Keith's request for "our 10 best ranked websites in different jurisdictions": Dan said it needs client permission and "may take some digging" (01:14:28-01:14:58) and leaned against it (01:16:04); Keith said "You let us know what you're comfortable with" (01:15:08). Open item for Tuesday.
+  - Dan's promised SEO audit PDF for Benchmark (00:40:31) and the proposal and agreement for Tuesday (01:14:03)
+  - Not observed in this pass (tools could not read them): PageSpeed mobile and desktop scores, Google Business Profile and reviews, Google local pack, Google Ads, Local Service ads, Meta Ad Library, Yelp and FindLaw listings, and the firm's directory listings for Houston and Corpus Christi
+  - Total headcount (staff and attorneys) for the team-size field
+
+============================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+============================================================
+Score: 6 (judgment from the call and web-search results only; no competitor ad, review or 3-pack data could be observed, so confidence is moderate to low and the seller should treat the score as provisional).
+Named local competitor threats:
+- Lipcon, Margulies & Winkleman, P.A. (Miami) — the client says it has "a pretty big piece of the pie" and is the first firm to surpass (Keith Brais (client), 00:51:15-00:51:30)
+- Hickey Law Firm / Jack Hickey (Miami) — named by the client among the three firms to match (00:51:30); client says the top three take the highest-value cruise cases first (00:53:12-00:53:22)
+- Gerson & Schwartz (Miami) — named by the client among the three firms to match (00:51:30)
+- Arnold & Itkin (Houston) — Carra expects it to lead Texas maritime searches (Carra Miller (firm), 00:24:56)
+Matching dynamic sentence: "A score of 6 means competitors have meaningful advantages in one or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap is narrowing. Every month without action is a month they extend their lead."
