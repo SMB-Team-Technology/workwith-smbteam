@@ -402,7 +402,8 @@ def _package_names():
 def load_source_deck(wanted, path, label, stop, hold=()):
     """(source Presentation or None, [(source slide number, slide, title)], [held numbers], why-left-out).
     Copies nothing unless the package wants this deck (`wanted`). Stops at
-    the first slide whose text starts with the `stop` divider word."""
+    the first slide whose text starts with the `stop` divider word (None:
+    the whole deck)."""
     if not wanted:
         return None, [], [], None
     if not os.path.isfile(path):
@@ -415,7 +416,7 @@ def load_source_deck(wanted, path, label, stop, hold=()):
     keep, held = [], []
     for n, slide in enumerate(src.slides, 1):
         text = _slide_text(slide)
-        if re.match(rf"\s*{stop}\b", text):
+        if stop and re.match(rf"\s*{stop}\b", text):
             break
         if any(h in text for h in hold):
             held.append(n)
@@ -439,14 +440,15 @@ LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_MISSING = load_leadsos()
 # downloaded by scripts/fetch-source-deck.mjs (newest .pptx with "Workforce"
 # in its name) to .source-decks/AIWP.pptx; slides copied as they are; speaker
 # notes go to the seller prep, never into the deck.
-#   - Everything from its "APPENDIX" divider on (use-case deep dives) is left out.
+#   - The whole deck goes in, its appendix too (the use-case slides and the
+#     closing slide): the deck owner asked for them (Dec 1).
 #   - A slide containing a phrase in AIWP_HOLD is left out until confirmed.
 AIWP_HOLD = ()
 AIWP_DECK = os.environ.get("AIWP_DECK") or os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".source-decks", "AIWP.pptx")
 AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_MISSING = load_source_deck(
     bool(re.search(r"AI Workforce Pro|Fractional CTO", _package_names())),
-    AIWP_DECK, "AI Workforce Pro / FCTO", "APPENDIX", AIWP_HOLD)
+    AIWP_DECK, "AI Workforce Pro / FCTO", None, AIWP_HOLD)
 
 # Slide order. The staircase slide is optional (STAIRCASE in the FILL).
 SLIDE_ORDER = (["cover"] + [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] +
@@ -1075,7 +1077,7 @@ def build_leadsos(prs):
 def build_aiwp(prs):
     build_source_slides(prs, AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_HOLD, AIWP_MISSING,
                         "aiwp", "AI Workforce Pro / FCTO", "The AIWP deck's",
-                        "Its appendix (use-case deep dives) is left out.")
+                        "Its appendix is included.")
 
 
 def write_notes(prs):
