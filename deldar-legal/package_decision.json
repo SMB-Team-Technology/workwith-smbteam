@@ -3,11 +3,11 @@
   "revenue_stated": null,
   "net_revenue_stated": null,
   "is_contingency_practice": true,
-  "revenue_effective": 340000,
-  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_effective": 3000000,
+  "revenue_source": "seller_confirmed",
   "revenue_label": "$180K-$500K",
-  "revenue_verified": false,
-  "needs_revenue_confirmation": true,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
   "team_size_stated": 27,
   "team_size_source": "research_notes",
   "team_size_effective": 27,
@@ -27,8 +27,8 @@
   ],
   "hubspot_company": null,
   "firm_identity_check": "matches (trigger \"Deldar Legal\"; website \"Deldar Legal\" / footer \"Deldar LLP\"; transcript: partners David Cienfuegos and Mona Deldar)",
-  "package_source": "rules",
-  "package_override": null,
+  "package_source": "seller_override",
+  "package_override": "Slack reply: OmniSocial AI 360 + FCTO Level 1 (package price) + recruiting starter",
   "needs_seller_input": false,
   "revenue_only_option": null,
   "call_focus": {
@@ -36,33 +36,34 @@
     "products_discussed": [],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
-  "marketing_price_retail": 5697,
-  "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 1",
-  "coaching_price_bundled": 3297,
-  "coaching_price_retail": 3497,
-  "coaching_savings": 200,
-  "law_tier": null,
-  "law_name": null,
-  "law_price_bundled": null,
-  "law_price_retail": null,
+  "marketing_tier": "OmniSocial AI 360",
+  "marketing_name": "OmniSocial AI 360 (Content Standard + Ads Starter)",
+  "marketing_price_bundled": 3244,
+  "marketing_price_retail": null,
+  "marketing_savings": null,
+  "coaching_name": null,
+  "coaching_price_bundled": null,
+  "coaching_price_retail": null,
+  "coaching_savings": null,
+  "law_tier": "Fractional CTO Level 1",
+  "law_name": "Fractional CTO Level 1",
+  "law_price_bundled": 3297,
+  "law_price_retail": 3797,
   "law_seats": null,
-  "total_bundled": 8294,
-  "total_savings": 900,
-  "ad_spend_conservative": 50000,
-  "ad_spend_aggressive": 50000,
-  "ad_spend_rationale": {
-    "conservative_basis": "current spend stated on the call ($50,000/mo) held at launch — above the $10,000 channel floor",
-    "aggressive_basis": "20% rule: $680,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $12,003 → reverse math: 11.3 cases/mo ÷ 15% close × $303 benchmark blended CPL = $22,900 → capped at the $25,000 the package manages"
-  },
+  "total_bundled": 6541,
+  "total_savings": 500,
+  "ad_spend_conservative": null,
+  "ad_spend_aggressive": null,
+  "ad_spend_rationale": null,
   "selection_notes": [
     "Revenue not stated on the call — HubSpot only has the range \"$180K-$500K\". Using the midpoint ($340,000) for this draft only; confirm actual revenue with the prospect before locking in.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "Managed Operations Tier 1 selected (revenue under $500K).",
-    "Total at conservative ad spend ($58,294/mo) is over the 35% cap ($9,917/mo on $340,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($58,294/mo) is over the 35% cap ($9,917/mo on $340,000 revenue) — review with sales rep.",
+    "Seller override: switched to OmniSocial AI 360 (Content Standard + Ads Starter, the combination quoted on the call: $2,297 + $1,297 - $350 bundle discount) + Fractional CTO Level 1 at package pricing per Slack request on 2026-12-01; Full Service Marketing Starter and Managed Operations Tier 1 removed.",
+    "Seller also asked for 'recruiting starter' - no approved price or catalog entry exists (Fractional Recruiting is not in pricing.mjs or audit-write.md), so it is NOT in the package; needs a price from Sales. OmniSocial AI needs sales-ops approval (72-hour turnaround) and a 12-month term.",
+    "Revenue confirmed by seller: $3,000,000.",
+    "\"OmniSocial AI 360 (Content Standard + Ads Starter)\" isn't in the pricing catalog — price not checked automatically (kept $3,244/mo)."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -70,8 +71,8 @@
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
+      "product": "OmniSocial AI 360 (Content Standard + Ads Starter)",
+      "label": "OmniSocial AI setup",
       "amount": 1850,
       "waivable": true,
       "waived": false,
@@ -84,135 +85,37 @@
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
+        "name": "OmniSocial AI 360 (Content Standard + Ads Starter)",
+        "charged": 3244,
+        "standalone": null
       },
       {
-        "category": "coaching",
-        "name": "Managed Operations Tier 1",
+        "category": "law",
+        "name": "Fractional CTO Level 1",
         "charged": 3297,
-        "standalone": 3497
+        "standalone": 3797
       }
     ],
-    "monthly_total": 8294,
-    "list_total": 9194,
-    "total_savings": 900,
+    "monthly_total": 6541,
+    "list_total": 7041,
+    "total_savings": 500,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
+        "product": "OmniSocial AI 360 (Content Standard + Ads Starter)",
+        "label": "OmniSocial AI setup",
         "amount": 1850,
         "charged": 1850,
         "waived": false
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 101378,
-    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
-    "ad_spend": {
-      "channels": [
-        {
-          "channel": "Google Search",
-          "minimum": 6000
-        },
-        {
-          "channel": "Local Services Ads",
-          "minimum": 2000
-        },
-        {
-          "channel": "Meta retargeting",
-          "minimum": 1200
-        }
-      ],
-      "conservative": 50000,
-      "aggressive": 50000,
-      "current_stated": 50000,
-      "cap": 25000,
-      "overage": {
-        "above_cap": 25000,
-        "fee_rate": 0.15
-      },
-      "conservative_basis": "current spend stated on the call ($50,000/mo) held at launch — above the $10,000 channel floor",
-      "aggressive_steps": [
-        "20% rule: $680,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $12,003",
-        "reverse math: 11.3 cases/mo ÷ 15% close × $303 benchmark blended CPL = $22,900",
-        "capped at the $25,000 the package manages"
-      ],
-      "year_one_range": [
-        600000,
-        600000
-      ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
-    },
-    "return": {
-      "method": "benchmark_cpl",
-      "basis": "SMB Team accident/injury cost-per-lead benchmarks ($303 blended), 15% close rate (assumed) and a $5,000 case value (assumed default).",
-      "case_value": 5000,
-      "case_value_stated": false,
-      "cost_per_case": null,
-      "share_of_case_value": null,
-      "close_rate": 0.15,
-      "blended_cpl": 303,
-      "scenarios": [
-        {
-          "label": "Recommended",
-          "ad_spend": 50000,
-          "leads": 165,
-          "cases": 24.7,
-          "revenue": 123700,
-          "return_multiple": 2.5
-        }
-      ],
-      "disclaimer": "Illustrative arithmetic, not a forecast."
-    },
-    "inputs": {
-      "practice_area": {
-        "value": "Accident/Injury",
-        "source": "research notes"
-      },
-      "geo_tier": {
-        "value": 1,
-        "multiplier": 1.5,
-        "source": "research notes"
-      },
-      "competitiveness": {
-        "value": "High",
-        "source": "research notes"
-      },
-      "spanish_campaign": false,
-      "revenue_effective": 340000,
-      "revenue_goal": {
-        "value": 680000,
-        "source": "not stated — 2× current revenue (audit-write.md)"
-      },
-      "case_value": {
-        "value": 5000,
-        "source": "practice-area default (low end)"
-      },
-      "close_rate": {
-        "value": 0.15,
-        "source": "default 15%",
-        "stated": null
-      },
-      "referral_share": null,
-      "current_ad_spend": 50000,
-      "current_cost_per_case": null,
-      "current_cost_per_lead": null,
-      "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
-    },
-    "flags": [
-      "Reverse math ($22,900) is well above the 20% rule ($12,003) — the goal may be aggressive for the budget (paid ads team review).",
-      "Goal-based ad spend ($50,000) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
-      "Current spend ($50,000) is above the $25,000 cap for Full Service Marketing — Starter — the 15% overage fee applies above the cap.",
-      "Ad spend over $25K — scoping approval required.",
-      "Case value assumed ($5,000, low end of the Accident/Injury default) — confirm the real fee per case."
-    ],
+    "year_one_total": 80342,
+    "year_one_basis": "12 × $6,541/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": null,
+    "return": null,
+    "inputs": {},
+    "flags": [],
     "alerts": []
   }
 }
