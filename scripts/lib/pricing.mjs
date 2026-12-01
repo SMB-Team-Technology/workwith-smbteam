@@ -12,7 +12,7 @@
  *   - Products with `bundleEligible: false` never count toward a bundle
  *     (AI Workforce Pro – Starter). To add another exception, set the flag.
  *   - `standalone: null` + no `fixed` price means the product can't be sold
- *     on its own yet (e.g. Paid Ads Essentials — awaiting a price from Sales).
+ *     on its own yet (none in the 2027 catalog).
  *   - `retired: true` products are never priced; they resolve to `replacement`.
  *   - `addOn: true` products (Growth Academy) have one price and only sell
  *     with another core package. They DO count toward a bundle (Stephanie,
@@ -25,7 +25,7 @@
 
 // ─── Catalog ──────────────────────────────────────────────────────────────────
 
-// One-time setup fees (2026 pricing sheet). Charged once, shown on the
+// One-time setup fees (2027 pricing sheet). Charged once, shown on the
 // investment slide and counted in the year-one total. `waivable` follows the
 // sheet's rule "Set-Up Fees Can Be Waived for All Packages EXCEPT Bookkeeping";
 // a waiver is the seller's call (package_decision.json `setup_fee_waived`).
@@ -37,32 +37,31 @@ const fcfoSetup = amount => ({ amount, label: 'Managed Financials setup', waivab
 const adsSetup = tier => (tier === 'Essentials' ? BOOTCAMP : AVATAR);
 
 const fsm = (tier, bundled, standalone) => ({ name: `Full Service Marketing — ${tier}`, category: 'marketing', tier, bundled, standalone, setup: adsSetup(tier) });
-const ads = (tier, bundled, standalone) => ({ name: `Paid Ads ${tier}`, category: 'marketing', tier: `Paid Ads ${tier}`, bundled, standalone, setup: adsSetup(tier) });
-const web = (tier, bundled, standalone) => ({ name: `Web + SEO ${tier}`, category: 'marketing', tier: `Web + SEO ${tier}`, bundled, standalone });
+const fsmName = tier => `Full Service Marketing — ${tier}`;
 export const managedOps = tier => `Managed Operations Tier ${tier}`;
 const mo = (tier, bundled, standalone, minRev, minTeam) => ({ name: managedOps(tier), category: 'coaching', family: 'Managed Operations', moTier: tier, bundled, standalone, minRev, minTeam });
 const retiredTo = (name, tier) => ({ name, category: 'coaching', retired: true, replacement: managedOps(tier) });
+const retiredMkt = (name, tier) => ({ name, category: 'marketing', retired: true, replacement: fsmName(tier) });
 
 export const CATALOG = [
-  // Marketing — Full Service
+  // Marketing — the four core packages (Client Acquisition - Marketing tab,
+  // 2027 sheet). Every core package is full service: SEO, PPC, LSA, paid
+  // social / OmniSocial AI and the website.
   fsm('Essentials', 3497, 3797),
   fsm('Starter',    4997, 5697),
   fsm('Growth',     7497, 8997),
   fsm('Dominate',  10497, 12497),
-  fsm('Platinum',  15997, 18997),
-  // Marketing — sub-packages (Scoping_and_Ad_Spend_Guide.md "Sub-Package" tables)
-  ads('Essentials', 1997, null),
-  ads('Starter',    2497, 3497),
-  ads('Growth',     4497, 5497),
-  ads('Dominate',   6997, 7997),
-  ads('Platinum',   8997, 9997),
-  web('Essentials', 1997, null),
-  web('Starter',    3497, 3997),
-  web('Growth',     4897, 5897),
-  web('Dominate',   6997, 7997),
-  web('Platinum',   9597, 11497),
 
-  // Managed Operations (Managed Operations tab, 2026 sheet — Nov 2026 GTM).
+  // Retired by the 2027 sheet: the Platinum tier and the Paid Ads / Web + SEO
+  // sub-packages. Old decks, Slack replies and research notes still name
+  // them, so they resolve to the core package at the same tier (Platinum →
+  // Dominate, the top tier now).
+  retiredMkt('Full Service Marketing — Platinum', 'Dominate'),
+  ...['Essentials', 'Starter', 'Growth', 'Dominate'].flatMap(t => [retiredMkt(`Paid Ads ${t}`, t), retiredMkt(`Web + SEO ${t}`, t)]),
+  retiredMkt('Paid Ads Platinum', 'Dominate'), retiredMkt('Web + SEO Platinum', 'Dominate'),
+
+  // Managed Operations (Managed Operations tab, 2027 sheet; unchanged from the
+  // Nov 2026 GTM).
   // One packaged product that replaces Elite Coach, Elite Coach Plus,
   // Master's Circle, Coach Essentials and FCOO. Every tier includes Growth
   // Academy (Tier 3: Master's Circle Growth Academy), quarterly planning and
@@ -75,7 +74,7 @@ export const CATALOG = [
   { name: 'Growth Academy',                  category: 'coaching', addOn: true, price: 1497 },
   { name: "Growth Academy Master's Circle",  category: 'coaching', addOn: true, price: 2497 },
 
-  // Managed Financials (Managed Financials tab). Fractional CFO keeps its
+  // Managed Financials (Managed Financials tab, 2027 sheet). Fractional CFO keeps its
   // Advisor / Director / Partner names (= the tab's Level 1 / 2 / 3; the deck's
   // ProfitOS slides key off them). Above $4M is a custom agreement. Setup
   // fees can never be waived.
@@ -100,7 +99,9 @@ export const CATALOG = [
   retiredTo('Elite Coach + FCOO Advisor', 1), retiredTo('Elite Coach + FCOO Director', 2), retiredTo('Elite Coach + FCOO Partner', 3),
   retiredTo("Master's Circle + FCOO Advisor", 3), retiredTo("Master's Circle + FCOO Director", 3), retiredTo("Master's Circle + FCOO Partner", 3),
 
-  // Legal AI Workforce. AI Workforce Pro is priced by seat and has one price
+  // Legal AI Workforce — AI Services tab of the 2026 sheet, kept on purpose:
+  // the 2027 sheet's AI Workforce tab is not used yet (Dec 2026).
+  // AI Workforce Pro is priced by seat and has one price
   // whether bundled or not (`fixed`), so it never shows savings.
   { name: 'AI Workforce Pro – Starter', category: 'law', fixed: true, perUser: 350, maxUsers: 4, bundleEligible: false },
   { name: 'AI Workforce Pro',           category: 'law', fixed: true, base: 1597, baseUsers: 5, perExtraUser: 120 },

@@ -58,13 +58,10 @@ const GEO_MULTIPLIER = { 1: 1.5, 2: 1.3, 3: 1.15, 4: 1.0, 5: 0.85 };
 const AD_CAPS = {
   'Full Service Marketing — Essentials': 7_500,  'Full Service Marketing — Starter': 25_000,
   'Full Service Marketing — Growth':    50_000,  'Full Service Marketing — Dominate': 100_000,
-  'Full Service Marketing — Platinum': 150_000,
-  'Paid Ads Essentials': 7_500, 'Paid Ads Starter': 20_000, 'Paid Ads Growth': 50_000,
-  'Paid Ads Dominate': 100_000, 'Paid Ads Platinum': 150_000,
 };
 
 // DECISION: the channels "being recommended" are never defined per package.
-// Full Service and Paid Ads packages are costed on the Scoping guide's three
+// Full Service Marketing packages are costed on the Scoping guide's three
 // primary channels — Google PPC, LSA and Meta retargeting (its worked example
 // and its "all 3 primary channels" line). Meta lead gen and PMax are add-on
 // channels the aggressive budget can fund; they're not part of the floor.
@@ -77,7 +74,7 @@ const CHANNELS = [
 const ABSOLUTE_MIN = 3_000;
 const DEFAULT_CLOSE_RATE = 0.15;
 const CONSERVATIVE_CPL_CUSHION = 1.2;
-const OVERAGE_FEE = 0.15;                 // 2026 pricing sheet: 15% management fee on ad spend above the tier cap
+const OVERAGE_FEE = 0.15;                 // 2027 pricing sheet: 15% management fee on ad spend above the tier cap
 const SCOPING_AD_SPEND = 25_000;          // escalation flag threshold
 // DECISION: a return above this multiple is almost always a bad input (a case
 // value read wrong, a referral close rate applied to paid leads). The return
@@ -260,7 +257,7 @@ export function computeInvestment(d, inputs = {}) {
   };
 
   const mkt = d.marketing_name || '';
-  const runsAds = /^(Full Service Marketing|Paid Ads)/.test(mkt);
+  const runsAds = /^Full Service Marketing/.test(mkt);
   if (!runsAds) return investment;
 
   // ── Inputs, each with its source ──────────────────────────────────────────

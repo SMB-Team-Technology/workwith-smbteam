@@ -26,16 +26,15 @@ import { getProduct, resolveName, unretire, pricePackage, applyPricing, managedO
 import { applyInvestment, computeInvestment, parseInvestmentInputs } from './lib/investment.mjs';
 
 // ─── Selection tables ────────────────────────────────────────────────────────
-// Revenue bands and ad-spend caps per marketing tier. Prices come from
-// scripts/lib/pricing.mjs. Caps match audit-write.md (Essentials $7,500,
-// Full Service Starter $25,000).
+// Revenue bands and ad-spend caps per marketing tier (2027 sheet: four core
+// packages, Dominate is the top tier). Prices come from scripts/lib/pricing.mjs.
+// Caps match audit-write.md.
 
 const MARKETING_TIERS = [
   { tier: 'Essentials', adCap: 7_500,   minRev: 0,         maxRev: 749_999 },
   { tier: 'Starter',    adCap: 25_000,  minRev: 500_000,   maxRev: 999_999 },
   { tier: 'Growth',     adCap: 50_000,  minRev: 1_000_000, maxRev: 1_999_999 },
-  { tier: 'Dominate',   adCap: 100_000, minRev: 2_000_000, maxRev: 2_999_999 },
-  { tier: 'Platinum',   adCap: 150_000, minRev: 3_000_000, maxRev: Infinity },
+  { tier: 'Dominate',   adCap: 100_000, minRev: 2_000_000, maxRev: Infinity },
 ].map(t => ({ ...t, name: `Full Service Marketing — ${t.tier}` }));
 const TIER_BY_NAME = Object.fromEntries(MARKETING_TIERS.map(t => [t.tier.toLowerCase(), t]));
 
@@ -637,12 +636,9 @@ function selectMarketingTier(revenue, effectiveRevenue, practiceAreas, text, not
 
   let tier;
 
-  if (effectiveRevenue >= 3_000_000) {
-    tier = TIER_BY_NAME['platinum'];
-    notes.push('Revenue $3M+: Platinum tier.');
-  } else if (effectiveRevenue >= 2_000_000) {
+  if (effectiveRevenue >= 2_000_000) {
     tier = TIER_BY_NAME['dominate'];
-    notes.push('Revenue $2M–$3M: Dominate tier.');
+    notes.push('Revenue $2M+: Dominate tier.');
   } else if (effectiveRevenue >= 1_000_000) {
     tier = TIER_BY_NAME['growth'];
     notes.push('Revenue $1M–$2M: Growth tier.');

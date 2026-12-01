@@ -38,8 +38,8 @@ const SCRIPTS = fileURLToPath(new URL('..', import.meta.url));
 
 test('one product left → stand-alone price, no savings (Chase, Harold Rosbottom, Mirabella, Riggs)', () => {
   const cases = [
-    ['Paid Ads — Starter (stand-alone)', 3497],
-    ['Paid Ads Platinum', 9997],
+    ['Full Service Marketing — Starter (stand-alone)', 5697],
+    ['Full Service Marketing — Dominate', 12497],
     ['Full Service Marketing — Essentials', 3797],
   ];
   for (const [name, price] of cases) {
@@ -76,13 +76,32 @@ test('full AI Workforce Pro still counts toward a bundle, and keeps FCTO savings
   assert.equal(r.totalSavings, 500);
 });
 
-test('Paid Ads Essentials alone has no price — flagged, not invented (Jason Breit)', () => {
-  const r = pricePackage({ marketing: { name: 'Paid Ads Essentials' } });
-  assert.deepEqual(r.unpriced, ['Paid Ads Essentials']);
-  assert.equal(r.lines.marketing.charged, null);
-  // …but it can be sold bundled
-  const bundled = pricePackage({ marketing: { name: 'Paid Ads Essentials' }, coaching: { name: 'Managed Operations Tier 1' } });
-  assert.equal(bundled.lines.marketing.charged, 1997);
+test('2027 sheet: Platinum and the Paid Ads / Web + SEO sub-packages are retired to the core package', () => {
+  for (const [old, now, alone] of [
+    ['Full Service Marketing — Platinum', 'Full Service Marketing — Dominate', 12497],
+    ['Paid Ads Platinum', 'Full Service Marketing — Dominate', 12497],
+    ['Paid Ads — Starter (stand-alone)', 'Full Service Marketing — Starter', 5697],
+    ['Web + SEO Growth', 'Full Service Marketing — Growth', 8997],
+    ['Paid Ads Essentials', 'Full Service Marketing — Essentials', 3797],
+  ]) {
+    const r = pricePackage({ marketing: { name: old } });
+    assert.equal(r.lines.marketing.name, now, old);
+    assert.equal(r.total, alone, old);
+    assert.deepEqual(r.unpriced, [], old);
+    assert.ok(r.notes.some(n => n.includes('is retired')), old);
+  }
+});
+
+test('2027 sheet: core marketing package and setup fee prices', () => {
+  for (const [tier, pkg, alone, setup] of [
+    ['Essentials', 3497, 3797, 497], ['Starter', 4997, 5697, 1850],
+    ['Growth', 7497, 8997, 1850], ['Dominate', 10497, 12497, 1850],
+  ]) {
+    const r = pricePackage({ marketing: { name: `Full Service Marketing — ${tier}` }, coaching: { name: 'Managed Operations Tier 1' } });
+    assert.equal(r.lines.marketing.charged, pkg, tier);
+    assert.equal(r.lines.marketing.retail, alone, tier);
+    assert.deepEqual(r.setupFees.map(f => f.amount), [setup], tier);
+  }
 });
 
 test('Managed Operations (Nov 2026 sheet): three tiers, stand-alone alone, package price with another product', () => {
@@ -165,7 +184,7 @@ test('names the AI typed by hand still resolve', () => {
     ['AI Essentials — Starter — AI Workforce Pro – Starter (1 seat)', 'AI Workforce Pro – Starter'],
     ['AI Accelerator L2 — Fractional CTO Level 2', 'Fractional CTO Level 2'],
     ['Full Service Marketing Essentials', 'Full Service Marketing — Essentials'],
-    ['Web + SEO Growth (standalone)', 'Web + SEO Growth'],
+    ['Web + SEO Growth (standalone)', 'Web + SEO Growth'],   // retired — resolves, then unretires
     ['Paid Ads Starter (stand-alone)', 'Paid Ads Starter'],
   ]) assert.equal(resolveName(raw)[0].product?.name, name, raw);
 });
@@ -343,6 +362,19 @@ test('Glen Larson end to end: team of 15, generic FCOO at $2.57M → Managed Ope
   assert.equal(d.marketing_name, null);
   assert.equal(d.pricing_mode, 'standalone');
   assert.equal(d.total_bundled, 7997);
+});
+
+test('2027 sheet: a $4M marketing firm gets Dominate (Platinum retired)', async () => {
+  firm('bigmkt', [
+    '- Team size: 25 total.',
+    '- Annual revenue (gross / case value): $4M',
+    '- Primary engagement: marketing',
+    '- Lead-gen gap stated: yes',
+  ].join('\n'));
+  process.chdir(tmp);
+  const d = await selectPackage('bigmkt');
+  assert.equal(d.marketing_name, 'Full Service Marketing — Dominate');
+  assert.ok(d.selection_notes.some(n => n.includes('Revenue $2M+: Dominate tier.')));
 });
 
 test('unknown revenue is flagged for the seller to confirm', async () => {
