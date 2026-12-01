@@ -53,44 +53,43 @@ import re
 # ═══════════════════════════════════════════════════════════════════
 
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
-# Marketing package: none (seller-locked package has no marketing product)
+# Marketing package: none (seller override; research points to Web + SEO but the seller chose Managed Operations + AI)
 # Non-marketing package(s): Managed Operations Tier 1 — charged $3,497/mo, stand-alone $3,497/mo, savings $0
-# LAW package: AI Workforce Pro – Starter (3 seats) — 3 × $350 = $1,050/mo, no stand-alone price, savings $0
-# Total monthly investment: $4,547/mo · total savings: $0/mo · pricing_mode: standalone (only 1 bundle-eligible product; AI Workforce Pro – Starter never counts)
-# Setup fees: none (Managed Operations and AI Workforce Pro carry no setup fee) · total $0 (one-time)
-# Year one: $54,564 (from package_decision.json → investment.year_one_total — 12 × $4,547/mo, no setup fees)
-# Ad spend: none — no paid-ads package in the recommendation (investment.ad_spend is null; AD_SPEND_WHY = None)
-# Return: none — no ad spend, investment.return is null
-# Investment inputs used: none (investment.inputs is empty) · flags: none
+# LAW package: AI Workforce Pro – Starter, 3 seats — $350/user/mo × 3 = $1,050/mo, no stand-alone price, savings $0
+# Total monthly investment: $4,547/mo · total savings: $0/mo · pricing_mode: standalone (1 bundle-eligible product; AI Workforce Pro – Starter never counts)
+# Setup fees: none (Managed Operations and AI Workforce Pro have no setup fee) · total $0 (one-time)
+# Year one: $54,564 (from package_decision.json → investment.year_one_total — 12 × $4,547 in fees, no setup fees)
+# Ad spend: none — no paid-ads package, so no ad spend range and no return table (investment.ad_spend and investment.return are null)
+# Investment inputs used: none stated (investment.inputs is empty) · flags: none
 # Why this range: not applicable (no paid ads)
-# Pillar review: Lead Gen not rated — no call content; research saw a one-page site with no contact form, blog or city pages · Intake not rated — no call content · Team not rated — no call content (website lists one attorney) · Profit not rated — no call content
-# KPI (slide 1): none usable: qualitative — STEP 9B: no figure and no client pain point on the call. Label/headline/detail/baseline/stat come from the website research (STEP 1: no contact form; sitemap lists only the homepage; header shows two phone numbers)
-# Diagnosis (slide 2): 1. Inquiries depend on a phone call — one-page site, no contact form — research STEP 1 · 2. Contact details don't agree — 855-420-0042 and (852) 520-0231 in the site header, 626-319-9297 on the contact record — research STEP 1 and 5 · 3. The site shows one attorney, no staff — research STEP 1. (STEP 9B's own cause 2, the 73 mobile speed score, is left out: no product in this package fixes it)
-# Targets (slides 2–3): none — no call data; no target line drawn
+# Pillar review: Lead Gen not rated — no call data · Intake not rated — no call data; the website gives phone as the only way in · Team not rated — no call data · Profit not rated — no call data
+# KPI (slide 1): none usable: qualitative — headline is a research observation (no contact form on the site, STEP 1), not a client statement; no figure was said on the call (STEP 9B)
+# Diagnosis (slide 2): 1. Phone is the only way in — no form in the page source, single-page site — research STEP 1 · 2. Contact numbers don't match — 2 numbers on the site: office line and header call link — research STEP 1 and 5 · 3. Site names one attorney — 1 attorney listed, no staff — research STEP 1 (all provisional, STEP 9B)
+# Targets (slides 2–3): none — seller note (no call data, STEP 9B "Target basis: none")
 # Client's why / cost of inaction (slide 1): none on the call
-# Closing quote (slide 5): none — the transcript has no client speech
+# Closing quote (slide 5): none — no unused verbatim line
 # Legacy Staircase slide: left out — not walked through on the call
-# Plan (slide 3): 1. inquiry-handling steps — tied to: research finding (no contact form), no client line; first catalog deliverable of Managed Operations Tier 1 (EOPs, workflows) · 2. one set of contact details — research finding (three numbers), no client line; Managed Operations Tier 1 foundational systems · 3. AI Workforce Pro seats — research finding (one attorney shown), no client line; catalog deliverables (access, weekly AI Implementation Session)
-# Roadmap (slide 6): Phase 1 = Managed Operations Tier 1 + AI Workforce Pro – Starter · Phase 2 = Managed Operations Tier 2 — starts: when managers lead day-to-day work (Tier 2 needs 5+ team and a first management layer) — basis: next tier in the catalog, no call plan · Phase 3 = Fractional CFO + Fractional CTO — starts: when the firm wants decisions on clear numbers and a lead for AI — basis: catalog default, no call plan
-# What You Told Us (slide 1 quotes and tie lines): none — the full transcript has no client speech, so PROSPECT_QUOTES = []
-# Overrides applied: seller override (Slack, December 1, 2026): Managed Operations Tier 1 + AI Workforce Pro – Starter (3 seats) — used as-is, the Transcript-Stated Need overrides do not apply. The rules-based draft (Growth marketing) was not used. Seller also confirmed revenue $3.5M and a team of 3 (Robert + 2 paralegals). Decision file confidence is "low" with no call content; selection_notes still show the earlier rules-based drafts
-# Escalation flags: (1) LAW package — confirm with the sales rep that LAW delivery has launched and capacity is available. (2) Firm name mismatch: trigger "Zavala & Associates" vs website "Zavala Law Offices, Inc." — confirm. (3) The call recording has no prospect speech, so nothing on the story slides was said by the client — the seller must confirm what the call was about. (4) The package does not fix the research findings (single-page site, no form, slow mobile load) — the slide 2 causes were chosen to match the package. (5) PageSpeed figures were a local Lighthouse run, not pagespeed.web.dev. (6) Review counts unconfirmed — verify live before the call (none are printed on the deck)
+# Plan (slide 3): each action — Set the inquiry workflow (Managed Operations Tier 1: foundational systems, quarterly planning) · Settle who answers which line (scorecards, meeting rhythm, working sessions) · Put AI tools to work (AI Workforce Pro – Starter: access, weekly implementation session) — no client lines or STEP 9B plan inputs exist; first catalog deliverables used
+# Roadmap (slide 6): Phase 1 = Managed Operations Tier 1 + AI Workforce Pro – Starter · Phase 2 = Web + SEO — starts: once inquiries have a clear path into the firm — basis: research (single-page site, no form), not a call line · Phase 3 = Fractional CTO — starts: once the team is using AI and wants a dedicated lead — basis: graduation from AI Workforce Pro – Starter, not a call line
+# What You Told Us (slide 1 quotes and tie lines): none — no verbatim transcript (Fathom summary empty), PROSPECT_QUOTES = []
+# Overrides applied: seller override (package_source seller_override, Slack reply, 2026-12-01): Managed Operations Tier 1 + 3 seats of AI Workforce Pro – Starter, used as-is. The four Transcript-Stated Need overrides do not apply to a seller override. Revenue $3,500,000 was confirmed by the seller in Slack (revenue_verified true), not stated on a call.
+# Escalation flags: (1) LAW package — confirm with the sales rep that LAW delivery has launched and capacity is available before sending · (2) No call content: the Fathom summary is empty, so what the call was about is unknown; the diagnosis rests on website research only and does not match the products sold · (3) Firm name mismatch: trigger "Zavala & Associates" vs website "Zavala Law Offices, Inc." — seller to confirm · (4) Team size conflict: package_decision.json has 1 (from the website); the research notes mention the seller confirmed 3 — confirm the 3 AI seats · (5) Revenue came from the seller's Slack reply, not the call · (6) No review figures used anywhere in the deck · (7) Contact numbers on the site differ from HubSpot's — seller to confirm the right number
 
 # Report metadata
 FIRM_NAME      = "Zavala & Associates"
 SALES_REP      = "Jacob Meissner"
 OUTPUT_PATH    = "zavala-associates/Zavala & Associates_December 1, 2026_Proposal.pptx"
 
+# ── Slide 1 — Your Priorities, In Your Words ─────────────────────
 KPI_FOCUS = {
     "kind": "qualitative",
-    "label": "Inquiry path",
-    "headline": "The website offers visitors only a phone number",
+    "label": "Intake path",
+    "headline": "New inquiries can only reach the firm by phone",
     "headline_is_quote": False,
-    "detail": "Research found no contact form on the one-page site, and two different numbers in its header.",
+    "detail": "The website has no contact form and shows two different phone numbers.",
     "baseline": "Phone calls only",
-    "stats": [
-        ("Pages in the sitemap", "1"),
-    ],
+    "stats": [],
+    "said_by": "",
 }
 
 PROSPECT_QUOTES = []
@@ -98,101 +97,140 @@ PROSPECT_QUOTES = []
 CLIENT_WHY = None
 COST_OF_INACTION = None
 
+# ── Optional slide — Lawyer Legacy Staircase ─────────────────────
 STAIRCASE = None
 
-DIAGNOSIS_TITLE = "Why Inquiries Depend on the Phone"
-DIAGNOSIS_INTRO = "Three things sit behind that."
+# ── Slide 2 — The Diagnosis ───────────────────────────────────────
+DIAGNOSIS_TITLE = "Why New Inquiries Have One Way In"
+DIAGNOSIS_INTRO = "Three things on the website shape how inquiries reach you."
 
 DIAGNOSIS = [
-    {"title": "No set steps for inquiries", "metric": "0", "metric_label": "contact forms on the site",
-     "target": None, "body": "Every inquiry has to arrive as a phone call.",
-     "source": "Website review, Nov 24"},
-    {"title": "Contact details don't agree", "metric": "3", "metric_label": "phone numbers for one firm",
-     "target": None, "body": "The site header and the contact record list different numbers.",
-     "source": "Website and contact record"},
-    {"title": "One person is the face of it", "metric": "", "metric_label": "",
-     "target": None, "body": "The site lists one attorney and no other staff.",
-     "source": "Website review, Nov 24"},
+    {"title": "Phone is the only way in", "metric": "", "metric_label": "",
+     "target": None, "body": "The website has no contact form, so every inquiry has to be a call.",
+     "source": "Website review, Dec 1"},
+    {"title": "Contact numbers don't match", "metric": "2", "metric_label": "different numbers on the website",
+     "target": None, "body": "The office line and the header's call link are different numbers.",
+     "source": "Website review, Dec 1"},
+    {"title": "Site names one attorney", "metric": "1", "metric_label": "attorney listed on the website",
+     "target": None, "body": "No other attorneys or staff are listed on the site.",
+     "source": "Website review, Dec 1"},
 ]
 
-DIAGNOSIS_FIX_LINE = "Written steps and one set of contact details, plus AI tools so the work isn't all on one person."
+DIAGNOSIS_FIX_LINE = "The plan writes down how inquiries are handled and puts AI tools in your team's hands."
 
+# ── Slide 3 — The Plan ────────────────────────────────────────────
 PLAN_KICKER = "Operations and AI"
-PLAN_TITLE  = "Make Inquiries Easier to Handle"
+PLAN_TITLE  = "Give Inquiries a Clear Path"
 
 PLAN = [
-    {"title": "Write the inquiry-handling steps", "fixes": 1,
-     "actions": ["Foundational systems: EOPs and workflows", "Quarterly planning with your Operations Team"],
-     "metric": "Inquiry steps", "target": None, "baseline": None},
-    {"title": "Settle one set of contact details", "fixes": 2,
-     "actions": ["Scorecards and meeting rhythms for the firm", "Up to 2 working sessions a month"],
-     "metric": "Contact details", "target": None, "baseline": None},
-    {"title": "Put AI tools in your team's hands", "fixes": 3,
-     "actions": ["3 seats of AI Workforce Pro", "Weekly AI Implementation Session"],
-     "metric": "AI seats in use", "target": None, "baseline": None},
+    {"title": "Set the inquiry workflow", "fixes": 1,
+     "actions": ["Write the inquiry workflow as an EOP",
+                 "Quarterly planning with your Operations Team"],
+     "metric": "Quarterly plans completed", "target": None, "baseline": None},
+    {"title": "Settle who answers which line", "fixes": 2,
+     "actions": ["Scorecard and meeting rhythm for inquiry follow-up",
+                 "Up to 2 monthly working sessions with the owner"],
+     "metric": "Working sessions held", "target": None, "baseline": None},
+    {"title": "Put AI tools to work", "fixes": 3,
+     "actions": ["Access to AI Workforce Pro for 3 seats",
+                 "Weekly AI Implementation Session"],
+     "metric": "Sessions attended", "target": None, "baseline": None},
 ]
 
-PLAN_NOTE = "Weekly group coaching calls, practice area Masterminds and the Growth Academy Learning Portal."
+PLAN_NOTE = "Growth Academy: weekly group coaching, workshop ticket, SMB-OS seats and a private Facebook group."
 
-STRATEGY_TITLE = "Two Pieces, One Strategy"
+# ── Slide 4 — The Recommended Strategy ────────────────────────────
+STRATEGY_TITLE = "Two Pieces, One Foundation"
 
 STRATEGY = [
     {"product": "Managed Operations Tier 1", "title": "Build the foundation",
-     "channels": "Planning · Systems · Coaching",
-     "deliverables": ["Weekly group coaching calls (Growth Academy)",
+     "channels": "Systems · Planning · Coaching",
+     "deliverables": ["Foundational systems: EOPs, scorecards, workflows",
                       "Quarterly planning with your Operations Team",
-                      "Foundational systems: EOPs, scorecards, workflows",
-                      "Up to 2 × 60-minute working sessions a month"],
-     "why": "Puts the steps for handling inquiries in writing, so they don't depend on one phone."},
+                      "Up to 2 × 60-minute working sessions a month",
+                      "Weekly group coaching calls (Growth Academy)",
+                      "5 SMB-OS seats for meetings, goals and projects"],
+     "why": "The site gives inquiries one path, the phone; a written workflow settles how each one is handled."},
     {"product": "AI Workforce Pro – Starter", "title": "Put AI to work",
      "channels": "AI Workforce Pro · 3 seats",
-     "deliverables": ["Access to AI Workforce Pro",
+     "deliverables": ["Access to AI Workforce Pro for 3 seats",
                       "Weekly AI Implementation Session",
-                      "1M AI credits per user",
-                      "Month-to-month contract"],
-     "why": "Gives a small team shared AI tools so routine work isn't all on one person."},
+                      "1M AI credits per user"],
+     "why": "A lean team gets AI tools now, with a weekly session to point them at the firm's routine work."},
 ]
 
+# ── Seller prep (never in the deck) ───────────────────────────────
 SELLER_NOTES = {
-    "priorities": "No usable number and no client quotes: the Fathom recording (Nov 23) holds only rep chatter, no prospect speech. The KPI card is a plain statement from the website research. Before the call, ask what Robert said he wants help with, what he wants the firm to look like in 3–5 years, what inquiries cost him today, and how many cases he signs a month. Then replace this card with his own number and words. Also confirm the firm's name (Zavala & Associates vs Zavala Law Offices, Inc.).",
-    "diagnosis": "The three causes are website findings, chosen to fit the package you locked (Managed Operations Tier 1 + AI Workforce Pro – Starter). The research also found a slow mobile load (Lighthouse mobile 73, run locally, not pagespeed.web.dev) and no blog, city pages or practice-area pages; nothing in this package fixes those. Confirm which phone number is right: 855-420-0042, (852) 520-0231 or 626-319-9297.",
-    "plan": "No client lines or call plan inputs exist, so each action is the first catalog deliverable of the product. No targets are shown. Ask Robert which inquiry or intake steps he wants written first, and what he'd hand to AI first. Then name those tasks here.",
-    "strategy": "Revenue ($3.5M) and a team of 3 (Robert + 2 paralegals) were confirmed by you in Slack, not on the call. Managed Operations Tier 2 needs 5+ team members, so Tier 1 fits today.",
-    "investment": "No paid ads, so no ad spend or return panel. Managed Operations Tier 1 is at its stand-alone price (only one bundle-eligible product), and AI Workforce Pro – Starter has no stand-alone price. Confirm how many AI seats Robert actually wants (3 priced).",
-    "roadmap": "Phases 2 and 3 are catalog defaults, not call plans. Phase 2 is Managed Operations Tier 2 once managers lead day-to-day work; Phase 3 is Fractional CFO and Fractional CTO. Ask whether Robert wants either sooner. Later phases are scoped and priced when the firm gets there.",
+    "priorities": (
+        "No usable number and no client quote. The transcript has no prospect speech (the Fathom summary is empty), so this card is "
+        "a research observation (no contact form on the site), not something Robert said. The quote cards, 'why it matters' and "
+        "'if nothing changes' are left off. Before sending, ask Robert: what the call was about and what he wants help with (leads, "
+        "operations, AI, books); one number he cares about (inquiries a month, cost per signed case, caseload); what he wants the "
+        "firm to give him personally; whether the firm is 'Zavala & Associates' or 'Zavala Law Offices, Inc.'; who is on the team "
+        "(the site lists one attorney; the seats assume 3 people); which phone number is right (855-420-0042, (852) 520-0231, or 626-319-9297 in HubSpot)."
+    ),
+    "diagnosis": (
+        "All three causes come from the website review (Dec 1), not the call, and none has a target. They suit a Web + SEO "
+        "conversation more than Managed Operations and AI, so the plan slide ties them to inquiry handling and AI help only. "
+        "If Robert wants the site fixed, that is outside this package (see the roadmap). Mobile speed (76 in local Lighthouse, range 73-93) is not "
+        "shown; re-run pagespeed.web.dev before quoting it. Also check the Google listing and reviews live; none were read."
+    ),
+    "plan": (
+        "No plan inputs from the call, so each action uses the first catalog deliverables of Managed Operations Tier 1 and AI Workforce Pro – Starter. "
+        "No automations are named because Robert named no tasks. Ask which tasks he wants AI on first and which inquiry steps are slow today. "
+        "The 'What we'll measure' row has only the intake path; the plan metrics have no baseline or target until he gives one."
+    ),
+    "strategy": (
+        "Both products are the seller's choice from Slack, not from the call. AI Workforce Pro – Starter is month-to-month with 1M AI credits per user; "
+        "check the 3 seats against the real headcount. Managed Operations Tier 1 includes Growth Academy, so don't offer it separately."
+    ),
+    "investment": (
+        "Managed Operations Tier 1 is at its stand-alone price: AI Workforce Pro – Starter doesn't count toward the bundle, so there are no savings. "
+        "No setup fees and no ad spend. Revenue ($3.5M) came from the seller's Slack reply, not the call. Confirm it with Robert."
+    ),
+    "roadmap": (
+        "Phases 2 and 3 are defaults, not from a call. Phase 2 (Web + SEO) follows the website findings; Phase 3 (Fractional CTO) is the step up from AI Workforce Pro – Starter. "
+        "Both are scoped and priced when the firm gets there. Ask Robert which matters more to him next."
+    ),
 }
 
+# ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
-    "Managed Operations Tier 1": "Growth Academy · Quarterly planning · Core systems · Working sessions",
-    "AI Workforce Pro – Starter": "AI Workforce Pro access · Weekly AI Implementation Session",
+    "Managed Operations Tier 1": "Growth Academy · Quarterly planning · Project support · Working sessions",
+    "AI Workforce Pro – Starter": "AI Workforce Pro access for 3 seats · Weekly AI Implementation Session",
 }
 
 AD_SPEND_WHY = None
 
 CLOSING_QUOTE = None
 
+# ── Slide 6 — What Happens Next (the growth roadmap) ──────────────
 ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
      "products": ["Managed Operations Tier 1", "AI Workforce Pro – Starter"],
-     "items": ["Quarterly planning and core systems", "Weekly group coaching calls",
-               "AI Workforce Pro seats for your team", "A weekly AI Implementation Session"],
-     "unlocks": "A firm that runs on written steps, with AI help on the routine work."},
-    {"phase": "Operational Scale", "when": "Once managers lead the day-to-day work",
-     "products": ["Managed Operations Tier 2"],
-     "items": ["Expanded project support for delegation", "Tracking and accountability systems",
-               "Guidance for managers on leading the team"],
-     "unlocks": "A team that performs without you in every meeting."},
-    {"phase": "Optimize", "when": "Once you want decisions on clear numbers and AI",
-     "products": ["Fractional CFO", "Fractional CTO"],
-     "items": ["A monthly review of where profit goes", "A Fractional CTO to lead the AI rollout"],
-     "unlocks": "Clear numbers and a lead for AI, so big decisions rest on facts."},
+     "items": ["A written workflow for new inquiries",
+               "Quarterly planning and a meeting rhythm",
+               "AI tools in your team's hands, with weekly help"],
+     "unlocks": "A firm with clear systems and AI help, so work keeps moving without you in every step."},
+    {"phase": "Get Found", "when": "Once inquiries have a clear path into the firm",
+     "products": ["Web + SEO"],
+     "items": ["A website built around practice area pages",
+               "SEO content and Google Business Profile set-up",
+               "Monthly website edits"],
+     "unlocks": "A website built so people who search for your services can find you and reach you easily."},
+    {"phase": "Optimize", "when": "Once your team is using AI and wants a dedicated lead",
+     "products": ["Fractional CTO"],
+     "items": ["A Fractional CTO leading your AI rollout",
+               "Sessions with the fCTO",
+               "Skills and automations set up for your firm"],
+     "unlocks": "AI set up around your firm's routine work, so your time goes to clients and cases."},
 ]
 
+# ── ProfitOS slides (ignored: no Fractional CFO or Bookkeeping in the package) ──
 PROFITOS_GOALS = []
 PROFITOS_WHY = None
-
 
 # ═══════════════════════════════════════════════════════════════════
 # LAYOUT ENGINE — DO NOT MODIFY BELOW THIS LINE
