@@ -1,0 +1,432 @@
+GALLIUM LAW — GROWTH AUDIT RESEARCH NOTES
+Prepared for: Molly Hough (contact on HubSpot; listed on the firm's website as Attorney/Patent Agent)
+Sales Rep: Michael Kopp
+Proposal Call Date: December 4, 2026 (2026-12-04T17:00:00Z)
+URL: https://galliumlaw.com (trigger URL; confirmed live and correct)
+Research run: December 2, 2026
+
+METHODOLOGY NOTE: This pass used web fetch, web search, direct HTTP requests, a local
+headless Chrome (to render Google Maps and the Meta Ad Library) and a local Lighthouse
+run. Google Search result pages (organic results, ad units, LSA) are blocked by a captcha
+for automated browsers and could not be read. The PageSpeed Insights API returned HTTP 429
+(daily quota exhausted) on repeated tries, so PageSpeed scores come from a local
+Lighthouse run instead (see STEP 1). Google Maps listing/result cards rendered normally and
+are the source of every review count below tagged [confirmed via Google]. The Maps
+searches were run from a US datacenter location with the city named in the query; they are
+Google Maps result lists, not the Google Search local 3-pack, so ordering may differ from
+what a searcher in Minnesota sees.
+
+TRANSCRIPT NOTE: No discovery call has happened. The trigger's transcript field is:
+"No Fathom transcript available — proposal call scheduled for 2026-12-04." There is no
+full verbatim transcript and no AI summary. Every STEP 9 field that normally comes from the
+call is therefore unavailable (never asked), not "unstated by the prospect". Nothing below
+is inferred from HubSpot or from the website as if it were said on a call. HubSpot
+revenue, headcount, city and state were all "Unknown" in the trigger.
+
+Real-firm check: Gallium Law is a real, operating IP firm — live site, named attorneys,
+founding principal Wes Schwie (registered patent attorney, MN and PA bars), a Google
+Business Profile, a USPTO trademark record ("GALLIUM LAW", Schwie Law, LLC, serial
+90620010). The trigger's firm_name_check notes two HubSpot contacts named Molly Hough; the
+Gallium Law one is the right record — Molly Hough is listed on galliumlaw.com/our-team/ as
+an Attorney/Patent Agent at Gallium Law.
+
+================================================================
+STEP 1 — WEBSITE RESEARCH
+================================================================
+- Website URL confirmed live: yes (https://galliumlaw.com returns HTTP 200; WordPress site)
+- Last redesign date or estimated age: not published. Footer reads "© 2026 Gallium Law";
+  blog is active (see below). Exact redesign date not found.
+- Mobile responsive: yes — viewport meta tag present (width=device-width,
+  initial-scale=1.0) and a collapsing navigation menu with a toggle was observed.
+- Homepage headline: "Intellectual Property, Down to a Science" (page title: "Gallium Law:
+  Award-Winning Intellectual Property Law Firm")
+- CTA above fold: yes — two buttons, "Practice Areas" and "Get In Touch"
+- Contact form location: dedicated contact page, linked from navigation and footer (no
+  form on the homepage above the fold)
+- Live chat present: not observed (no chat widget scripts found in the homepage source)
+- Attorney bio present: yes — /our-team/ lists 11 people and individual bio pages exist
+  (e.g. /our-team/wes-schwie/)
+- Video present: not observed on the homepage in the fetched content (a Vimeo reference
+  appears once in the page source, but no video was confirmed as a visible element)
+- Blog present: yes — latest post October 7, 2026 ("How AI Is Changing Amazon IP
+  Enforcement (and What Brand Owners Need to Know)"); prior posts September 17, 2026 (two),
+  August 24, 2026 and August 17, 2026 (dates read from the site's WordPress data).
+  Topics are mostly Amazon IP enforcement/defense.
+- Testimonials: 15+ client testimonials on the homepage, dated July 2023 – September 2025.
+- Office on the website: Wayzata, MN — 985 Lake Street East, Suite 36, Wayzata, MN 55391;
+  phone 651-256-9480. The About page also says the firm is "fully remote" with team members
+  "in different locations and time zones". Serves clients nationwide.
+- Practice areas on the website: Patents, Trademarks, Amazon IP (enforcement and defense,
+  APEX), Due Diligence & Opinions, Licenses & Transactions, Litigation, MedTech (medical
+  device patents), Portfolio Management & Strategy, Start-Up Consulting; copyrights are
+  also mentioned.
+- Geo-targeting landing pages: none observed. The firm is national/remote rather than
+  locally bound, so city landing pages are not the expected pattern.
+- Team per /our-team/ (website, not transcript): 11 people — 8 listed as Attorney/Patent
+  Agent (Molly Hough, Wes Schwie, Jacob Panangat, Erin Kaprelian, Isabel Fox, Justin
+  Schwechter, Nam Nguyen, Mike Bakke) and 3 as Paralegal/Admin (Anny Derrico, Isha Dahal,
+  Tiana Weiss). Which of the 8 are attorneys vs. patent agents is not shown.
+
+PageSpeed (pagespeed.web.dev / API): UNAVAILABLE — the PageSpeed Insights API returned
+HTTP 429 (quota exceeded) on every attempt (2 rounds, mobile and desktop).
+Substitute measurement: local Lighthouse 12 run from the audit runner on December 2, 2026
+(same engine PageSpeed uses, but not the PageSpeed service and without its field data;
+numbers can differ a few points from pagespeed.web.dev):
+- PageSpeed mobile score: 62 (Lighthouse performance, mobile emulation; FCP 3.2 s, LCP 3.2 s,
+  Total Blocking Time 960 ms, CLS 0.089)
+- PageSpeed desktop score: 95 (Lighthouse performance, desktop preset; FCP 1.0 s, LCP 1.0 s,
+  TBT 20 ms, CLS 0.044)
+Label these "Lighthouse (local run)" if cited; seller can confirm on pagespeed.web.dev.
+
+================================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+================================================================
+Two Google Business Profile listings exist for the firm:
+
+Listing A (primary, St. Paul):
+- GBP found: yes — "Gallium Law", 445 Minnesota St #1500 (Floor 2, Town Square Complex),
+  St Paul, MN 55101; phone (651) 256-9480; website galliumlaw.com; hours Mon–Fri 9–5.
+- Star rating: 5.0 [confirmed via Google]
+- Total review count: 44 [confirmed via Google] (read from the Maps panel on Dec 2, 2026)
+- Most recent review date: about 2 months ago (shown as "2 months ago" — Andreas Schmalz;
+  panel is sorted by relevance, so this may not be the newest review; other visible
+  reviews are "7 months ago" and "Edited 5 months ago"). Exact dates not shown.
+- Owner responds to reviews: yes (replies seen on the visible reviews, including a mixed one)
+- Primary category: Patent attorney
+- Photos active: not observed — the panel showed only "Add photos & videos" and no photos
+  in the limited headless view. Seller should confirm.
+- Posts active: not observed (no posts section shown in the limited view)
+- Review themes shown by Google: "knowledgeable team" (18 mentions), "ip law" (14),
+  "understanding of issues" (9), "provisional patent application", "ip counsel",
+  "design patents", "responsive team".
+
+Listing B (Wayzata — the address on the website):
+- GBP found: yes — "Gallium Law", Patent attorney, 985 Lake St E, Wayzata, MN 55391.
+- Star rating / review count: none shown [confirmed via Google — the listing displayed no
+  rating or review count]
+- Phone, hours, website and photos: none shown on the listing (only "Add place's phone
+  number", "Add hours", "Add website", "Add photos & videos" prompts). It looks like an
+  unclaimed or bare listing. Seller should confirm who controls it.
+
+Cross-listing note: the website and its structured data show the Wayzata address
+(985 Lake Street East, Suite 36), but the full GBP, MadePatents, catalog.lawyer and
+other directories show St. Paul (445 Minnesota St #1500). The firm describes itself as
+fully remote. This is a real NAP inconsistency (address) with the phone number consistent
+at 651-256-9480.
+
+================================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+================================================================
+Source for every count below: Google Maps result cards, [confirmed via Google], read
+Dec 2, 2026. These are Maps list results, not the Search 3-pack (see methodology note).
+"no rating shown" means Google displayed no stars/review count on that card.
+
+Practice Area 1: Patents
+- Search 1 "patent attorney Wayzata MN": firm appears yes (Wayzata listing B, no rating
+  shown, 3rd in list) — others: Schroeder & Siegfried PA (4.0, 2 reviews), DMK Intellectual
+  Property Law PLLC (no rating shown)
+- Search 2 "patent attorney Minneapolis MN": firm appears not observed in the 6 results —
+  Westman, Champlin, and Koehler, PA (5.0, 12), Mighty Marks (4.8, 31), Seager Tufte &
+  Wickhem LLP (5.0, 1), Kaufhold & Dix Patent Law (5.0, 31), DBC Law Group (no rating
+  shown), Patterson Thuente IP (4.3, 3)
+- Search 3 "patent attorney St Paul MN": firm appears yes — 2nd (Listing A, 5.0, 44).
+  Others: Johnson & Phung (4.9, 41), Kunkle Trademark and Legal (5.0, 44), Campbell IP
+  Law LLC (no rating shown), PLOEN LAW FIRM (5.0, 3), Lund IP (5.0, 1), Westman, Champlin,
+  and Koehler (5.0, 12), Grumbles Law PLLC (5.0, 2), Kaufhold & Dix (5.0, 14 and 5.0, 31)
+- Search 4 "medical device patent attorney Minnesota": firm appears yes — 4th (5.0, 44).
+  Others: Westman, Champlin, and Koehler (5.0, 12), Kaufhold & Dix (5.0, 31 and 5.0, 14),
+  Johnson & Phung (4.9, 41), Vidas, Arrett & Steinkraus, P.A. (4.6, 13)
+
+Practice Area 2: Trademarks
+- Search 1 "trademark attorney Minneapolis MN": firm appears not observed in the 6
+  results — Madison Trademark Solutions (5.0, 3), Mighty Marks (4.8, 31), USA Trademark
+  Lawyer (no rating shown), Westman, Champlin, and Koehler (5.0, 12), Kunkle Trademark and
+  Legal (5.0, 44), Johnson & Phung (4.9, 41)
+- Search 2 "trademark attorney St Paul MN": firm appears yes — 3rd (5.0, 44). Others:
+  Johnson & Phung (4.9, 41), Kunkle Trademark and Legal (5.0, 44), PLOEN LAW FIRM (5.0, 3),
+  Campbell IP Law LLC (no rating shown), Eggink & Eggink (no rating shown)
+- Search 3 "trademark attorney Wayzata MN": firm appears yes (Wayzata listing B, no rating
+  shown, 3rd). Others: Schroeder & Siegfried PA (4.0, 2), DMK IP Law PLLC (no rating shown),
+  Kaufhold & Dix (5.0, 31), Perry & Perry PLLP (4.5, 4), Vidas, Arrett & Steinkraus (4.6,
+  13), Martine Law, PLLC (4.4, 8), AND Law Offices, PLLC (4.9, 98), Signature Law, PLLC
+  (4.9, 69)
+- Search 4 "intellectual property lawyer Minneapolis MN": firm not observed in the 6
+  results — Madison Trademark Solutions (5.0, 3), Mighty Marks (4.8, 31), Westman,
+  Champlin, and Koehler (5.0, 12), Kunkle Trademark and Legal (5.0, 44), Fish &
+  Richardson P.C. (5.0, 6), Seager Tufte & Wickhem LLP (5.0, 1)
+
+Practice Area 3: Amazon IP (national niche, no city)
+- Search 1 "Amazon IP lawyer": firm appears yes — 5th (5.0, 44). Others: ZarleyConley
+  (5.0, 22), Hamilton IP Law, PC (5.0, 2 and 5.0, 1), AMZ Sellers Attorney (4.7, 207),
+  Rosenbaum & Segall, P.C. (4.9, 1,134)
+- Search 2 "Amazon seller trademark lawyer": firm appears not observed in the 3 results —
+  AMZ Sellers Attorney (4.7, 207), Trademark Lawyer Law Firm, PLLC (4.9, 145), Indie Law, A
+  Trademark Law Firm (4.9, 227)
+- Search 3 "Amazon brand registry attorney": no results rendered (not observed)
+
+Summary: in the St. Paul and medical-device searches the firm's 44 reviews tie for the
+most reviews in the list. It does not appear in the Minneapolis-named searches, and its
+Wayzata listing has no reviews. In the national Amazon IP niche, larger-review firms exist
+(Rosenbaum & Segall, Indie Law, AMZ Sellers Attorney, Trademark Lawyer Law Firm).
+
+================================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+================================================================
+All read from Google Maps cards on Dec 2, 2026. Gallium's own count (44, 5.0) is higher
+than or equal to every local Minnesota IP competitor below.
+- Competitor 1: Kunkle Trademark and Legal — reviews: 44 [confirmed via Google] — rating:
+  5.0 [confirmed via Google]
+- Competitor 2: Johnson & Phung (Twin Cities Patent & Trademark Attorneys) — reviews: 41
+  [confirmed via Google] — rating: 4.9 [confirmed via Google]
+- Competitor 3: Kaufhold & Dix Patent Law — reviews: 31 (second listing 14) [confirmed via
+  Google] — rating: 5.0 [confirmed via Google]
+Other named Minnesota IP firms: Mighty Marks (4.8, 31), Westman, Champlin, and Koehler
+(5.0, 12), Schroeder & Siegfried PA, Wayzata (4.0, 2), DMK IP Law PLLC, Wayzata (no rating
+shown) — all [confirmed via Google].
+Amazon IP niche (national): Rosenbaum & Segall, P.C. 4.9 / 1,134; Indie Law 4.9 / 227;
+AMZ Sellers Attorney 4.7 / 207; Trademark Lawyer Law Firm, PLLC 4.9 / 145; ZarleyConley
+5.0 / 22 — all [confirmed via Google]. These firms outrank Gallium on review volume.
+Gallium is not outnumbered by any named Minnesota competitor.
+
+================================================================
+STEP 5 — DIRECTORY LISTINGS
+================================================================
+- MadePatents: listed, St Paul address, rating "5" from 43 reviews, MadePatents Rating
+  9.4 "Superb" [UNCONFIRMED — sourced from MadePatents, not independently confirmed via
+  Google; its review count tracks the Google listing].
+- catalog.lawyer: listed, St. Paul, MN (no rating read).
+- G2 Crowd: a search snippet claims 4.4/5 [UNCONFIRMED — sourced from a search-result
+  snippet, not opened].
+- ZoomInfo: company profile exists (no data used).
+- Justia: no Gallium lawyer profile found; Justia shows a USPTO trademark record "GALLIUM
+  LAW" (Schwie Law, LLC). Justia lawyer directory pages for Minnesota patents list other
+  firms.
+- Avvo: no Gallium Law or Wes Schwie profile found via Avvo search (checked through a
+  fetch of Avvo's search page).
+- FindLaw, Martindale-Hubbell: not found in search results (not directly opened).
+- Yelp: not observed — Yelp returned HTTP 403 to the fetch.
+- LinkedIn: Wes Schwie profile exists ("Patent Attorney at Gallium Law").
+- UMN Law news (June 11, 2024): "Minnesota Law Patent Students Find Careers at Gallium Law".
+- NAP: phone consistent (651-256-9480). Address inconsistent — website/structured data
+  show Wayzata (985 Lake Street East, Suite 36); GBP, MadePatents and catalog.lawyer show
+  St. Paul (445 Minnesota St #1500). A second, bare GBP exists for the Wayzata address.
+- Geo-targeting landing pages for surrounding cities: none observed.
+
+================================================================
+STEP 6 — GOOGLE ADS
+================================================================
+Google Search result pages are captcha-blocked for automated browsers, so no ad unit could
+be read for any search. This is "not observed", not an absence finding.
+
+Practice Area 1: Patents
+- Firm ads observed: not observed (Google SERP blocked)
+- Named local competitors running ads: not observed (Google SERP blocked)
+Practice Area 2: Trademarks
+- Firm ads observed: not observed (Google SERP blocked)
+- Named local competitors running ads: not observed (Google SERP blocked)
+Practice Area 3: Amazon IP
+- Firm ads observed: not observed (Google SERP blocked)
+- Named competitors running ads: not observed (Google SERP blocked)
+Seller should check these searches live: "patent attorney Minneapolis", "patent attorney
+St Paul", "trademark attorney Minneapolis", "Amazon IP lawyer".
+
+================================================================
+STEP 7 — LOCAL SERVICE ADS
+================================================================
+- Firm appears in LSA: not observed (Google SERP blocked). Whether LSA is offered for
+  patent/trademark searches was not checked.
+- Google Screened: not observed
+- LSA review count: not applicable / not observed
+- Named local competitors in LSA: not observed
+
+================================================================
+STEP 8 — META ADS
+================================================================
+Meta Ad Library (facebook.com/ads/library, US, active ads, keyword search) rendered in
+headless Chrome on Dec 2, 2026.
+- Firm has active ads: not observed — search "gallium law" returned "No ads match your
+  search criteria". Keyword search, not a page-ID lookup; the firm may advertise under
+  another page name.
+- Named local competitor 1 (Johnson & Phung): keyword search returned ~3,000 results, which
+  are generic keyword matches. Whether any belong to the firm's own page was not verified
+  — not attributed.
+- Named competitor 2 (AMZ Sellers Attorney, national Amazon IP niche): keyword search
+  returned ~18 results with start dates Oct 16–19, 2026; attribution to the firm's own page
+  was not verified (the page name was not read) — not attributed.
+- Kunkle Trademark and Legal: lookup timed out; not observed.
+
+================================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+================================================================
+Transcript source: none. No discovery call has occurred (proposal call is December 4,
+2026). There is no full transcript and no Fathom AI summary. No quotes exist. Everything
+below marked "not stated" was never asked, and /audit-write must not treat any default
+as a call figure.
+
+- Practice areas confirmed: not from a call. Website (STEP 1): Patents, Trademarks,
+  Amazon IP, Due Diligence & Opinions, Licenses & Transactions, Litigation, MedTech,
+  Portfolio Management & Strategy, Start-Up Consulting. HubSpot practice area:
+  "Intellectual Property".
+- Current lead sources: not stated — no call. (Observed: active blog, 15+ website
+  testimonials, a 44-review GBP; no ads observed.)
+- Ads ever run: not stated — no call. Google Ads not observed (SERP blocked); Meta not
+  observed.
+- Firm identity check: matches — trigger "Gallium Law" matches the website and Google
+  listings; contact Molly Hough is listed on the firm's team page. (HubSpot has a second,
+  unrelated "Molly Hough" contact at JurisConsult Institute LLC; the Gallium Law one was
+  used.)
+- Team size: not stated on a call. Website /our-team/: 11 people — 8 attorney/patent agent
+  roles and 3 paralegal/admin.
+- Team size (total headcount): 11
+- Annual revenue (gross / case value): not stated
+- Annual revenue (net / take-home / collected): not stated
+- Revenue (annual, best estimate): not stated
+- Fee structure: not stated — no call. (Reviews mention "reasonable" pricing and "more
+  manageable prices"; no fee model found on the website.)
+- Revenue goal: not stated, use 2x current revenue (current revenue also not stated, so
+  not computable)
+- Average case value: not stated
+- Current close rate: not stated — default to 15% (pre-call default only)
+- Number of locations: 1 if not mentioned — website lists one office (Wayzata) but GBP
+  uses St. Paul; the firm is described as fully remote. Confirm on call.
+- Spanish campaign needed: not stated (nothing on the website suggests it)
+- Dominant buying motive: not stated — no call. No inference possible; Wes Schwie's bio
+  mission ("accessible pathway for all to intellectual property") is marketing copy, not a
+  personal motive. Ask on the call.
+- Any profitability claims made by prospect: none stated
+- Any claims about case types or practice areas: none stated
+- Stated call focus / product interest: NOT YET KNOWN — no call has occurred and HubSpot
+  gave only a booked proposal call. Seller must say what the call is about; do not default
+  to "standard marketing/growth".
+- Primary engagement: not stated
+- Products discussed on call: none
+- Lead-gen gap stated: no — no call, nothing asked
+- Existing marketing/SEO/ad vendor engagements: none stated
+- Budget constraints stated: none stated
+- Bookkeeping volume: not stated; trust account: not stated
+- Financial goals stated (for the ProfitOS slides): none stated
+
+Investment inputs (client-stated only; no call):
+- Ad spend practice area: Other (intellectual property — patents/trademarks/Amazon IP;
+  classification only, nothing stated)
+- Geo market tier: Tier 2 (Minneapolis–St. Paul metro — GBP St. Paul, website Wayzata;
+  national/remote firm so the tier is a location assumption)
+- Market competitiveness: Medium (local Minnesota IP competitors have thin review
+  counts — see STEP 3/4 — but the Amazon IP niche includes firms with 145–1,134 reviews;
+  ad data unobserved)
+- Current monthly ad spend (stated): not stated
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): not stated
+- Close rate (stated): not stated
+- Referral share of cases (stated): not stated
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes: none — no call and no transcript.
+
+================================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+================================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: unknown — no call. Research observations (below) point only to
+a possible marketing/visibility focus; this is not a recommendation.
+Headline KPI: none — no number said on a call
+  KPI status: none usable — qualitative pain point used: none stated by the client
+  Why this KPI: no call; seller to ask for cost per signed matter, new matters a month and
+  the share from referrals vs. other channels
+Supporting figures (0–3): none
+Client-stated goal for this KPI: none stated
+KPI quotes (2–4, verbatim, client only): none on the call
+Client's why (verbatim, client only): none on the call
+Cost of inaction (verbatim, client only): none on the call
+Legacy Staircase discussed: no
+Diagnosis (3–4 causes, biggest first; research observations only):
+  1. Google profile split across two listings, with the Wayzata one empty — evidence:
+     Wayzata GBP shows no rating, phone, hours, website or photos; website lists Wayzata
+     while the 44-review GBP is St. Paul — source: research: STEP 2/5, read live on Google
+     Maps Dec 2, 2026 — fixed by: Full Service Marketing (local SEO / GBP cleanup)
+     Target basis: none — flag for seller
+  2. Slow mobile site — evidence: Lighthouse mobile performance score 62 (LCP 3.2 s, Total
+     Blocking Time 960 ms) vs desktop 95 — source: research: STEP 1, local Lighthouse run
+     Dec 2, 2026 (PageSpeed API unavailable) — fixed by: Full Service Marketing (website
+     performance)
+     Target basis: none — flag for seller
+  3. Not seen in Minneapolis-named Maps searches — evidence: firm absent from "patent
+     attorney Minneapolis MN", "trademark attorney Minneapolis MN" and "intellectual
+     property lawyer Minneapolis MN" results, while present in St. Paul and
+     medical-device results — source: research: STEP 3, Google Maps list — fixed by: Full
+     Service Marketing (local SEO)
+     Target basis: none — flag for seller
+Plan inputs:
+  - Fractional CTO / AI Workforce Pro: none stated
+  - Managed Operations: none stated
+  - FCFO / bookkeeping: none stated
+Alternate KPI (if the seller changes the package): none
+Seller should confirm on the next call:
+  - What the Dec 4 proposal call is about (marketing, operations, AI, finance) — no
+    discovery call or transcript exists
+  - Revenue (annual), revenue goal, average matter value, fee model (flat / hourly /
+    mixed), referral share, close rate, current lead sources, any ads run
+  - Who controls the Wayzata Google listing and which address (Wayzata, St. Paul, remote)
+    is the firm's real public address
+  - Whether the firm runs Google Ads / LSA now (Google SERP could not be checked) and
+    whether it runs Meta ads under another page name
+  - GBP photos and posts (not observed in the limited view); the exact date of the newest
+    review
+  - Headcount: 11 per website; attorneys vs. patent agents not distinguished
+  - Pagespeed numbers on pagespeed.web.dev (Lighthouse local run: mobile 62, desktop 95)
+  - Dominant buying motive and what the firm wants its life or growth to look like
+
+================================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+================================================================
+Score: 4 (boundary with 3). Basis: locally, Gallium's 44 Google reviews at 5.0 tie or beat
+every named Minnesota IP competitor, so the local market is relatively quiet. The score
+rises above 3 because (a) the firm is absent from Minneapolis-named Maps searches and its
+Wayzata listing is empty, and (b) the Amazon IP niche the firm blogs about has firms with
+145–1,134 reviews. Competitor ad activity was not observable, so this does not reflect ads.
+Named competitor threats:
+  - Johnson & Phung (Twin Cities) — 4.9 stars, 41 reviews [confirmed via Google]; appears
+    in St. Paul, Minneapolis and medical-device results
+  - Kunkle Trademark and Legal — 5.0 stars, 44 reviews [confirmed via Google]; ranks above
+    Gallium in St. Paul and Minneapolis trademark results
+  - Rosenbaum & Segall, P.C. — 4.9 stars, 1,134 reviews [confirmed via Google]; far larger
+    review base in the national Amazon IP niche
+Dynamic sentence: "A score of 4 means competitors have meaningful advantages in one or
+more areas and are pulling ahead. You are not invisible yet — but the window to close the
+gap is narrowing. Every month without action is a month they extend their lead."
+
+================================================================
+PASS 2 — VERIFICATION CHECKLIST
+================================================================
+[x] Every number matches observed data (GBP, competitors via Google Maps; Lighthouse
+    local run; blog dates from the site's WordPress data)
+[x] No competitor cited as dominating has fewer reviews than the prospect among local MN
+    firms; only national Amazon IP firms (Rosenbaum & Segall etc.) exceed Gallium's 44
+[x] Every review count/rating carries a verification tag (Google Maps = confirmed via
+    Google; MadePatents and G2 = UNCONFIRMED)
+[x] Revenue split gross/net: not stated; fee structure not stated (no call)
+[x] Every ad section covers all three practice areas (Patents, Trademarks, Amazon IP);
+    Google/LSA not observable
+[x] No section says "you are not running ads" — only "not observed"
+[x] No profitability/business claim without a transcript — none made
+[x] Competitors are specific named firms only
+[x] PageSpeed: the PageSpeed service was unavailable; real numbers from a local Lighthouse
+    run (62 / 95) are labelled as such
+[x] DBM: not stated; flagged for the seller
+[x] Revenue goal: not stated (flagged)
+[x] Close rate: not stated — 15% default flagged as a pre-call default
+[x] Average case value: not stated
+[x] Stated call focus recorded as NOT YET KNOWN; not defaulted to "standard"
+[x] Primary engagement / Products discussed / Lead-gen gap filled in the exact format
+[x] Revenue (best estimate) "not stated"; Team size (total headcount) 11
+[x] Firm identity check filled in — matches
+[x] Existing vendor engagements and budget constraints: none stated
+[x] Investment inputs filled in the exact format; none estimated from the client
+[x] Nothing fabricated; unobserved items listed for the seller in STEP 9B
+[x] Client's why, Cost of inaction, Legacy Staircase: none on the call / no
+[x] STEP 9B: KPI status none usable (no call)
+[x] No STEP 9B figure was computed or UNCONFIRMED; each cause has source and Target basis
+
+END OF RESEARCH NOTES.
