@@ -24,7 +24,7 @@
   "firm_identity_check": "matches. Trigger \"Griffin Law PLLC\" = website, FindLaw, Avvo and",
   "package_source": "rules",
   "package_override": null,
-  "needs_seller_input": true,
+  "needs_seller_input": false,
   "revenue_only_option": {
     "marketing_tier": "Starter",
     "marketing_name": "Full Service Marketing — Starter",
@@ -42,11 +42,11 @@
     "products_discussed": [],
     "lead_gen_gap": null
   },
-  "marketing_tier": null,
-  "marketing_name": null,
-  "marketing_price_bundled": null,
-  "marketing_price_retail": null,
-  "marketing_savings": null,
+  "marketing_tier": "Essentials",
+  "marketing_name": "Full Service Marketing — Essentials",
+  "marketing_price_bundled": 3797,
+  "marketing_price_retail": 3797,
+  "marketing_savings": 0,
   "coaching_name": null,
   "coaching_price_bundled": null,
   "coaching_price_retail": null,
@@ -56,37 +56,137 @@
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 0,
+  "total_bundled": 3797,
   "total_savings": null,
-  "ad_spend_conservative": null,
-  "ad_spend_aggressive": null,
-  "ad_spend_rationale": null,
+  "ad_spend_conservative": 6200,
+  "ad_spend_aggressive": 6200,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+    "aggressive_basis": "20% rule: $680,000 goal × 20% ÷ 12 × 0.85 geo − $3,797 fee = $5,836 → reverse math: not possible (no case value)"
+  },
   "selection_notes": [
     "Call focus unknown (no discovery call found, or Primary engagement not recorded) — no package recommended. Seller must say what the call was about before this can be locked in.",
     "Revenue not stated on the call — HubSpot only has the range \"$180K-$500K\". Using the midpoint ($340,000) for this draft only; confirm actual revenue with the prospect before locking in.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
-    "Managed Operations Tier 1 selected (revenue under $500K)."
+    "Managed Operations Tier 1 selected (revenue under $500K).",
+    "Seller override: Full Service Marketing — Essentials per Slack request on 2026-12-02. Note: firm lists multiple practice areas (criminal defense/DWI, family law) and Essentials normally requires a single practice area and location — seller chose it explicitly.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
   "pricing_mode": "standalone",
-  "bundle_eligible_count": 0,
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
-  "setup_fees": [],
-  "setup_total": 0,
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Essentials",
+      "label": "Video Ads Express Bootcamp",
+      "amount": 497,
+      "waivable": true,
+      "waived": false,
+      "charged": 497
+    }
+  ],
+  "setup_total": 497,
   "investment": {
     "version": 1,
-    "products": [],
-    "monthly_total": 0,
-    "list_total": 0,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Essentials",
+        "charged": 3797,
+        "standalone": 3797
+      }
+    ],
+    "monthly_total": 3797,
+    "list_total": 3797,
     "total_savings": 0,
     "pricing_mode": "standalone",
-    "setup_fees": [],
-    "setup_total": 0,
-    "year_one_total": 0,
-    "year_one_basis": "12 × $0/mo in fees. Ad spend is paid separately to Google and Meta.",
-    "ad_spend": null,
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Essentials",
+        "label": "Video Ads Express Bootcamp",
+        "amount": 497,
+        "charged": 497,
+        "waived": false
+      }
+    ],
+    "setup_total": 497,
+    "year_one_total": 46061,
+    "year_one_basis": "12 × $3,797/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3000
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6200,
+      "aggressive": 6200,
+      "current_stated": null,
+      "cap": 7500,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+      "aggressive_steps": [
+        "20% rule: $680,000 goal × 20% ÷ 12 × 0.85 geo − $3,797 fee = $5,836",
+        "reverse math: not possible (no case value)"
+      ],
+      "year_one_range": [
+        74400,
+        74400
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
     "return": null,
-    "inputs": {},
-    "flags": [],
+    "inputs": {
+      "practice_area": {
+        "value": "Other",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 5,
+        "multiplier": 0.85,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 340000,
+      "revenue_goal": {
+        "value": 680000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": null,
+        "source": "practice-area default (low end)"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": null,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 3797,
+      "ad_spend_cap": 7500
+    },
+    "flags": [
+      "No case value (stated or default) — return projection left out."
+    ],
     "alerts": []
   }
 }
