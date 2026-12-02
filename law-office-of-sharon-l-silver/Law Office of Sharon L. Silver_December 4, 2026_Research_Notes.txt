@@ -1,0 +1,266 @@
+LAW OFFICE OF SHARON L. SILVER — GROWTH AUDIT RESEARCH NOTES
+Sales Rep: Jake Riggs (jake.riggs@smbteam.com)
+Contact: Sharon Silver (sharonsilverlaw@gmail.com, +1 631-467-0700) — HubSpot contact 596701, company 10219392851
+Proposal Call: Friday, December 4, 2026, 5:00 PM Eastern (trigger proposal_call_date 2026-12-04T22:00:00Z)
+Discovery Call: December 2, 2026 (71 minutes, Fathom recording 209006861)
+Research Date: December 2, 2026
+Friendly name: law-office-of-sharon-l-silver
+URL: https://www.suffolkinjurylaw.com (trigger URL) — resolved and loaded; used as given. The firm's old domain is sharonsilverlaw.com (see STEP 1).
+
+============================================================
+READ FIRST — SELLER FLAGS
+============================================================
+1. SPEAKER TAGS IN THE FULL TRANSCRIPT ARE UNUSABLE. Every line is tagged "Jake Riggs [SMB Team]", including Sharon's, her husband's and Tony's. Every quote below was attributed by content (the firm's own details, who asked and who answered) and is marked "[speaker tag says Jake Riggs — read as Sharon Silver]". Lines whose speaker could not be proven were left out.
+2. CALL FOCUS WAS MARKETING. Sharon's own first ask was to be "recognized by artificial intelligence" (ChatGPT and AI search). The seller steered the plan to Google Local Service Ads (LSAs) plus a website rebuild, saying organic search and AI ads are "not there yet". Sharon accepted that ("You're smart") and said "You sold me. So the only issue is the numbers." The proposal should address her AI-visibility concern directly so it does not feel dropped.
+3. BUDGET GAP IS THE MAIN OBJECTION. Sharon: "I really don't want to spend more than $1,500 a month." The seller said Google's LSA minimum for accident and injury in her market is $2,000 a month (seller, 01:06:38) and encouraged "at least double that to start with". The seller also floated $10,000 a month for search ads (pitch math, not a quote); Sharon: "I couldn't do that number." She then said she would put "a hell of a lot more" in if results show. The Fathom summary says SMB Team recommends starting at $4,000 a month; the verbatim transcript only says "at least double" the $2,000 minimum. Seller to confirm what number goes in the proposal.
+4. SELLER PROMISES FROM THE CALL: (a) go to the LSA team and estimate the monthly ad spend needed for 8–10 cases a month; (b) prepare the proposal with SMB Team fee plus Google ad spend; (c) send the calendar invite with Zoom for Dec 4 at 5:00 PM ET; (d) check the SMB Team client list for other New York firms (Sharon asked whether SMB Team represents competitors; seller said "at least a handful of New York firms for sure" and "I'll look and see"). Sharon's to-do: check her Consumer Buzz contract and her exit options.
+5. REVENUE FIGURE IS SOFT. Sharon said "I think last year was over half a million… that's what my accountant told me. It was last year or the year before." She also said "this year was pretty much flat" while earlier saying "very slow". Gross vs net not distinguished. Seller to confirm.
+6. WEBSITE SITUATION IS MESSY AND PARTLY STILL BROKEN (STEP 1). On the call the Google listing's website link first took the seller to the old site, then to the new one after a refresh. Today: the Google listing's Website button points to https://suffolkinjurylaw.com/, which 301-redirects to the new site, but (a) the old domain sharonsilverlaw.com is a frameset that loads suffolkinjurylaw.com, not a redirect, and (b) the old site's pages still answer on the bare domain suffolkinjurylaw.com, including /divorce-law/ and an attorney profile titled "Your Trusted Suffolk Lawyer for Divorce, Personal Injury…", and Google has them indexed. Sharon told the seller she does not want divorce work ("I don't want to do that anymore").
+7. NOT OBSERVED OR TOOL-LIMITED (written as such below and listed in STEP 9B): PageSpeed web UI and API (daily quota exhausted — Lighthouse scores below were run locally instead); Meta Ad Library (page would not render for an automated browser); Google ad results on desktop; the Google Screened badge. Google results were read through a headless browser whose location resolves to Iowa, so every local search names Islandia, Suffolk County or Long Island in the query; the 3-pack for a person standing in Islandia may differ.
+8. DUPLICATE VENDOR NAMES. The new site footer says "Powered by Consumr Buzz" (consumrbuzz.com); the call calls them "Consumer Buzz". The old site credits Speakeasy Marketing Inc. Sharon: "Speakeasy? Oh, that was the first website, yeah." (00:20:19, tag-shifted).
+
+============================================================
+STEP 1 — WEBSITE RESEARCH
+============================================================
+Sources: live fetch of https://www.suffolkinjurylaw.com on December 2, 2026 (WebFetch for page reading; curl for raw HTML and redirects), Lighthouse run locally.
+- Website URL confirmed live: yes — https://www.suffolkinjurylaw.com returns 200; https://suffolkinjurylaw.com 301-redirects to https://www.suffolkinjurylaw.com/.
+- Old domain: sharonsilverlaw.com (and www) returns 200 with a one-line HTML frameset (title "Law Office of Sharon L. Silver", meta "Personal Injury Attorney") that loads https://suffolkinjurylaw.com in a frame. That is a frame, not an HTTP redirect. Sharon's husband described the intended setup as a URL redirect (00:18:42, tag-shifted).
+- Old site still reachable: https://suffolkinjurylaw.com/divorce-law/ returns 200 (page title "Divorce Law", served by Sucuri; credits speakeasymarketinginc.com). https://suffolkinjurylaw.com/attorney-profile/sharon-l-silver-esq/ returns 200 with a "Divorce" nav entry per WebFetch; Google lists that page titled "Sharon L. Silver, Esq.: Your Trusted Suffolk Lawyer for Divorce, Personal Injury, Car Accidents & More". The same path under www returns 404. A site: search for "suffolkinjurylaw.com divorce" returns /divorce-law/, the attorney profile, /client-testimonials/ and /contact-us/ on the bare domain.
+- Last redesign date or estimated age: not found. Footer copyright year 2026; new site is built by Consumr Buzz. On the call the old site was identified as the Speakeasy build and the new one as recently done (speaker unclear).
+- Mobile responsive: yes per WebFetch (not visually tested); Lighthouse mobile score below.
+- Homepage headline (H1): "Suffolk County Personal Injury & Car Accident Lawyer"
+- Page title: "Suffolk Car Accident Lawyer | NY"
+- Meta description: "Injured in an accident? Suffolk County lawyer Sharon L. Silver helps with personal injury & insurance claims. Call today for personalized representation."
+- CTA above fold: yes — "Call Now For A Confidential Case Evaluation (631) 467-0700" and a "Call (631) 467-0700" button
+- Contact form location: bottom of the homepage, "Let's Talk About Your Situation"
+- Live chat present: no (not detected)
+- Attorney bio present: yes — "Meet Sharon L. Silver" on the homepage; About Us page in navigation
+- Video present: no (not detected)
+- Blog present: no — no blog link in navigation; /blog returns 404. A /faq page exists (200), plus Testimonials, Service Areas and Contact pages.
+- Practice-area pages (9): car accident, personal injury, insurance claim, construction accident, slip & fall, DUI accident, property injury, wrongful death, dog bite injury. No divorce or family law on the new site.
+- Geo landing pages: the Service Areas page names Islandia, Central Islip, Ronkonkoma, Smithtown, Hauppauge, Patchogue, Brentwood, Sayville, Babylon, Brookhaven, Islip, Miller Place, Mount Sinai, Lake Grove, Stony Brook, but no dedicated city landing-page links were found in the homepage links (WebFetch; not exhaustively crawled). The homepage HTML also contains template text naming Wisconsin and Minnesota counties (St. Croix, Pierce, Dunn, Washington, Chisago) — 2 raw-HTML hits for those words on the homepage, context not read. Seller may want to ask Consumer Buzz about it.
+- Address/phone on site: 1930 Veterans Memorial Hwy, Suite 7, Islandia, NY 11749; (631) 467-0700.
+- Platform: Consumr Buzz site, not WordPress (no wp-content in the HTML).
+
+PageSpeed (pagespeed.web.dev and its API returned "Quota exceeded … Queries per day" on every try, mobile and desktop, retried twice each). Lighthouse 12.8.2 was run locally in headless Chrome against https://www.suffolkinjurylaw.com/ (performance category). These are real measurements but not the pagespeed.web.dev field/lab report, so a different tool and server location:
+- PageSpeed mobile score: 48 (Lighthouse run locally, Dec 2, 2026, not pagespeed.web.dev)
+- PageSpeed desktop score: 77 (Lighthouse run locally, Dec 2, 2026, not pagespeed.web.dev)
+
+============================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+============================================================
+Read from Google's own local results for "car accident lawyer Islandia NY" and "personal injury lawyer Islandia NY" (headless Chrome, Dec 2, 2026).
+- GBP found: yes — "Law Office of Sharon L. Silver", Islandia, NY
+- Star rating: 4.9 [confirmed via Google]
+- Total review count: 113 [confirmed via Google] (aggregators show other numbers: a search snippet 112; Birdeye 126 total with "Google (125)" on an older snapshot; those are not Google reads and are not used)
+- Most recent review date: not observed (the listing shows a snippet, "I appreciated her prompt responses and clear guidance throughout my case.", no date)
+- Primary category: Personal injury attorney
+- Photos active: not observed (Yelp listing shows 11 photos; that is Yelp, not the GBP)
+- Posts active: not observed
+- Other listing details seen: "25+ years in business", Islandia NY, shown as open 24 hours, phone (631) 467-0700. The listing's Website button points to https://suffolkinjurylaw.com/ (read from the page data), which currently redirects to the new site. On the call the same button first opened the old site, then the new one after a refresh.
+
+============================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+============================================================
+Method: headless Chrome on google.com, one search per keyword, Dec 2, 2026. Location resolves to Iowa, so each query names the place. Pack = the three local results shown first. Every count and rating below was read from Google's local results [confirmed via Google]. Two searches ("slip and fall lawyer Suffolk County NY", "dog bite lawyer Suffolk County NY" on its first try) hit a Google verification page and were retried; slip and fall never loaded.
+
+Practice Area 1: Personal injury / car accidents
+- Search 1 "car accident lawyer Suffolk County NY": firm appears no — pack: Palermo Law: Long Island Car Accident Lawyers (4.9, 251) [confirmed via Google], Rosenberg & Gluck, LLP (4.8, 385) [confirmed via Google], The Odierno Law Firm Accident and Injury Lawyers (4.9, 676) [confirmed via Google]
+- Search 2 "personal injury attorney Suffolk County NY": firm appears no — pack: Hansen & Rosasco, LLP (5.0, 630) [confirmed via Google], Rosenberg & Gluck, LLP (4.8, 385) [confirmed via Google], The Harrison Law Group Personal Injury Lawyers (5.0, 160) [confirmed via Google]
+- Search 3 "car accident lawyer Islandia NY": firm appears yes — first in the pack (4.9, 113) [confirmed via Google]; others: Law Office of Adrienne E. Hayes (5.0, 65) [confirmed via Google], Rappaport, Glass, Levine & Zullo, LLP (4.7, 60) [confirmed via Google]
+- Search 4 "personal injury lawyer Islandia NY": firm appears yes — first (4.9, 113) [confirmed via Google]; Robinson Yablon Cooper & Bonfante, LLP (5.0, 195) [confirmed via Google], Law Office of Adrienne E. Hayes (5.0, 65) [confirmed via Google]
+- Search 5 "truck accident lawyer Suffolk County NY": firm appears no — Palermo Law (4.9, 251) [confirmed via Google], Toresco & Simonelli Attorneys At Law (5.0, 277) [confirmed via Google], Walker & Mackenzie, P.C. (5.0, 191) [confirmed via Google]
+- Search 6 "wrongful death lawyer Suffolk County NY": a local pack did not render in the capture; not observed
+- Search 7 "personal injury lawyer Long Island NY": no local pack rendered (two tries); not observed
+
+Practice Area 2: Dog bite (listed on the site as a practice page; not confirmed by Sharon on the call, seller to confirm)
+- Search 1 "dog bite lawyer Suffolk County NY": firm appears no — Rosenberg & Gluck, LLP (4.8, 385) [confirmed via Google], The Harrison Law Group Personal Injury Lawyers (5.0, 160) [confirmed via Google], Hansen & Rosasco, LLP (5.0, 630) [confirmed via Google]
+- Search 2 "dog bite attorney Long Island NY": firm appears no — Law Office Of Cohen & Jaffe – Long Island Personal Injury Lawyers (4.9, 489) [confirmed via Google], Rosenberg & Gluck, LLP (4.8, 385) [confirmed via Google], Friedman & Simon, L.L.P. (4.9, 469) [confirmed via Google]
+- Search 3: "slip and fall lawyer Suffolk County NY" (a related matter, not a dog bite search) was blocked twice; not observed. A third dog bite search was not completed.
+
+Practice Area 3: Divorce / family law — not a current practice area (Sharon: "Those days are gone… I don't want to do that anymore"). Not searched. Old pages still advertise it (STEP 1).
+
+Pattern: the firm shows first only when the query names Islandia; on county-wide and Long Island queries the pack is filled by firms with 160–676 reviews, none of which is the firm. Sharon on the call: "I want people that don't know the name to find me."
+
+============================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+============================================================
+Read from Google's local results, Dec 2, 2026. The firm has 113 reviews, so none of these is cited as having fewer.
+- Competitor 1: Palermo Law: Long Island Car Accident Lawyers (Hauppauge) — reviews: 251 [confirmed via Google] — rating: 4.9 [confirmed via Google]
+- Competitor 2: Rosenberg & Gluck, LLP (Holtsville) — reviews: 385 [confirmed via Google] — rating: 4.8 [confirmed via Google]
+- Competitor 3: The Odierno Law Firm Accident and Injury Lawyers (Melville) — reviews: 676 [confirmed via Google] (671 in the sponsored unit read on a later query) — rating: 4.9 [confirmed via Google]
+- Competitor 4: Hansen & Rosasco, LLP (Hauppauge) — reviews: 630 [confirmed via Google] — rating: 5.0 [confirmed via Google]
+- Local competitors with FEWER reviews than the firm in Islandia: Law Office of Adrienne E. Hayes (65, 5.0) and Rappaport, Glass, Levine & Zullo, LLP (60, 4.7), both [confirmed via Google]. These are not threats on reviews.
+
+============================================================
+STEP 5 — DIRECTORY LISTINGS
+============================================================
+Sources: Avvo profile (WebFetch), search-result snippets for the rest. Yelp, Justia and Lawyer.com returned HTTP 403 to WebFetch, so their details come from search snippets only.
+- Avvo: claimed profile; rating 7.6; 0 client reviews; practice area shown on the profile PI 100%; address 1930 Veterans Hwy Ste 7, Islandia; phone and website not listed on the profile; licensed since 1988. A search snippet for the same profile lists "personal injury, divorce and separation, contracts & agreements", so the directory data conflicts with the profile page; seller to check.
+- Justia: listed in Islandia personal injury lawyers (search result); snippet mentions Super Lawyers 2014–2020 and Martindale-Hubbell AV; not opened.
+- FindLaw: not found in a targeted search; not checked directly.
+- Yelp: listing exists ("Updated June 2026", 11 photos). Its snippet shows the website as https://sharonsilverlaw.com (the OLD domain) with address 1930 Veterans Memorial hwy Ste 7 and phone (631) 467-0700. Yelp rating and review count not read (403).
+- Birdeye (older snapshot): 126 total reviews, "Google (125)" and "Birdeye (1)"; most recent shown "4 years ago". [UNCONFIRMED — sourced from Birdeye, not independently confirmed via Google]; not used as a figure.
+- Others found in search: Lawyer.com (website shown suffolkinjurylaw.com; practice areas include Personal Injury, Auto Accidents, Medical Malpractice, Wrongful Death; one snippet also lists Divorce and Civil Litigation), Bipper Media (updated Aug 2025), Alignable, Attorney at Law, PersonalInjuryLaw.org, LegalBloom, Manta, Facebook page.
+- NAP consistency: name, address and phone match across the sources read, apart from "Veterans Hwy" vs "Veterans Memorial Hwy" and Avvo's missing phone and website. Website field differs: Yelp = old domain sharonsilverlaw.com, Lawyer.com and Google = suffolkinjurylaw.com.
+- Geo-targeting landing pages for surrounding cities: not found (see STEP 1; seller/Pass 2 should not assume they exist).
+
+============================================================
+STEP 6 — GOOGLE ADS
+============================================================
+Desktop google.com renders showed no ad block on any query tried (0 "Sponsored" labels in every desktop capture). Automated browsers may not be served ads, so this is not proof there are none.
+Practice Area 1: Personal injury / car accidents
+- Firm ads observed: not observed. Sharon confirmed on the call that she does not run paid ads: "No… not yet" (00:11:29, tag-shifted); her only vendor spend then was "Freebird for like a hundred dollars a month… just to put posts on Instagram".
+- Named local competitors running ads (text ads): not observed in desktop captures. Competitors in a Google sponsored Local Services unit are in STEP 7.
+Practice Area 2: Dog bite
+- Firm ads observed: not observed. Named competitor ads: not observed.
+Practice Area 3: Divorce — not applicable (dropped).
+
+============================================================
+STEP 7 — LOCAL SERVICE ADS
+============================================================
+A mobile-style Google render for "car accident lawyer Islandia NY" (Dec 2, 2026) showed a "Sponsored — Car accident lawyers — Islandia" unit with "Message up to 6 lawyers" and "Request multiple opinions". Advertisers listed, in order:
+- The Irwin Law Firm, P.L.L.C. — 5.0, 75 reviews [confirmed via Google] (location not read)
+- Langella & Langella — 4.9, 124 [confirmed via Google] (location not read)
+- Harding Mazzotti, LLP — 4.8, 901 [confirmed via Google] (location not read)
+- Rosenberg & Gluck, LLP (Holtsville) — 4.8, 385 [confirmed via Google]
+- Cellino Law Injury Attorneys — 4.9, 312 [confirmed via Google] (large New York firm; not counted as a local competitor)
+- The Odierno Law Firm Accident and Injury Lawyers (Melville) — 4.9, 671 [confirmed via Google]
+- Hiller Comerford Injury & Disability Law — 4.6, 537 [confirmed via Google] (list continued past the capture; more advertisers likely)
+- Firm appears in LSA: not observed — the firm was not among the advertisers read.
+- Google Screened: not observed (the badge text did not appear in the captured text for any advertiser or the firm).
+- LSA review count for the firm: not applicable (not observed in the unit).
+- Named local competitors in LSA: Rosenberg & Gluck, LLP (385), The Odierno Law Firm (671), plus Langella & Langella (124) and Harding Mazzotti (901) whose offices were not read.
+- Cross-check against the call: the seller quoted the Google minimum for LSA on accident and injury in her market at $2,000 a month (seller, 01:06:38), read from SMB Team's own sheet.
+
+============================================================
+STEP 8 — META ADS
+============================================================
+- Firm has active ads: not observed. The Meta Ad Library (facebook.com/ads/library) loaded only its page shell in headless Chrome and returned no results for the firm name; a competitor query returned an empty page. This is a tool limit, not a finding. Sharon said she has no paid ads; "Freebird" posts to Instagram for about $100 a month (organic posting).
+- Named local competitor 1 (Palermo Law): not observed
+- Named local competitor 2 (Rosenberg & Gluck, LLP): not observed
+
+============================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+============================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview). Speaker tags are unusable (every line tagged "Jake Riggs [SMB Team]"), so every line was attributed by content. Present on the call: Sharon Silver (client, owner-attorney), her husband Phil (not an employee as far as stated; joined for the website discussion), and the seller Jake Riggs; Tony Salvatori (SMB Team) introduced Jake and left at 00:01:40.
+
+- Practice areas confirmed: personal injury, specifically car accidents ("Eight to ten good car accidents per month", Sharon, 00:48:58, tag-shifted). The new site also lists slip & fall, construction, wrongful death, dog bite, DUI accident, property injury and insurance claims. Family law/divorce: dropped by Sharon ("I don't want to do that anymore", 00:12:30, tag-shifted).
+- Current lead sources: "All of my clients seem to be referrals. Lately, I've been getting a lot of calls off of my Google account… I think this week I, I received maybe four calls. To me, that's a lot." (Sharon Silver (client), 00:09:53, tag-shifted); "it's basically referrals in Google" (00:11:09, tag-shifted).
+- Ads ever run: yes, via a past agency — "I paid a fortune to Seven Figure Law, which was nothing more than a ripoff… I was getting calls from all over the country" (Sharon, 00:06:20 and 00:06:35, tag-shifted); "I used to pay $3,500 a month and got absolutely nothing out of it" (01:00:33). Platform not stated; whether the $3,500 included ad spend is not stated. Currently no paid ads: "No… not yet" (00:11:29).
+- Firm identity check: matches — trigger name "Law Office of Sharon L. Silver" matches the site's footer, its Google listing and the call; the firm also trades as Suffolk Injury Law (domain suffolkinjurylaw.com).
+- Team size: Sharon is the only attorney ("small, solo practitioner law practice", Sharon, 00:05:45, tag-shifted) and she has a secretary ("my secretary and I", Sharon, 00:10:18, tag-shifted); her husband helps informally. Past: "two attorneys and six young girls working for me before 9/11, and it was a disaster" (00:45:47) — historic.
+- Team size (total headcount): 2 (Sharon plus one secretary, from the call; seller to confirm there are no other staff)
+- Annual revenue (gross / case value): "over half a million" for last year (Sharon, 01:00:33)
+- Annual revenue (net / take-home / collected): not distinguished from gross
+- Revenue (annual, best estimate): $500,000
+- Fee structure: not stated on the call. Avvo's profile says contingency fee basis (directory, not the client); a PI practice. On the call: "if you have a $25,000 minimum insurance policy, you clear like $8,000" (Sharon, 01:07:59, tag-shifted).
+- Revenue goal: not stated, use 2x current revenue (asked at 01:00:23; Sharon gave last year's revenue and a case-count goal, not a dollar goal)
+- Average case value: about $8,000 — what she said she would clear on a case with a $25,000 minimum policy, the small-case profile she is happy to take; not a stated average across all cases
+- Current close rate: not stated — default to 15%
+- Number of locations: 1 (Islandia, NY)
+- Spanish campaign needed: no (not mentioned)
+- Dominant buying motive: pass the firm to her daughter — "long term, long term, I would love to give my firm to my daughter" (Sharon, 00:49:23, tag-shifted); "hopefully, in, uh, in less than five years, she'll take over" (00:49:56, tag-shifted); "We do want to grow. And you've got my daughter who's next." (01:08:53, tag-shifted). Asked "how much longer do you want to practice law?", Sharon: "Not that long." (00:40:16, tag-shifted). Near-term driver: business fell from "flooded" last year to "very slow" this year (00:03:54).
+- Any profitability claims made by prospect: "I think last year was over half a million, and that wasn't even trying. That's what my accountant told me." (01:00:33); "this year was pretty much flat" (01:00:33); "Last year we were flooded. This year we're very slow." (00:03:54); "if you have a $25,000 minimum insurance policy, you clear like $8,000" (01:07:59). All tag-shifted, read as Sharon.
+- Any claims about case types or practice areas: "Eight to ten good car accidents per month. Even if it's a small policy, I'd be very happy with that." (00:48:58); "it's hard to get the clients now. If it's not based on a referral, it's hard." (00:45:02, tag-shifted, read as Sharon).
+- Stated call focus / product interest: marketing — lead generation. Sharon's own first ask was to be "recognized by artificial intelligence" ("how you can improve my ratings on ChatGPT and all AI", 00:04:25; "I just need to be recognized by artificial intelligence", 00:05:27; both tag-shifted). The seller proposed Google LSAs plus a website rebuild instead. Standard marketing/growth discovery; no Fractional CTO, coaching or finance work was proposed. The seller mentioned Fractional CFO only as an example of another client.
+- Primary engagement: marketing
+- Products discussed on call: Full Service Marketing
+- Lead-gen gap stated: yes — "I want people that don't know the name to find me. And that's, that's where the issue is." (Sharon, 00:14:00, tag-shifted)
+- Existing marketing/SEO/ad vendor engagements: Consumer Buzz (consumrbuzz.com) built and runs the new website — "I don't know if my, if I'm a month to month. I'll have to look into it. I think I'm a month to month." (Sharon, 00:38:56, tag-shifted); "Freebird" (name as transcribed [transcript unclear]) at about $100 a month for Instagram posts (00:11:29); Speakeasy Marketing built the first/old site ("that was the first website", 00:20:19); a person who worked on the DNS and domains ("we had somebody working on the DNS", 00:18:35, speaker unclear, likely her husband); Seven Figure Law is finished ("Now they're operating under a different name. Same owner.", 00:06:20). Domain and DNS are on GoDaddy ("everything's on GoDaddy", 00:22:38, speaker unclear). Hosting of the new site unknown.
+- Budget constraints stated: "I really don't want to spend more than $1,500 a month. I'd love it to come in lower, but I don't want to. Unless it's really, really worth it." (Sharon, 01:00:33); on LSAs, "I'm open to the concept, but I'm not comfortable with the expense. It's… ridiculously pricey." (00:41:13); on $10,000: "I couldn't do that number." (01:01:23); but "I'm willing to put a hell of a lot more up if I start seeing results." (01:02:46); "I don't mind spending if we have a return." (01:08:15). All tag-shifted, read as Sharon.
+- Bookkeeping volume: not stated; trust account: not stated (a remark about "escrow books" at 00:46:19 is generic and its speaker is unclear)
+- Financial goals stated (for the ProfitOS slides): none stated
+
+Investment inputs (client-stated only):
+- Ad spend practice area: MVA — "Eight to ten good car accidents per month" (Sharon, 00:48:58)
+- Geo market tier: Tier 1 (New York DMA, Suffolk County/Long Island)
+- Market competitiveness: High — Tier 1 market; top-pack competitors with 251–676 Google reviews and a sponsored unit with at least seven advertisers including firms with 537–901 reviews (STEP 3, STEP 7)
+- Current monthly ad spend (stated): none — "No… not yet" (Sharon, 00:11:29); the $100 a month "Freebird" spend is Instagram posting, not ad spend
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): $8,000 — the fee she said she clears on a $25,000-policy case (Sharon, 01:07:59); not an average across all cases
+- Close rate (stated): not stated
+- Referral share of cases (stated): not stated (she said "All of my clients seem to be referrals", 00:09:53, with no percentage)
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): $1,500 — "I really don't want to spend more than $1,500 a month" (Sharon, 01:00:33); said about total marketing spend, not ad spend alone, and softened later (see budget constraints)
+
+Key prospect quotes (all Sharon Silver (client); Fathom's speaker tags on all of them say "Jake Riggs [SMB Team]" — read as Sharon Silver from the content):
+1. 00:03:54 "Very slow. Very slow. Last year we were flooded. This year we're very slow." — lead volume / the problem
+2. 00:05:45 "I need small, local, because that's what I am. And those are the type of clients I need to attract." — goals / market
+3. 00:06:20 "I paid a fortune to Seven Figure Law, which was nothing more than a ripoff." — objection / past vendor
+4. 00:06:35 "I was getting calls from all over the country." — objection / past results
+5. 00:09:53 "All of my clients seem to be referrals." — lead sources
+6. 00:14:00 "I want people that don't know the name to find me. And that's, that's where the issue is." — visibility
+7. 00:48:58 "I'd be very, very happy with, uh, eight to ten clients per month. And that's bare minimum." — goal
+8. 00:49:23 "Long term, long term, I would love to give my firm to my daughter." — DBM
+9. 01:00:33 "I used to pay $3,500 a month and got absolutely nothing out of it." — objection / budget
+10. 01:00:33 "I really don't want to spend more than $1,500 a month." — budget
+11. 01:02:46 "I'm willing to put a hell of a lot more up if I start seeing results." — budget flexibility
+12. 01:08:15 "I don't mind spending if we have a return." — budget / buying signal
+
+============================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+============================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: marketing — Full Service Marketing with Google Local Service Ads management and a website rebuild/optimization (the products the seller proposed).
+Headline KPI: Inbound calls from the Google profile — "maybe four calls" in one week — said by client, 00:09:53 — "Lately, I've been getting a lot of calls off of my Google account, which is nothing, but, um, I think this week I, I received maybe four calls. To me, that's a lot."
+  KPI status: usable (a weekly call count from a profile, not a monthly case count; a monthly signed-case count was never given)
+  Why this KPI: LSAs and a site that ranks beyond her own name move the number of qualified calls a month, which is what her 8–10 cases a month goal depends on.
+Supporting figures (0–3):
+  - Past agency spend with no result: "$3,500 a month" — client, 01:00:33 — "I used to pay $3,500 a month and got absolutely nothing out of it."
+  - Her budget ceiling: "$1,500 a month" — client, 01:00:33 — "I really don't want to spend more than $1,500 a month."
+  - Google's LSA minimum in her market: "$2,000 a month" — seller, 01:06:38 — "the minimum investment amount that we'll accept is $2,000 a month" (figure discussed on the call, not the firm's own result)
+Client-stated goal for this KPI: "eight to ten clients per month" — "I'd be very, very happy with, uh, eight to ten clients per month. And that's bare minimum." (Sharon, 00:48:58)
+KPI quotes (2–4, verbatim, client only):
+  Sharon Silver (client), 00:09:53: "All of my clients seem to be referrals." — lead sources [tag-shifted, read as Sharon]
+  Sharon Silver (client), 00:14:00: "I want people that don't know the name to find me. And that's, that's where the issue is." — visibility [tag-shifted, read as Sharon]
+  Sharon Silver (client), 00:03:54: "Very slow. Very slow. Last year we were flooded. This year we're very slow." — lead volume [tag-shifted, read as Sharon]
+  Sharon Silver (client), 00:48:58: "Eight to ten good car accidents per month. Even if it's a small policy, I'd be very happy with that." — goal [tag-shifted, read as Sharon]
+Client's why (verbatim, client only): Sharon Silver (client), 00:49:23: "Long term, long term, I would love to give my firm to my daughter." — wants a firm her daughter can take over; also 00:49:56: "hopefully, in, uh, in less than five years, she'll take over." [tag-shifted, read as Sharon]
+Cost of inaction (verbatim, client only): Sharon Silver (client), 00:03:54: "Very slow. Very slow. Last year we were flooded. This year we're very slow." — [tag-shifted, read as Sharon]; and 00:45:02: "it's hard to get the clients now. If it's not based on a referral, it's hard." [tag-shifted, read as Sharon]. No explicit statement of what happens if nothing changes beyond this.
+Legacy Staircase discussed: no
+Diagnosis (3–4 causes, biggest first):
+  1. People who do not already know her name cannot find the firm; the old and new sites compete, and the old site's pages (including a divorce page) are still live and indexed — evidence: Sharon, 00:14:00 "I want people that don't know the name to find me"; research STEP 1: https://suffolkinjurylaw.com/divorce-law/ returns 200 and Google lists it; sharonsilverlaw.com is a frame, not a redirect; no blog (research, STEP 1) — source: call + research STEP 1, curl and Google site: search, Dec 2, 2026 — fixed by: Full Service Marketing website rebuild and SEO cleanup (proper 301 redirects, retire old pages, content for non-branded searches)
+     Target basis: Sharon's goal of 8–10 cases a month (call, 00:48:58); no call data for a rank or traffic target — flag for seller.
+  2. No paid channel; every case comes from referrals and the profile while competitors fill the Google local pack and a sponsored Local Services unit — evidence: "All of my clients seem to be referrals" (00:09:53); "No… not yet" on paid ads (00:11:29); research STEP 3 and 7: county-wide packs show firms with 251–676 Google reviews, and the sponsored unit lists at least seven advertisers [confirmed via Google] — source: call + research STEP 3 and STEP 7 — fixed by: Google LSA campaign run by SMB Team's LSA team (geo-targeted; charged only for qualifying calls; refunds for off-topic calls like the dog-bite example the seller gave)
+     Target basis: 8–10 cases a month (Sharon, 00:48:58); budget ceiling $1,500 vs the $2,000 LSA minimum the seller quoted (01:06:38).
+  3. The last agency sent junk, out-of-area calls and she no longer trusts vendors — evidence: "I was getting calls from all over the country" (00:06:35); "I used to pay $3,500 a month and got absolutely nothing out of it" (01:00:33) — source: call — fixed by: a geo-targeted LSA campaign with call review and refund requests, reported monthly
+     Target basis: none — flag for seller (no stated qualified-call or cost target).
+  4. Her Google profile has fewer reviews than the firms ranking county-wide, so it only wins when the search names Islandia — evidence: 113 reviews [confirmed via Google] vs 251, 385, 630, 676 for the firms in the county-wide packs — source: research STEP 3 and STEP 4 — fixed by: Full Service Marketing profile and review-generation work
+     Target basis: none — flag for seller.
+Plan inputs (for each non-marketing product the call points to):
+  - Fractional CTO / AI Workforce Pro: none stated
+  - Managed Operations: none stated (Sharon did not describe an operations pain; the seller floated screening calls at 00:45:22 and she did not take it up)
+  - FCFO / bookkeeping: none stated
+Alternate KPI (if the seller changes the package): none
+Seller should confirm on the next call:
+  - Current signed cases a month, consult-to-signed rate and average fee; revenue goal; which year "over half a million" was and gross vs net.
+  - Whether "$1,500 a month" is total marketing or ad spend, and how far she would go if results show ("a hell of a lot more").
+  - The proposal's ad budget number: the verbatim transcript says "at least double" the $2,000 LSA minimum; the Fathom summary says $4,000 a month.
+  - Consumer Buzz: contract term and exit (she thinks month to month), who hosts the new site, and who controls GoDaddy DNS; why sharonsilverlaw.com is a frame and not a redirect; whether the bare domain's old pages (/divorce-law/ and others) can be removed. Also the Wisconsin/Minnesota county text in the homepage HTML.
+  - Whether her ask to be "recognized by artificial intelligence" is covered in the proposal (the seller told her it is not there yet).
+  - Whether other staff exist besides Sharon and her secretary Christine; her husband's role.
+  - Whether she offers dog bite and slip and fall (listed on the site).
+  - Not observed here: PageSpeed via pagespeed.web.dev, desktop Google text ads, Google Screened status and the firm's presence in the sponsored unit, Meta ads, the Google Business Profile's latest review date, posts and photos, and the local pack for someone standing in Islandia.
+  - Conflict check against other SMB Team New York firms (seller promised, 00:56:37).
+
+============================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+============================================================
+Competitive urgency score: 8 of 10. Local competitors show up in both the local pack and a sponsored Local Services unit, with large review counts, while the firm appears only on Islandia-named searches and has no paid presence we could observe (ads not observed is not proof of none; she confirmed no paid ads on the call).
+Named local competitor threats:
+- Hansen & Rosasco, LLP (Hauppauge): 630 Google reviews [confirmed via Google], first in the county-wide PI pack.
+- The Odierno Law Firm Accident and Injury Lawyers (Melville): 676 reviews [confirmed via Google], in the county-wide car accident pack and in the sponsored unit.
+- Rosenberg & Gluck, LLP (Holtsville): 385 reviews [confirmed via Google], in the car accident, PI and dog bite packs and in the sponsored unit.
+Dynamic sentence: "A score of 8 means competitors are actively dominating multiple channels in your market and the gap is getting wider every month you wait. This is not a future problem — it is a right now problem."
+
+(Counter-point for Pass 2: her 4.9 rating and 113 reviews beat the other Islandia-based firms she competes with locally — Law Office of Adrienne E. Hayes (65) and Rappaport, Glass, Levine & Zullo, LLP (60), both [confirmed via Google].)
+
+============================================================
+PASS 2 — VERIFICATION CHECKLIST (completed)
+============================================================
+- Every number matches observed data or the transcript; review counts and ratings carry [confirmed via Google] or [UNCONFIRMED — sourced from ...]. The only UNCONFIRMED figures (Birdeye, search-snippet counts) are not used anywhere else.
+- No section says the firm is not running ads; ads are "not observed" except Sharon's own statement.
+- No profitability claim beyond the transcript; competitors are named local firms; PageSpeed numbers are real Lighthouse runs (method noted); DBM recorded; revenue goal flagged not stated; close rate defaults to 15%; average case value recorded with its limits.
+- Machine-read lines are in the exact format; the 8 "Investment inputs" lines are filled; STEP 9B has the headline KPI, quotes, diagnosis with sources and target bases.
