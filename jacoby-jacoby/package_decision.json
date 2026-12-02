@@ -1,0 +1,225 @@
+{
+  "confidence": "low",
+  "revenue_stated": 1800000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": true,
+  "revenue_effective": 1800000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 12,
+  "team_size_source": "research_notes",
+  "team_size_effective": 12,
+  "practice_areas_detected": [
+    "bankruptcy and personal injury. \"bankruptcy and pi.\" (melvyn jacoby (client)",
+    "00:01:56). bankruptcy is the main practice",
+    "bankruptcy",
+    "personal injury (not the call's focus; \"the majority of our practice is really bankruptcy\", melvyn jacoby (client), 00:17:03)",
+    "personal injury"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (trigger \"Jacoby & Jacoby\"; the website, the PI site, BBB, Avvo and the call all agree; Melvyn confirmed the name \"Jacoby\" at 00:44:50). The trigger URL is the bankruptcy site; the PI site is a second domain.",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "AI Workforce Pro (tier not specified)",
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Growth",
+  "marketing_name": "Full Service Marketing — Growth",
+  "marketing_price_bundled": 7497,
+  "marketing_price_retail": 8997,
+  "marketing_savings": 1500,
+  "coaching_name": "Managed Operations Tier 3",
+  "coaching_price_bundled": 7497,
+  "coaching_price_retail": 7997,
+  "coaching_savings": 500,
+  "law_tier": "AI Workforce Pro",
+  "law_name": "AI Workforce Pro",
+  "law_price_bundled": 2437,
+  "law_price_retail": null,
+  "law_seats": 12,
+  "total_bundled": 17431,
+  "total_savings": 2000,
+  "ad_spend_conservative": 10000,
+  "ad_spend_aggressive": 50000,
+  "ad_spend_rationale": {
+    "conservative_basis": "current spend stated on the call ($10,000/mo) held at launch — above the $7,700 channel floor",
+    "aggressive_basis": "20% rule: $3,600,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $82,503 → reverse math: 200 cases/mo ÷ 15% close × $200 cost per lead (stated) = $266,667 → capped at the $50,000 the package manages"
+  },
+  "selection_notes": [
+    "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 12).",
+    "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 7 extra × $120.",
+    "Contingency-fee practice with only gross revenue stated ($1,800,000) — no net/collected figure found. Using gross as fallback, but confidence downgraded: confirm actual collected revenue with sales rep before finalizing tier.",
+    "Revenue $1M–$2M: Growth tier.",
+    "Revenue $1M+, team 12: Managed Operations Tier 3 selected."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 3,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Growth",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Growth",
+        "charged": 7497,
+        "standalone": 8997
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 3",
+        "charged": 7497,
+        "standalone": 7997
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro (12 seats)",
+        "charged": 2437,
+        "standalone": null
+      }
+    ],
+    "monthly_total": 17431,
+    "list_total": 19431,
+    "total_savings": 2000,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Growth",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 211022,
+    "year_one_basis": "12 × $17,431/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 4500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 10000,
+      "aggressive": 50000,
+      "current_stated": 10000,
+      "cap": 50000,
+      "overage": null,
+      "conservative_basis": "current spend stated on the call ($10,000/mo) held at launch — above the $7,700 channel floor",
+      "aggressive_steps": [
+        "20% rule: $3,600,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $82,503",
+        "reverse math: 200 cases/mo ÷ 15% close × $200 cost per lead (stated) = $266,667",
+        "capped at the $50,000 the package manages"
+      ],
+      "year_one_range": [
+        120000,
+        600000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "stated_cost_per_lead",
+      "basis": "At today's $200 cost per lead, a 15% close rate (assumed) and a $1,500 case value (assumed default).",
+      "case_value": 1500,
+      "case_value_stated": false,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 89,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 10000,
+          "leads": 50,
+          "cases": 7.5,
+          "revenue": 11300,
+          "return_multiple": 1.1
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 50000,
+          "leads": 250,
+          "cases": 37.5,
+          "revenue": 56300,
+          "return_multiple": 1.1
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Bankruptcy",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 1,
+        "multiplier": 1.5,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "High",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 1800000,
+      "revenue_goal": {
+        "value": 3600000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 1500,
+        "source": "practice-area default (low end)"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": 10000,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": 200,
+      "max_ad_budget": null,
+      "management_fee": 7497,
+      "ad_spend_cap": 50000
+    },
+    "flags": [
+      "Reverse math ($266,667) is well above the 20% rule ($82,503) — the goal may be aggressive for the budget (paid ads team review).",
+      "Goal-based ad spend ($266,667) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Ad spend over $25K — scoping approval required.",
+      "Case value assumed ($1,500, low end of the Bankruptcy default) — confirm the real fee per case."
+    ],
+    "alerts": []
+  }
+}
