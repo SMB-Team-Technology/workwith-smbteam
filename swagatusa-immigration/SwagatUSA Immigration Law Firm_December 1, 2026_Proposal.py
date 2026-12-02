@@ -56,10 +56,10 @@ import re
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
 # Marketing package: none — AI-led call, no lead-gen gap stated (call-purpose rule; social media done in-house)
 # Non-marketing package(s): none
-# LAW package: AI Workforce Pro (7 seats, annual) — $1,597/mo for 5 seats + 2 x $120/mo = $1,837/mo, no stand-alone price
-# Total monthly investment: $1,837/mo · total savings: $0/mo · pricing_mode: standalone (1 bundle-eligible product)
+# LAW package: Fractional CTO Level 1 + AI Workforce Pro (5 seats, annual) — AI Workforce Pro $1,597/mo for 5 seats (no stand-alone price); Fractional CTO Level 1 bundled $3,297/mo, stand-alone $3,797/mo; package $4,894/mo (investment.products[0].charged)
+# Total monthly investment: $4,894/mo · total savings: $500/mo · pricing_mode: bundled (2 bundle-eligible products)
 # Setup fees: none · total $0 (one-time)
-# Year one: $22,044 (package_decision.json -> investment.year_one_total — 12 x $1,837/mo, no setup fees)
+# Year one: $58,728 (package_decision.json -> investment.year_one_total — 12 x $4,894/mo, no setup fees)
 # Ad spend: none — no paid-ads package, ad spend and return panels left off (investment.ad_spend and return are null)
 # Return: none (no paid ads)
 # Investment inputs used: none stated on the call (investment.inputs empty) · flags: none
@@ -72,12 +72,12 @@ import re
 # Closing quote (slide 5): "the operations are not dependent on me." — Dhenu Maru (client), 00:18:13
 # Legacy Staircase slide: left out — not walked through on the call
 # Plan (slide 3): Sort client documents — tied to: "upload all of that and have it kind of organized" (00:37:41) · One AI platform — tied to: "a little bit duplicative" (00:11:51) / stick with for a good while (00:10:47) · Check output before use — tied to: "hallucinations… case law keeps changing" (00:31:36)
-# Roadmap (slide 6): Phase 1 = AI Workforce Pro · Phase 2 = Fractional CTO — starts: team wants skills built for it — basis: call plan, she asked for pricing "with the CTO and without" (00:43:34) · Phase 3 = Managed Operations — starts: planned paralegal and admin have joined — basis: hiring plan (00:44:27)
+# Roadmap (slide 6): Phase 1 = Fractional CTO Level 1 + AI Workforce Pro · Phase 2 = Managed Operations — starts: planned paralegal and admin have joined — basis: hiring plan (00:44:27) · Phase 3 = Fractional CFO — starts: team and AI rollout in place; default Optimize rule (profit not discussed on the call)
 # What You Told Us (slide 1 quotes and tie lines):
 #   1. Accuracy — transcript line: "the hallucinations that we keep hearing about… because case law keeps changing and policies keep changing" — supports: AI Workforce Pro (Second Opinion Mode)
 #   2. Client documents — transcript line: "just be able to upload all of that and have it kind of organized in the format that we would normally prepare a case" — supports: AI Workforce Pro skills + weekly implementation session
-# Overrides applied: seller override (Slack, 2026-12-01) — AI Workforce Pro, 7 seats, annual; Fractional CTO Level 1 added 2026-11-25 then removed 2026-12-01. Seller override stands; the Transcript-Stated Need overrides do not apply. Revenue confirmed by seller at $850,000 (revenue_verified true).
-# Escalation flags: Total $1,837/mo is under the $2,497/mo minimum MRR — seller override, review with sales rep · LAW package: confirm LAW delivery has launched and capacity is available before sending · Docketwise integration not yet confirmed with SMB Team's CTO · Second Opinion Mode is a feature named in STEP 9B, not in the audit-write catalog — confirm wording · Fractional CTO shown as Phase 2 on the roadmap only (not priced) · Review counts are UNCONFIRMED and not used anywhere in the deck
+# Overrides applied: seller override (Slack, 2026-12-02) — Fractional CTO Level 1 + AI Workforce Pro, 5 seats, at package (bundled) pricing; earlier overrides: Fractional CTO Level 1 added 2026-11-25, removed 2026-12-01, re-added 2026-12-02 and AI Workforce Pro cut from 7 seats to 5. Seller override stands; the Transcript-Stated Need overrides do not apply. Revenue confirmed by seller at $850,000 (revenue_verified true).
+# Escalation flags: LAW package: confirm LAW delivery has launched and capacity is available before sending · Docketwise integration not yet confirmed with SMB Team's CTO · Second Opinion Mode is a feature named in STEP 9B, not in the audit-write catalog — confirm wording · AI Workforce Pro is 5 seats while headcount is 7 today (seller's choice) · Review counts are UNCONFIRMED and not used anywhere in the deck
 
 # Report metadata
 FIRM_NAME      = "SwagatUSA Immigration Law Firm"
@@ -133,7 +133,7 @@ DIAGNOSIS = [
      "source": "Discovery call, Nov 25"},
 ]
 
-DIAGNOSIS_FIX_LINE = "One AI platform with pre-built skills for documents and accuracy checks, set up with your team each week."
+DIAGNOSIS_FIX_LINE = "One AI platform with skills for documents and accuracy checks, set up weekly with a Fractional CTO leading."
 
 # ── Slide 3 — The Plan ────────────────────────────────────────────
 PLAN_KICKER = "AI for the firm"
@@ -142,11 +142,11 @@ PLAN_TITLE  = "Take Manual Work Off the Team"
 PLAN = [
     {"title": "Sort client documents with AI", "fixes": 1,
      "actions": ["Weekly AI Implementation Session on the workflow",
-                 "Pre-built Law Firm AI Skills for documents"],
+                 "Up to 2 skills set up from the skills library"],
      "metric": "Document sorting", "target": None, "baseline": None},
     {"title": "Settle on one AI platform", "fixes": 2,
-     "actions": ["AI Workforce Pro access for every seat",
-                 "10M usage credits (5M plus 5M bonus)"],
+     "actions": ["AI Workforce Pro access for 5 seats",
+                 "Monthly 1:1 session with your Fractional CTO"],
      "metric": "Tools overlapping", "target": None, "baseline": None},
     {"title": "Check answers before they're used", "fixes": 3,
      "actions": ["Second Opinion Mode: two models check each other",
@@ -157,11 +157,18 @@ PLAN = [
 PLAN_NOTE = None
 
 # ── Slide 4 — The Recommended Strategy ────────────────────────────
-STRATEGY_TITLE = "One AI Platform, Set Up With You"
+STRATEGY_TITLE = "One AI Platform, Led By a CTO"
 
 STRATEGY = [
-    {"product": "AI Workforce Pro", "title": "AI platform", "channels": "AI skills · weekly implementation",
-     "deliverables": ["Access to AI Workforce Pro for 7 seats",
+    {"product": "Fractional CTO Level 1", "title": "Lead the rollout", "channels": "Strategy · Skills · Automations",
+     "deliverables": ["One monthly 1:1 session with your Fractional CTO",
+                      "Up to 2 additional 1-hour sessions (optional)",
+                      "Up to 2 skills deployed from the skills library",
+                      "Up to 1 custom automation a month",
+                      "Training videos and an automation report"],
+     "why": "A dedicated CTO leads the rollout, so the platform gets set up without pulling your team off cases."},
+    {"product": "AI Workforce Pro", "title": "Run it every day", "channels": "AI skills · weekly implementation",
+     "deliverables": ["Access to AI Workforce Pro for 5 seats",
                       "Weekly AI Implementation Session",
                       "Pre-built Law Firm AI Skills",
                       "10M usage credits (5M plus 5M bonus)"],
@@ -170,17 +177,21 @@ STRATEGY = [
 
 # ── Seller prep (never in the deck) ───────────────────────────────
 SELLER_NOTES = {
-    "priorities": "KPI is the hiring plan (a paralegal and an admin) because no revenue, cost or caseload number was given. Ask what she wants her time back for and what happens if the firm keeps its current AI tool; neither was stated. The closing quote (\"the operations are not dependent on me\") was said about her fractional COO setup, so tie it to the team running without her, not to AI promises. Confirm how many seats she wants: headcount is seven today plus the planned paralegal and admin, and she mentioned some moving around after the holidays.",
+    "priorities": "KPI is the hiring plan (a paralegal and an admin) because no revenue, cost or caseload number was given. Ask what she wants her time back for and what happens if the firm keeps its current AI tool; neither was stated. The closing quote (\"the operations are not dependent on me\") was said about her fractional COO setup, so tie it to the team running without her, not to AI promises. AI Workforce Pro is set at 5 seats at your request, but headcount is seven today plus the planned paralegal and admin; confirm who gets a seat (each seat over 5 is $120/mo).",
     "diagnosis": "No targets: she gave no goal for how much work AI should absorb. Ask what share of document handling she wants off the team. The 50 to 60% is how often client documents arrive by email, not a measure of manual sorting.",
-    "plan": "Second Opinion Mode is how Jake described accuracy checks on the call; confirm the wording before the deck goes out. The Docketwise and Gmail integration is still to be confirmed with SMB Team's CTO, so the document plan names a pre-built skill set up in the weekly session, not a custom integration. Fractional CTO was taken off the package at the seller's request; the custom build-out sits on the roadmap only.",
-    "strategy": "AI Workforce Pro is a yearly contract at $1,597/mo for 5 seats plus $120/mo for each seat over 5. She asked about Case Blink overlap: ask its cost, contract term and whether it would be replaced. Total is under the $2,497/mo minimum; this is a seller override, review with the sales rep.",
-    "investment": "Seven seats on an annual contract, confirmed by the seller in Slack on Dec 1. No setup fee, no ad spend. Confirm LAW delivery capacity before sending.",
-    "roadmap": "Phase 2 reflects her ask for pricing both with and without the Fractional CTO. Phase 3 is Managed Operations because the hiring plan points to building a team; she already works with a fractional COO and a fractional CFO (providers not named, both new), so confirm who supplies them and adjust Phase 3 if it overlaps.",
+    "plan": "Second Opinion Mode is how Jake described accuracy checks on the call; confirm the wording before the deck goes out. The Docketwise and Gmail integration is still to be confirmed with SMB Team's CTO, so the document plan names a pre-built skill set up in the weekly session, not a custom integration. Fractional CTO Level 1 is back in the package at the seller's request (Dec 2): the plan names up to 2 skills from the library and the monthly session, not a custom integration.",
+    "strategy": "AI Workforce Pro is a yearly contract at $1,597/mo for 5 seats plus $120/mo for each seat over 5. Fractional CTO Level 1 delivers one monthly 1:1, up to 2 skills and up to 1 custom automation a month. She asked about Case Blink overlap: ask its cost, contract term and whether it would be replaced.",
+    "investment": "Package price $4,894/mo ($500/mo bundle savings): Fractional CTO Level 1 plus 5 seats of AI Workforce Pro (annual), as requested in Slack on Dec 2. No setup fee, no ad spend. Confirm LAW delivery capacity before sending.",
+    "roadmap": "Fractional CTO is in the package now, so Phase 2 is Managed Operations because the hiring plan points to building a team; she already works with a fractional COO and a fractional CFO (providers not named, both new), so confirm who supplies them and adjust Phases 2 and 3 if they overlap (Phase 3 is Fractional CFO by default; profit wasn't discussed).",
 }
 
 # ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
-    "AI Workforce Pro": "Platform access · Weekly AI Implementation Session · 10M credits",
+    "Fractional CTO Level 1 + AI Workforce Pro": "fCTO sessions · AI skills · Automations · AI Workforce Pro, 5 users",
+}
+
+PRODUCT_DETAILS = {
+    "Fractional CTO Level 1 + AI Workforce Pro": "One monthly 1:1 session with your Fractional CTO · Up to 2 additional 1-hour sessions (optional) · Up to 2 skills deployed from the skills library · Up to 1 custom automation a month · Training videos and an automation report · Access to AI Workforce Pro for 5 users · Weekly AI Implementation Session · 5M usage credits plus 5M bonus credits",
 }
 
 AD_SPEND_WHY = None
@@ -193,23 +204,23 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["AI Workforce Pro"],
-     "items": ["One AI platform for the whole team",
-               "Weekly sessions to set up skills and train staff",
-               "Document and drafting work moves onto the platform"],
+     "products": ["Fractional CTO Level 1 + AI Workforce Pro"],
+     "items": ["A Fractional CTO leads your AI rollout",
+               "Five AI Workforce Pro seats on one platform",
+               "Weekly sessions to set up skills and train staff"],
      "unlocks": "A platform your team can stick with, set up at a pace the team can follow."},
-    {"phase": "Operational Scale", "when": "Once the team wants skills built for it",
-     "products": ["Fractional CTO"],
-     "items": ["Custom automations built around your workflows",
-               "Skills set up from the skills library",
-               "Monthly sessions with a fractional CTO"],
-     "unlocks": "Repeat document work gets built into the platform for you, so your team spends less time on it."},
-    {"phase": "Optimize", "when": "Once the planned paralegal and admin have joined",
+    {"phase": "Operational Scale", "when": "Once the planned paralegal and admin have joined",
      "products": ["Managed Operations"],
      "items": ["A quarterly planning rhythm for the larger team",
                "Systems for delegation, tracking and accountability",
                "Working sessions with you and your managers"],
      "unlocks": "A team that performs without you in every meeting, as the firm grows."},
+    {"phase": "Optimize", "when": "Once the team and AI rollout are running",
+     "products": ["Fractional CFO"],
+     "items": ["A clear monthly read on your firm's numbers",
+               "Financial planning for hiring decisions",
+               "Reporting you can use to decide where to focus"],
+     "unlocks": "You see where the firm's profit comes from and plan hires with the numbers in front of you."},
 ]
 
 # ── ProfitOS slides (added by the engine after the roadmap) ───────
@@ -324,33 +335,98 @@ def _slide_title(slide):
     return " ".join(best.split())[:70]
 
 
-def load_leadsos():
-    """(source Presentation or None, [(her slide number, slide, title)], [held numbers], why-left-out)."""
-    if not load_decision().get("marketing_name"):
+def _package_names():
+    d = load_decision()
+    return " + ".join(str(d.get(k) or "") for k in ("marketing_name", "coaching_name", "law_name"))
+
+
+def load_source_deck(wanted, path, label, stop, hold=()):
+    """(source Presentation or None, [(source slide number, slide, title)], [held numbers], why-left-out).
+    Copies nothing unless the package wants this deck (`wanted`). Stops at
+    the first slide whose text starts with the `stop` divider word (None:
+    the whole deck)."""
+    if not wanted:
         return None, [], [], None
-    if not os.path.isfile(LEADSOS_DECK):
-        return None, [], [], (f"the LeadsOS source deck wasn't found at {LEADSOS_DECK} "
+    if not os.path.isfile(path):
+        return None, [], [], (f"the {label} source deck wasn't found at {path} "
                               "(the build downloads it from HubSpot: node scripts/fetch-source-deck.mjs)")
     try:
-        src = Presentation(LEADSOS_DECK)
+        src = Presentation(path)
     except Exception as e:  # a corrupt download must not stop the proposal
-        return None, [], [], f"the LeadsOS source deck couldn't be opened ({e})"
+        return None, [], [], f"the {label} source deck couldn't be opened ({e})"
     keep, held = [], []
     for n, slide in enumerate(src.slides, 1):
         text = _slide_text(slide)
-        if re.match(r"\s*SUPPLEMENTAL\b", text):
+        if stop and re.match(rf"\s*{stop}\b", text):
             break
-        if any(h in text for h in LEADSOS_HOLD):
+        if any(h in text for h in hold):
             held.append(n)
             continue
         keep.append((n, slide, _slide_title(slide)))
     return src, keep, held, None
 
 
+def load_leadsos():
+    return load_source_deck(bool(load_decision().get("marketing_name")), LEADSOS_DECK,
+                            "LeadsOS", "SUPPLEMENTAL", LEADSOS_HOLD)
+
+
 LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_MISSING = load_leadsos()
 
+# ── AI Workforce Pro / Fractional CTO slides (copied from the AIWP deck) ──
+# Any package with AI Workforce Pro (either tier) or a Fractional CTO level
+# gets the client-facing slides of the "AI Workforce Pro + FCTO" mini deck
+# after the cover (after the LeadsOS slides when both apply). Same handling
+# as LeadsOS: a private file in the HubSpot "Proposal Source Decks" folder,
+# downloaded by scripts/fetch-source-deck.mjs (newest .pptx with "Workforce"
+# in its name) to .source-decks/AIWP.pptx; slides copied as they are; speaker
+# notes go to the seller prep, never into the deck.
+#   - The whole deck goes in, its appendix too (the use-case slides and the
+#     closing slide): the deck owner asked for them (Dec 1).
+#   - A slide containing a phrase in AIWP_HOLD is left out until confirmed.
+AIWP_HOLD = ()
+AIWP_DECK = os.environ.get("AIWP_DECK") or os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".source-decks", "AIWP.pptx")
+AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_MISSING = load_source_deck(
+    bool(re.search(r"AI Workforce Pro|Fractional CTO", _package_names())),
+    AIWP_DECK, "AI Workforce Pro / FCTO", None, AIWP_HOLD)
+
+# ── Managed Operations slides (copied from the Managed Operations deck) ──
+# Any package with a Managed Operations tier gets the client-facing slides of
+# the Managed Operations proposal deck after the cover (after the LeadsOS and
+# AIWP slides when those apply). Same handling as LeadsOS: a private file in
+# the HubSpot "Proposal Source Decks" folder, downloaded by
+# scripts/fetch-source-deck.mjs (newest .pptx with "Managed" in its name) to
+# .source-decks/ManagedOps.pptx; slides copied as they are; speaker notes
+# (its talk tracks) go to the seller prep, never into the deck.
+#   - Of its three tier slides ("MANAGED OPERATIONS · TIER n"), only the
+#     proposed tier's goes in (all three when no tier is named); its tiers
+#     overview slide always goes in.
+#   - A slide containing a phrase in MO_HOLD is left out until confirmed.
+MO_HOLD = ()
+MO_DECK = os.environ.get("MO_DECK") or os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".source-decks", "ManagedOps.pptx")
+
+
+def load_managed_ops():
+    m = re.search(r"Managed Operations(?: Tier ([123]))?", _package_names())
+    src, keep, held, missing = load_source_deck(bool(m), MO_DECK, "Managed Operations", None, MO_HOLD)
+    tier = m.group(1) if m else None
+    other_tiers = []
+    if tier:
+        def slide_tier(slide):
+            t = re.search(r"MANAGED OPERATIONS\s*·\s*TIER\s*(\d)", _slide_text(slide))
+            return t.group(1) if t else None
+        other_tiers = [n for n, slide, _ in keep if slide_tier(slide) not in (None, tier)]
+        keep = [k for k in keep if k[0] not in other_tiers]
+    return src, keep, held, missing, tier, other_tiers
+
+
+MO_SRC, MO_SLIDES, MO_HELD, MO_MISSING, MO_TIER, MO_OTHER_TIERS = load_managed_ops()
+
 # Slide order. The staircase slide is optional (STAIRCASE in the FILL).
-SLIDE_ORDER = (["cover"] + [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] + ["priorities"] + (["staircase"] if STAIRCASE else []) +
+SLIDE_ORDER = (["cover"] + [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] +
+               [f"aiwp_{n}" for n, _, _ in AIWP_SLIDES] + [f"mo_{n}" for n, _, _ in MO_SLIDES] + ["priorities"] + (["staircase"] if STAIRCASE else []) +
                ["diagnosis", "plan", "strategy"] + (["rollout"] if SHOW_ROLLOUT else []) +
                ["investment", "roadmap"] + PROFITOS_SLIDES)
 PAGE = {key: i + 1 for i, key in enumerate(SLIDE_ORDER)}
@@ -804,7 +880,120 @@ _SCALE_ATTRS = {"off": ("x", "y"), "chOff": ("x", "y"), "ext": ("cx", "cy"), "ch
                 "endParaRPr": ("sz", "spc", "kern"), "ln": ("w",),
                 "bodyPr": ("lIns", "tIns", "rIns", "bIns"), "spcPts": ("val",),
                 "outerShdw": ("blurRad", "dist"), "innerShdw": ("blurRad", "dist")}
-_FOOTER_NUM = re.compile(r"(LeadsOS for Law Firms\s*·\s*\d{4})\s*·\s*\d+\s*$")
+_FOOTER_NUM = re.compile(r"((?:LeadsOS for Law Firms|Managed Operations)\s*·\s*\d{4})\s*·\s*\d+\s*$")
+
+
+# A source slide's text takes whatever font, weight, size and color its runs
+# don't set from its own deck: the deck's default text style, and for title
+# and body placeholders its layout and master too. None of that is copied (the
+# slide lands on this deck's blank layout, under this deck's defaults), so the
+# inherited style is written onto each run first, and the slide keeps its look.
+_A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+_RPR_ORDER = ("ln", "noFill", "solidFill", "gradFill", "blipFill", "pattFill", "grpFill", "effectLst",
+              "effectDag", "highlight", "uLnTx", "uLn", "uFillTx", "uFill", "latin", "ea", "cs", "sym",
+              "hlinkClick", "hlinkMouseOver", "rtl", "extLst")
+_FILLS = ("noFill", "solidFill", "gradFill", "blipFill", "pattFill", "grpFill")
+
+
+def _inherited_run_styles(sp, deck_default):
+    """{level: merged defRPr} for a text shape: the deck's default text style,
+    then for a placeholder the master text style and the master's and the
+    layout's placeholder list styles (later ones win)."""
+    import copy
+    from pptx.enum.shapes import PP_PLACEHOLDER
+    own = sp.text_frame._txBody.find(_A + "lstStyle")   # the shape's own list style wins
+    if not sp.is_placeholder:
+        return _merge_levels([deck_default, own])
+    chain, ph = [], sp
+    for _ in range(2):   # slide → layout → master placeholder
+        try:
+            ph = ph._base_placeholder
+        except Exception:
+            ph = None
+        if ph is None:
+            break
+        chain.insert(0, ph._element)
+    try:
+        master = sp.part.slide_layout.slide_master._element
+        kind = sp.placeholder_format.type
+        style = ("titleStyle" if kind in (PP_PLACEHOLDER.TITLE, PP_PLACEHOLDER.CENTER_TITLE)
+                 else "bodyStyle" if kind in (PP_PLACEHOLDER.BODY, PP_PLACEHOLDER.SUBTITLE, PP_PLACEHOLDER.OBJECT)
+                 else "otherStyle")
+        chain.insert(0, master.find(".//{http://schemas.openxmlformats.org/presentationml/2006/main}txStyles/"
+                                    "{http://schemas.openxmlformats.org/presentationml/2006/main}" + style))
+    except Exception:
+        pass
+    return _merge_levels([deck_default] + chain + [own])
+
+
+def _merge_levels(chain):
+    import copy
+    out = {}
+    for lvl in range(1, 10):
+        merged = None
+        for src in chain:
+            if src is None:
+                continue
+            d = src.find(f".//{_A}lvl{lvl}pPr/{_A}defRPr")
+            if d is None:
+                continue
+            if merged is None:
+                merged = etree.Element(_A + "defRPr")
+            merged.attrib.update(d.attrib)
+            for child in d:
+                name = etree.QName(child).localname
+                drop = _FILLS if name in _FILLS else (name,)
+                for old in [c for c in merged if etree.QName(c).localname in drop]:
+                    merged.remove(old)
+                merged.append(copy.deepcopy(child))
+        if merged is not None:
+            out[lvl] = merged
+    return out
+
+
+def _text_shapes(shapes):
+    for sp in shapes:
+        if sp.shape_type == 6:   # group
+            yield from _text_shapes(sp.shapes)
+        elif getattr(sp, "has_text_frame", False):
+            yield sp
+
+
+def _bake_placeholder_styles(src_slide):
+    import copy
+    try:
+        deck_default = src_slide.part.package.presentation_part._element.find(
+            "{http://schemas.openxmlformats.org/presentationml/2006/main}defaultTextStyle")
+    except Exception:
+        deck_default = None
+    for sp in _text_shapes(src_slide.shapes):
+        styles = _inherited_run_styles(sp, deck_default)
+        if not styles:
+            continue
+        for para in sp.text_frame._txBody.findall(_A + "p"):
+            ppr = para.find(_A + "pPr")
+            lvl = int(ppr.get("lvl", "0")) + 1 if ppr is not None else 1
+            base = styles.get(lvl)
+            if base is None:
+                continue
+            for rpr in para.findall(f"{_A}r/{_A}rPr") + para.findall(_A + "endParaRPr"):
+                for k, v in base.attrib.items():
+                    if rpr.get(k) is None:
+                        rpr.set(k, v)
+                have = {etree.QName(c).localname for c in rpr}
+                for child in base:
+                    name = etree.QName(child).localname
+                    if name in have or (name in _FILLS and have & set(_FILLS)):
+                        continue
+                    rpr.append(copy.deepcopy(child))
+                rank = {n: i for i, n in enumerate(_RPR_ORDER)}
+                kids = sorted(rpr, key=lambda c: rank.get(etree.QName(c).localname, len(rank)))
+                for c in kids:
+                    rpr.append(c)
+            for r in para.findall(_A + "r"):
+                if r.find(_A + "rPr") is None and lvl in styles:
+                    rp = copy.deepcopy(styles[lvl]); rp.tag = _A + "rPr"
+                    r.insert(0, rp)
 
 
 def copy_source_slide(prs, src_slide, scale, theme):
@@ -823,6 +1012,7 @@ def copy_source_slide(prs, src_slide, scale, theme):
             rid[old] = dst.part.relate_to(rel.target_ref, rel.reltype, is_external=True)
         elif kind == "image":
             rid[old] = dst.part.get_or_add_image_part(io.BytesIO(rel.target_part.blob))[1]
+    _bake_placeholder_styles(src_slide)
     csld = copy.deepcopy(src_slide._element.cSld)
     for el in csld.iter():
         if not isinstance(el.tag, str):
@@ -840,37 +1030,62 @@ def copy_source_slide(prs, src_slide, scale, theme):
         if name == "schemeClr" and el.get("val") in theme:
             el.tag = "{http://schemas.openxmlformats.org/drawingml/2006/main}srgbClr"
             el.set("val", theme[el.get("val")])
-        if name == "t" and el.text and _FOOTER_NUM.search(el.text):
-            el.text = _FOOTER_NUM.sub(r"\1", el.text)   # her page number won't match this deck
+        if name == "p":   # the source page number won't match this deck (it may span runs)
+            ts = el.findall(f"{_A}r/{_A}t")
+            joined = "".join(t.text or "" for t in ts)
+            if ts and _FOOTER_NUM.search(joined):
+                ts[0].text = _FOOTER_NUM.sub(r"\1", joined)
+                for t in ts[1:]:
+                    t.text = ""
     dst._element.replace(dst._element.cSld, csld)
     return dst
 
 
-def build_leadsos(prs):
-    if LEADSOS_MISSING:
-        note("cover", f"The LeadsOS marketing slides were left out: {LEADSOS_MISSING}.")
-        print(f"WARNING: LeadsOS marketing slides left out — {LEADSOS_MISSING}.")
+def build_source_slides(prs, src, slides, held, hold, missing, prefix, label, whose, skipped):
+    """Copy a source deck's kept slides into the deck, with seller-prep notes."""
+    if missing:
+        note("cover", f"The {label} slides were left out: {missing}.")
+        print(f"WARNING: {label} slides left out — {missing}.")
         return
-    if not LEADSOS_SLIDES:
+    if not slides:
         return
-    scale = prs.slide_width / LEADSOS_SRC.slide_width
-    theme = _source_theme_colors(LEADSOS_SRC)
-    for n, slide, title in LEADSOS_SLIDES:
+    scale = prs.slide_width / src.slide_width
+    theme = _source_theme_colors(src)
+    for n, slide, title in slides:
         copy_source_slide(prs, slide, scale, theme)
-        key = f"leadsos_{n}"
-        SLIDE_TITLES[key] = f"LeadsOS — {title}" if title else f"LeadsOS slide {n}"
+        key = f"{prefix}_{n}"
+        SLIDE_TITLES[key] = f"{label} — {title}" if title else f"{label} slide {n}"
         if slide.has_notes_slide:
-            her = " ".join(slide.notes_slide.notes_text_frame.text.split())
-            if her:
-                note(key, f"Vanessa's speaker notes (her slide {n}): {her}")
-    first = f"leadsos_{LEADSOS_SLIDES[0][0]}"
-    note(first, f"Slides {PAGE[first]}–{PAGE[f'leadsos_{LEADSOS_SLIDES[-1][0]}']} are Vanessa's LeadsOS "
-                "marketing slides, copied as they are. Her client results slides are left out."
-         + (f" Held until confirmed for every client deck: her slide(s) "
-            f"{', '.join(str(h) for h in LEADSOS_HELD)} ({' / '.join(LEADSOS_HOLD)})." if LEADSOS_HELD else ""))
-    print(f"LeadsOS: {len(LEADSOS_SLIDES)} marketing slides added (her slides "
-          f"{', '.join(str(n) for n, _, _ in LEADSOS_SLIDES)})"
-          + (f"; held: {', '.join(str(h) for h in LEADSOS_HELD)}" if LEADSOS_HELD else ""))
+            text = " ".join(slide.notes_slide.notes_text_frame.text.split())
+            if text:
+                note(key, f"{whose} speaker notes (source slide {n}): {text}")
+    first, last = f"{prefix}_{slides[0][0]}", f"{prefix}_{slides[-1][0]}"
+    note(first, f"Slides {PAGE[first]}–{PAGE[last]} are the {label} slides, copied as they are. {skipped}"
+         + (f" Held until confirmed for every client deck: source slide(s) "
+            f"{', '.join(str(h) for h in held)} ({' / '.join(hold)})." if held else ""))
+    print(f"{label}: {len(slides)} slides added (source slides "
+          f"{', '.join(str(n) for n, _, _ in slides)})"
+          + (f"; held: {', '.join(str(h) for h in held)}" if held else ""))
+
+
+def build_leadsos(prs):
+    build_source_slides(prs, LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_HOLD, LEADSOS_MISSING,
+                        "leadsos", "LeadsOS marketing", "Vanessa's",
+                        "Her client results slides are left out.")
+
+
+def build_aiwp(prs):
+    build_source_slides(prs, AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_HOLD, AIWP_MISSING,
+                        "aiwp", "AI Workforce Pro / FCTO", "The AIWP deck's",
+                        "Its appendix is included.")
+
+
+def build_managed_ops(prs):
+    skipped = (f"Only the Tier {MO_TIER} slide of its tier slides is included (source slide(s) "
+               f"{', '.join(str(n) for n in MO_OTHER_TIERS)} left out)." if MO_OTHER_TIERS else
+               "No tier was named, so all three tier slides are included." if not MO_TIER else "")
+    build_source_slides(prs, MO_SRC, MO_SLIDES, MO_HELD, MO_HOLD, MO_MISSING,
+                        "mo", "Managed Operations", "The Managed Operations deck's", skipped)
 
 
 def write_notes(prs):
@@ -924,8 +1139,53 @@ def deck_quotes():
     return out
 
 
+_NUM_WORDS = {w: i for i, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen "
+    "fifteen sixteen seventeen eighteen nineteen".split())}
+_NUM_WORDS.update({w: 10 * (i + 2) for i, w in enumerate(
+    "twenty thirty forty fifty sixty seventy eighty ninety".split())})
+
+
+def _read_num(toks, i):
+    """A number at toks[i] ("5", "1.5", "twenty five", "two hundred"):
+    (value, index after it), or None."""
+    if i < len(toks) and re.fullmatch(r"\d+(?:\.\d+)?", toks[i]):
+        return float(toks[i]), i + 1
+    val, j = None, i
+    while j < len(toks) and (toks[j] in _NUM_WORDS or (toks[j] == "hundred" and val is not None)):
+        val = (val or 0) * 100 if toks[j] == "hundred" else (val or 0) + _NUM_WORDS[toks[j]]
+        j += 1
+    return (float(val), j) if val is not None else None
+
+
+def _thousands(toks):
+    """Spoken thousands as plain numbers, so a quote written "4,000–5,000"
+    matches the transcript's "four to five K" (and "5K", "five thousand")."""
+    out, i = [], 0
+    fmt = lambda v: str(int(v)) if v == int(v) else str(v)
+    while i < len(toks):
+        a = _read_num(toks, i)
+        if a:
+            b = None
+            if a[1] < len(toks) and toks[a[1]] in ("to", "or"):
+                b = _read_num(toks, a[1] + 1)
+            if b and b[1] < len(toks) and toks[b[1]] in ("k", "thousand"):
+                out += [fmt(a[0] * 1000), toks[a[1]], fmt(b[0] * 1000)]
+                i = b[1] + 1
+                continue
+            if a[1] < len(toks) and toks[a[1]] in ("k", "thousand"):
+                out.append(fmt(a[0] * 1000))
+                i = a[1] + 1
+                continue
+        out.append(toks[i])
+        i += 1
+    return out
+
+
 def _tokens(text):
-    return re.findall(r"[a-z0-9]+", str(text).lower().replace("’", "'").replace("'", ""))
+    text = str(text).lower().replace("’", "'").replace("'", "")
+    text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)      # 5,000 → 5000
+    return _thousands(re.findall(r"\d+(?:\.\d+)?|[a-z]+", text))
 
 
 def _found_in(segment, hay, slack=3):
@@ -1649,6 +1909,13 @@ def product_line(name):
     return line
 
 
+def product_detail(name):
+    """The product's full deliverables list from PRODUCT_DETAILS, or None."""
+    base = re.sub(r"\s*\(\d+ seats?\)$", "", name)
+    full = globals().get("PRODUCT_DETAILS") or {}
+    return full.get(name) or full.get(base)
+
+
 # Product names as the pricing sheet lists them. The package data keeps the
 # internal FCFO Advisor / Director / Partner names (the Managed Financials
 # slides key off them); anything a client reads shows the sheet's name.
@@ -1675,12 +1942,36 @@ def build_buys_card(slide, inv, x, w, top, bottom):
     rh_used = (bottom - card_top - 0.12) / max(1, len(rows))
     y = card_top + 0.06
     standalone_mode = inv.get("pricing_mode") == "standalone"
-    # Deliverables as a two-column list only when every row has room for it,
-    # so the rows always match.
+    def _split(line):
+        return [t.strip() for t in re.split(r"\s*[·•|]\s*", line or "") if t.strip()]
+
     def _items(p):
-        return [t.strip() for t in re.split(r"\s*[·•|]\s*", product_line(p["name"])) if t.strip()]
-    as_list = all(len(_items(p)) >= 3 and rh_used - 0.70 >= ((len(_items(p)) + 1) // 2) * 0.27
-                  for p in rows)
+        return _split(product_line(p["name"]))
+    col_w = (w - 0.36) / 2
+    box_h = rh_used - 0.70
+    list_size = 10 if len(rows) == 1 else 9
+
+    def _list_fits(items):
+        """Do all these items fit the two-column list at full size?"""
+        max_w = (col_w - 2 * _INSET_X - _BULLET_INDENT) * _WIDTH_SAFETY
+        avail = box_h - 2 * _INSET_Y
+        half = (len(items) + 1) // 2
+        for chunk in (items[:half], items[half:]):
+            if chunk:
+                n_lines = sum(len(wrap_lines(t, list_size, max_w)) for t in chunk)
+                if n_lines * line_height(list_size) + (len(chunk) - 1) * _BULLET_GAP_PT / 72 > avail:
+                    return False
+        return True
+    # The full deliverables list (PRODUCT_DETAILS) when every product has one
+    # and all of it fits; otherwise the short PRODUCT_LINES line.
+    details = [_split(product_detail(p["name"])) for p in rows]
+    if all(len(d) >= 3 and _list_fits(d) for d in details):
+        row_items, as_list = details, True
+    else:
+        row_items = [_items(p) for p in rows]
+        # Deliverables as a two-column list only when every row has room for
+        # it, so the rows always match.
+        as_list = all(len(it) >= 3 and box_h >= ((len(it) + 1) // 2) * 0.27 for it in row_items)
     for i, p in enumerate(rows):
         ry = y + i * rh_used
         if i:
@@ -1688,18 +1979,15 @@ def build_buys_card(slide, inv, x, w, top, bottom):
         name_w = w - 1.85
         add_text(slide, client_name(p["name"]), x + 0.18, ry + 0.06, name_w, 0.30, 10.5, NAVY, bold=True,
                  max_lines=1, min_size=8, cap_label=f"product {i+1} name")
-        items = [t.strip() for t in re.split(r"\s*[·•|]\s*", product_line(p["name"])) if t.strip()]
+        items = row_items[i]
         if as_list:
             # Room to spare: the deliverables as a two-column list, below the
             # price and its stand-alone note.
             half = (len(items) + 1) // 2
-            col_w = (w - 0.36) / 2
-            box_h = rh_used - 0.70
-            size = 10 if len(rows) == 1 else 9
             for c, chunk in enumerate([items[:half], items[half:]]):
                 if chunk:
                     add_bullets(slide, chunk, x + 0.14 + c * col_w, ry + 0.62, col_w, box_h,
-                                size, DARK_TEXT, OCEAN_BLUE, label=f"product {i+1} deliverables")
+                                list_size, DARK_TEXT, OCEAN_BLUE, label=f"product {i+1} deliverables")
         else:
             add_text(slide, " · ".join(items), x + 0.18, ry + 0.34, name_w, rh_used - 0.40,
                      8.5, BODY_TEXT, max_lines=2, min_size=7, cap_label=f"product {i+1} line")
@@ -2442,6 +2730,8 @@ prs.slide_height = Inches(5.625)
 
 build_cover(prs)
 build_leadsos(prs)
+build_aiwp(prs)
+build_managed_ops(prs)
 build_priorities(prs)
 if STAIRCASE:
     build_staircase(prs)
