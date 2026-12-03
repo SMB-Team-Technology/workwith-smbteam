@@ -1,0 +1,243 @@
+{
+  "confidence": "high",
+  "revenue_stated": 1900000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 1900000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 10,
+  "team_size_source": "research_notes",
+  "team_size_effective": 10,
+  "practice_areas_detected": [
+    "litigation",
+    "secure lending (private",
+    "secured mortgage lending",
+    "real estate (residential + commercial)",
+    "corporate / commercial (incorporation, shareholder agreements, small business purchase)",
+    "secured / private lending",
+    "real estate",
+    "corporate / commercial"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches — trigger \"Prudent Law\"; website prudentlaw.ca is Prudent Law",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "mixed",
+    "products_discussed": [
+      "AI Workforce Pro (tier not specified)",
+      "FCFO",
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Growth",
+  "marketing_name": "Full Service Marketing — Growth",
+  "marketing_price_bundled": 7497,
+  "marketing_price_retail": 8997,
+  "marketing_savings": 1500,
+  "coaching_name": "FCFO Director",
+  "coaching_price_bundled": 5497,
+  "coaching_price_retail": 5997,
+  "coaching_savings": 500,
+  "law_tier": "AI Workforce Pro",
+  "law_name": "AI Workforce Pro",
+  "law_price_bundled": 2197,
+  "law_price_retail": null,
+  "law_seats": 10,
+  "total_bundled": 15191,
+  "total_savings": 2000,
+  "ad_spend_conservative": 6700,
+  "ad_spend_aggressive": 50000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+    "aggressive_basis": "20% rule: $3,800,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $87,503 → reverse math: 105.6 cases/mo ÷ 15% close × $103 benchmark blended CPL = $72,579 → capped at the $50,000 the package manages"
+  },
+  "selection_notes": [
+    "FCFO Director selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 3) — confirm tier with sales rep.",
+    "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 10).",
+    "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 5 extra × $120.",
+    "Revenue $1M–$2M: Growth tier."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 3,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Growth",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    },
+    {
+      "line": "coaching",
+      "product": "FCFO Director",
+      "label": "Managed Financials setup",
+      "amount": 1500,
+      "waivable": false,
+      "waived": false,
+      "charged": 1500
+    }
+  ],
+  "setup_total": 3350,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Growth",
+        "charged": 7497,
+        "standalone": 8997
+      },
+      {
+        "category": "coaching",
+        "name": "FCFO Director",
+        "charged": 5497,
+        "standalone": 5997
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro (10 seats)",
+        "charged": 2197,
+        "standalone": null
+      }
+    ],
+    "monthly_total": 15191,
+    "list_total": 17191,
+    "total_savings": 2000,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Growth",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      },
+      {
+        "product": "FCFO Director",
+        "label": "Managed Financials setup",
+        "amount": 1500,
+        "charged": 1500,
+        "waived": false
+      }
+    ],
+    "setup_total": 3350,
+    "year_one_total": 185642,
+    "year_one_basis": "12 × $15,191/mo in fees + $3,350 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6700,
+      "aggressive": 50000,
+      "current_stated": null,
+      "cap": 50000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+      "aggressive_steps": [
+        "20% rule: $3,800,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $87,503",
+        "reverse math: 105.6 cases/mo ÷ 15% close × $103 benchmark blended CPL = $72,579",
+        "capped at the $50,000 the package manages"
+      ],
+      "year_one_range": [
+        80400,
+        600000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team business law cost-per-lead benchmarks ($103 blended, +20% on the low end), 15% close rate (assumed) and a $3,000 case value (assumed default).",
+      "case_value": 3000,
+      "case_value_stated": false,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 103,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 6700,
+          "leads": 54.1,
+          "cases": 8.1,
+          "revenue": 24400,
+          "return_multiple": 3.6
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 50000,
+          "leads": 484.8,
+          "cases": 72.7,
+          "revenue": 218200,
+          "return_multiple": 4.4
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Business Law",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 1,
+        "multiplier": 1.5,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 1900000,
+      "revenue_goal": {
+        "value": 3800000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 3000,
+        "source": "practice-area default (low end)"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": null,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 7497,
+      "ad_spend_cap": 50000
+    },
+    "flags": [
+      "Goal-based ad spend ($87,503) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Ad spend over $25K — scoping approval required.",
+      "Case value assumed ($3,000, low end of the Business Law default) — confirm the real fee per case."
+    ],
+    "alerts": []
+  }
+}
