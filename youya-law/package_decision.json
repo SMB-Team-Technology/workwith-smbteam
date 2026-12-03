@@ -37,27 +37,27 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
-  "marketing_price_retail": 5697,
-  "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 1",
+  "marketing_tier": "Essentials",
+  "marketing_name": "Full Service Marketing — Essentials",
+  "marketing_price_bundled": 3797,
+  "marketing_price_retail": 3797,
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
   "coaching_savings": 200,
-  "law_tier": "AI Workforce Pro – Starter",
-  "law_name": "AI Workforce Pro – Starter",
+  "law_tier": null,
+  "law_name": null,
   "law_price_bundled": 350,
   "law_price_retail": null,
-  "law_seats": 1,
-  "total_bundled": 8644,
-  "total_savings": 900,
+  "law_seats": null,
+  "total_bundled": 3797,
+  "total_savings": null,
   "ad_spend_conservative": 6700,
   "ad_spend_aggressive": 6700,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $180,000 goal × 20% ÷ 12 × 1.3 geo − $4,997 fee = $-1,097 → reverse math: 3 cases/mo ÷ 15% close × $84 benchmark blended CPL = $1,684"
+    "aggressive_basis": "20% rule: $180,000 goal × 20% ÷ 12 × 1.3 geo − $3,797 fee = $103 → reverse math: 3 cases/mo ÷ 15% close × $84 benchmark blended CPL = $1,684"
   },
   "selection_notes": [
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro – Starter (team of 1).",
@@ -66,61 +66,51 @@
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "Managed Operations Tier 1 selected (revenue under $500K).",
     "AI Workforce Pro – Starter does not count toward bundle pricing.",
-    "Total at conservative ad spend ($15,344/mo) is over the 35% cap ($9,917/mo on $340,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($15,344/mo) is over the 35% cap ($9,917/mo on $340,000 revenue) — review with sales rep.",
+    "Seller override: switched to Full Service Marketing — Essentials and dropped Managed Operations and AI Workforce Pro per Slack request on 2026-12-03. Note: Essentials normally requires a single practice area; seller explicitly requested it.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
-      "amount": 1850,
+      "product": "Full Service Marketing — Essentials",
+      "label": "Video Ads Express Bootcamp",
+      "amount": 497,
       "waivable": true,
       "waived": false,
-      "charged": 1850
+      "charged": 497
     }
   ],
-  "setup_total": 1850,
+  "setup_total": 497,
   "investment": {
     "version": 1,
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
-      },
-      {
-        "category": "coaching",
-        "name": "Managed Operations Tier 1",
-        "charged": 3297,
-        "standalone": 3497
-      },
-      {
-        "category": "law",
-        "name": "AI Workforce Pro – Starter (1 seat)",
-        "charged": 350,
-        "standalone": null
+        "name": "Full Service Marketing — Essentials",
+        "charged": 3797,
+        "standalone": 3797
       }
     ],
-    "monthly_total": 8644,
-    "list_total": 9544,
-    "total_savings": 900,
-    "pricing_mode": "bundled",
+    "monthly_total": 3797,
+    "list_total": 3797,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
+        "product": "Full Service Marketing — Essentials",
+        "label": "Video Ads Express Bootcamp",
+        "amount": 497,
+        "charged": 497,
         "waived": false
       }
     ],
-    "setup_total": 1850,
-    "year_one_total": 105578,
-    "year_one_basis": "12 × $8,644/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 497,
+    "year_one_total": 46061,
+    "year_one_basis": "12 × $3,797/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -139,11 +129,11 @@
       "conservative": 6700,
       "aggressive": 6700,
       "current_stated": 0,
-      "cap": 25000,
+      "cap": 7500,
       "overage": null,
       "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
       "aggressive_steps": [
-        "20% rule: $180,000 goal × 20% ÷ 12 × 1.3 geo − $4,997 fee = $-1,097",
+        "20% rule: $180,000 goal × 20% ÷ 12 × 1.3 geo − $3,797 fee = $103",
         "reverse math: 3 cases/mo ÷ 15% close × $84 benchmark blended CPL = $1,684"
       ],
       "year_one_range": [
@@ -209,11 +199,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
+      "management_fee": 3797,
+      "ad_spend_cap": 7500
     },
     "flags": [
-      "Reverse math ($1,684) is well above the 20% rule ($-1,097) — the goal may be aggressive for the budget (paid ads team review)."
+      "Reverse math ($1,684) is well above the 20% rule ($103) — the goal may be aggressive for the budget (paid ads team review)."
     ],
     "alerts": []
   }
