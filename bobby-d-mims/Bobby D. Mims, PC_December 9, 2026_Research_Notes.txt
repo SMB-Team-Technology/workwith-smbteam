@@ -1,0 +1,349 @@
+================================================================================
+BOBBY D. MIMS, PC — GROWTH AUDIT RESEARCH NOTES
+================================================================================
+Firm: Bobby D. Mims, PC (site and directories write it "Bobby D. Mims, P.C.")
+Friendly name: bobby-d-mims
+URL: https://mimslawtexas.com (trigger URL — confirmed live, HTTP 200, ~0.5 s)
+Sales Rep: Matt Bennett (matt.bennett@smbteam.com)
+Date (proposal call): December 9, 2026 (trigger proposal_call_date 2026-12-09T15:00:00Z = 9:00 AM CT / 10:00 AM ET)
+Contact: Bobby Mims (owner, only attorney) — bobbymims@gmail.com (HubSpot contact email);
+  firm email on site: info@mimslawtexas.com
+HubSpot: contact 241428505115, company 57320488369, deal 68913070936
+Office: 216 W. Erwin St., Suite 300A, Tyler, TX 75702 — office 903-595-2169, fax 903-596-0719
+  (site). Second office: 131 E. 6th St., Rusk, TX 75785 ("by appointment only").
+Research run: December 3, 2026 (trigger _run 1)
+
+Call record: NONE. The trigger's transcript field is empty and it has no transcript_status.
+  Per the instructions that means no call record is available to this run. These notes do NOT
+  assert that a discovery call did or did not happen (the trigger commit says only that a
+  Proposal Call was booked via a HubSpot alert that the Slack bot missed). Every call-derived
+  field in STEP 9 / 9B / Investment inputs is therefore "not stated" and is listed for the
+  seller. Nothing in the call fields has been estimated.
+
+Research tooling note: this session had a text/HTTP fetch tool, web search, and local headless
+  Chromium + Lighthouse. It could NOT load live Google Search / Google Maps results (Google
+  returned only a JavaScript shell), Google Ads / LSA placements, or the Meta Ad Library
+  (403 challenge page). Everything that needs those is written "not observed" and listed in
+  STEP 9B for the seller. pagespeed.web.dev was not used; Lighthouse was run locally instead.
+
+================================================================================
+STEP 1 — WEBSITE RESEARCH
+================================================================================
+Website URL confirmed live: Yes (HTTP 200; mimslawtexas.com and www.mimslawtexas.com both serve it)
+Last redesign date or estimated age: Not date-stamped. Footer copyright 2026. WordPress
+  (generator tag read from page source; the version string "7.1.5" is as printed in the tag),
+  single-page layout with plain "?page_id=" permalinks. /sitemap.xml and /robots.txt both
+  return 404. Looks like a recent rebuild of a single-attorney site; exact redesign date not
+  found. (Avvo's profile still lists the firm website as borenmims.com — see STEP 5.)
+Mobile responsive: Viewport meta tag present (page source). NOT visually checked on a phone.
+Homepage headline: "When everything is on the line, experience matters." (H1 from page source;
+  sub-line: "State and federal criminal defense for people throughout East Texas, from a Tyler
+  trial lawyer who has spent nearly five decades in the courtroom.")
+CTA above fold: Yes — "Talk with Bobby Mims" (jumps to the #contact section on the same page)
+  and "Healthcare fraud: start here"; phone 903-595-2169 in the header.
+Contact form location: No form is embedded in the homepage source. The #contact section has
+  the phone number, a "Request a consultation" button ("Opens our intake form. Do not send
+  confidential case details… this form is not monitored continuously"), email, and addresses.
+  The intake form itself was not opened this session (destination not checked).
+Live chat present: No (no chat widget found in page source).
+Attorney bio present: Yes — in-page About section: licensed 1977, J.D. South Texas College of
+  Law 1977, TCDLA President 2013–14, TCDLA Hall of Fame 2023, Texas Super Lawyers 2006–present,
+  Best Lawyers in America 2014–present ("Lawyer of the Year" Tyler 2024), CJA Panel attorney
+  (E.D. Texas, Tyler Division), National Trial Lawyers Top 100 (2026–2027).
+Video present: No <video>, YouTube, Vimeo or iframe embed found.
+Blog present: No blog section found. Separate pages exist: Healthcare Fraud (+ whistleblower
+  and criminal-defense sub-pages) and DWI Defense in Tyler & East Texas. No dated posts.
+Other site observations (page source):
+  - Practice areas listed: Federal Criminal Defense; Capital Murder & Violent Felonies; DWI &
+    Intoxication Offenses; Drug Offenses; White-Collar Crime; Forfeiture & Related Matters.
+  - Counties named in the About section: Smith, Henderson, Rusk, Cherokee, Gregg, Wood, Panola,
+    Upshur, Nacogdoches, Van Zandt (plus federal courts in Texas and Louisiana). No
+    city/county landing pages found — only the DWI and healthcare-fraud pages.
+  - Tracking: Google tag (gtag, ID G-36CW8JRQ7C) found. No Google Tag Manager container, Meta
+    pixel (fbq) or call-tracking vendor (e.g. CallRail) found in the homepage source.
+  - Schema.org JSON-LD present (two blocks).
+
+PageSpeed (mobile / desktop): pagespeed.web.dev was not used. Scores below are from Lighthouse
+  12.8.2 (the same engine PageSpeed uses) run locally in headless Chromium against
+  https://mimslawtexas.com on 2026-12-03. Lab scores from a CI machine can differ a few points
+  from pagespeed.web.dev — seller may re-run there to confirm.
+- PageSpeed mobile score: 57 (Lighthouse performance; largest contentful paint 3.8 s, total
+  blocking time 1,810 ms, layout shift 0.002)
+- PageSpeed desktop score: 95 (largest contentful paint 1.3 s, total blocking time 10 ms,
+  layout shift 0.005)
+
+================================================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+================================================================================
+Google Maps / the Google Business Profile could not be opened this session, and no search
+result or aggregator gave a Google rating or review count for this firm. No figure below is
+"confirmed via Google".
+- GBP found: not observed (could not load Google). Not found in web-search results either —
+  the results returned Avvo, FindLaw, Justia, Super Lawyers, Lawyers.com and similar
+  directories, not a Google listing. Whether a GBP exists is unknown.
+- Star rating: not found [UNCONFIRMED — no Google or aggregator rating located; not confirmed via Google]
+- Total review count: not found [UNCONFIRMED — none located; not confirmed via Google]
+- Most recent review date: not found
+- Primary category: not found
+- Photos active: not observed
+- Posts active: not observed
+(Avvo, which is not Google: 5.0 average from 2 client reviews, Avvo rating 10.0 "Superb" —
+ see STEP 5.)
+
+================================================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+================================================================================
+Live Google local-pack results could not be loaded this session (google.com returned only a
+JavaScript shell). No pack positions were observed, so the firm's appearance is "not observed"
+for every search below. Competitor names come from web-search results for these keywords
+(directory and firm-site hits), not from a live pack, and their review figures are
+[UNCONFIRMED — sourced from a web-search summary that did not name its aggregator, not
+independently confirmed via Google].
+
+Practice Area 1: Criminal defense / DWI (Tyler, TX)
+- Search 1 "criminal defense attorney Tyler TX": firm appears not observed — competitors seen in
+  web results: Rollings, Wood & Pace (116 reviews, 4.8 [UNCONFIRMED — unnamed aggregator in a
+  web-search summary]), Green, Board Certified Criminal Defense Attorney (58 reviews, 4.4
+  [UNCONFIRMED — same]), Mitch Adams, Attorney at Law (32 reviews, 4.4 [UNCONFIRMED — same])
+- Search 2 "DWI lawyer Tyler TX": firm appears not observed — same names, plus John Joseph
+  Eastland and Carlo D'Angelo / D'Angelo Legal (no review figure found)
+- Search 3 "Tyler DWI attorney reviews": not run as a live pack — see above (not observed)
+Practice Area 2: Federal / white-collar / healthcare fraud defense (Tyler, TX)
+- Search 1 "Tyler Texas federal criminal defense attorney": firm appears not observed —
+  web results: Heath Hyde (heathhydelawyer.com), Whalen Law Office, Hilder & Associates,
+  Elliott Sauter PLLC, Teakell Law (Plano)
+- Search 2 "Tyler TX white collar healthcare fraud attorney": firm appears not observed —
+  same names (no review figures found)
+- Search 3: not run as a live pack (not observed)
+
+================================================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+================================================================================
+Not verified live — Google could not be reached. All figures are from one web-search summary
+that did not name its aggregator. The firm's own Google count is not known, so no competitor
+is claimed to have more reviews than the prospect.
+- Competitor 1: Rollings, Wood & Pace (Tyler criminal defense, since 2005) — reviews: 116
+  [UNCONFIRMED — sourced from an unnamed aggregator in a web-search summary, not independently
+  confirmed via Google] — rating: 4.8 [UNCONFIRMED — same source]
+- Competitor 2: Green, Board Certified Criminal Defense Attorney (Tyler, since 1998) — reviews:
+  58 [UNCONFIRMED — same] — rating: 4.4 [UNCONFIRMED — same]
+- Competitor 3: Mitch Adams, Attorney at Law (Tyler) — reviews: 32 [UNCONFIRMED — same] —
+  rating: 4.4 [UNCONFIRMED — same]
+
+================================================================================
+STEP 5 — DIRECTORY LISTINGS
+================================================================================
+- Avvo (avvo.com/attorneys/75702-tx-bobby-mims-172225.html): Avvo rating 10.0 "Superb"; 5.0
+  average from 2 client reviews; address Tyler + Rusk; phone (903) 871-7987; website listed as
+  borenmims.com/about (the old Boren & Mims firm name).
+- FindLaw (firm listing "Bobby D. Mims, P.C."): address 216 W Erwin St #300a, Tyler; phone
+  903-871-7987; website https://www.mimslawtexas.com; Rusk office listed; practice areas State
+  Criminal Defense, Federal Criminal Defense, Juvenile Law; Martindale-Hubbell "Distinguished";
+  Avvo-sourced 5.0/5 (2 reviews). A separate FindLaw listing exists for "Bobby Mims" (individual).
+- Justia (lawyers.justia.com/lawyer/bobby-d-bobby-mims-212333): listing exists (appears in
+  search); page returned HTTP 403, contents not read.
+- Super Lawyers profile exists (criminal defense, Tyler); also listings on Lawyers.com
+  (Bobby Mims, plus a separate "Law Offices of Boren & Mims, PLLC" listing), Lawyer Legion,
+  DUIAttorney.com, LinkedIn/TCDLA. Yelp, Martindale and Facebook pages not opened.
+- NAP INCONSISTENCY: the website's phone is 903-595-2169; Avvo and FindLaw show 903-871-7987.
+  Avvo's website field points to borenmims.com, which did not respond when requested this
+  session. Address (216 W Erwin St, Suite 300A) is consistent across site, FindLaw and Avvo.
+- The website itself links to none of Avvo, Justia, FindLaw or Facebook.
+- Geo-targeting landing pages for surrounding cities/counties: none found (only the DWI page
+  and the healthcare-fraud pages); counties are named in the About paragraph only.
+
+================================================================================
+STEP 6 — GOOGLE ADS
+================================================================================
+Live Google results could not be loaded this session, so no ad was observed for any search.
+Practice Area 1: Criminal defense / DWI (Tyler)
+- Firm ads observed: not observed (Google not loadable — this does not show the firm is or is
+  not advertising; the firm may be getting outbid or may not be bidding on these searches)
+- Named local competitors running ads: not observed
+Practice Area 2: Federal / white-collar / healthcare fraud defense
+- Firm ads observed: not observed (same limitation)
+- Named local competitors running ads: not observed
+Practice Area 3: Healthcare fraud / whistleblower (the site's newest focus)
+- Firm ads observed: not observed. Named competitor running ads: not observed.
+
+================================================================================
+STEP 7 — LOCAL SERVICE ADS
+================================================================================
+- Firm appears in LSA: not observed (Google not loadable)
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+
+================================================================================
+STEP 8 — META ADS
+================================================================================
+The Meta Ad Library returned a 403 verification challenge and could not be searched.
+- Firm has active ads: not observed (library not loadable). The site has no Meta pixel
+  (see STEP 1), which is a site observation, not evidence about ads.
+- Named local competitor 1: not observed
+- Named local competitor 2: not observed
+
+================================================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+================================================================================
+Transcript source: NONE — the trigger transcript field is empty and no full transcript was
+supplied. There is no AI summary and no quotes. No statement below came from the prospect;
+website facts are labelled as website facts.
+
+- Practice areas confirmed: not stated on a call. Website lists federal criminal defense,
+  capital murder & violent felonies, DWI & intoxication offenses, drug offenses, white-collar
+  crime (incl. healthcare fraud — whistleblower and defense), forfeiture. FindLaw adds juvenile law.
+- Current lead sources: not stated. (Website suggests phone and an intake-form request; no
+  ad or tracking tags other than gtag. Honors and directories: Super Lawyers, Best Lawyers.)
+- Ads ever run: not stated
+- Firm identity check: matches — trigger "Bobby D. Mims, PC" (the HubSpot company record,
+  mimslawtexas.com) is the firm on the website ("Bobby D. Mims, P.C.", Tyler TX, sole attorney
+  Bobby Mims). The trigger's note says the HubSpot contact's company field held a person's name
+  ("Bobby Mims"); the company record was used.
+- Team size: website shows one attorney (Bobby D. Mims) and no staff roster; copy says "Bobby
+  Mims handles your case personally." Not stated on a call.
+- Team size (total headcount): 1
+  (Website count only — one attorney listed, no staff listed. Seller should confirm whether
+  there are support staff; a "defense team" is mentioned in a directory snippet.)
+- Annual revenue (gross / case value): not stated
+- Annual revenue (net / take-home / collected): not stated
+- Revenue (annual, best estimate): not stated
+- Fee structure: not stated (Avvo says free initial consultation, cash/check/credit card)
+- Revenue goal: not stated, use 2x current revenue (current revenue unknown — seller to ask)
+- Average case value: not stated
+- Current close rate: not stated — default to 15%
+- Number of locations: 2 per website (Tyler office; Rusk "by appointment only")
+- Spanish campaign needed: not stated (FindLaw lists "Spanish spoken")
+- Dominant buying motive: not stated — no call. Closest inference: none made; website
+  positions the practice as a nearly-five-decade trial practice. Seller should ask for his why.
+- Any profitability claims made by prospect: none stated
+- Any claims about case types or practice areas: none stated
+- Stated call focus / product interest: not stated — no call record. Do not default to
+  "standard marketing". The only product-related signals are website observations (new
+  healthcare-fraud section, single-attorney firm).
+- Primary engagement: not stated
+- Products discussed on call: none
+- Lead-gen gap stated: not stated — no call record
+- Existing marketing/SEO/ad vendor engagements: none stated
+- Budget constraints stated: none stated
+- Bookkeeping volume: not stated; trust account: not stated
+- Financial goals stated (for the ProfitOS slides): none stated
+
+Investment inputs
+- Ad spend practice area: Criminal Defense — the firm's core practice per the website; not client-confirmed (no call)
+- Geo market tier: Tier 4 (Tyler, TX / East Texas; mid-size city) — market-size judgement, not client-stated
+- Market competitiveness: Medium — from search results showing several established Tyler criminal-defense firms; live pack/ad data not observed, so low confidence
+- Current monthly ad spend (stated): not stated
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): not stated
+- Close rate (stated): not stated
+- Referral share of cases (stated): not stated
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes
+None — no transcript or call summary was available for this run.
+
+================================================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+================================================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: unknown — no call record. Primary engagement "not stated".
+Headline KPI: none — nothing said on a call
+  KPI status: none usable — qualitative pain point used
+  Why this KPI: no figure exists to tie to a product. Qualitative pain point (research, not the
+  client's words): the site gives a visitor only a phone number and a "request a consultation"
+  button, and mobile load is slow (below).
+Supporting figures (0–3): none
+Client-stated goal for this KPI: none stated
+KPI quotes (2–4, verbatim, client only): none on the call (no call record)
+Client's why (verbatim, client only): none on the call
+Cost of inaction (verbatim, client only): none on the call
+Legacy Staircase discussed: no
+Diagnosis (3–4 causes, biggest first) — PROVISIONAL, research observations only; not confirmed
+with the client. The seller must confirm which product the call points to before the deck is built:
+  1. Slow on mobile — mobile Lighthouse performance score 57 (LCP 3.8 s, total blocking time
+     1,810 ms) vs desktop 95 — source: research, STEP 1 (Lighthouse 12.8.2, run locally
+     2026-12-03) — fixed by: website speed work (marketing / website package)
+     Target basis: none — flag for seller
+  2. Few on-page ways to reach the firm — no embedded contact form, no live chat, no tracking
+     other than gtag (no call tracking, no Meta pixel), intake form is a separate link that says
+     it "is not monitored continuously" — source: research, STEP 1 (page source and homepage
+     text) — fixed by: intake/conversion and tracking set-up (marketing / website package)
+     Target basis: none — flag for seller
+  3. Directory data does not match the site — website phone 903-595-2169 vs Avvo/FindLaw
+     903-871-7987, and Avvo links to borenmims.com, which did not respond — source: research,
+     STEP 5 (Avvo, FindLaw, website, direct request) — fixed by: listing clean-up / local SEO
+     Target basis: none — flag for seller
+Plan inputs:
+  - Fractional CTO / AI Workforce Pro: none stated
+  - Managed Operations: none stated
+  - FCFO / bookkeeping: none stated
+Alternate KPI (if the seller changes the package): none
+Seller should confirm on the next call:
+  - What the proposal call is actually about (marketing, operations/coaching, AI, finance) —
+    Primary engagement, Products discussed and Lead-gen gap are all blank; select-package.mjs
+    will not recommend a package until they are set
+  - Current annual revenue (gross and collected), fee structure (flat/hourly/retainer), average
+    fee per case, close rate, revenue goal, and who is on the team (any support staff?)
+  - Where cases come from today (referrals vs ads vs directories) and what share is referral
+  - Whether any ads, SEO or marketing vendor are in place now (Google Ads, LSA, Meta) — not observed
+  - Google Business Profile: does one exist, its star rating and review count, and live
+    3-pack positions for "criminal defense attorney Tyler TX" and "DWI lawyer Tyler TX"
+  - Which phone number is correct (903-595-2169 vs 903-871-7987), whether borenmims.com is
+    still his, and where the "Request a consultation" intake form goes and who monitors it
+  - Whether the healthcare-fraud (whistleblower + defense) section is a growth priority
+  - His personal reason for wanting growth (the dominant buying motive) and budget range
+  - Re-run PageSpeed on pagespeed.web.dev to confirm the Lighthouse scores
+  - Whether Bobby (bobbymims@gmail.com) is the decision-maker and who else joins the call
+
+================================================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+================================================================================
+Score: 5/10 (low confidence — no live 3-pack, ads, LSA, Meta or Google review data could be
+observed; no call)
+
+Named specific local competitor threats (review figures UNCONFIRMED — unnamed aggregator in a
+web-search summary, not confirmed via Google):
+1. Rollings, Wood & Pace (Tyler) — 116 reviews at 4.8 [UNCONFIRMED], the largest review
+   footprint found; the firm's own Google review count is unknown, so no gap is claimed.
+2. Green, Board Certified Criminal Defense Attorney (Tyler) — 58 reviews at 4.4 [UNCONFIRMED]
+   with a board-certification and DWI/intoxication-assault focus that overlaps the firm's DWI page.
+3. Heath Hyde (heathhydelawyer.com) — runs dedicated Tyler pages for federal defense,
+   white-collar and healthcare fraud, the same niche as the firm's new healthcare-fraud section.
+Firm-side factors in the score: mobile PageSpeed 57 (measured), no live chat, no embedded form,
+no blog, no city/county landing pages, no call tracking or Meta pixel found, phone number and
+website mismatches in directories. Offsetting: strong credentials (Super Lawyers since 2006,
+Best Lawyers, TCDLA Hall of Fame) and a clean desktop score (95).
+Dynamic sentence (score 4–6): "A score of 5 means competitors have meaningful advantages in one
+or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap
+is narrowing. Every month without action is a month they extend their lead."
+
+================================================================================
+PASS 2 — VERIFICATION CHECKLIST
+================================================================================
+[x] Every number matches observed data (Lighthouse run locally; directory data read from pages)
+[x] No competitor is cited as "dominating" — the firm's own Google count is unknown; all
+    competitor figures carry UNCONFIRMED tags
+[x] Every review count / star rating carries a verification tag (Avvo's 5.0 / 2 reviews is
+    labelled as Avvo, not Google)
+[x] Revenue split: not stated (no call); fee structure: not stated
+[x] Ad sections cover all three practice-area groups — all "not observed"
+[x] No section says "you are not running ads"
+[x] No profitability or business claim from outside the transcript — none made
+[x] Competitors are specific named local firms only
+[x] PageSpeed scores are real numbers (57 mobile / 95 desktop, Lighthouse 12.8.2)
+[x] DBM: not stated — flagged for the seller (no call)
+[x] Revenue goal, close rate (15% default), average case value: recorded as not stated / default
+[x] Call focus recorded as "not stated" — explicitly not defaulted to standard marketing
+[x] Primary engagement / Products / Lead-gen gap in exact format ("not stated" / "none")
+[x] Revenue best estimate "not stated"; headcount "1" (website count)
+[x] Firm identity check filled in (matches)
+[x] Vendor engagements and budget constraints recorded ("none stated")
+[x] Investment inputs filled; only "not stated" for client figures
+[x] Nothing fabricated; gaps listed under "Seller should confirm"
+[x] Client's why, cost of inaction, Legacy Staircase filled
+[x] STEP 9B: no usable KPI — status stated, qualitative pain point recorded
+[x] No STEP 9B figure calculated or UNCONFIRMED (PageSpeed scores are measured)
+[x] Every cause has an evidence source and a Target basis
