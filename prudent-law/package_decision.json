@@ -41,7 +41,7 @@
   "marketing_price_bundled": 7497,
   "marketing_price_retail": 8997,
   "marketing_savings": 1500,
-  "coaching_name": "FCFO Director",
+  "coaching_name": null,
   "coaching_price_bundled": 5497,
   "coaching_price_retail": 5997,
   "coaching_savings": 500,
@@ -50,8 +50,8 @@
   "law_price_bundled": 2197,
   "law_price_retail": null,
   "law_seats": 10,
-  "total_bundled": 15191,
-  "total_savings": 2000,
+  "total_bundled": 9694,
+  "total_savings": 1500,
   "ad_spend_conservative": 6700,
   "ad_spend_aggressive": 50000,
   "ad_spend_rationale": {
@@ -62,10 +62,11 @@
     "FCFO Director selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 3) — confirm tier with sales rep.",
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 10).",
     "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 5 extra × $120.",
-    "Revenue $1M–$2M: Growth tier."
+    "Revenue $1M–$2M: Growth tier.",
+    "Seller override: removed FCFO Director, kept Full Service Marketing — Growth per Slack request on 2026-12-03."
   ],
   "pricing_mode": "bundled",
-  "bundle_eligible_count": 3,
+  "bundle_eligible_count": 2,
   "unpriced_products": [],
   "setup_fees": [
     {
@@ -76,18 +77,9 @@
       "waivable": true,
       "waived": false,
       "charged": 1850
-    },
-    {
-      "line": "coaching",
-      "product": "FCFO Director",
-      "label": "Managed Financials setup",
-      "amount": 1500,
-      "waivable": false,
-      "waived": false,
-      "charged": 1500
     }
   ],
-  "setup_total": 3350,
+  "setup_total": 1850,
   "investment": {
     "version": 1,
     "products": [
@@ -98,21 +90,15 @@
         "standalone": 8997
       },
       {
-        "category": "coaching",
-        "name": "FCFO Director",
-        "charged": 5497,
-        "standalone": 5997
-      },
-      {
         "category": "law",
         "name": "AI Workforce Pro (10 seats)",
         "charged": 2197,
         "standalone": null
       }
     ],
-    "monthly_total": 15191,
-    "list_total": 17191,
-    "total_savings": 2000,
+    "monthly_total": 9694,
+    "list_total": 11194,
+    "total_savings": 1500,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
@@ -121,18 +107,11 @@
         "amount": 1850,
         "charged": 1850,
         "waived": false
-      },
-      {
-        "product": "FCFO Director",
-        "label": "Managed Financials setup",
-        "amount": 1500,
-        "charged": 1500,
-        "waived": false
       }
     ],
-    "setup_total": 3350,
-    "year_one_total": 185642,
-    "year_one_basis": "12 × $15,191/mo in fees + $3,350 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 1850,
+    "year_one_total": 118178,
+    "year_one_basis": "12 × $9,694/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
