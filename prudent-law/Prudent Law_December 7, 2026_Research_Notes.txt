@@ -1,0 +1,419 @@
+================================================================================
+PRUDENT LAW — GROWTH AUDIT RESEARCH NOTES
+================================================================================
+Firm: Prudent Law
+Friendly name: prudent-law
+URL: https://prudentlaw.ca (trigger URL — confirmed live, HTTP 200)
+Sales Rep: Jake Riggs (jake.riggs@smbteam.com)
+Date (proposal call): December 7, 2026 (Monday, 1:00 PM ET — trigger proposal_call_date 2026-12-07T18:00Z)
+Discovery call: December 3, 2026 (Fathom recording, ~54 min)
+Contact: Devesh Gupta (owner) — devesh@prudentlaw.ca — 416-567-6001
+Office: #360 – 4 Robert Speck Parkway, Mississauga, Ontario L4Z 1S1 — main line 905-361-9789
+Research tooling note: this session had a text/HTTP fetch tool, web search, and a
+  local headless Chromium + Lighthouse. It could NOT load live Google Search / Google
+  Maps results, Google Ads / LSA placements, or the Meta Ad Library (403). Everything
+  that needs those is written "not observed" and listed in STEP 9B for the seller.
+
+================================================================================
+STEP 1 — WEBSITE RESEARCH
+================================================================================
+Website URL confirmed live: Yes (HTTP 200, ~0.7 s to download the 114 KB homepage)
+Last redesign date or estimated age: Not date-stamped. Footer shows copyright 2026.
+  Built on WordPress with a custom theme ("prudent") and Elementor 4.4.1 (read from
+  the page source). Blog was updated recently (see below), so the site is maintained.
+Mobile responsive: Viewport meta tag present and responsive layout markers present;
+  NOT visually checked on a phone this session. Mobile Lighthouse shows layout
+  shifting (CLS 0.41) and a slow load (see scores) — flag for a manual phone check.
+Homepage headline: "Business, Real Estate & Litigation Lawyers in Mississauga"
+  (H1 read from page source; page title "Business, Real Estate & Litigation Lawyers | Prudent Law")
+CTA above fold: Yes — "Contact Us" button in the hero, plus a "Free Consultation"
+  button and the phone number 905-361-9789.
+Contact form location: Footer of the homepage; also a dedicated /contact-us/ page and
+  a /lp/ page with a full form (name, email, phone, matter type, urgency, subject, message).
+Live chat present: No (no chat widget found in the page source).
+Attorney bio present: Yes — /our-team/ lists Devesh Gupta (Owner), Dennis Van Sickle
+  (Litigation Counsel), Aprajita Mukherjee (Real Estate Lawyer), Tricia Whittle Carty
+  (Residential Real Estate Lawyer). Individual bio pages not opened this session.
+Video present: Yes, as a muted autoplay hero background video on the homepage
+  (<video> element in the hero). No explainer / attorney video or YouTube/Vimeo embed found.
+Blog present: Yes — latest post found October 14, 2026 ("Buyer Fails to Pay a Real
+  Estate Deposit in Ontario").
+Other site observations (from page source / fetches):
+  - Google Tag Manager (GTM-PQ5DV5X) and gtag are installed; no Meta pixel (fbq) and no
+    call-tracking vendor (e.g. CallRail) found in the homepage source.
+  - Practice-specific pages exist: Private Lending Lawyers in Mississauga, Condominium
+    purchase/sale/financing disputes, Commercial Real Estate Lawyer Mississauga,
+    Real Estate Litigation Lawyer Hamilton, Child Support Lawyers in Mississauga.
+  - The private-lending page advertises quick closings ("as little as four hours"),
+    fixed-fee structures and direct lawyer access.
+  - /lp/ shows "Consumer Choice Awards (2019-2021)" and one client testimonial.
+
+PageSpeed (mobile / desktop): pagespeed.web.dev did not return results through the fetch
+  tool and the PageSpeed API returned "quota exceeded". Scores below are from Lighthouse
+  12.8.2 (the same engine PageSpeed uses) run locally in headless Chromium against
+  https://prudentlaw.ca on 2026-12-03. Lab scores from a CI machine can differ a few
+  points from pagespeed.web.dev — seller may re-run there to confirm.
+- PageSpeed mobile score: 29 (Lighthouse performance; largest contentful paint 5.8 s,
+  total blocking time 1,080 ms, layout shift 0.41)
+- PageSpeed desktop score: 90 (largest contentful paint 1.4 s, total blocking time 40 ms,
+  layout shift 0.077)
+
+================================================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+================================================================================
+Google Maps / the Google Business Profile could not be opened this session, so no figure
+below is "confirmed via Google".
+- GBP found: Not observed directly. Review aggregators show Google-sourced reviews for
+  "Prudent Law, Real Estate Attorney, Mississauga", so a listing exists.
+- Star rating: 4.8 [UNCONFIRMED — sourced from TrustAnalytica (says it aggregates Google
+  reviews and others), not independently confirmed via Google]
+  A second web-search summary quoted 4.6 [UNCONFIRMED — sourced from a web-search summary
+  that did not name its aggregator, not independently confirmed via Google]. The two
+  disagree — do not print either as a specific figure.
+- Total review count: 48 [UNCONFIRMED — sourced from TrustAnalytica, not independently
+  confirmed via Google]; a second summary quoted 71 [UNCONFIRMED — unnamed aggregator,
+  not confirmed via Google]. They disagree.
+- Most recent review date: not found (TrustAnalytica lists the newest review as "Just
+  now", which is not a date).
+- Primary category: "Real Estate Attorney" [UNCONFIRMED — per TrustAnalytica; Yelp
+  snippet lists Real Estate Law and Immigration Law]. Not read off Google.
+- Photos active: not observed
+- Posts active: not observed
+
+================================================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+================================================================================
+Live Google local-pack results could not be loaded this session (google.com returned only
+a header shell). No pack position is recorded. The searches to run (seller / Pass 2
+reviewer to check by hand; location Mississauga, ON):
+
+Practice Area 1: Real Estate (residential + commercial)
+- Search 1 "real estate lawyer mississauga": firm appears not observed — competitors in pack: not observed
+- Search 2 "residential real estate lawyer mississauga": firm appears not observed — competitors in pack: not observed
+- Search 3 "commercial real estate lawyer mississauga": firm appears not observed — competitors in pack: not observed
+
+Practice Area 2: Corporate / Commercial (incorporation, shareholder agreements, small business purchase)
+- Search 1 "business lawyer mississauga": firm appears not observed — competitors in pack: not observed
+- Search 2 "incorporation lawyer mississauga": firm appears not observed — competitors in pack: not observed
+- Search 3 "shareholder agreement lawyer mississauga": firm appears not observed — competitors in pack: not observed
+
+Practice Area 3: Secured / private lending
+- Search 1 "private lending lawyer mississauga": firm appears not observed — competitors in pack: not observed
+- Search 2 "mortgage lawyer for lenders ontario": firm appears not observed — competitors in pack: not observed
+- Search 3 "private mortgage lawyer mississauga": firm appears not observed — competitors in pack: not observed
+  (The firm does have a /private-lending-lawyer/ page that ranked in a web search for it.)
+
+Practice Area 4: Litigation
+- Search 1 "litigation lawyer mississauga": firm appears not observed — competitors in pack: not observed
+- Search 2 "commercial litigation lawyer mississauga": firm appears not observed — competitors in pack: not observed
+- Search 3 "real estate litigation lawyer mississauga": firm appears not observed — competitors in pack: not observed
+
+================================================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+================================================================================
+Named Mississauga real-estate-law competitors, all from the TrustAnalytica ranking page
+(data dated October 8, 2026) and a web-search summary; none read off Google directly.
+- Competitor 1: Harnaaz Law Professional Corporation — reviews: 144 [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google] — rating: 5.0 [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google]
+- Competitor 2: MyClosing.ca — reviews: 101 [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google] — rating: 4.9 [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google]
+- Competitor 3: SRK Law Professional Corporation — reviews: 100 [UNCONFIRMED — sourced from a web-search summary (unnamed aggregator), not independently confirmed via Google] — rating: 4.7 [UNCONFIRMED — same source, not confirmed via Google]
+Others seen (each [UNCONFIRMED — TrustAnalytica, not confirmed via Google]):
+  MRK Law Professional Corporation 5.0 / 65; Folalaw 5.0 / 30; OpenDoor Realestate Lawyers 5.0 / 22.
+Prudent Law on the same page: 4.8 / 48, ranked #8 [UNCONFIRMED — TrustAnalytica].
+Caution for Pass 2: on these aggregator numbers Prudent Law (48) has MORE reviews than
+Folalaw (30) and OpenDoor (22) — it does not trail every competitor. Harnaaz (144),
+MyClosing.ca (101), SRK (100) and MRK (65) all show more. None of this is confirmed via
+Google, so no specific review count may be printed in the client-facing deck.
+
+================================================================================
+STEP 5 — DIRECTORY LISTINGS
+================================================================================
+- Yelp.ca: listing exists at yelp.ca/biz/prudent-law-mississauga (page returned 403; search
+  snippet shows category Real Estate Law / Immigration Law at 4 Robert Speck Pkwy).
+- YellowPages.ca: listing found, address "4 Robert Speck Pkwy, #360, Mississauga".
+- Facebook: business page found (facebook.com/p/Prudent-Law-100068337319172) — not opened.
+- Other listings found: Mississauga Direct profile, Sulekha, VerView, TrustAnalytica,
+  Indeed and Glassdoor company pages, LinkedIn company page.
+- Avvo, Justia, FindLaw: no Prudent Law listing found in search (these are US-focused;
+  Canadian equivalents such as Lawyer.ca also not found in search). Not found — not a
+  confirmed absence.
+- NAP inconsistency: canada247.info lists the firm at "33 City Centre Dr suite 600,
+  Mississauga, ON L5B 2N5" with the same phone 905-361-9789 — differs from the website
+  address (4 Robert Speck Parkway, Suite 360, L4Z 1S1). Likely an old address; seller can
+  note it as a citation clean-up item.
+- Geo-targeting landing pages: some exist (Hamilton real estate litigation page,
+  Mississauga practice pages). The site states it serves Peel Region, Halton Region and
+  "throughout Ontario". No broad set of surrounding-city pages (Brampton, Oakville,
+  Milton, Burlington) was seen — not exhaustively checked.
+
+================================================================================
+STEP 6 — GOOGLE ADS
+================================================================================
+Google results pages could not be loaded this session. The prospect said on the call that
+the agency is running Google and Meta ads (see STEP 9) — so ads are known from the call,
+but the ad copy itself was not observed.
+
+Practice Area 1: Real Estate
+- Firm ads observed: not observed (search results not reachable)
+- Named local competitors running ads: not observed
+
+Practice Area 2: Corporate / Commercial
+- Firm ads observed: not observed. Per the call, a corporate/commercial campaign (Meta +
+  Google, maybe LinkedIn) started in November 2026 through the firm's agency.
+- Named local competitors running ads: not observed
+
+Practice Area 3: Secured / private lending
+- Firm ads observed: not observed. Per the call, a lending campaign is "ramping up".
+- Named local competitors running ads: not observed
+
+Practice Area 4: Litigation
+- Firm ads observed: not observed
+- Named local competitors running ads: not observed
+
+================================================================================
+STEP 7 — LOCAL SERVICE ADS
+================================================================================
+- Firm appears in LSA: not observed (search results not reachable). Google LSA availability
+  for lawyers in Ontario was not verified.
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+
+================================================================================
+STEP 8 — META ADS
+================================================================================
+Meta Ad Library returned HTTP 403 to the fetch tool.
+- Firm has active ads: not observed in the library. The prospect said Meta ads run through
+  the agency (corporate campaign began November 2026; "three, four weeks now").
+- Named local competitor 1: not observed
+- Named local competitor 2: not observed
+
+================================================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+================================================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview)
+Speaker-tag warning: Fathom tagged almost every line of the call "Jake Riggs [SMB Team]",
+including Devesh Gupta's answers. Only Anthony Marotta's opening lines are tagged
+differently. Every line recorded below as the client's was assigned by content (the
+firm's own numbers, "my team", "our spend") and is marked "[speaker tag says Jake Riggs —
+read as Devesh]". Rep pitch figures (81% growth, 200 firms doubling, $3,000–$10,000/mo,
+etc.) are NOT the firm's and are not used as facts.
+Other discrepancies: the AI summary says the follow-up is "Monday, Dec 8"; Monday is
+December 7, 2026 (the trigger's proposal_call_date, 1 PM ET, agrees). The summary calls
+the CFO offer "Kickstart"; the client said "the Jumpstart program" (read as the Kickstart).
+
+- Practice areas confirmed: Litigation; secure lending (private/secured mortgage lending
+  for lenders); residential real estate (consumer-facing); corporate and commercial (M&A,
+  small business) — "we have four or five different kind of departments".
+- Current lead sources: "Um, some SEO, um, a lot of word of mouth." (Devesh Gupta
+  (client), 00:12:27) and "most of them are fed organically and with some marketing
+  campaigns here and there. Um, nothing very organized in terms of marketing." (Devesh
+  Gupta (client), 00:12:57) [speaker tag says Jake Riggs — read as Devesh]
+- Ads ever run: Yes. Through an outside marketing company: "they're doing Meta and Google.
+  And I think some LinkedIn" (Devesh, 00:15:23). Corporate campaign "only started in
+  November" (00:15:59); lending side "we're ramping up" (00:15:39); running "about three,
+  four weeks now" (00:15:55). Budget: "our spend is not that big" (00:26:20) — no figure.
+  Result: not stated on the call (the AI summary says "so-so", but that wording is not in
+  the transcript).
+- Firm identity check: matches — trigger "Prudent Law"; website prudentlaw.ca is Prudent Law
+  (Mississauga, ON), owner Devesh Gupta, who is the call's prospect.
+- Team size: website /our-team/ lists 4 attorneys (Devesh Gupta, Dennis Van Sickle, Aprajita
+  Mukherjee, Tricia Whittle Carty), 5 law clerks, a Director of HR (Shivani S. Gupta) and
+  a bookkeeper (Ivanna Koval — listed on the site, but Devesh said she is an external
+  bookkeeper). Call: "My team, I'm fairly happy with… good players" (00:09:50); no headcount
+  stated.
+- Team size (total headcount): 10
+  (Website count: 4 attorneys + 5 law clerks + 1 HR director = 10; the external bookkeeper
+  listed on the site is left out. If she is counted the figure is 11. No headcount was
+  stated on the call.)
+- Annual revenue (gross / case value): 2025 was $2.2 million; 2026 projected $1.9 million.
+  "Last year was 2.1 million." (00:19:04), corrected: "Actually, last year was 2.2 million.
+  I'm projecting 1.9 this year." (00:19:11) — Devesh [speaker tag says Jake Riggs — read as Devesh]
+- Annual revenue (net / take-home / collected): not distinguished from gross
+- Revenue (annual, best estimate): $1,900,000
+  (Current-year projection stated by Devesh at 00:19:11; 2025 actual was $2.2M.)
+- Fee structure: not stated on the call. (Website's private-lending page advertises
+  "fixed-fee structures" — website, not the call.) Secure-lending clients are volume clients: one
+  lender "could do, I don't know, a million dollars of revenue a year for us because it's
+  just a hundred small mortgages or actually 500 small mortgages" (00:13:51).
+- Revenue goal: "Okay, next 12 months, I, I would love to double it. Like, why not?"
+  (00:17:42), confirmed as revenue: "Revenue." (00:17:53) — Devesh. The rep framed it as
+  "two million to four million" (00:40:34) and the AI summary says ~$4M; Devesh did not say a
+  dollar figure himself.
+- Average case value: Most valuable single file: "one big litigation file or one big
+  commercial, like purchase… could be a fifty, sixty thousand dollar file for us, but that's
+  lower volume and that's a lot of high involvement." (00:13:22) — that is the top end, not an
+  average. No average stated.
+- Current close rate: not stated — Devesh doesn't track it: "I don't have that." (00:26:13);
+  "I am just like, don't track it." (00:26:20). Default to 15% per standard rule.
+- Number of locations: 1 (Mississauga) — nothing else stated; site mentions Milton and
+  Hamilton service pages only.
+- Spanish campaign needed: no
+- Dominant buying motive: No lifestyle/freedom statement on the call; he said "our lifestyle
+  is pretty decent as it is. I don't think we need much more… a lot of the money that we
+  make extra would just go back into the business." (00:18:36). Closest inference (labelled
+  inference): DBM 3 — grow and scale the firm he has run for 11 years, keep his good team
+  fully used ("instead of laying people off, I'd rather just get more." 00:17:55) and
+  stop "riding the waves". Seller should ask for his personal why.
+- Any profitability claims made by prospect: "that hits the top line, which directly, dollar
+  for dollar, hits the bottom line" (00:11:54); "if I can fix lead gen and intake, with my
+  team already being there, my profit should automatically increase." (00:09:50); "I think I
+  have my proportions for my staff to my actual revenue are disproportionate right now."
+  (00:17:55) — all Devesh.
+- Any claims about case types or practice areas: "my residential real estate is
+  consumer facing, right? Most of the work is B2B." (00:21:25); plan to market "small business
+  purchases, shareholder agreements, um, incorporations for our corporate side" with a junior
+  lawyer, and "a marketing campaign for our lending team" (00:14:22); "if I catch a 15 files
+  a year kind of client and I catch 15 of those, then that's also significant." (00:15:01)
+- Stated call focus / product interest: The rep framed the call around profit/financial
+  planning for 2027 (fractional CFO), but Devesh's stated focus was (1) a marketing cost
+  estimate, (2) a proposal on intake and lead follow-up, and (3) the fractional CFO analysis
+  at about a thousand dollars. He wants "very clear numbers… about the marketing" (00:51:43)
+  and said "let's not try to make this too big a scope… pin it down to just a couple of small
+  items." (00:52:13). He declined operations help: "I think I'm okay on the ops right now."
+  (00:49:44). AI Workforce Pro was introduced by the rep; a demo is planned for the next call.
+  Marketing + non-marketing (CFO) are both central -> mixed.
+  Prices on the call (rep only, none quoted for this firm): marketing "$3,000 and some change
+  a month" up to $10,000/mo for very large firms (00:36:07–00:36:22); FCFO Kickstart one-time
+  analysis "I think it's $995" (00:41:44) — Devesh called it "a thousand dollars"
+  (00:45:53). Managed Operations / fractional COO were raised by the rep and declined by the
+  client. The intake fix was discussed as AI-based, not a priced product.
+- Primary engagement: mixed
+- Products discussed on call: Full Service Marketing, FCFO, AI Workforce Pro
+- Lead-gen gap stated: yes — "lead generation, no, we're not very strong at. I'm looking to
+  create and essentially launch a bit of an ad campaign for 2027" (Devesh, 00:09:25)
+- Existing marketing/SEO/ad vendor engagements: Yes — an outside marketing company running
+  Meta and Google (maybe LinkedIn), "Several years" (00:16:09), "they're cost efficient, and
+  whenever I need something, they get it done" (00:16:16). Corporate campaign started November 2026.
+  The rep told him to give them at least four months. Also talking to other providers for
+  intake: "I'm looking at a couple of different providers to solve my intake as well." (00:09:25)
+- Budget constraints stated: none stated. He wants prices on the call ("I definitely want to
+  know budgeting and things", 00:06:19) and wants intake "without payroll" (00:25:29) — a
+  preference, not a spend limit.
+- Bookkeeping volume: not stated; trust account: not stated (the rep raised IOLTA at 00:46:09;
+  Devesh did not confirm). External bookkeeper and an external accountant; he said "I'm getting
+  Ivana involved in this… But it's pretty much me leading it." (00:38:30)
+- Financial goals stated (for the ProfitOS slides):
+  1. Double revenue in the next 12 months — "next 12 months, I, I would love to double it" (Devesh Gupta (client), 00:17:42)
+  2. Plan and budget 2027, cut costs — "growth planning for 2027" (00:05:14); "look at where we can save costs" (00:38:30)
+  3. Fix billing / receivables — "my billing and bill follow-ups are weak… my ARs are starting to get clogged up" (00:44:20)
+
+Investment inputs
+- Ad spend practice area: Business Law — the corporate/commercial ads are the live campaign (Devesh, 00:14:22 and 00:15:39); lending and real-estate campaigns are also planned
+- Geo market tier: Tier 1 (Greater Toronto Area; Mississauga is in the Toronto metro of well over 5M. Toronto is not listed in the guide, so this is placed by population — seller to confirm)
+- Market competitiveness: Medium — only partly observed: aggregator data shows several Mississauga real-estate firms with 100+ reviews, but live ads, LSA and pack positions were not seen
+- Current monthly ad spend (stated): not stated — Devesh 00:26:20 "our spend is not that big", no figure
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): not stated — only the top-end $50,000–$60,000 for the largest single files (00:13:22), not an average
+- Close rate (stated): not stated — "I don't have that." (Devesh, 00:26:13)
+- Referral share of cases (stated): not stated — "a lot of word of mouth" (00:12:27), no percentage
+- Revenue goal (annual, one figure): not stated — Devesh said "double it" (00:17:42) with revenue at $2.2M (2025) / $1.9M (2026 projected); the $4M figure came from the rep (00:40:34)
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes (all Devesh Gupta (client); speaker tag says Jake Riggs — read as Devesh)
+1. (00:05:14) "We kind of set up, um, budgeting and planning and growth planning for 2027." — why he booked
+2. (00:09:25) "lead generation, no, we're not very strong at… Um, intake is not, is not good." — lead gen / intake
+3. (00:09:50) "I just am not giving them enough work. And I feel like if I can fix lead gen and intake, with my team already being there, my profit should automatically increase." — team / profit
+4. (00:12:57) "nothing very organized in terms of marketing." — lead sources
+5. (00:17:05) "the way it is going, that I'm just riding the waves, I don't want to keep doing that… the firm's 11 years old. Like, at this point, I have to get it to grow." — goals / urgency
+6. (00:17:42) "next 12 months, I, I would love to double it. Like, why not?" — revenue goal
+7. (00:19:32) "Straight $270,000 reduction just in that team." — 2026 dip (secure lending)
+8. (00:23:58) "There's no real systematic follow up… there's no weekend responses. There's no like AI bots responding to it." — intake
+9. (00:26:20) "if I'm going to make my spend bigger, I better get my systems fixed up. So I can actually monitor these things and improve it." — tracking / ad spend
+10. (00:44:10) "it's, it's chaotic at best." — intake follow-up
+11. (00:44:20) "my billing and bill follow-ups are weak… my ARs are starting to get clogged up." — billing / AR
+12. (00:52:00) "let's not try to make this too big a scope, and because then nothing will happen. Like, I'm in action mode this month." — scope / objection to going big
+
+================================================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+================================================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: mixed — marketing (alternative to the current agency) + intake/follow-up system (AI Workforce Pro) + FCFO Kickstart analysis; client declined Managed Operations ("I'm okay on the ops right now").
+Headline KPI: Projected revenue 2026 vs 2025 — about $1.9M, down from $2.2M — said by client, 00:19:11 — "Actually, last year was 2.2 million. I'm projecting 1.9 this year."
+  KPI status: usable
+  Why this KPI: marketing and intake bring in the new matters that rebuild revenue, and the FCFO analysis shows where to spend to get there.
+Supporting figures (0–3):
+  - $270,000 revenue drop in the secure-lending team — client, 00:19:32 — "Straight $270,000 reduction just in that team."
+  - Marketing spend and ad results are small and new — client, 00:15:55 — "About three, four weeks now." (corporate campaign started in November)
+  - Mobile PageSpeed 29 vs desktop 90 — research measure (STEP 1: Lighthouse 12.8.2 run locally on 2026-12-03)
+Client-stated goal for this KPI: "double it" in revenue over the next 12 months — "next 12 months, I, I would love to double it. Like, why not?" (00:17:42); revenue confirmed (00:17:53). No dollar figure from the client.
+KPI quotes (2–4, verbatim, client only):
+  - Devesh Gupta (client), 00:09:50: "I feel like if I can fix lead gen and intake, with my team already being there, my profit should automatically increase." [speaker tag says Jake Riggs — read as Devesh] — team capacity / profit
+  - Devesh Gupta (client), 00:23:58: "There's no real systematic follow up… there's no weekend responses." [speaker tag says Jake Riggs — read as Devesh] — intake
+  - Devesh Gupta (client), 00:26:20: "if I'm going to make my spend bigger, I better get my systems fixed up." [speaker tag says Jake Riggs — read as Devesh] — tracking
+Client's why (verbatim, client only): Devesh Gupta (client), 00:17:55: "instead of laying people off, I'd rather just get more." — keep his good team fully used. Also 00:11:54/00:12:21: "I'm looking to grow, not just flatline… and definitely not shrink." No personal-freedom statement on the call (he said "our lifestyle is pretty decent as it is", 00:18:36).
+Cost of inaction (verbatim, client only): Devesh Gupta (client), 00:17:05: "I'm just riding the waves, I don't want to keep doing that… if the marketing campaign doesn't work, I don't know. I've got to try some other sort of marketing, whether it's boots on the ground and I just have to hit the pavement or get my lawyers to do it." — no stated cost beyond the revenue dip.
+Legacy Staircase discussed: no. (The rep showed the SMB Team growth pyramid, not the Lawyer Legacy Staircase.)
+Diagnosis (3–4 causes, biggest first):
+  1. Too few new matters come in, with no organised marketing plan — evidence: "some SEO, um, a lot of word of mouth… nothing very organized in terms of marketing"; ad campaigns only 3–4 weeks old — source: call: Devesh, 00:12:27 / 00:12:57 / 00:15:55 — fixed by: Full Service Marketing — a plan by practice area (volume paid ads for residential real estate, awareness content and video for the B2B work), as an alternative to the current agency
+     Target basis: client goal to double revenue in 12 months (00:17:42)
+  2. Intake and follow-up are chaotic, with nothing after hours and no conversion tracking — evidence: "There's no real systematic follow up… no weekend responses… no after hours bots"; "I don't have that" (lead-to-consult / consult-to-sign rates); follow-up "chaotic at best" — source: call: Devesh, 00:23:58 / 00:26:13 / 00:44:10 — fixed by: intake and follow-up workflow on AI Workforce Pro (AI answers, gathers details and books the consult; follow-up list view by attorney)
+     Target basis: none — flag for seller
+  3. No clear view of cost per case type, receivables or a 2027 budget — evidence: "I don't know any better… I have visibility" (00:38:49); "my ARs are starting to get clogged up" (00:44:20); "it's pretty much me leading it" (00:38:30) — source: call: Devesh — fixed by: FCFO Kickstart (about $995, a two-week analysis with his bookkeeper: receivables, cost of goods sold by case type, 2027 spend plan)
+     Target basis: none — flag for seller
+  4. The site is slow on phones, which weakens paid traffic — evidence: mobile Lighthouse score 29 (largest contentful paint 5.8 s, layout shift 0.41) vs desktop 90 — source: research: STEP 1, Lighthouse 12.8.2 run locally — fixed by: website speed work inside the marketing package
+     Target basis: none — flag for seller
+Plan inputs (for each non-marketing product the call points to):
+  - Fractional CTO / AI Workforce Pro: tasks named — (1) after-hours / weekend lead response and booking consults ("have the AI talk to them, get some more information from them, and then just book a consult", 00:25:48); (2) follow-up with leads who didn't sign ("the lawyer or their clerk on the file is the one who's supposed to follow up", 00:43:56); (3) billing and invoice follow-up ("my billing and bill follow-ups are weak", 00:44:20). He also said "I don't know how comfortable I am putting AI in my customer-facing side" (00:25:40).
+  - Managed Operations: none stated — he declined: "I think I'm okay on the ops right now." (00:49:44)
+  - FCFO / bookkeeping: what he can't see — conversion metrics ("I don't have that", 00:26:13), receivables ("my ARs are starting to get clogged up", 00:44:20), a 2027 plan ("budgeting and planning and growth planning for 2027", 00:05:14). His bookkeeper's work was described positively but that line's speaker is unclear, so not quoted.
+Alternate KPI (if the seller changes the package): if marketing is dropped: FCFO Kickstart -> same revenue figure ($1.9M projected vs $2.2M) and "ARs are starting to get clogged up" (no dollar figure said).
+Seller should confirm on the next call:
+  - Current monthly ad spend (all channels) and what the agency charges; results so far (the AI summary says "so-so" but the transcript doesn't)
+  - Lead volume per month by practice area, lead-to-consult and consult-to-sign rates, and any average fee per matter type
+  - Is the corporate campaign the only live ad campaign, and which platforms really run (LinkedIn "I'm not sure")
+  - Google review count and rating (not confirmed — aggregators disagree: 48 vs 71), and GBP photos/posts
+  - Live Google 3-pack positions, Google Ads, LSA and Meta Ad Library results for Mississauga (could not be loaded this session)
+  - Revenue goal as a dollar figure (client said "double"; rep said $2M to $4M)
+  - His personal reason for the growth goal (he said lifestyle is fine)
+  - Whether the 2026 drop was "secure lending" or "real estate market down" (he said both)
+  - Team headcount (10 on the website excluding the external bookkeeper)
+  - Trust account / transaction volume if bookkeeping is proposed
+  - Re-run pagespeed.web.dev to confirm the local Lighthouse scores (mobile 29, desktop 90)
+  - Which address is current (4 Robert Speck Pkwy #360 vs 33 City Centre Dr #600 in one directory)
+
+================================================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+================================================================================
+Score: 5/10 (low-to-moderate confidence — live ads, LSA and 3-pack could not be observed)
+
+Named specific local competitor threats (all from aggregator data, UNCONFIRMED via Google):
+1. Harnaaz Law Professional Corporation (Mississauga real estate) — 144 reviews at 5.0
+   [UNCONFIRMED — TrustAnalytica], the largest review footprint in the ranking and about three
+   times Prudent Law's aggregator count.
+2. MyClosing.ca — 101 reviews at 4.9 [UNCONFIRMED — TrustAnalytica], ranked above Prudent Law
+   (#8) in the same real-estate ranking.
+3. SRK Law Professional Corporation — 100 reviews at 4.7 [UNCONFIRMED — web-search summary
+   of an unnamed aggregator], a Mississauga real-estate firm with about twice the review count.
+Firm-side factors in the score: mobile PageSpeed 29 (measured), no live chat, no Meta pixel or
+call tracking found in the homepage source, no systematic follow-up or conversion tracking
+(client), ad campaigns only weeks old (client).
+
+A score of 5 means competitors have meaningful advantages in one or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap is narrowing. Every month without action is a month they extend their lead.
+
+================================================================================
+PASS 2 — VERIFICATION CHECKLIST (completed)
+================================================================================
+[x] Numbers match observed data or the call; unobserved items are written "not observed"
+[x] Competitor review counts carry [UNCONFIRMED] tags; Prudent Law is not described as trailing every competitor
+[x] Every review count / star rating carries a verification-method tag (all UNCONFIRMED — Google could not be reached)
+[x] Revenue: only one revenue figure stated (no gross vs net split); fee structure "not stated"
+[x] Ad sections cover all four practice areas (all "not observed"; ads known from the call only)
+[x] No "you are not running ads" wording anywhere
+[x] No profitability claim except those quoted from the call
+[x] Competitors named are specific local Mississauga firms
+[x] PageSpeed scores are real measured numbers (local Lighthouse 12.8.2: mobile 29, desktop 90)
+[x] DBM recorded as a labelled inference plus quotes
+[x] Revenue goal recorded ("double", dollar figure flagged)
+[x] Close rate recorded (not stated, default 15%)
+[x] Average case value recorded (not stated; top-end $50–60K noted)
+[x] Stated call focus recorded (mixed: marketing + intake + FCFO; ops declined)
+[x] Primary engagement / Products discussed / Lead-gen gap lines filled in the required format
+[x] Revenue best estimate and headcount are single values
+[x] Firm identity check: matches
+[x] Existing vendor engagement and budget constraints recorded
+[x] Investment inputs lines filled, only client-stated figures
+[x] Nothing fabricated; gaps listed under "Seller should confirm"
+[x] Client's why, cost of inaction, Legacy Staircase filled
+[x] STEP 9B KPI is a number said on the call, unmodified, no UNCONFIRMED figures
+[x] Every cause has an evidence source and a target basis
