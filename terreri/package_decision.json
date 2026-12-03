@@ -40,13 +40,13 @@
   "coaching_price_bundled": null,
   "coaching_price_retail": null,
   "coaching_savings": null,
-  "law_tier": "AI Workforce Pro",
-  "law_name": "AI Workforce Pro",
-  "law_price_bundled": 1717,
+  "law_tier": "Fractional CTO Level 1 + AI Workforce Pro",
+  "law_name": "Fractional CTO Level 1 + AI Workforce Pro",
+  "law_price_bundled": 4894,
   "law_price_retail": null,
-  "law_seats": 6,
-  "total_bundled": 1717,
-  "total_savings": null,
+  "law_seats": 5,
+  "total_bundled": 4894,
+  "total_savings": 500,
   "ad_spend_conservative": null,
   "ad_spend_aggressive": null,
   "ad_spend_rationale": null,
@@ -56,10 +56,11 @@
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 6).",
     "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 1 extra × $120.",
     "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings.",
-    "Total $1,717/mo is under the $2,497/mo minimum — review with sales rep."
+    "Total $1,717/mo is under the $2,497/mo minimum — review with sales rep.",
+    "Seller override: changed to Fractional CTO Level 1 + AI Workforce Pro (5 seats) per Slack request on 2026-12-03."
   ],
-  "pricing_mode": "standalone",
-  "bundle_eligible_count": 1,
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
   "unpriced_products": [],
   "setup_fees": [],
   "setup_total": 0,
@@ -68,22 +69,23 @@
     "products": [
       {
         "category": "law",
-        "name": "AI Workforce Pro (6 seats)",
-        "charged": 1717,
+        "name": "Fractional CTO Level 1 + AI Workforce Pro (5 seats)",
+        "charged": 4894,
         "standalone": null
       }
     ],
-    "monthly_total": 1717,
-    "list_total": 1717,
-    "total_savings": 0,
-    "pricing_mode": "standalone",
+    "monthly_total": 4894,
+    "list_total": 5394,
+    "total_savings": 500,
+    "pricing_mode": "bundled",
     "setup_fees": [],
     "setup_total": 0,
-    "year_one_total": 20604,
-    "year_one_basis": "12 × $1,717/mo in fees. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 58728,
+    "year_one_basis": "12 × $4,894/mo in fees. Ad spend is paid separately to Google and Meta.",
     "ad_spend": null,
     "return": null,
     "inputs": {},
-    "flags": []
+    "flags": [],
+    "alerts": []
   }
 }
