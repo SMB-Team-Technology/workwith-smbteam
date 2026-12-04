@@ -4,27 +4,33 @@ BOBBY D. MIMS, PC — GROWTH AUDIT RESEARCH NOTES
 Firm: Bobby D. Mims, PC (site and directories write it "Bobby D. Mims, P.C.")
 Friendly name: bobby-d-mims
 URL: https://mimslawtexas.com (trigger URL — confirmed live, HTTP 200, ~0.5 s)
-Sales Rep: Matt Bennett (matt.bennett@smbteam.com)
+Sales Rep: Matt Bennett (matthew.bennett@smbteam.com — per trigger sales_rep_email)
 Date (proposal call): December 9, 2026 (trigger proposal_call_date 2026-12-09T15:00:00Z = 9:00 AM CT / 10:00 AM ET)
 Contact: Bobby Mims (owner, only attorney) — bobbymims@gmail.com (HubSpot contact email);
   firm email on site: info@mimslawtexas.com
 HubSpot: contact 241428505115, company 57320488369, deal 68913070936
 Office: 216 W. Erwin St., Suite 300A, Tyler, TX 75702 — office 903-595-2169, fax 903-596-0719
   (site). Second office: 131 E. 6th St., Rusk, TX 75785 ("by appointment only").
-Research run: December 3, 2026 (trigger _run 1)
+Research run: December 4, 2026 (trigger _run 2; supersedes the December 3 run-1 notes)
 
-Call record: NONE. The trigger's transcript field is empty and it has no transcript_status.
-  Per the instructions that means no call record is available to this run. These notes do NOT
-  assert that a discovery call did or did not happen (the trigger commit says only that a
-  Proposal Call was booked via a HubSpot alert that the Slack bot missed). Every call-derived
-  field in STEP 9 / 9B / Investment inputs is therefore "not stated" and is listed for the
-  seller. Nothing in the call fields has been estimated.
+Call record: NO TRANSCRIPT AND NO SUMMARY AVAILABLE. The trigger's transcript field is empty and
+  has no transcript_status. The trigger does carry a Fathom share link (fathom.video/share/
+  L-98z62krWsJ414w71YAtGhWyyyi2Ye-). This run fetched that page: it is a login-free JavaScript
+  shell whose only readable content is the meeting title "Impromptu Zoom Meeting" and the
+  attendee line "Bobby Mims, Hannah Petre". No transcript, summary or action items were in the
+  page, and no FATHOM_API_KEY was available in this session to pull the recording through the
+  API. So there is NO call content in these notes: no number, quote or statement from the
+  recording was read. These notes do not say what was discussed, whether it was a discovery call,
+  or what Hannah Petre's role is. Every call-derived field in STEP 9 / 9B / Investment inputs is
+  therefore "not stated" and is listed for the seller. Nothing in the call fields was estimated.
 
 Research tooling note: this session had a text/HTTP fetch tool, web search, and local headless
-  Chromium + Lighthouse. It could NOT load live Google Search / Google Maps results (Google
-  returned only a JavaScript shell), Google Ads / LSA placements, or the Meta Ad Library
-  (403 challenge page). Everything that needs those is written "not observed" and listed in
-  STEP 9B for the seller. pagespeed.web.dev was not used; Lighthouse was run locally instead.
+  Chromium. Google Maps and Google Search results WERE rendered in headless Chromium this run
+  (so STEP 2, 3, 4, 6 and 7 below are live observations from 2026-12-04, taken from a US
+  datacenter IP — result order, ads and local packs can differ by searcher location, so treat
+  positions as indicative). The Meta Ad Library returned only a page shell with no results and
+  could not be searched. PageSpeed figures are the run-1 Lighthouse numbers (2026-12-03);
+  pagespeed.web.dev was not used.
 
 ================================================================================
 STEP 1 — WEBSITE RESEARCH
@@ -75,60 +81,73 @@ PageSpeed (mobile / desktop): pagespeed.web.dev was not used. Scores below are f
 ================================================================================
 STEP 2 — GOOGLE BUSINESS PROFILE
 ================================================================================
-Google Maps / the Google Business Profile could not be opened this session, and no search
-result or aggregator gave a Google rating or review count for this firm. No figure below is
-"confirmed via Google".
-- GBP found: not observed (could not load Google). Not found in web-search results either —
-  the results returned Avvo, FindLaw, Justia, Super Lawyers, Lawyers.com and similar
-  directories, not a Google listing. Whether a GBP exists is unknown.
-- Star rating: not found [UNCONFIRMED — no Google or aggregator rating located; not confirmed via Google]
-- Total review count: not found [UNCONFIRMED — none located; not confirmed via Google]
-- Most recent review date: not found
-- Primary category: not found
-- Photos active: not observed
+Observed live on Google Maps (headless Chromium render, 2026-12-04, search "Bobby D. Mims PC Tyler TX").
+- GBP found: yes — listed as "Bobby D. Mims, P.C.;" (the trailing semicolon is part of the
+  listing name as Google displays it)
+- Star rating: 4.7 [confirmed via Google]
+- Total review count: 31 [confirmed via Google] (rating bars: 29 five-star, 2 one-star, none
+  in between, per the profile's rating-distribution markup)
+- Most recent review date: not confirmed. In the default (most relevant) order the visible
+  reviews were dated "2 months ago" and "4 months ago" (Google's relative dates); the newest
+  review overall was not checked by re-sorting. Reviews seen mention "Mishae and Madeline" (the
+  former Boren & Mims lawyers), not Bobby Mims by name.
+- Primary category: Criminal justice attorney
+- Photos active: a "See photos" / "Photos & videos" section is present; how many photos and how
+  recent was not checked
 - Posts active: not observed
+- Listing data: address 216 W Erwin St #300a, Tyler, TX 75702; website mimslawtexas.com; phone
+  (903) 595-2169 (matches the website's phone).
 (Avvo, which is not Google: 5.0 average from 2 client reviews, Avvo rating 10.0 "Superb" —
  see STEP 5.)
 
 ================================================================================
 STEP 3 — LOCAL 3-PACK SEARCHES
 ================================================================================
-Live Google local-pack results could not be loaded this session (google.com returned only a
-JavaScript shell). No pack positions were observed, so the firm's appearance is "not observed"
-for every search below. Competitor names come from web-search results for these keywords
-(directory and firm-site hits), not from a live pack, and their review figures are
-[UNCONFIRMED — sourced from a web-search summary that did not name its aggregator, not
-independently confirmed via Google].
+Live Google results (search page and Google Maps), 2026-12-04. "Pack" = the three businesses in
+the Google local block on the search page. Ratings and review counts are as Google showed them
+[confirmed via Google]. The firm (31 reviews, 4.7) did not appear in the pack on any search
+except the Maps list for the healthcare-fraud search.
 
 Practice Area 1: Criminal defense / DWI (Tyler, TX)
-- Search 1 "criminal defense attorney Tyler TX": firm appears not observed — competitors seen in
-  web results: Rollings, Wood & Pace (116 reviews, 4.8 [UNCONFIRMED — unnamed aggregator in a
-  web-search summary]), Green, Board Certified Criminal Defense Attorney (58 reviews, 4.4
-  [UNCONFIRMED — same]), Mitch Adams, Attorney at Law (32 reviews, 4.4 [UNCONFIRMED — same])
-- Search 2 "DWI lawyer Tyler TX": firm appears not observed — same names, plus John Joseph
-  Eastland and Carlo D'Angelo / D'Angelo Legal (no review figure found)
-- Search 3 "Tyler DWI attorney reviews": not run as a live pack — see above (not observed)
+- Search 1 "criminal defense attorney Tyler TX": firm appears NO (not in the pack or the Maps
+  list's first six) — pack: The Law Offices of D. Matt Bingham, PLLC (109 reviews, 5.0), Erick
+  Platten Attorney at Law, "PlattenLaw" (288, 4.7), Rollings Wood & Pace (155, 4.8) [all confirmed
+  via Google]. Also in the Maps list: Davidson Law Office, Thad Davidson (57, 4.7), Lawhorn Law, P.C.
+  (75, 4.9), Carlo D'Angelo PC (78, 4.7).
+- Search 2 "DWI lawyer Tyler TX": firm appears NO in the pack — pack: The Law Offices of D. Matt
+  Bingham, PLLC (109, 5.0), Erick Platten (288, 4.7), Carlo D'Angelo PC (78, 4.7) [all confirmed
+  via Google]. Maps list also: Davidson Law Office (57, 4.7), John J. Eastland Attorney at Law,
+  P.C. (34, 4.7), Rollings Wood & Pace (155, 4.8). The firm's only appearance was a web result
+  (Lawyer Legion directory listing for Bobby D Mims).
+- Search 3 "Tyler DWI attorney reviews": not run (the two searches above covered DWI).
 Practice Area 2: Federal / white-collar / healthcare fraud defense (Tyler, TX)
-- Search 1 "Tyler Texas federal criminal defense attorney": firm appears not observed —
-  web results: Heath Hyde (heathhydelawyer.com), Whalen Law Office, Hilder & Associates,
-  Elliott Sauter PLLC, Teakell Law (Plano)
-- Search 2 "Tyler TX white collar healthcare fraud attorney": firm appears not observed —
-  same names (no review figures found)
-- Search 3: not run as a live pack (not observed)
+- Search 1 "federal criminal defense attorney Tyler TX": firm appears NO — pack: Davidson Law
+  Office, Thad Davidson (57, 4.7), Carlo D'Angelo PC (78, 4.7), Lawhorn Law, P.C. (75, 4.9) [all
+  confirmed via Google]. Maps list also: Muralidhar Law, PLLC (109, 4.8), Rollings Wood & Pace
+  (155, 4.8), Bingham (109, 5.0).
+- Search 2 "healthcare fraud defense attorney Tyler TX": firm appears NO in the search-page
+  pack — pack: Bingham (109, 5.0), Rollings Wood & Pace (155, 4.8), PlattenLaw (288, 4.7)
+  [confirmed via Google].
+- Search 3 "white collar healthcare fraud attorney Tyler TX" (Google Maps): firm appears YES, 4th
+  in the list (31 reviews, 4.7) — ahead of it: FC Law, PLLC (903 reviews, rating not captured),
+  Rollings Wood & Pace (155, 4.8), Holmes, Moore, Waldron, & Parrish PLLC (17, 4.5); behind it:
+  Cheryl A. Wulf (33, 4.7), Roberts & Roberts Law Firm (443, 4.9), Grant & Flanery Law Firm
+  (346, 4.9), Lawhorn Law (75, 4.9), J. Chad Parker, PLLC (324, 4.8), Bingham (109, 5.0)
+  [all confirmed via Google, Maps list order].
 
 ================================================================================
 STEP 4 — COMPETITOR REVIEW COUNTS
 ================================================================================
-Not verified live — Google could not be reached. All figures are from one web-search summary
-that did not name its aggregator. The firm's own Google count is not known, so no competitor
-is claimed to have more reviews than the prospect.
-- Competitor 1: Rollings, Wood & Pace (Tyler criminal defense, since 2005) — reviews: 116
-  [UNCONFIRMED — sourced from an unnamed aggregator in a web-search summary, not independently
-  confirmed via Google] — rating: 4.8 [UNCONFIRMED — same source]
-- Competitor 2: Green, Board Certified Criminal Defense Attorney (Tyler, since 1998) — reviews:
-  58 [UNCONFIRMED — same] — rating: 4.4 [UNCONFIRMED — same]
-- Competitor 3: Mitch Adams, Attorney at Law (Tyler) — reviews: 32 [UNCONFIRMED — same] —
-  rating: 4.4 [UNCONFIRMED — same]
+Read live off Google Maps / search results on 2026-12-04. The firm has 31 reviews (4.7); every
+competitor below has MORE reviews than the firm, so none is cited against it incorrectly.
+- Competitor 1: Erick Platten Attorney at Law, "PlattenLaw" (Tyler; Google says 25–26+ years in
+  business) — reviews: 288 [confirmed via Google] — rating: 4.7 [confirmed via Google]
+- Competitor 2: The Law Offices of D. Matt Bingham, PLLC (Tyler; 7+ years in business) — reviews:
+  109 [confirmed via Google] — rating: 5.0 [confirmed via Google]
+- Competitor 3: Rollings Wood & Pace (Tyler; 25+ years in business) — reviews: 155 [confirmed via
+  Google] — rating: 4.8 [confirmed via Google]
+(Run-1 figures for Rollings Wood & Pace (116), Green (58) and Mitch Adams (32) came from an unnamed
+aggregator and are superseded. The live Google count for Rollings Wood & Pace is 155.)
 
 ================================================================================
 STEP 5 — DIRECTORY LISTINGS
@@ -155,31 +174,43 @@ STEP 5 — DIRECTORY LISTINGS
 ================================================================================
 STEP 6 — GOOGLE ADS
 ================================================================================
-Live Google results could not be loaded this session, so no ad was observed for any search.
+Live Google search pages rendered 2026-12-04 (US datacenter IP, no Tyler geo-targeting beyond the
+"Tyler, TX" in the query; ads vary by searcher and time, so these are snapshots).
 Practice Area 1: Criminal defense / DWI (Tyler)
-- Firm ads observed: not observed (Google not loadable — this does not show the firm is or is
-  not advertising; the firm may be getting outbid or may not be bidding on these searches)
-- Named local competitors running ads: not observed
+- Firm ads observed: not observed on "criminal defense attorney Tyler TX" or "DWI lawyer Tyler TX".
+  This does not show the firm is not advertising — it may be getting outbid or not bidding on these
+  searches.
+- Named local competitors running ads: Erick Platten Attorney at Law, "PlattenLaw" — sponsored
+  business unit on "criminal defense attorney Tyler TX" ("Top attorney in criminal defense",
+  "Challenge prison disciplinary cases", 4.7 / 288 reviews) and on "DWI lawyer Tyler TX" ("Free
+  consultation", "Takes new clients"); Gibbins Law, PLLC — sponsored on "DWI lawyer Tyler TX"
+  (5.0 / 203 reviews, "Beat or match price", "Evening appointment available", "Open 24 hours").
+  Both ad units are the Google sponsored-business format with a "Get phone number" button; whether
+  they are Local Services Ads or Google Ads call-asset ads was not determined.
 Practice Area 2: Federal / white-collar / healthcare fraud defense
-- Firm ads observed: not observed (same limitation)
-- Named local competitors running ads: not observed
+- Firm ads observed: not observed on "federal criminal defense attorney Tyler TX" or
+  "healthcare fraud defense attorney Tyler TX".
+- Named local competitors running ads: none observed on either search.
 Practice Area 3: Healthcare fraud / whistleblower (the site's newest focus)
-- Firm ads observed: not observed. Named competitor running ads: not observed.
+- Firm ads observed: not observed. Named competitor running ads: none observed.
 
 ================================================================================
 STEP 7 — LOCAL SERVICE ADS
 ================================================================================
-- Firm appears in LSA: not observed (Google not loadable)
-- Google Screened: not observed
-- LSA review count: not observed
-- Named local competitors in LSA: not observed
+- Firm appears in LSA: not observed (no sponsored/LSA unit with the firm on any search above)
+- Google Screened: not observed. The "Google Screened"/"Google Guaranteed" badge text was not
+  found on any results page; the sponsored units above did not show it.
+- LSA review count: not applicable
+- Named local competitors in sponsored/LSA-style units: PlattenLaw (288 reviews, 4.7), Gibbins Law,
+  PLLC (203 reviews, 5.0) [both as shown by Google]
 
 ================================================================================
 STEP 8 — META ADS
 ================================================================================
 The Meta Ad Library returned a 403 verification challenge and could not be searched.
-- Firm has active ads: not observed (library not loadable). The site has no Meta pixel
-  (see STEP 1), which is a site observation, not evidence about ads.
+- Firm has active ads: not observed (library returned only a page shell with no results on
+  2026-12-04). The site has no Meta pixel (see STEP 1), which is a site observation, not evidence
+  about ads.
 - Named local competitor 1: not observed
 - Named local competitor 2: not observed
 
@@ -187,14 +218,17 @@ The Meta Ad Library returned a 403 verification challenge and could not be searc
 STEP 9 — TRANSCRIPT EXTRACTION
 ================================================================================
 Transcript source: NONE — the trigger transcript field is empty and no full transcript was
-supplied. There is no AI summary and no quotes. No statement below came from the prospect;
-website facts are labelled as website facts.
+supplied. The trigger's Fathom link (meeting title "Impromptu Zoom Meeting", attendees Bobby Mims
+and Hannah Petre) could not be read: the share page exposes no transcript or summary and no
+Fathom API key was available. There is no AI summary and no quotes. No statement below came from
+the prospect; website and Google facts are labelled as such.
 
-- Practice areas confirmed: not stated on a call. Website lists federal criminal defense,
+- Practice areas confirmed: not stated on a call (no call content available). Website lists federal criminal defense,
   capital murder & violent felonies, DWI & intoxication offenses, drug offenses, white-collar
   crime (incl. healthcare fraud — whistleblower and defense), forfeiture. FindLaw adds juvenile law.
 - Current lead sources: not stated. (Website suggests phone and an intake-form request; no
-  ad or tracking tags other than gtag. Honors and directories: Super Lawyers, Best Lawyers.)
+  ad or tracking tags other than gtag. No Google ads observed for the firm. Honors and directories:
+  Super Lawyers, Best Lawyers.)
 - Ads ever run: not stated
 - Firm identity check: matches — trigger "Bobby D. Mims, PC" (the HubSpot company record,
   mimslawtexas.com) is the firm on the website ("Bobby D. Mims, P.C.", Tyler TX, sole attorney
@@ -232,7 +266,7 @@ website facts are labelled as website facts.
 Investment inputs
 - Ad spend practice area: Criminal Defense — the firm's core practice per the website; not client-confirmed (no call)
 - Geo market tier: Tier 4 (Tyler, TX / East Texas; mid-size city) — market-size judgement, not client-stated
-- Market competitiveness: Medium — from search results showing several established Tyler criminal-defense firms; live pack/ad data not observed, so low confidence
+- Market competitiveness: Medium — live Google results (STEP 3/6): several Tyler criminal-defense firms with 57–288 reviews and two firms running sponsored units; research judgement, not client-stated
 - Current monthly ad spend (stated): not stated
 - Current cost per signed case (stated): not stated
 - Current cost per lead (stated): not stated
@@ -243,7 +277,8 @@ Investment inputs
 - Maximum monthly ad budget (stated): not stated
 
 Key prospect quotes
-None — no transcript or call summary was available for this run.
+None — no transcript or call summary was available for this run (the Fathom share link could
+not be read).
 
 ================================================================================
 STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
@@ -253,8 +288,8 @@ Product focus this supports: unknown — no call record. Primary engagement "not
 Headline KPI: none — nothing said on a call
   KPI status: none usable — qualitative pain point used
   Why this KPI: no figure exists to tie to a product. Qualitative pain point (research, not the
-  client's words): the site gives a visitor only a phone number and a "request a consultation"
-  button, and mobile load is slow (below).
+  client's words): the firm has 31 Google reviews against 57–288 for the firms that fill the
+  Tyler local results, and does not appear in the Google local pack for the core searches.
 Supporting figures (0–3): none
 Client-stated goal for this KPI: none stated
 KPI quotes (2–4, verbatim, client only): none on the call (no call record)
@@ -263,18 +298,25 @@ Cost of inaction (verbatim, client only): none on the call
 Legacy Staircase discussed: no
 Diagnosis (3–4 causes, biggest first) — PROVISIONAL, research observations only; not confirmed
 with the client. The seller must confirm which product the call points to before the deck is built:
-  1. Slow on mobile — mobile Lighthouse performance score 57 (LCP 3.8 s, total blocking time
+  1. Not in the Google local pack for core searches — firm absent from the pack on "criminal
+     defense attorney Tyler TX", "DWI lawyer Tyler TX", "federal criminal defense attorney Tyler
+     TX" and "healthcare fraud defense attorney Tyler TX"; the firm has 31 reviews (4.7) vs
+     PlattenLaw 288, Rollings Wood & Pace 155, D. Matt Bingham 109 (pack members) — source:
+     research, STEP 2–4 (Google, observed live 2026-12-04) — fixed by: Google Business Profile
+     and review-generation work (local SEO / marketing)
+     Target basis: none — flag for seller
+  2. Slow on mobile — mobile Lighthouse performance score 57 (LCP 3.8 s, total blocking time
      1,810 ms) vs desktop 95 — source: research, STEP 1 (Lighthouse 12.8.2, run locally
      2026-12-03) — fixed by: website speed work (marketing / website package)
      Target basis: none — flag for seller
-  2. Few on-page ways to reach the firm — no embedded contact form, no live chat, no tracking
+  3. Few on-page ways to reach the firm — no embedded contact form, no live chat, no tracking
      other than gtag (no call tracking, no Meta pixel), intake form is a separate link that says
      it "is not monitored continuously" — source: research, STEP 1 (page source and homepage
      text) — fixed by: intake/conversion and tracking set-up (marketing / website package)
      Target basis: none — flag for seller
-  3. Directory data does not match the site — website phone 903-595-2169 vs Avvo/FindLaw
+  4. Directory data does not match the site — website and Google phone 903-595-2169 vs Avvo/FindLaw
      903-871-7987, and Avvo links to borenmims.com, which did not respond — source: research,
-     STEP 5 (Avvo, FindLaw, website, direct request) — fixed by: listing clean-up / local SEO
+     STEP 5 (Avvo, FindLaw, website, Google Maps, direct request) — fixed by: listing clean-up / local SEO
      Target basis: none — flag for seller
 Plan inputs:
   - Fractional CTO / AI Workforce Pro: none stated
@@ -288,10 +330,13 @@ Seller should confirm on the next call:
   - Current annual revenue (gross and collected), fee structure (flat/hourly/retainer), average
     fee per case, close rate, revenue goal, and who is on the team (any support staff?)
   - Where cases come from today (referrals vs ads vs directories) and what share is referral
-  - Whether any ads, SEO or marketing vendor are in place now (Google Ads, LSA, Meta) — not observed
-  - Google Business Profile: does one exist, its star rating and review count, and live
-    3-pack positions for "criminal defense attorney Tyler TX" and "DWI lawyer Tyler TX"
-  - Which phone number is correct (903-595-2169 vs 903-871-7987), whether borenmims.com is
+  - Whether any ads, SEO or marketing vendor are in place now (Google Ads, LSA, Meta) — no firm ads
+    observed on Google; Meta Ad Library not searchable this run
+  - Google Business Profile: it exists (4.7, 31 reviews, "Criminal justice attorney"); ask who manages
+    it, whether the "Bobby D. Mims, P.C.;" name with a semicolon is intentional, and how reviews are asked for
+  - What the Fathom recording (Zoom with Bobby Mims and Hannah Petre) covered — this run could not read it —
+    and who Hannah Petre is
+  - Which phone number is correct (903-595-2169 on the site and Google vs 903-871-7987 on Avvo/FindLaw), whether borenmims.com is
     still his, and where the "Request a consultation" intake form goes and who monitors it
   - Whether the healthcare-fraud (whistleblower + defense) section is a growth priority
   - His personal reason for wanting growth (the dominant buying motive) and budget range
@@ -301,40 +346,42 @@ Seller should confirm on the next call:
 ================================================================================
 STEP 10 — COMPETITIVE URGENCY SCORE
 ================================================================================
-Score: 5/10 (low confidence — no live 3-pack, ads, LSA, Meta or Google review data could be
-observed; no call)
+Score: 6/10 (moderate confidence — live Google pack, ad and review data observed 2026-12-04; no
+Meta data and no call)
 
-Named specific local competitor threats (review figures UNCONFIRMED — unnamed aggregator in a
-web-search summary, not confirmed via Google):
-1. Rollings, Wood & Pace (Tyler) — 116 reviews at 4.8 [UNCONFIRMED], the largest review
-   footprint found; the firm's own Google review count is unknown, so no gap is claimed.
-2. Green, Board Certified Criminal Defense Attorney (Tyler) — 58 reviews at 4.4 [UNCONFIRMED]
-   with a board-certification and DWI/intoxication-assault focus that overlaps the firm's DWI page.
-3. Heath Hyde (heathhydelawyer.com) — runs dedicated Tyler pages for federal defense,
-   white-collar and healthcare fraud, the same niche as the firm's new healthcare-fraud section.
-Firm-side factors in the score: mobile PageSpeed 57 (measured), no live chat, no embedded form,
-no blog, no city/county landing pages, no call tracking or Meta pixel found, phone number and
-website mismatches in directories. Offsetting: strong credentials (Super Lawyers since 2006,
-Best Lawyers, TCDLA Hall of Fame) and a clean desktop score (95).
-Dynamic sentence (score 4–6): "A score of 5 means competitors have meaningful advantages in one
+Named specific local competitor threats (review figures confirmed via Google):
+1. Erick Platten Attorney at Law, "PlattenLaw" (Tyler) — 288 reviews at 4.7 [confirmed via Google];
+   in the local pack on two core searches and running a sponsored unit on both criminal defense
+   and DWI searches.
+2. The Law Offices of D. Matt Bingham, PLLC (Tyler) — 109 reviews at 5.0 [confirmed via Google];
+   in the pack on all three non-federal searches and first in the list on healthcare fraud.
+3. Rollings Wood & Pace (Tyler) — 155 reviews at 4.8 [confirmed via Google]; in the pack on
+   criminal defense and healthcare fraud searches.
+(Gibbins Law, PLLC — 203 reviews, 5.0 — also ran a sponsored DWI unit.)
+Firm-side factors in the score: 31 Google reviews at 4.7, not in the pack on the core searches,
+mobile PageSpeed 57 (measured), no live chat, no embedded form, no blog, no city/county landing
+pages, no call tracking or Meta pixel found, directory phone mismatches. Offsetting: strong
+credentials (Super Lawyers since 2006, Best Lawyers, TCDLA Hall of Fame), a clean desktop score
+(95), and a 4.7 rating.
+Dynamic sentence (score 4–6): "A score of 6 means competitors have meaningful advantages in one
 or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap
 is narrowing. Every month without action is a month they extend their lead."
 
 ================================================================================
 PASS 2 — VERIFICATION CHECKLIST
 ================================================================================
-[x] Every number matches observed data (Lighthouse run locally; directory data read from pages)
-[x] No competitor is cited as "dominating" — the firm's own Google count is unknown; all
-    competitor figures carry UNCONFIRMED tags
-[x] Every review count / star rating carries a verification tag (Avvo's 5.0 / 2 reviews is
-    labelled as Avvo, not Google)
+[x] Every number matches observed data (Google data read live 2026-12-04; Lighthouse run locally 2026-12-03; directory data read from pages)
+[x] Every competitor cited has more Google reviews than the firm's 31 (288 / 155 / 109), read live;
+    none cited as "dominating" beyond what the pack positions show
+[x] Every review count / star rating carries a verification tag ([confirmed via Google]; Avvo's
+    5.0 / 2 reviews is labelled as Avvo, not Google; FC Law's rating not captured)
 [x] Revenue split: not stated (no call); fee structure: not stated
-[x] Ad sections cover all three practice-area groups — all "not observed"
+[x] Ad sections cover all three practice-area groups — firm ads "not observed"; competitor sponsored units named
 [x] No section says "you are not running ads"
 [x] No profitability or business claim from outside the transcript — none made
 [x] Competitors are specific named local firms only
 [x] PageSpeed scores are real numbers (57 mobile / 95 desktop, Lighthouse 12.8.2)
-[x] DBM: not stated — flagged for the seller (no call)
+[x] DBM: not stated — flagged for the seller (no call content available)
 [x] Revenue goal, close rate (15% default), average case value: recorded as not stated / default
 [x] Call focus recorded as "not stated" — explicitly not defaulted to standard marketing
 [x] Primary engagement / Products / Lead-gen gap in exact format ("not stated" / "none")
