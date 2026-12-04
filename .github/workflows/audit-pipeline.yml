@@ -516,7 +516,16 @@ jobs:
             fi
             if ! git diff --cached --quiet; then
               git commit -m "Phase 1 review gate: awaiting seller response for $FRIENDLY_NAME"
-              git push origin main
+              # Other runs push to main at the same time (Nicasio, 12/4: this
+              # push was rejected and the thread's state was lost, so the
+              # seller's "lock it in" wasn't recognised). Rebase and retry —
+              # this commit only touches this firm's folder.
+              for attempt in 1 2 3 4 5; do
+                git push origin main && break
+                [ "$attempt" = 5 ] && { echo "::error::Could not push proposal review state after 5 attempts."; exit 1; }
+                sleep $((attempt * 3))
+                git pull --rebase origin main
+              done
             fi
           else
             echo "No proposal_review.json produced — Slack post may have failed (see previous step)."
