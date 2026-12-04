@@ -6,12 +6,13 @@ URL used: https://www.nicasiolawoffice.com/ — found by web search (firm name +
 Sales rep: Jake Riggs
 Date: December 7, 2026 (proposal call). The discovery call was recorded 2026-12-02 (Fathom, ~15 min).
 Contact on the call: Don Cioffi. His role at the firm is NOT stated on the call (he talks about "working on the practice" while Gina works "in the practice"; he is the decision-maker the seller is dealing with). Gina Nicasio, the attorney, was NOT on the call; everything about her is second-hand through Don or a seller statement. Don's wife, Eliza, and Gina are to join the proposal call.
-Run: first run (trigger _run 1, triggered 2026-12-04).
+Run: run 2 (trigger _run 2, triggered 2026-12-04). Run 1's notes were re-checked against the full transcript and kept; the live checks were retried (see RESEARCH LIMITATIONS).
 
 RESEARCH LIMITATIONS (READ FIRST — applies to Pass 2)
 - This run had web search and page fetch only. There was no interactive browser. Google Maps / Google Business Profile, Google SERPs (3-pack, Ads, LSA), the Meta Ad Library and pagespeed.web.dev (its API daily quota was exhausted) could not be used. Everything that needed them is "not observed" below. Nothing was fabricated or estimated.
 - PageSpeed: the pagespeed.web.dev API returned "Quota exceeded" on every retry. The scores below come from a local Lighthouse 12.8.2 run (headless Chrome, 2026-12-04). They are real measured numbers, but they are not the pagespeed.web.dev result and can differ from it by several points. Pass 2 may use them as "Lighthouse" scores.
 - Every competitor review count below came from web-search result summaries and is tagged UNCONFIRMED. The firm's own review count and rating could not be found at all. Pass 2 must not print an UNCONFIRMED figure as a specific number in the client-facing deck.
+- Run 2 retries (2026-12-04): a web search for the firm's Google reviews again returned no GBP data; the PageSpeed API returned HTTP 429 (Too Many Requests); the FindLaw Fort Lee page (lawyers.findlaw.com/new-jersey/fort-lee/5265802_1/) shows no profile for Gina Nicasio when fetched, so the STEP 5 FindLaw address stays unverified. Nothing changed in the findings.
 - The call was NOT about marketing. It was about operations: the seller (Jake) steered away from marketing to Managed Operations + AI Workforce Pro. The website, GBP and ads findings are background only; the deck's argument should rest on the operations pain from the call.
 - The transcript has no firm numbers from the client: no revenue, case value, close rate, lead volume, team headcount or budget. Don't compute or estimate any.
 - PRIVACY: the notes leave out Don's contact email and phone on purpose (public repo). Don't put them in the deck.
