@@ -419,6 +419,7 @@ export async function getFathomTranscript(email, contactName, apiKey, _fathomUrl
 
 const FULL_LOOKBACK_DAYS = 120;
 const FULL_MAX_PAGES = 40;
+const WIDE_LOOKBACK_DAYS = 30;
 
 function parseFathomUrl(fathomUrl) {
   const s = typeof fathomUrl === 'string' ? fathomUrl.trim() : '';
@@ -516,6 +517,12 @@ export async function getFullTranscriptForCall({ fathomUrl, contactEmail, repEma
     const key = `${f.repEmail}|${f.domain}`;
     if (!seen.has(key)) { seen.add(key); passes.push(f); }
   }
+  // Last resort: every recording the API key can see (the whole SMB Team
+  // account), over a shorter window. Catches a call recorded by someone other
+  // than the deal's seller when the prospect uses a free-mail address, so
+  // neither the rep nor the domain filter can find it.
+  passes.push({ repEmail: null, domain: null, wide: true,
+    createdAfter: new Date(Date.now() - WIDE_LOOKBACK_DAYS * 24 * 60 * 60 * 1000).toISOString() });
 
   let match = null;
   let matchedBy = null;
@@ -523,7 +530,7 @@ export async function getFullTranscriptForCall({ fathomUrl, contactEmail, repEma
   try {
     for (const f of passes) {
       const { meetings, pages, complete } = await listMeetings(apiKey, f, log);
-      log(`listed ${meetings.length} meeting(s) in ${pages} page(s) (rep filter: ${f.repEmail ? 'yes' : 'no'}, domain filter: ${f.domain ? 'yes' : 'no'}, complete: ${complete})`);
+      log(`listed ${meetings.length} meeting(s) in ${pages} page(s) (rep filter: ${f.repEmail ? 'yes' : 'no'}, domain filter: ${f.domain ? 'yes' : 'no'}${f.wide ? ', team-wide' : ''}, complete: ${complete})`);
       match = meetings.find(m => meetingMatchesUrl(m, target)) || null;
       if (match) { matchedBy = 'url'; break; }
       if (email) byInvitee.push(...meetings.filter(m => hasInvitee(m, email)));

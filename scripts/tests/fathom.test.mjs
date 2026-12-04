@@ -786,6 +786,24 @@ test('full transcript: with no URL, uses the prospect\'s most recent call', asyn
   assert.equal(r.matched_by, 'invitee_email');
 });
 
+test('full transcript: finds a call another team member recorded (free-mail prospect) via the team-wide pass', async () => {
+  stubFetch(url => {
+    if (url.includes('/meetings?') && url.includes('recorded_by')) {
+      return listed([{ recording_id: 1, url: 'https://fathom.video/calls/111', share_url: 'https://fathom.video/share/OTHER', created_at: '2026-12-01T00:00:00Z' }]);
+    }
+    if (url.includes('/meetings?')) {
+      return listed([{ recording_id: 7, url: 'https://fathom.video/calls/777', share_url: 'https://fathom.video/share/HANNAH1', created_at: '2026-12-02T00:00:00Z', recorded_by: { email: 'setter@smbteam.com' } }]);
+    }
+    if (url.endsWith('/recordings/7/transcript')) return jsonResponse({ transcript: SEGMENTS });
+    return jsonResponse({}, 404);
+  });
+  const r = await getFullTranscriptForCall({ fathomUrl: 'https://fathom.video/share/HANNAH1', contactEmail: 'client@gmail.com', repEmail: 'seller@smbteam.com', apiKey: 'k' });
+  assert.equal(r.found, true);
+  assert.equal(r.recording_id, 7);
+  const wide = calls.filter(c => c.url.includes('/meetings?')).pop().url;
+  assert.ok(!wide.includes('recorded_by') && !wide.includes('calendar_invitees_domains'));
+});
+
 test('full transcript: missing key or inputs are reported without network calls', async () => {
   stubFetch(() => { throw new Error('should not fetch'); });
   assert.equal((await getFullTranscriptForCall({ fathomUrl: 'https://fathom.video/calls/1', apiKey: '' })).reason, 'missing_api_key');
