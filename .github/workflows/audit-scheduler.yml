@@ -1,61 +1,94 @@
 name: Audit Scheduler (Proposal + Consultation Check)
 
+# Safety net behind the Slack bot. The bot starts an audit when HubSpot posts a
+# booking alert in #law-firm-growth-proposals, but a lost alert means no
+# proposal (Donald Cioffi, 12/2: GitHub accepted the bot's request and never
+# started the run). Every hour this checks HubSpot directly for new Proposal
+# Review bookings and starts any the Slack path missed. It skips firms already
+# started in the last 14 days and bookings under 30 minutes old (see
+# scripts/check-proposal-bookings.mjs).
+#
+# The consultation check only runs when started by hand.
+
 on:
+  schedule:
+    - cron: '17 * * * *'   # hourly, at :17
   workflow_dispatch:
     inputs:
       lookback_days:
-        description: "How many days back to look for deals moved to Proposal Scheduled (default: 2)"
+        description: "How many days back to look for new proposal bookings (default: 2)"
         required: false
         default: "2"
         type: string
+      dry_run:
+        description: "Only log what would be triggered — write and push nothing"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: audit-scheduler
+  cancel-in-progress: false
 
 jobs:
   check-and-trigger:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: write
 
     steps:
+      # GH_PAT, not GITHUB_TOKEN: GitHub never starts another workflow from a
+      # push made with GITHUB_TOKEN, so audit-pipeline.yml would never run.
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_PAT }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      - name: Check HubSpot for deals moved to Proposal Scheduled and generate trigger files
+      - name: Check HubSpot for new proposal bookings and generate trigger files
         env:
           HUBSPOT_TOKEN: ${{ secrets.HUBSPOT_TOKEN }}
           FATHOM_API_KEY: ${{ secrets.FATHOM_API_KEY }}
           LOOKBACK_DAYS: ${{ github.event.inputs.lookback_days || '2' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: node scripts/check-proposal-bookings.mjs
 
       - name: Check HubSpot for consultation meetings and generate trigger files
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run != 'true'
         env:
           HUBSPOT_TOKEN: ${{ secrets.HUBSPOT_TOKEN }}
           FATHOM_API_KEY: ${{ secrets.FATHOM_API_KEY }}
         run: node scripts/check-consultation-meetings.mjs
 
       - name: Commit and push any new trigger files (one commit per file)
+        if: github.event.inputs.dry_run != 'true' && github.ref_name == 'main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add triggers/audit-research/ || true
-          # Stage each new/changed trigger file as its own commit so the
-          # audit-pipeline.yml (which uses `git diff-tree | head -1`) fires
-          # a separate pipeline run for every firm rather than just the first.
+          # Each trigger file gets its own commit: audit-pipeline.yml reads the
+          # first trigger file in its commit, so one commit per firm gives one
+          # pipeline run per firm.
+          FILES=$(git diff --cached --name-only | grep 'triggers/audit-research/.*\.json' || true)
+          git reset -q HEAD -- . || true
           PUSHED=0
-          for file in $(git diff --cached --name-only | grep 'triggers/audit-research/.*\.json'); do
-            git reset HEAD -- . > /dev/null 2>&1 || true
+          for file in $FILES; do
             git add "$file"
             friendly=$(basename "$file" .json)
-            git commit -m "Auto-trigger: $friendly $(date -u +%Y-%m-%d)"
-            git push origin main
+            git commit -q -m "Auto-trigger (scheduler): $friendly $(date -u +%Y-%m-%d) — booking found in HubSpot, not started by the Slack alert"
+            for attempt in 1 2 3 4 5; do
+              git push origin main && break
+              [ "$attempt" = 5 ] && { echo "::error::Could not push $file after 5 attempts."; exit 1; }
+              sleep $((attempt * 3))
+              git pull --rebase --autostash origin main
+            done
             echo "Pushed trigger: $file"
             PUSHED=$((PUSHED + 1))
           done

@@ -58,10 +58,16 @@ async function githubDispatch(pat, repo, instruction, slackChannel, slackTs, eve
       client_payload: { instruction, slack_channel: slackChannel, slack_thread_ts: slackTs, ...extra },
     }),
   });
+  // Log GitHub's reply every time. A 204 only means GitHub accepted the event;
+  // it has (rarely) accepted one and never started the run (Donald Cioffi,
+  // 12/2). This line, next to the run list in GitHub Actions, shows which
+  // side lost it. audit-scheduler.yml catches lost booking alerts.
+  const reqId = res.headers.get('x-github-request-id') || '-';
   if (!res.ok) {
     const body = await res.text();
-    throw new Error(`GitHub dispatch failed ${res.status}: ${body}`);
+    throw new Error(`GitHub dispatch failed ${res.status} (event=${eventType}, request=${reqId}): ${body}`);
   }
+  console.log(`GitHub dispatch accepted: status=${res.status} event=${eventType} request=${reqId}`);
 }
 
 // ---------------------------------------------------------------------------
@@ -116,7 +122,7 @@ app.post('/api/slack', express.raw({ type: '*/*' }), async (req, res) => {
       console.log(`Repeat of a booking alert from the last 2 minutes — ignoring`);
       return res.status(200).json({ ok: true });
     }
-    console.log(`HubSpot proposal booking detected, dispatching audit trigger`);
+    console.log(`HubSpot proposal booking detected, dispatching audit trigger: ${text.replace(/\s+/g, ' ').slice(0, 200)}`);
     await githubDispatch(pat, repo, text, event.channel, event.ts);
     return res.status(200).json({ ok: true });
   }
