@@ -1,0 +1,238 @@
+SMB TEAM — AUDIT RESEARCH NOTES (PASS 1)
+Firm: Law Office of Gina M. Nicasio (solo personal injury practice, Union, NJ)
+Friendly name: law-office-of-gina-m-nicasio
+URL given in trigger: http://nicasiolaw.com — DOES NOT RESOLVE (DNS lookup failed on 2026-12-04, "ENOTFOUND").
+URL used: https://www.nicasiolawoffice.com/ — found by web search (firm name + Union, NJ) on 2026-12-04. It lists the firm's name, the address 950 West Chestnut Street, Union, NJ, and the phone (908) 373-1576. It is the firm's site. The seller should confirm that nicasiolaw.com is the firm's domain or an old/typo domain (the HubSpot company domain is nicasiolaw.com).
+Sales rep: Jake Riggs
+Date: December 7, 2026 (proposal call). The discovery call was recorded 2026-12-02 (Fathom, ~15 min).
+Contact on the call: Don Cioffi. His role at the firm is NOT stated on the call (he talks about "working on the practice" while Gina works "in the practice"; he is the decision-maker the seller is dealing with). Gina Nicasio, the attorney, was NOT on the call; everything about her is second-hand through Don or a seller statement. Don's wife, Eliza, and Gina are to join the proposal call.
+Run: first run (trigger _run 1, triggered 2026-12-04).
+
+RESEARCH LIMITATIONS (READ FIRST — applies to Pass 2)
+- This run had web search and page fetch only. There was no interactive browser. Google Maps / Google Business Profile, Google SERPs (3-pack, Ads, LSA), the Meta Ad Library and pagespeed.web.dev (its API daily quota was exhausted) could not be used. Everything that needed them is "not observed" below. Nothing was fabricated or estimated.
+- PageSpeed: the pagespeed.web.dev API returned "Quota exceeded" on every retry. The scores below come from a local Lighthouse 12.8.2 run (headless Chrome, 2026-12-04). They are real measured numbers, but they are not the pagespeed.web.dev result and can differ from it by several points. Pass 2 may use them as "Lighthouse" scores.
+- Every competitor review count below came from web-search result summaries and is tagged UNCONFIRMED. The firm's own review count and rating could not be found at all. Pass 2 must not print an UNCONFIRMED figure as a specific number in the client-facing deck.
+- The call was NOT about marketing. It was about operations: the seller (Jake) steered away from marketing to Managed Operations + AI Workforce Pro. The website, GBP and ads findings are background only; the deck's argument should rest on the operations pain from the call.
+- The transcript has no firm numbers from the client: no revenue, case value, close rate, lead volume, team headcount or budget. Don't compute or estimate any.
+- PRIVACY: the notes leave out Don's contact email and phone on purpose (public repo). Don't put them in the deck.
+
+==================================================================
+STEP 1 — WEBSITE RESEARCH
+==================================================================
+- Website URL confirmed live: yes — https://www.nicasiolawoffice.com/ returns HTTP 200. The trigger URL (nicasiolaw.com) is not live (see top).
+- Last redesign date or estimated age: not determinable. Footer copyright reads 2026. Platform not identified (the page HTML pulls from an f-static.net CDN, which fits a site builder; not confirmed).
+- Mobile responsive: viewport meta tag present (width=device-width, initial-scale=1); layout not viewed on a phone, so "responsive: likely, not observed visually". The mobile Lighthouse run below did load it in mobile emulation.
+- Homepage headline: "Protecting your rights: after an accident, at your workplace, and in the courtroom."
+- CTA above fold: yes — a "Contact us now" button with the phone number (908) 373-1576.
+- Contact form location: buried — a form (Full Name, Email, Phone, Message) at the bottom of the homepage.
+- Live chat present: no (none detected).
+- Attorney bio present: no — the About page has no bio (no education, bar admissions, years of experience, languages or awards), just a short description: "experienced legal representation, with attention, compassion and support." Four client testimonials are on the homepage (one in Spanish).
+- Video present: no
+- Blog present: no (no blog section found; no post dates).
+- Practice areas listed on the site: Motor Vehicle Accidents; Premises Liability Claims; E-Bike Accidents; Municipal Court & Speeding Tickets; "No Win, No Fee" guarantee ("you will not pay any legal fees unless we win your case"). The site and search listing also mention discrimination / workplace claims ("at your workplace"). Address 950 West Chestnut Street, Union, NJ; phone (908) 373-1576; email on the site is a Gmail address; hours listed as "24HRS"; Instagram and Facebook links in the navigation.
+- City/geo landing pages: none found (the site serves "New Jersey" broadly; no pages for Union, Elizabeth, Newark, etc.).
+- PageSpeed mobile score: 59 [local Lighthouse 12.8.2, not pagespeed.web.dev — the API quota was exhausted] — mobile First Contentful Paint 2.9 s, Largest Contentful Paint 8.6 s, Total Blocking Time 350 ms, Speed Index 4.9 s, Cumulative Layout Shift 0.
+- PageSpeed desktop score: 88 [local Lighthouse 12.8.2, same caveat] — FCP 1.2 s, LCP 1.9 s, Total Blocking Time 0 ms, Speed Index 1.4 s, CLS 0.
+
+==================================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+==================================================================
+Tried: web searches for the firm name + Union NJ + Google reviews/rating. Google Maps / the GBP could not be opened. The searches returned the firm's site, FindLaw, LinkedIn and Law360 pages, but no GBP data.
+- GBP found: not observed (could not be checked — no Google Maps access)
+- Star rating: not observed [no Google listing could be read]
+- Total review count: not observed [no Google listing could be read]
+- Most recent review date: not observed
+- Primary category: not observed
+- Photos active: not observed
+- Posts active: not observed
+- Seller should check live: GBP exists/claimed, rating, review count, category and the 4 testimonials' source.
+
+==================================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+==================================================================
+Not observed — Google SERPs / the local pack could not be loaded in this run. Web-search listings (not the pack) are used below only to name local competitors.
+Practice Area 1: Motor vehicle accidents / personal injury (Union, NJ)
+- Search 1 "car accident lawyer Union NJ": firm appears — not observed. Named local firms in directory/web results: The Ledger Law Firm, Leeds Law Firm, Sloan Law Firm (Daniel Sloan), Koles & Burke LLP. Review counts in STEP 4. (A directory result states 94 car accident lawyers serve Union, NJ.)
+- Search 2 "personal injury lawyer Union NJ": not run as a 3-pack search — not observed.
+- Search 3 "motor vehicle accident attorney Union County NJ": not run as a 3-pack search — not observed.
+Practice Area 2: E-bike accidents (Union County)
+- Search 1 "Union County NJ personal injury lawyer e-bike accident attorney" (web search, not the pack): firm did not appear in the top results. Competitors that did: Lee Law Firm, LLC (Springfield, NJ — has a dedicated e-bike & scooter page); Law Office of Michael Chelland (Cranford, NJ — e-bike and bicycle); Portnoi & Reed P.C. (Mountainside, NJ); Corradino & Partners (Clifton, NJ).
+- Searches 2–3: not observed.
+Practice Area 3: Premises liability / municipal court: not searched.
+- Seller/Pass 2: do not claim the firm is or is not in the 3-pack. It was not observed.
+
+==================================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+==================================================================
+- Competitor 1: The Ledger Law Firm — reviews: 115 [UNCONFIRMED — sourced from a web-search result summary of a directory/firm listing, not independently confirmed via Google] — rating: 5.0 [UNCONFIRMED — same source]
+- Competitor 2: Leeds Law Firm — reviews: 130+ [UNCONFIRMED — sourced from a web-search result summary of the firm's own site/directory, not independently confirmed via Google] — rating: 4.8 [UNCONFIRMED — same source]
+- Competitor 3: Sloan Law Firm (Daniel Sloan) — reviews: "over 50" 5-star [UNCONFIRMED — sourced from the firm's own site as shown in a web-search summary, not independently confirmed via Google] — rating: 5-star [UNCONFIRMED]
+- The prospect's own review count: not observed. So no competitor can be called "ahead" of the prospect on reviews.
+- Locations of Ledger Law Firm and Leeds Law Firm were not confirmed; the Leeds site has a Union page, so it targets the same market.
+
+==================================================================
+STEP 5 — DIRECTORY LISTINGS
+==================================================================
+Tried: web searches for the firm on Avvo, Justia, Yelp, Martindale, FindLaw, Lawyers.com, LinkedIn, Law360.
+- FindLaw: a result titled "Gina Maria Nicasio - a Fort Lee, New Jersey (NJ) Personal Injury Lawyer" exists (lawyers.findlaw.com/new-jersey/fort-lee/5265802_1/). The page body could not be read, so the address/phone on it are not verified. If it does show a Fort Lee address, it conflicts with the Union, NJ site (a possible NAP inconsistency). The seller should check.
+- Avvo, Justia, Yelp, Martindale-Hubbell, Lawyers.com: no profile for the firm found (not observed in search; the sites were not searched directly).
+- LinkedIn: a "Gina Nicasio — Nicasio Law" profile appears.
+- Law360 lists a "Gina M. Nicasio" at Elefterakis Elefterakis. Not confirmed to be the same person, or current. Don't use it.
+- NAP on the firm's own site: 950 West Chestnut Street, Union, NJ / (908) 373-1576. The HubSpot phone on the trigger is Don's own number, not the firm's.
+- Geo-targeting landing pages for surrounding cities: none found on the site.
+
+==================================================================
+STEP 6 — GOOGLE ADS
+==================================================================
+Not observed — Google SERPs could not be loaded.
+Practice Area 1: Motor vehicle accidents / personal injury
+- Firm ads observed: not observed (could not be checked). Whether the firm has ever run ads is not stated on the call (see STEP 9).
+- Named local competitors running ads: not observed.
+Practice Area 2: E-bike accidents
+- Firm ads observed: not observed.
+- Named local competitors running ads: not observed.
+- Seller should check live Google results for "car accident lawyer Union NJ" and "e-bike accident lawyer NJ".
+
+==================================================================
+STEP 7 — LOCAL SERVICE ADS
+==================================================================
+Not observed — could not load Google results.
+- Firm appears in LSA: not observed
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+
+==================================================================
+STEP 8 — META ADS
+==================================================================
+Not observed — the Meta Ad Library could not be opened in this run (no browser). The firm's site links to Facebook and Instagram pages.
+- Firm has active ads: not observed
+- Named local competitor 1: not observed
+- Named local competitor 2: not observed
+
+==================================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+==================================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview)
+Speakers: Jake Riggs [SMB Team] and Don Cioffi (the firm side). No speaker tags looked shifted. One name garble: at 00:05:57 Don says "Jeanne is running in her direction" [transcript unclear — read as Gina].
+Facts about the firm come from Don; Gina did not speak. Where Don relays Gina's words, it is marked "(relayed by Don)".
+
+- Practice areas confirmed: personal injury, solo practice — stated by the seller, "She's solo, personal injury, looking to scale, needs operations." (Jake Riggs, seller, 00:12:38); Don did not confirm the practice areas on the call. Website: motor vehicle accidents, premises liability, e-bike accidents, municipal court/speeding tickets (STEP 1).
+- Current lead sources: not stated. Don: "Our work's coming in" (Don Cioffi (client), 00:05:42) — no source named.
+- Ads ever run: not stated. Don said he has been "reluctant … with the advertising" (00:02:06) — he did not say whether any ads have run.
+- Firm identity check: matches (the trigger firm name matches the website nicasiolawoffice.com and the transcript, where Gina's firm is the one being discussed). Notes: the trigger URL nicasiolaw.com does not resolve (real site: nicasiolawoffice.com); the contact, Don Cioffi, is not the named attorney, and his HubSpot companies don't match — the trigger already flags this.
+- Team size: Gina Nicasio, attorney (solo, per the seller 00:12:38). Don Cioffi works on the business side. Staff not stated. Don's wife Eliza is an operations manager elsewhere; Don is "seeing if … how can I pull her off a little bit to really help us with this other project" (Don Cioffi (client), 00:05:15).
+- Team size (total headcount): not stated
+- Annual revenue (gross / case value): not stated
+- Annual revenue (net / take-home / collected): not stated
+- Revenue (annual, best estimate): not stated
+- Fee structure: not stated on the call. The website says contingency: "No Win, No Fee" / "no win, no pay".
+- Revenue goal: not stated (and no current revenue to double). Don: "I think can take us to the next level" (Don Cioffi (client), 00:03:15) — no number.
+- Average case value: not stated. Don couldn't get numbers: "just trying to get some answers is difficult" (00:02:32). The seller said the team could "help you determine your average case value" (Jake Riggs, seller, 00:08:36).
+- Current close rate: not stated — default 15%
+- Number of locations: 1 (website: Union, NJ)
+- Spanish campaign needed: not discussed on the call; the site has one Spanish-language testimonial. Seller should ask.
+- Dominant buying motive (inference, not a direct statement): a firm that runs better so Gina and Don aren't run over — "I'm trying to work on the practice while she's working in the practice." (Don Cioffi (client), 00:04:13) and the aim to reach "the next level" (00:03:15). Don never named a personal goal (time off, retirement, a sale). Seller should ask.
+- Any profitability claims made by prospect: none stated
+- Any claims about case types or practice areas: none stated by the client
+- Stated call focus / product interest: NOT a standard marketing call. The call was about operations: how "inept" the firm is at getting its own numbers and that it is "not organized" and "not analyzed" (Don). The seller set marketing aside — "It doesn't sound like we are in the need of marketing" (Jake Riggs, seller, 00:11:14) — and pitched Managed Operations (SOPs, intake, follow-up, hiring and recruiting help, average case value analysis) plus AI Workforce Pro (including a QuickBooks integration for instant numbers; the seller assumed the bookkeeper uses QuickBooks, Don did not confirm). Next step: the seller prepares a Managed Operations proposal with a 30/60/90-day plan. Proposal call: Monday December 7, 2026, 6:00 PM Eastern per the transcript (00:14:31) and the summary, with Don, Gina and Eliza. The trigger's proposal_call_date is 2026-12-07T22:30:00Z (5:30 PM Eastern); the seller should confirm the time.
+- Primary engagement: coaching/ops
+- Products discussed on call: Managed Operations, AI Workforce Pro
+- Lead-gen gap stated: no — Don did not ask for more leads or marketing; he said he has been "reluctant … with the advertising" because "you really need to be set up for the whole nine yards" (Don Cioffi (client), 00:02:06).
+- Existing marketing/SEO/ad vendor engagements: none stated
+- Budget constraints stated: none stated (no price was quoted on the call)
+- Bookkeeping volume: not stated; trust account: not stated. (A bookkeeper and QuickBooks were assumed by the seller, 00:10:01; not confirmed by Don.)
+- Financial goals stated (for the ProfitOS slides): none stated
+
+Investment inputs (client-stated only):
+- Ad spend practice area: Accident/Injury — the seller's description (00:12:38) and the site; not a client-stated ad plan (no ads were planned on the call).
+- Geo market tier: Tier 1 (Union, NJ is in the New York City metro) — from the location; the call did not discuss the market.
+- Market competitiveness: High — from the New York City metro location and the directory result that 94 car accident lawyers serve Union (STEP 3); not verified live.
+- Current monthly ad spend (stated): not stated
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): not stated
+- Close rate (stated): not stated
+- Referral share of cases (stated): not stated
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): not stated
+
+Differences between the Fathom AI summary and the full transcript:
+- The summary says Gina "is at capacity, handling all intakes and operations." In the transcript, Don says Gina is "run over with the regular work" and relays that she is on the phones some days and in court on others (00:03:43–00:03:59). The seller drew the "at capacity … can't even tell you how many phone calls she gets" conclusion (00:11:17).
+- The "$400 ad click" and "fractional COO / coaches" points are the seller's pitch, not facts about the firm.
+- The summary says QuickBooks integration; QuickBooks was the seller's assumption.
+
+Key prospect quotes (Don Cioffi (client), verbatim):
+1. 00:02:06 — "that's why I've been reluctant, I think, with the advertising and the stuff, because you really need to be set up for the whole nine yards." [advertising / readiness]
+2. 00:02:32 — "just being up front, how inept we are that just trying to get some answers is difficult." [no data / numbers]
+3. 00:02:51 — "I rely a lot of it from Gina, but again, she is right now being, you know, run over with the regular work that we have" [Gina at capacity]
+4. 00:03:15 — "there's a project, you know, I think can take us to the next level." [goals]
+5. 00:03:28 — "how much time is she doing with intakes?" [intake — Don's question; no one could answer it]
+6. 00:04:08 — "we're really so run over ourselves, you know, in the practice." [capacity]
+7. 00:04:13 — "I'm trying to work on the practice while she's working in the practice." [owner in the work / team]
+8. 00:05:42 — "we're this mom-and-pop thing, but we're not organized, we're not analyzed…" [systems]
+9. 00:06:04 — "It really was an eye-opener for me to say, how do we even get together?" [leadership / process]
+10. 00:06:09 — "before we make a major mistake, like you say, of any kind of major advertising, this and that, when you're not ready for much of anything, at this point, is a real eye-opener." [cost of inaction / advertising]
+11. 00:13:24 — "I would have Gina and my wife on the next phone call." [next step]
+
+==================================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+==================================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: coaching/ops — Managed Operations, with AI Workforce Pro (numbers and efficiency without a new hire).
+Headline KPI: none usable — no firm figure was said by the client on the call.
+  KPI status: none usable — qualitative pain point used: "how inept we are that just trying to get some answers is difficult." (Don Cioffi (client), 00:02:32). The only figures on the call are the seller's pitch numbers (e.g. "$400" per click, 00:11:52, an industry example that supports marketing, not this recommendation) and Don's wife's employer's figures (not the firm). None are used.
+  Why this KPI: Managed Operations builds the intake, SOPs and tracking that produce the numbers the firm can't give today; AI Workforce Pro lets the owners ask for them directly.
+Supporting figures (0–3): none
+Client-stated goal for this KPI: none stated
+KPI quotes (2–4, verbatim, client only):
+  - Don Cioffi (client), 00:02:32 "just being up front, how inept we are that just trying to get some answers is difficult." [no data]
+  - Don Cioffi (client), 00:03:28 "how much time is she doing with intakes?" [intake not measured]
+  - Don Cioffi (client), 00:04:13 "I'm trying to work on the practice while she's working in the practice." [owner capacity]
+  - Don Cioffi (client), 00:05:42 "we're not organized, we're not analyzed" [systems]
+Client's why (verbatim, client only): Don Cioffi (client), 00:03:15 "there's a project, you know, I think can take us to the next level." — he wants the firm to grow, not a stated personal reason. Seller should ask what "the next level" means for Don and Gina.
+Cost of inaction (verbatim, client only): Don Cioffi (client), 00:06:09 "before we make a major mistake, like you say, of any kind of major advertising, this and that, when you're not ready for much of anything" — the risk he named is advertising before the firm is ready.
+Legacy Staircase discussed: no
+Diagnosis (3–4 causes, biggest first):
+  1. Gina is stretched across intake, phones, court and the practice, so nobody tracks intake time or call volume — evidence: "she is right now being, you know, run over with the regular work that we have" and "how much time is she doing with intakes?" (no answer was available) — source: call, Don Cioffi (client), 00:02:51 and 00:03:28 — fixed by: Managed Operations — intake process, virtual answering recommendation and follow-up processes built by SMB Team's operations team (as described by the seller, 00:07:18–00:08:34)
+     Target basis: none — flag for seller
+  2. No systems or organization; the owners can't even meet or compare notes — evidence: "we're this mom-and-pop thing, but we're not organized, we're not analyzed" and "how do we even get together?" — source: call, Don Cioffi (client), 00:05:42 and 00:06:04 — fixed by: Managed Operations — SOPs, intake and follow-up processes, 30/60/90-day plan with monthly working sessions
+     Target basis: none — flag for seller
+  3. The firm can't get its own numbers (average case value, projections), so decisions are "shot from the hip" — evidence: "just trying to get some answers is difficult" and "if you're trying not to just shoot from the hip, and, you know, I rely a lot of it from Gina" — source: call, Don Cioffi (client), 00:02:32 and 00:02:48–00:02:51 — fixed by: Managed Operations (average case value analysis, hiring recommendations) + AI Workforce Pro (instant answers from the accounting data, if QuickBooks is in use)
+     Target basis: none — flag for seller
+Plan inputs:
+  - Fractional CTO / AI Workforce Pro: tasks the client named as repetitive or slow — none stated by the client (the seller named legal research, document generation and QuickBooks queries). The client's pain is not having numbers: "just trying to get some answers is difficult" (Don Cioffi (client), 00:02:32).
+  - Managed Operations: process/leadership pain — intake not measured or owned ("how much time is she doing with intakes?", Don, 00:03:28), no organization ("not organized, … not analyzed", Don, 00:05:42), the owners working in separate directions ("I'm running in my direction, Jeanne [read as Gina] is running in her direction", Don, 00:05:57), no time to answer questions about hiring (the seller raised hiring, 00:08:41–00:08:56; Don didn't say).
+  - FCFO / bookkeeping: none stated by the client
+Alternate KPI (if the seller changes the package): none (marketing is not what the call was about; no marketing figures were given).
+Seller should confirm on the next call:
+  - Don's role, and whether Gina is the sole attorney and has any staff (headcount)
+  - Revenue (current and goal), average case value, fee structure, close rate and case volume — none were said on the call
+  - Where cases come from now (referral, ads, other) and whether any ads/SEO vendor is in place
+  - What "the next level" means to Don and Gina personally (time, income, a sale)
+  - Whether the firm uses QuickBooks and has a bookkeeper; trust account and transaction volume
+  - The time of the December 7 call (6:00 PM Eastern per the transcript; 5:30 PM per the trigger) and that Gina and Eliza are invited
+  - The firm's domain (nicasiolaw.com vs nicasiolawoffice.com)
+  - Live checks I could not do: Google Business Profile, rating and review count, 3-pack, Google Ads, LSA, Meta ads, FindLaw's address for Gina (STEP 5)
+  - Whether there is a Spanish-speaking client base (one Spanish testimonial on the site)
+
+==================================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+==================================================================
+Provisional score: 6 of 10 — based on web-search listings only, not on the local pack, ads or the Meta Ad Library (none observed). Treat as an estimate for the seller to confirm. The call was about operations, so this score is background, not the argument.
+Named local competitor threats:
+  - Leeds Law Firm — a dedicated Union, NJ page and a 4.8 rating with 130+ reviews [UNCONFIRMED — web-search summary]
+  - The Ledger Law Firm — 5.0 rating with 115 reviews [UNCONFIRMED — web-search summary]
+  - Lee Law Firm, LLC (Springfield, NJ) — a dedicated e-bike & scooter page, in the same Union County niche the firm lists
+Matching sentence (score 4–6): "A score of 6 means competitors have meaningful advantages in one or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap is narrowing. Every month without action is a month they extend their lead."
+
+==================================================================
+VERIFICATION CHECKLIST (Pass 2 of the research command) — checked
+==================================================================
+- Review counts/ratings: every one is tagged UNCONFIRMED or "not observed". Competitors are not claimed to out-review the firm, whose count is not observed.
+- No "not running ads" claim: all ad sections say "not observed".
+- PageSpeed: real measured numbers (local Lighthouse, labelled).
+- No profitability claims; all firm financials "not stated".
+- DBM: inference, flagged. Revenue goal, average case value: "not stated" and flagged. Close rate: not stated — default 15%.
+- Primary engagement, Products discussed, Lead-gen gap, revenue and headcount lines are in the machine-read format.
+- STEP 9B: no usable KPI; qualitative pain used; no figure calculated or estimated.
