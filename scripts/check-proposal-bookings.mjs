@@ -439,8 +439,15 @@ async function main() {
   let triggered   = 0;
 
   // --- Signal 1: deal moved to a Proposal Scheduled stage ---
-  const deals = await findProposalBookings();
-  console.log(`HubSpot returned ${deals.length} recently modified deal(s) in a Proposal Scheduled stage.\n`);
+  // The pipeline's HubSpot token may lack deal read scopes (12/4: it does);
+  // the meeting check below doesn't need them, so don't let this stop it.
+  let deals = [];
+  try {
+    deals = await findProposalBookings();
+    console.log(`HubSpot returned ${deals.length} recently modified deal(s) in a Proposal Scheduled stage.\n`);
+  } catch (err) {
+    console.warn(`::warning::Deal-stage check skipped — ${err.message.slice(0, 200)}\n`);
+  }
 
   for (const deal of deals) {
     const p = deal.properties;
