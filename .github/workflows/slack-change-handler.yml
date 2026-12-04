@@ -246,6 +246,13 @@ jobs:
             Review').
             Steps:
             1. Parse firm name, contact name, email, website, sales rep, proposal date/time.
+               HubSpot alert layout: after the 'Closer booked a Proposal Call ...' line, the
+               next line is the PROSPECT contact's name; 'Booked for: <name>' is the SMB Team
+               closer the call is booked with — that person is the sales rep, never the
+               prospect. So for 'Landon Justice / Booked for: Daniel Evers', look up Landon
+               Justice in HubSpot as the contact and use Daniel Evers as sales_rep. Only
+               skip as an internal/test booking if the prospect line itself resolves to an
+               @smbteam.com contact.
                If the alert has no contact name AND no email, stop: don't write a trigger;
                write to /tmp/summary.txt 'Booking alert had no contact name or email —
                skipped. Re-post it with the contact's email to start the proposal.'
