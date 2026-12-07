@@ -40,17 +40,17 @@
   "marketing_price_bundled": 7497,
   "marketing_price_retail": 8997,
   "marketing_savings": 1500,
-  "coaching_name": "Managed Operations Tier 2",
+  "coaching_name": null,
   "coaching_price_bundled": 5497,
   "coaching_price_retail": 5997,
   "coaching_savings": 500,
-  "law_tier": null,
-  "law_name": null,
-  "law_price_bundled": null,
+  "law_tier": "AI Workforce Pro",
+  "law_name": "AI Workforce Pro",
+  "law_price_bundled": 3397,
   "law_price_retail": null,
-  "law_seats": null,
-  "total_bundled": 12994,
-  "total_savings": 2000,
+  "law_seats": 20,
+  "total_bundled": 10894,
+  "total_savings": 1500,
   "ad_spend_conservative": 6200,
   "ad_spend_aggressive": 50000,
   "ad_spend_rationale": {
@@ -59,7 +59,8 @@
   },
   "selection_notes": [
     "Revenue $1M–$2M: Growth tier.",
-    "Revenue $500K+, team 7: Managed Operations Tier 2 selected (Tier 3 needs a team of 10+)."
+    "Revenue $500K+, team 7: Managed Operations Tier 2 selected (Tier 3 needs a team of 10+).",
+    "Seller override: removed Managed Operations Tier 2 and added AI Workforce Pro (20 seats) per Slack request on 2026-12-07."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -86,15 +87,15 @@
         "standalone": 8997
       },
       {
-        "category": "coaching",
-        "name": "Managed Operations Tier 2",
-        "charged": 5497,
-        "standalone": 5997
+        "category": "law",
+        "name": "AI Workforce Pro (20 seats)",
+        "charged": 3397,
+        "standalone": null
       }
     ],
-    "monthly_total": 12994,
-    "list_total": 14994,
-    "total_savings": 2000,
+    "monthly_total": 10894,
+    "list_total": 12394,
+    "total_savings": 1500,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
@@ -106,8 +107,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 157778,
-    "year_one_basis": "12 × $12,994/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 132578,
+    "year_one_basis": "12 × $10,894/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
