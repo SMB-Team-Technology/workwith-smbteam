@@ -44,12 +44,12 @@
   "coaching_price_bundled": 5497,
   "coaching_price_retail": 5997,
   "coaching_savings": 500,
-  "law_tier": null,
-  "law_name": null,
-  "law_price_bundled": null,
+  "law_tier": "AI Workforce Pro",
+  "law_name": "AI Workforce Pro",
+  "law_price_bundled": 1837,
   "law_price_retail": null,
-  "law_seats": null,
-  "total_bundled": 12994,
+  "law_seats": 7,
+  "total_bundled": 14831,
   "total_savings": 2000,
   "ad_spend_conservative": 9200,
   "ad_spend_aggressive": 50000,
@@ -59,10 +59,11 @@
   },
   "selection_notes": [
     "Contingency-fee practice with only gross revenue stated ($1,600,000) — no net/collected figure found. Using gross as fallback, but confidence downgraded: confirm actual collected revenue with sales rep before finalizing tier.",
-    "Revenue $1M–$2M: Growth tier."
+    "Revenue $1M–$2M: Growth tier.",
+    "Seller override: added AI Workforce Pro (7 seats) per Slack request on December 7, 2026."
   ],
   "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "bundle_eligible_count": 3,
   "unpriced_products": [],
   "setup_fees": [
     {
@@ -90,10 +91,16 @@
         "name": "Managed Operations Tier 2",
         "charged": 5497,
         "standalone": 5997
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro (7 seats)",
+        "charged": 1837,
+        "standalone": null
       }
     ],
-    "monthly_total": 12994,
-    "list_total": 14994,
+    "monthly_total": 14831,
+    "list_total": 16831,
     "total_savings": 2000,
     "pricing_mode": "bundled",
     "setup_fees": [
@@ -106,8 +113,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 157778,
-    "year_one_basis": "12 × $12,994/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 179822,
+    "year_one_basis": "12 × $14,831/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
