@@ -53,16 +53,16 @@ import re
 # ═══════════════════════════════════════════════════════════════════
 
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
-# Marketing package: Full Service Marketing — Growth — bundled $8,997/mo, stand-alone $8,997/mo, savings $0/mo
+# Marketing package: Full Service Marketing — Starter — bundled $5,697/mo, stand-alone $5,697/mo, savings $0/mo (seller switched from Growth to Starter, stand-alone pricing, in Slack 2026-12-07)
 # Non-marketing package(s): none (seller removed FCFO Director in Slack, 2026-12-03; client declined Managed Operations on the call)
 # LAW package: none (seller removed AI Workforce Pro in Slack, 2026-12-03)
-# Total monthly investment: $8,997/mo · total savings: $0/mo · pricing_mode: standalone (only 1 bundle-eligible product)
+# Total monthly investment: $5,697/mo · total savings: $0/mo · pricing_mode: standalone (only 1 bundle-eligible product)
 # Setup fees: AI Avatar setup $1,850 (not waived) · total $1,850 (one-time)
-# Year one: $109,814 (from package_decision.json → investment.year_one_total: 12 × $8,997 + $1,850 setup)
+# Year one: $70,214 (from package_decision.json → investment.year_one_total: 12 × $5,697 + $1,850 setup)
 # Ad spend (copied from investment.ad_spend — computed in code, never by hand):
-#   $6,700–$50,000/mo · low end: channel minimums $3,500 + $2,000 + $1,200 = $6,700 · high end: 20% rule: $3,800,000 goal × 20% ÷ 12 × 1.5 geo − $8,997 fee = $86,003 → reverse math: 105.6 cases/mo ÷ 15% close × $103 benchmark blended CPL = $72,579 → capped at the $50,000 the package manages
-# Return (copied from investment.return): benchmark_cpl · Business Law CPL benchmarks ($103 blended, +20% on the low end), 15% close (assumed), $3,000 case value (assumed default) · scenarios: $6,700 → 8.1 cases → $24,400 → 3.6× · $50,000 → 72.7 cases → $218,200 → 4.4×
-# Investment inputs used: practice area Business Law (research notes) · geo Tier 1 (research notes, placed by population) · competitiveness Medium · revenue $1,900,000 (research notes) · revenue goal $3,800,000 (not stated — 2× current revenue) · case value $3,000 (default) · close rate 15% (default) · flags: goal-based ad spend $86,003 above the $50,000 cap — capped (tier upgrade or 15% overage fee is the seller's call); ad spend over $25K — scoping approval required; case value assumed — confirm the real fee per case
+#   $6,700–$25,000/mo · low end: channel minimums $3,500 + $2,000 + $1,200 = $6,700 · high end: 20% rule: $3,800,000 goal × 20% ÷ 12 × 1.5 geo − $5,697 fee = $89,303 → reverse math: 105.6 cases/mo ÷ 15% close × $103 benchmark blended CPL = $72,579 → capped at the $25,000 the package manages
+# Return (copied from investment.return): benchmark_cpl · Business Law CPL benchmarks ($103 blended, +20% on the low end), 15% close (assumed), $3,000 case value (assumed default) · scenarios: $6,700 → 8.1 cases → $24,400 → 3.6× · $25,000 → 36.4 cases → $109,100 → 4.4×
+# Investment inputs used: practice area Business Law (research notes) · geo Tier 1 (research notes, placed by population) · competitiveness Medium · revenue $1,900,000 (research notes) · revenue goal $3,800,000 (not stated — 2× current revenue) · case value $3,000 (default) · close rate 15% (default) · flags: goal-based ad spend $89,303 above the $25,000 Starter cap — capped (tier upgrade or 15% overage fee is the seller's call); case value assumed — confirm the real fee per case
 # Why this range: to bring more real estate, corporate and lending matters to the firm (payoff clause feeds AD_SPEND_WHY)
 # Pillar review: Lead Gen red — some SEO and word of mouth, "nothing very organized in terms of marketing" · Intake red — no systematic follow-up or after-hours response (not covered by this package) · Team amber — good team, owner leads finance and is not giving them enough work · Profit amber — revenue projected down, no view of cost by case type or receivables (not covered by this package)
 # KPI (slide 1): Projected revenue — "Last year was 2.2 million. I'm projecting 1.9 this year." — client, 00:19:11 (STEP 9B)
@@ -72,12 +72,12 @@ import re
 # Closing quote (slide 5): "Next 12 months, I, I would love to double it. Like, why not?" — Devesh Gupta (client), 00:17:42
 # Legacy Staircase slide: left out — not walked through on the call (the rep showed the growth pyramid)
 # Plan (slide 3): each action — plan marketing by practice area — tied to: "nothing very organized in terms of marketing" · lending team campaign — tied to: "a marketing campaign for our lending team" (00:14:22) · track every call and campaign — tied to: "I better get my systems fixed up" (00:26:20) · speed up the website — tied to: mobile PageSpeed 29 (research)
-# Roadmap (slide 6): Phase 1 = Full Service Marketing — Growth · Phase 2 = AI Workforce Pro — starts: once more leads come in and follow-up has to keep pace — basis: "no real systematic follow up" (00:23:58), AI demo planned for the next call · Phase 3 = Fractional CFO — starts: once clear numbers on receivables and costs are needed — basis: "my ARs are starting to get clogged up" (00:44:20), FCFO analysis discussed on the call
+# Roadmap (slide 6): Phase 1 = Full Service Marketing — Starter · Phase 2 = AI Workforce Pro — starts: once more leads come in and follow-up has to keep pace — basis: "no real systematic follow up" (00:23:58), AI demo planned for the next call · Phase 3 = Fractional CFO — starts: once clear numbers on receivables and costs are needed — basis: "my ARs are starting to get clogged up" (00:44:20), FCFO analysis discussed on the call
 # What You Told Us (slide 1 quotes and tie lines):
-#   1. Marketing plan — transcript line: "nothing very organized in terms of marketing." (00:12:57) — supports: Full Service Marketing — Growth
-#   2. Tracking — transcript line: "if I'm going to make my spend bigger, I better get my systems fixed up." (00:26:20) — supports: Full Service Marketing — Growth (call tracking, monthly and quarterly strategy reviews)
-# Overrides applied: seller override via Slack (2026-12-03) removed FCFO Director and AI Workforce Pro, leaving marketing only; seller wins, so the Existing-vendor override was NOT applied even though the client has used an outside agency for "several years" (Meta, Google, maybe LinkedIn) and the rep told him to give it at least four months. Rule broken by the seller's choice: marketing recommended despite an active vendor. No budget limit was stated (the Budget-reality override does not apply), but the client heard "$3,000 and some change a month" on the call and asked to keep scope small — the $8,997/mo stand-alone price is a large step up from that.
-# Escalation flags: ad spend over $25K — scoping approval required · goal-based ad spend ($86,003) above the $50,000 Growth cap, capped — tier upgrade or 15% overage fee is the seller's call · case value assumed ($3,000, Business Law default) and close rate default 15% — confirm · geo Tier 1 placed by population (Toronto is not in the guide) — confirm · review counts unconfirmed — verify live before the call · Google Local Services Ads availability for Ontario lawyers not verified · Connected TV (Hulu, ESPN, Disney+) left off the deck: US services · existing agency overlap — confirm contract and scope · Phase 2/3 products (AI Workforce Pro, Fractional CFO) were removed from the package by the seller; confirm LAW delivery capacity before any AI Workforce Pro proposal · setup fee not waived
+#   1. Marketing plan — transcript line: "nothing very organized in terms of marketing." (00:12:57) — supports: Full Service Marketing — Starter
+#   2. Tracking — transcript line: "if I'm going to make my spend bigger, I better get my systems fixed up." (00:26:20) — supports: Full Service Marketing — Starter (call tracking, monthly and quarterly strategy reviews)
+# Overrides applied: seller override via Slack (2026-12-03) removed FCFO Director and AI Workforce Pro, leaving marketing only; seller wins, so the Existing-vendor override was NOT applied even though the client has used an outside agency for "several years" (Meta, Google, maybe LinkedIn) and the rep told him to give it at least four months. Rule broken by the seller's choice: marketing recommended despite an active vendor. No budget limit was stated (the Budget-reality override does not apply), but the client heard "$3,000 and some change a month" on the call and asked to keep scope small — the $5,697/mo stand-alone Starter price is still a step up from that.
+# Escalation flags: goal-based ad spend ($89,303) above the $25,000 Starter cap, capped — tier upgrade or 15% overage fee is the seller's call · case value assumed ($3,000, Business Law default) and close rate default 15% — confirm · geo Tier 1 placed by population (Toronto is not in the guide) — confirm · review counts unconfirmed — verify live before the call · Google Local Services Ads availability for Ontario lawyers not verified · Connected TV (Hulu, ESPN, Disney+) left off the deck: US services · existing agency overlap — confirm contract and scope · Phase 2/3 products (AI Workforce Pro, Fractional CFO) were removed from the package by the seller; confirm LAW delivery capacity before any AI Workforce Pro proposal · setup fee not waived
 
 # Report metadata
 FIRM_NAME      = "Prudent Law"
@@ -149,7 +149,7 @@ PLAN_TITLE  = "Bring In More New Matters"
 PLAN = [
     {"title": "Plan marketing by practice area", "fixes": 1,
      "actions": ["Google, LSA and Meta ads managed",
-                 "50,000 words of SEO content",
+                 "30,000 words of SEO content",
                  "AI avatar video for B2B work"],
      "metric": "New matters", "target": None, "baseline": None},
     {"title": "Launch a lending team campaign", "fixes": 2,
@@ -163,7 +163,7 @@ PLAN = [
      "metric": "Tracked calls", "target": None, "baseline": None},
     {"title": "Speed up the website", "fixes": 4,
      "actions": ["Custom website build or redesign",
-                 "60 minutes of website edits a month"],
+                 "45 minutes of website edits a month"],
      "metric": "Mobile PageSpeed", "target": None, "baseline": "29 on mobile"},
 ]
 
@@ -173,18 +173,18 @@ PLAN_NOTE = "Done-for-you review requests, up to 250 a month, and Google Busines
 STRATEGY_TITLE = "Two Pieces, One Strategy"
 
 STRATEGY = [
-    {"product": "Full Service Marketing — Growth", "title": "Get found",
+    {"product": "Full Service Marketing — Starter", "title": "Get found",
      "channels": "Website · SEO · Google profile",
      "deliverables": ["Custom website build or redesign",
-                      "50,000 words of SEO content at launch",
-                      "20,000 words of new content a year after launch",
-                      "60 minutes of website edits a month",
+                      "30,000 words of SEO content at launch",
+                      "10,000 words of new content a year after launch",
+                      "45 minutes of website edits a month",
                       "Monthly AI search mention tracking"],
      "why": "Mobile speed is 29 and leads come from word of mouth; this builds the pages and speed ads need."},
-    {"product": "Full Service Marketing — Growth", "title": "Get the call",
+    {"product": "Full Service Marketing — Starter", "title": "Get the call",
      "channels": "Google Ads · Meta Ads · Call tracking",
-     "deliverables": ["Campaigns on up to 4 ad platforms",
-                      "Call tracking: 5 local numbers, 500 minutes",
+     "deliverables": ["Campaigns on up to 3 ad platforms",
+                      "Call tracking: 5 local numbers, 250 minutes",
                       "Monthly and quarterly marketing strategy reviews",
                       "Done-for-you review requests, up to 250 a month",
                       "Intake process guidance"],
@@ -193,21 +193,21 @@ STRATEGY = [
 
 # ── Seller prep (never in the deck) ───────────────────────────────
 SELLER_NOTES = {
-    "priorities": "Package is marketing only: FCFO Director and AI Workforce Pro were removed in Slack on Dec 3. Fathom tagged almost every line as Jake, so quotes were assigned to Devesh by content. Confirm before the call: the revenue goal as a dollar figure (he said \"double\", you said $2M to $4M), his personal reason for the growth goal (he said lifestyle is fine), and whether the 2026 drop was secure lending or the real estate market (he said both).",
+    "priorities": "Package is Full Service Marketing — Starter only (switched from Growth in Slack on Dec 7): FCFO Director and AI Workforce Pro were removed in Slack on Dec 3. Fathom tagged almost every line as Jake, so quotes were assigned to Devesh by content. Confirm before the call: the revenue goal as a dollar figure (he said \"double\", you said $2M to $4M), his personal reason for the growth goal (he said lifestyle is fine), and whether the 2026 drop was secure lending or the real estate market (he said both).",
     "diagnosis": "Intake follow-up (\"chaotic at best\") and receivables (\"my ARs are starting to get clogged up\") were real problems on the call but are not on the deck because the products that answer them were removed. Only the doubling goal has a target; ask for lead volume by practice area, lead-to-consult and consult-to-sign rates, and current ad spend so the other causes can get baselines. Re-run pagespeed.web.dev to confirm the local Lighthouse scores (mobile 29, desktop 90).",
-    "plan": "No target or baseline was said for new matters, lending leads or tracked calls, so those metrics are left out of the measure row. Intake process guidance is included in Growth marketing, but he wants a fix for after-hours follow-up; do not promise AI intake from this package.",
+    "plan": "No target or baseline was said for new matters, lending leads or tracked calls, so those metrics are left out of the measure row. Intake process guidance is included in Starter marketing, but he wants a fix for after-hours follow-up; do not promise AI intake from this package.",
     "strategy": "He has used an outside agency for several years (Meta, Google, maybe LinkedIn), calls it cost efficient, and you told him to give it at least four months. Position this as an alternative and ask what the agency charges and what results so far. Google Local Services Ads availability for Ontario lawyers was not verified, and Connected TV is a US product, so check both before quoting them.",
-    "investment": "Heads-up on price: on the call he heard \"$3,000 and some change a month\"; this is $8,997/mo stand-alone with a $1,850 setup fee (waivable at your call). He asked to keep scope small (\"pin it down to just a couple of small items\") and wants very clear marketing numbers. The ad spend range ($6,700 to $50,000) and the return table use defaults (Business Law benchmarks, 15% close rate, $3,000 case value, Tier 1 market); he does not track close rate. Confirm his real fee per case and current spend before presenting the return.",
+    "investment": "Heads-up on price: on the call he heard \"$3,000 and some change a month\"; this is $5,697/mo stand-alone (Starter) with a $1,850 setup fee (waivable at your call). He asked to keep scope small (\"pin it down to just a couple of small items\") and wants very clear marketing numbers. The ad spend range ($6,700 to $25,000) and the return table use defaults (Business Law benchmarks, 15% close rate, $3,000 case value, Tier 1 market); he does not track close rate. Confirm his real fee per case and current spend before presenting the return.",
     "roadmap": "Phase 2 (AI Workforce Pro) follows the demo planned for the next call; he said \"I don't know how comfortable I am putting AI in my customer-facing side\", so lead with internal follow-up. Phase 3 (Fractional CFO) reflects the FCFO analysis he called \"a thousand dollars\". He declined Managed Operations (\"I'm okay on the ops right now\"). Do not quote prices for later phases.",
 }
 
 # ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
-    "Full Service Marketing — Growth": "Website · SEO · Google Ads · LSA · Meta Ads · Google profile",
+    "Full Service Marketing — Starter": "Website · SEO · Google Ads · LSA · Meta Ads · Google profile",
 }
 
 PRODUCT_DETAILS = {
-    "Full Service Marketing — Growth": "Custom website build or redesign · 50,000 words of SEO content at launch · 20,000 words of SEO content a year after launch · Google Ads, Local Services Ads and Meta ads · Up to 4 Google Business Profile locations · Call tracking: 5 local numbers, 500 minutes · Monthly and quarterly strategy reviews · Done-for-you review requests, up to 250 a month · 60 minutes of website edits a month · Monthly AI search mention tracking",
+    "Full Service Marketing — Starter": "Custom website build or redesign · 30,000 words of SEO content at launch · 10,000 words of SEO content a year after launch · Google Ads, Local Services Ads and Meta ads · Up to 2 Google Business Profile locations · Call tracking: 5 local numbers, 250 minutes · Monthly and quarterly strategy reviews · Done-for-you review requests, up to 250 a month · 45 minutes of website edits a month · Monthly AI search mention tracking",
 }
 
 AD_SPEND_WHY = "to bring more real estate, corporate and lending matters to your firm"
@@ -220,7 +220,7 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["Full Service Marketing — Growth"],
+     "products": ["Full Service Marketing — Starter"],
      "items": ["A marketing plan for each practice area",
                "A faster website built for phone visitors",
                "Calls tracked so you can see what works"],
