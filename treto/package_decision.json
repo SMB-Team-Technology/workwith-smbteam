@@ -30,32 +30,33 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Dominate",
-  "marketing_name": "Full Service Marketing — Dominate",
-  "marketing_price_bundled": 10497,
-  "marketing_price_retail": 12497,
-  "marketing_savings": 2000,
-  "coaching_name": "Managed Operations Tier 2",
-  "coaching_price_bundled": 5497,
-  "coaching_price_retail": 5997,
-  "coaching_savings": 500,
+  "marketing_tier": "Growth",
+  "marketing_name": "Full Service Marketing — Growth",
+  "marketing_price_bundled": 7497,
+  "marketing_price_retail": 8997,
+  "marketing_savings": 1500,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
   "law_tier": null,
   "law_name": null,
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 15994,
-  "total_savings": 2500,
-  "ad_spend_conservative": 9200,
-  "ad_spend_aggressive": 98000,
+  "total_bundled": 10794,
+  "total_savings": 1700,
+  "ad_spend_conservative": 10000,
+  "ad_spend_aggressive": 50000,
   "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200",
-    "aggressive_basis": "20% rule: $5,000,000 goal × 20% ÷ 12 × 1.3 geo − $10,497 fee = $97,836 → reverse math: 0.4 cases/mo ÷ 15% close × $303 benchmark blended CPL = $842"
+    "conservative_basis": "set by the seller (Seller via Slack 2026-12-07) — computed range was $9,200–$50,000",
+    "aggressive_basis": "20% rule: $5,000,000 goal × 20% ÷ 12 × 1.3 geo − $7,497 fee = $100,836 → reverse math: 0.4 cases/mo ÷ 15% close × $303 benchmark blended CPL = $842 → capped at the $50,000 the package manages → replaced by the seller's range $10,000–$50,000"
   },
   "selection_notes": [
     "Contingency-fee practice with only gross revenue stated ($2,500,000) — no net/collected figure found. Using gross as fallback, but confidence downgraded: confirm actual collected revenue with sales rep before finalizing tier.",
     "Revenue $2M+: Dominate tier.",
-    "Revenue $500K+, team 5: Managed Operations Tier 2 selected (Tier 3 needs a team of 10+)."
+    "Revenue $500K+, team 5: Managed Operations Tier 2 selected (Tier 3 needs a team of 10+).",
+    "Seller override: switched marketing to Full Service Marketing — Growth and Managed Operations to Tier 1 per Slack request on 2026-12-07."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -63,7 +64,7 @@
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Dominate",
+      "product": "Full Service Marketing — Growth",
       "label": "AI Avatar setup",
       "amount": 1850,
       "waivable": true,
@@ -77,24 +78,24 @@
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Dominate",
-        "charged": 10497,
-        "standalone": 12497
+        "name": "Full Service Marketing — Growth",
+        "charged": 7497,
+        "standalone": 8997
       },
       {
         "category": "coaching",
-        "name": "Managed Operations Tier 2",
-        "charged": 5497,
-        "standalone": 5997
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
       }
     ],
-    "monthly_total": 15994,
-    "list_total": 18494,
-    "total_savings": 2500,
+    "monthly_total": 10794,
+    "list_total": 12494,
+    "total_savings": 1700,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Dominate",
+        "product": "Full Service Marketing — Growth",
         "label": "AI Avatar setup",
         "amount": 1850,
         "charged": 1850,
@@ -102,8 +103,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 193778,
-    "year_one_basis": "12 × $15,994/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 131378,
+    "year_one_basis": "12 × $10,794/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -119,23 +120,28 @@
           "minimum": 1200
         }
       ],
-      "conservative": 9200,
-      "aggressive": 98000,
+      "conservative": 10000,
+      "aggressive": 50000,
       "current_stated": 0,
-      "cap": 100000,
+      "cap": 50000,
       "overage": null,
-      "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200",
+      "conservative_basis": "set by the seller (Seller via Slack 2026-12-07) — computed range was $9,200–$50,000",
       "aggressive_steps": [
-        "20% rule: $5,000,000 goal × 20% ÷ 12 × 1.3 geo − $10,497 fee = $97,836",
-        "reverse math: 0.4 cases/mo ÷ 15% close × $303 benchmark blended CPL = $842"
+        "20% rule: $5,000,000 goal × 20% ÷ 12 × 1.3 geo − $7,497 fee = $100,836",
+        "reverse math: 0.4 cases/mo ÷ 15% close × $303 benchmark blended CPL = $842",
+        "capped at the $50,000 the package manages",
+        "replaced by the seller's range $10,000–$50,000"
       ],
       "year_one_range": [
-        110400,
-        1176000
+        120000,
+        600000
       ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
+      "seller_set": true,
+      "computed": {
+        "conservative": 9200,
+        "aggressive": 50000
+      },
+      "needs_seller_review": false
     },
     "return": null,
     "inputs": {
@@ -172,10 +178,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 10497,
-      "ad_spend_cap": 100000
+      "management_fee": 7497,
+      "ad_spend_cap": 50000
     },
     "flags": [
+      "Goal-based ad spend ($100,836) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
       "Ad spend over $25K — scoping approval required.",
       "Return table held off the deck: it projects 494.9× (above the 20× ceiling) from a $1,000,000 average case (stated) × 15% close rate. Confirm the average fee and close rate, then reply \"confirm the 494.9× return\" to show it, or correct the inputs."
     ],
@@ -194,18 +201,18 @@
       "scenarios": [
         {
           "label": "Conservative",
-          "ad_spend": 9200,
-          "leads": 25.3,
-          "cases": 3.8,
-          "revenue": 3794300,
+          "ad_spend": 10000,
+          "leads": 27.5,
+          "cases": 4.1,
+          "revenue": 4124300,
           "return_multiple": 412.4
         },
         {
           "label": "Aggressive",
-          "ad_spend": 98000,
-          "leads": 323.3,
-          "cases": 48.5,
-          "revenue": 48501400,
+          "ad_spend": 50000,
+          "leads": 165,
+          "cases": 24.7,
+          "revenue": 24745600,
           "return_multiple": 494.9
         }
       ],
@@ -213,5 +220,10 @@
       "peak_multiple": 494.9,
       "ceiling": 20
     }
+  },
+  "ad_spend_override": {
+    "conservative": 10000,
+    "aggressive": 50000,
+    "note": "Seller via Slack 2026-12-07"
   }
 }
