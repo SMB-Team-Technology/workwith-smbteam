@@ -59,11 +59,11 @@
   "law_seats": 20,
   "total_bundled": 10894,
   "total_savings": 1500,
-  "ad_spend_conservative": 8700,
-  "ad_spend_aggressive": 50000,
+  "ad_spend_conservative": 20000,
+  "ad_spend_aggressive": 20000,
   "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $5,500 + $2,000 + $1,200 = $8,700",
-    "aggressive_basis": "20% rule: $10,000,000 goal × 20% ÷ 12 × 1 geo − $7,497 fee = $159,170 → reverse math: 277.8 cases/mo ÷ 15% close × $138 benchmark blended CPL = $255,507 → capped at the $50,000 the package manages"
+    "conservative_basis": "set by the seller (Seller via Slack 2026-12-08) — computed range was $8,700–$50,000",
+    "aggressive_basis": "20% rule: $10,000,000 goal × 20% ÷ 12 × 1 geo − $7,497 fee = $159,170 → reverse math: 277.8 cases/mo ÷ 15% close × $138 benchmark blended CPL = $255,507 → capped at the $50,000 the package manages → replaced by the seller's range $20,000–$20,000"
   },
   "selection_notes": [
     "Call focus unknown (no discovery call found, or Primary engagement not recorded) — no package recommended. Seller must say what the call was about before this can be locked in.",
@@ -71,7 +71,8 @@
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "Managed Operations Tier 1 selected (revenue under $500K).",
     "Revenue confirmed by seller: $5,000,000.",
-    "Seller override: Full Service Marketing — Growth + AI Workforce Pro (20 seats, full team) per Slack request on 2026-12-08. Revenue $5M confirmed by seller via Slack."
+    "Seller override: Full Service Marketing — Growth + AI Workforce Pro (20 seats, full team) per Slack request on 2026-12-08. Revenue $5M confirmed by seller via Slack.",
+    "Seller override: ad spend set to $20,000/mo per Slack request on 2026-12-08."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -135,28 +136,32 @@
           "minimum": 1200
         }
       ],
-      "conservative": 8700,
-      "aggressive": 50000,
+      "conservative": 20000,
+      "aggressive": 20000,
       "current_stated": null,
       "cap": 50000,
       "overage": null,
-      "conservative_basis": "channel minimums $5,500 + $2,000 + $1,200 = $8,700",
+      "conservative_basis": "set by the seller (Seller via Slack 2026-12-08) — computed range was $8,700–$50,000",
       "aggressive_steps": [
         "20% rule: $10,000,000 goal × 20% ÷ 12 × 1 geo − $7,497 fee = $159,170",
         "reverse math: 277.8 cases/mo ÷ 15% close × $138 benchmark blended CPL = $255,507",
-        "capped at the $50,000 the package manages"
+        "capped at the $50,000 the package manages",
+        "replaced by the seller's range $20,000–$20,000"
       ],
       "year_one_range": [
-        104400,
-        600000
+        240000,
+        240000
       ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
+      "seller_set": true,
+      "computed": {
+        "conservative": 8700,
+        "aggressive": 50000
+      },
+      "needs_seller_review": false
     },
     "return": {
       "method": "benchmark_cpl",
-      "basis": "SMB Team criminal defense cost-per-lead benchmarks ($138 blended, +20% on the low end), 15% close rate (assumed) and a $3,000 case value (assumed default).",
+      "basis": "SMB Team criminal defense cost-per-lead benchmarks ($138 blended), 15% close rate (assumed) and a $3,000 case value (assumed default).",
       "case_value": 3000,
       "case_value_stated": false,
       "cost_per_case": null,
@@ -165,19 +170,11 @@
       "blended_cpl": 138,
       "scenarios": [
         {
-          "label": "Conservative",
-          "ad_spend": 8700,
-          "leads": 52.5,
-          "cases": 7.9,
-          "revenue": 23600,
-          "return_multiple": 2.7
-        },
-        {
-          "label": "Aggressive",
-          "ad_spend": 50000,
-          "leads": 362.4,
-          "cases": 54.4,
-          "revenue": 163100,
+          "label": "Recommended",
+          "ad_spend": 20000,
+          "leads": 145,
+          "cases": 21.7,
+          "revenue": 65200,
           "return_multiple": 3.3
         }
       ],
@@ -224,9 +221,13 @@
       "Ad spend practice area not recorded in research — using Criminal Defense (inferred from practice areas).",
       "Reverse math ($255,507) is well above the 20% rule ($159,170) — the goal may be aggressive for the budget (paid ads team review).",
       "Goal-based ad spend ($255,507) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
-      "Ad spend over $25K — scoping approval required.",
       "Case value assumed ($3,000, low end of the Criminal Defense default) — confirm the real fee per case."
     ],
     "alerts": []
+  },
+  "ad_spend_override": {
+    "conservative": 20000,
+    "aggressive": 20000,
+    "note": "Seller via Slack 2026-12-08"
   }
 }
