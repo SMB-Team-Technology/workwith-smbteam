@@ -1,0 +1,245 @@
+MALYSZEK & MALYSZEK — GROWTH AUDIT RESEARCH NOTES
+Sales Rep: Jonathan Farace (jonathan.farace@smbteam.com)
+Contact: Rob (Robert) Malyszek (robert@2malyszek.com / 805-338-4753)
+Proposal call (trigger proposal_call_date): 2026-12-14T18:00:00Z (Monday, December 14, 2026, 10 AM Pacific). The Fathom AI summary says "Monday, Dec 15th"; December 14, 2026 is the Monday, and it matches the trigger. The full transcript says only "Monday ... 10 a.m. your time" (00:32:17-00:32:30).
+Discovery call: December 8, 2026, Fathom recording 210805643, about 34 minutes. Speakers: Jonathan Farace (SMB Team, ran the call), Anthony Marotta (SMB Team, introduced the call and then dropped), Rob Malyszek (prospect). The call was cut short about 15 minutes in when Rob took a call from a prospective client (00:13:21-00:15:24), and Rob had to leave for another client at about 00:31:36.
+Research date: December 8, 2026
+Firm location: Westlake Village, California (Los Angeles area; Rob said "I'm mainly in L.A." 00:00:35), with a Washington, D.C. office (Rob gets to D.C. "a couple times a month", 00:00:38). Directory and map listings show several Townsgate Road addresses (see STEP 5).
+HubSpot: company record unreadable (missing scope) per the trigger. The contact's company field says "Malyszek & Malyszek"; the contact's website field says malyszekconsulting.com.
+URL: trigger website https://2malyszek.com is NOT serving a website today (see STEP 1). URL used for research: https://malyszekconsulting.com/ (found via web search for "Rob Malyszek Malyszek Consulting"; it is the firm's live site and the HubSpot contact's own website field). Search results still show old 2malyszek.com pages ("Malyszek & Malyszek Consulting" branding) in the index.
+
+============================================================
+NOTE ON RESEARCH METHOD AND WHAT COULD NOT BE OBSERVED
+============================================================
+This pass had web fetch, web search, curl and a headless Chrome with a locally run Lighthouse. It had no logged-in browser and could not render Google Maps, Google search results or Meta Ad Library pages. So these items are NOT OBSERVED:
+- Google Business Profile, local 3-pack positions, and every Google review count and rating (firm and competitors): Google Maps could not be read. No review number is recorded anywhere in this file. Only the FindLaw note below was seen.
+- PageSpeed Insights (pagespeed.web.dev / the PSI API): the API returned HTTP 429 "Quota exceeded" for mobile and desktop (December 8, 2026). The mobile score in STEP 1 comes from a locally run Lighthouse 12.8.2 instead. The desktop Lighthouse run failed twice ("Chrome prevented page load with an interstitial"), so the desktop score is not observed.
+- Google Ads and Local Service Ads: the results page cannot be rendered. Not observed.
+- Meta Ad Library: not reachable with the tools available. Not observed.
+- Avvo, Justia, Yelp, Super Lawyers: searched; no listing for the firm surfaced (see STEP 5). Not a confirmation that none exists.
+All of these are listed under "Seller should confirm on the next call" in STEP 9B.
+
+============================================================
+STEP 1 — WEBSITE RESEARCH (https://malyszekconsulting.com/)
+============================================================
+- Trigger URL https://2malyszek.com: does NOT serve a site. curl returns HTTP 404 behind a self-signed "CN=default" certificate (issued Aug 2026), and WebFetch fails with "self signed certificate". Search engines still list 2malyszek.com pages (/about-us/, /government-contract-consulting/, /law-litigation/) with the title format "... - Malyszek & Malyszek". 2malyszek.com is also the domain of the contact's email address. I could not tell whether the old site was taken down or moved; the seller should ask.
+- Other domains seen: malyszek-x2.com (returns 404 at the root; certificate issued Dec 7, 2026; search results show city landing pages such as /government-contract-consulting/phoenix-az, /richmond-va, /san-diego-ca, /government-contract-litigation-support/dallas-tx, and /our-services). malyszeklaw.com (listed on FindLaw as the firm's website; does not connect). Who owns malyszek-x2.com and what it is for is not found.
+- Website URL confirmed live: yes for https://malyszekconsulting.com/ (HTTP 200, fetched December 8, 2026). No for the trigger URL.
+- Last redesign date or estimated age: not observed as a date. Footer reads "©Copyright Malyszek Consulting 2026"; the certificate was issued Nov 14, 2026 (renewal date, not a redesign date); WordPress with a custom "wp-theme" / "wp-theme-child" theme and block-editor styles, so the site is a modern WordPress build.
+- Mobile responsive: viewport meta tag present (width=device-width); layout not checked visually, so "likely yes, not observed visually".
+- Homepage headline: "Protecting Government Contractors' Rights. Preventing Disputes. Resolving Them Cost-Effectively." Sub-headline: "58 Years of Exclusive Service to the Contractor Community".
+- CTA above fold: yes — a "Contact Us" button.
+- Contact form location: buried — a "Let's Talk!" section below the fold with a 3-stage consultation description.
+- Live chat present: no (not observed in the page source or the fetched page).
+- Attorney bio present: partly — one featured bio for Robert Malyszek (Owner) with the quote "Leveling the playing field for contractors since 1967." and a link to learn more about the firm. No attorney team page seen on the homepage.
+- Video present: no (not observed).
+- Blog present: no blog. A "Seminars & Events" link is in the footer. Seminar content or dates not checked.
+- Navigation: About Us, Litigation Support, Consulting, Business Development, Contact Us. Sections: "Prevent | Resolve | Settle Government Contract Disputes – Without Litigation Whenever Possible", "New to Government Contracting?", "Actively Performing Contracts?", "Growth & Advanced Strategy", "What are you looking for help on?" (11 categories including appeals, bid protests, REAs, cure notices, terminations, payment issues, Department of Labor matters).
+- Branding: the site says "Malyszek Consulting" and names no law firm. Offices on the site: Washington, D.C. (202-738-5077) and Los Angeles (310-775-2525). Email info@malyszekconsulting.com. No testimonials or reviews visible.
+
+PageSpeed (local Lighthouse 12.8.2 against https://malyszekconsulting.com/, December 8, 2026 — pagespeed.web.dev and its API returned HTTP 429, see method note):
+- PageSpeed mobile score: 65
+- PageSpeed desktop score: not observed (local Lighthouse failed twice with a Chrome interstitial; the API was over quota)
+
+============================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+============================================================
+- GBP found: not observed (Google Maps cannot be read with the available tools). A MapQuest listing exists for "Malyszek Consulting Corp" in Westlake Village (see STEP 5).
+- Star rating: not observed
+- Total review count: not observed
+- Most recent review date: not observed
+- Primary category: not observed
+- Photos active: not observed
+- Posts active: not observed
+Seller should check the Google listing live (name variant "Malyszek Consulting" vs "Malyszek & Malyszek", address, review count).
+
+============================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+============================================================
+Not observed — Google search/Maps result pages cannot be rendered with the available tools. No searches were run, so none are recorded.
+The firm's market is business-to-government: Rob said the ideal client is a "mid to small" federal contractor, "over 5 million a year in revenue", "50 to 100 million a year in government contracts" (00:06:38-00:06:48), served nationally from Los Angeles and D.C. Local-pack results matter less here than for a consumer practice. Practice areas for any later check: government contract consulting; government contract litigation.
+
+============================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+============================================================
+Not observed. Named D.C.-area government-contract firms that surface for "government contracts attorney Washington DC bid protest": Ward & Berry PLLC (wardberry.com), Watson & Associates LLC (theodorewatson.com), DC Federal Litigation (dcfederallitigation.com). No review counts or ratings were read for any of them, so none are recorded. Rob named the competitor class, not a firm: "The big DC firms are charging like $1,500 to $2,000 an hour" (00:16:21-00:16:24).
+
+============================================================
+STEP 5 — DIRECTORY LISTINGS
+============================================================
+- FindLaw: listing "Malyszek & Malyszek" — 2945 Townsgate Road, Suite 200, Westlake Village, CA 91361; (805) 267-7150; fax (310) 772-2265; website listed http://www.malyszeklaw.com; practice area "Government Contracts"; attorney listed Cynthia Malyszek; "no reviews"; profile last updated 05/14/2010 per the page.
+- MapQuest: two "Malyszek Consulting Corp" listings — 2659 Townsgate Rd, Unit Area, Westlake Village, and 2835 Townsgate Rd, Ste 102, Westlake Village. Other sources: Dun & Bradstreet and Govcb list "Malyszek Consulting LLC", Westlake Village, CA 91361. LinkedIn company page "Malyszek Consulting".
+- Justia: searched; no listing for the firm surfaced in results (not confirmed either way).
+- Avvo, Yelp, Super Lawyers: searched; nothing surfaced for the firm. Not confirmed either way.
+- NAP inconsistencies: yes — at least three Westlake Village street addresses (2945 Townsgate Rd Ste 200; 2659 Townsgate Rd; 2835 Townsgate Rd Ste 102), three different phone numbers (805-267-7150 on FindLaw; 310-775-2525 and 202-738-5077 on the site), and two business names ("Malyszek & Malyszek" and "Malyszek Consulting" / "Malyszek Consulting Corp" / "Malyszek Consulting LLC"). Rob said on the call "We're in Westlake Village. 2535 Westlake Village" (00:14:25-00:14:31); transcription of the street number is unclear.
+- Geo-targeting landing pages for surrounding cities: not on malyszekconsulting.com (none seen). Pages of that kind exist on malyszek-x2.com (Phoenix, Richmond, San Diego, Dallas); the owner/vendor of that site is not found.
+
+============================================================
+STEP 6 — GOOGLE ADS
+============================================================
+Practice Area 1: Government contract consulting
+- Firm ads observed: not observed (search results page not renderable)
+- Named local competitors running ads: not observed
+Practice Area 2: Government contract litigation
+- Firm ads observed: not observed
+- Named local competitors running ads: not observed
+The firm does not appear in any ad data I could see; that is not evidence it is or is not running ads. Opportunity framing only: whether the firm is advertising for these searches is unconfirmed.
+
+============================================================
+STEP 7 — LOCAL SERVICE ADS
+============================================================
+- Firm appears in LSA: not observed
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+(Local Service Ads are generally a consumer-legal channel and may not apply to federal contract consulting.)
+
+============================================================
+STEP 8 — META ADS
+============================================================
+- Firm has active ads: not observed (Meta Ad Library not reachable)
+- Named local competitor 1: not observed
+- Named local competitor 2: not observed
+
+============================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+============================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview)
+Note on speaker tags: Fathom tags are shifted in places (the rep's questions tagged as Rob, and Rob's answers tagged as Jonathan). Where a line is used below, its content shows it is Rob's. Where it could not be shown, it is left out. Where the summary and transcript differ: the summary says "projected ~$750k" (the transcript says "around the $700,000, $800,000 mark"), says "3–10 new clients per month" (see the target lines in STEP 9B), and says the follow-up is "Dec 15th" (the trigger and calendar math give Monday, Dec 14). The summary also calls Rob's current marketing time "50%" and the goal "75%"; the transcript confirms both (00:25:48, 00:26:00).
+
+- Practice areas confirmed: federal government contract consulting, "consulting first to keep you out of litigation and out of trouble" (Rob Malyszek (client), 00:07:29); and government contract litigation when needed, "we have litigators in the room" (00:07:38). Rob: "we're all business. We're all anyone doing business with the federal government." (00:06:03-00:06:05)
+- Current lead sources: "Probably emails, referrals, emails, referrals is probably the biggest thing." — Rob Malyszek (client), 00:04:46. Also, "Email list of referrals or old clients that, you know, we used us and then they didn't need us. And then they're using us again" — Rob (client), 00:05:44. Past channel: live seminars — "We used to give four or five of them a year" (00:04:55-00:04:57) "I just haven't had one in a while" (00:04:54). Online seminars stopped five or six years ago (00:05:06-00:05:09). Rob says the email marketing "is not what it used to be. It's generating some things, but not enough" (00:04:25-00:04:29). Also podcasts and speaking: "I'm going on talking, going on podcasts" (00:20:26) — said as what he does when he has time.
+- Ads ever run: not stated (the call never covered paid ads, platforms, budgets or results)
+- Firm identity check: matches — same firm; the trigger name is "Malyszek & Malyszek" (FindLaw legal-name listing), Rob said "we're leading with Malyszek Consulting" (00:07:29), and the live site brands as "Malyszek Consulting". The trigger website 2malyszek.com does not serve a site; the live site is malyszekconsulting.com. Not a different firm.
+- Team size: seven full-time employees, per Rob. Rob heads consulting and is "not an attorney" ("I have my law degree, master's in law, not an attorney", 00:18:55, tagged Jonathan by Fathom but the content is Rob's); a litigation head ("Kiplandis heading my litigation team", 00:18:47 [transcript unclear — name garbled]) plus one more on litigation ("we have two guys doing that", 00:18:50). Other roles not stated.
+- Team size (total headcount): 7
+- Annual revenue (gross / case value): "we usually know we're $1 $1 million, $2 million" in a normal year; this year "it could be down around the $700,000, $800,000 mark, the way we're projecting it to be" — Rob Malyszek (client), 00:11:32.
+- Annual revenue (net / take-home / collected): not distinguished from gross
+- Revenue (annual, best estimate): $700,000 (this year's projection, "$700,000, $800,000 mark"; low end of the range used — Rob Malyszek, 00:11:32)
+- Fee structure: hourly. "we're charging $5.50, $6.50 an hour" (Rob Malyszek (client), 00:16:21) [transcript unclear — read as $550–$650 an hour; fits the next line, big D.C. firms at $1,500–$2,000]. Litigation also quoted around cost-to-get-up-to-speed ("they don't spend 40 grand to get up to speed", 00:07:57). No contingency.
+- Revenue goal: $5 million — "I'd like to be closing in on a $5 million mark in revenue." Rob Malyszek (client), 00:16:13
+- Average case value: Rob: "client value probably is probably, for a decent client, probably $100 to $250,000 for that client overall" (00:09:05) [transcript unclear — read as $100,000 to $250,000]. Rob confirmed Jonathan's conservative framing: "is it fair to say, you know, $150,000 over 12 months?" — "Yeah, that's fine." (00:09:51-00:09:58). Litigation can run "five years, six years" (00:09:44).
+- Current close rate: not stated for the firm overall. Rob stated only a channel-specific rate: "those tend to be where I have like a 90% close rate when they actually show up at one of our seminars" (Rob Malyszek (client), 00:05:00). Not used as a general close rate — default to 15% for anything computed.
+- Number of locations: 2 (Westlake Village / Los Angeles, and Washington, D.C. — Rob, 00:00:35, 00:13:33)
+- Spanish campaign needed: no
+- Dominant buying motive: a firm that runs without him so he can win clients full time — "I think I want to do less work" (Rob Malyszek (client), 00:19:52); "Hopefully, everything's in place and everybody's working and it's more of an automatic machine like most law firms, right?" (00:29:20); "If I could just be getting clients all year long, I think we could be at that 5 million very easily." (00:20:21). Closest category: (1) a firm that runs itself, with (3) scale and challenge the big D.C. firms as the vision ("I want to start challenging the big DC firms", 00:16:18).
+- Any profitability claims made by prospect: "most of our work in suing the federal government's never a big profit maker" — Rob Malyszek (client), 00:07:18. (The line "You're paying them more than you're paying yourself", 00:28:49, was left out: the speaker tag is Rob but the line could be the rep's.)
+- Any claims about case types or practice areas: "our head of our litigation is probably some of the best government contract litigators out there" (Rob, 00:08:00); "I think a lot of people are using AI thinking they don't need us anymore" (Rob, 00:10:12), "when AI is, the bigger it got, the slower it seemed to get" (Rob, 00:10:26). Rob says new-client volume is "averaging about one right now, maybe even a little below one in last six months" (00:10:06).
+- Stated call focus / product interest: The call opened as client acquisition plus AI adoption (the rep's framing at 00:01:17, Rob agreed; Rob: "I think one of you guys reached out to me and talked about getting new clients and building the revenue", 00:00:59; Anthony Marotta framed it as SEO, email marketing and "fill up the pipeline", 00:00:01). Rob's own stated problem was a missing mechanism to fill the pipeline consistently. The rep then steered it to operations and delegation: he said marketing to this niche "can be really difficult", that "the bigger opportunity here might be... helping you to structure the business" (00:23:25-00:23:44), and recommended building systems and the firm's operations so Rob can go "rain make" (00:30:44-00:31:00). Next step agreed: a Monday plan call, "talk through like what it could look like to actually bring you in and help you build this operational structure" (00:31:49). Not a standard marketing/growth discovery; no AI product was priced or named.
+- Primary engagement: coaching/ops
+- Products discussed on call: none
+- Lead-gen gap stated: yes — "I think our main miss is not having a mechanism in place that fills a pipeline consistently" (Rob Malyszek (client), 00:18:15)
+- Existing marketing/SEO/ad vendor engagements: none stated. Rob said he has talked to "different groups" and distrusts 3-to-9-month commitments (00:12:08-00:12:19) but named no signed vendor. Anthony Marotta said Rob is "doing a lot of SEO email marketing and face-to-face" (rep statement, not confirmed by Rob). The malyszek-x2.com city-page site (STEP 1) may be an SEO effort; owner not found.
+- Budget constraints stated: none stated. Rob asked about "the timeline and costs" (00:02:35) and said "a lot of people... want you to keep paying for three, six months" before results (00:04:14), a reluctance to pay long without results, not a spend limit. Asked whether anything would hold him back from moving forward on Monday after a plan: "No, probably not." (00:33:26, tag shifted; the answer is Rob's).
+- Bookkeeping volume: not stated; trust account: not stated
+- Financial goals stated (for the ProfitOS slides): (1) Revenue to about $5 million — "I'd like to be closing in on a $5 million mark in revenue." (Rob Malyszek (client), 00:16:13). (2) Payroll stress in slow periods, not a stated goal — "you have to [bring] any business in to pay the attorneys and pay everyone that's in the building" (00:28:41 [transcript unclear — a word is missing]). No hiring plan: asked if he'd have to hire to take on 5–10 new clients a month: "We can do it." (00:11:24).
+
+Investment inputs
+- Ad spend practice area: Other — government contract consulting and litigation for federal contractors (the client never discussed ads; this is the practice area ads would target)
+- Geo market tier: Tier 1 (Los Angeles / Washington, D.C.; Rob's clients are federal contractors nationally)
+- Market competitiveness: Medium (low confidence — STEP 3–8 live checks were not possible; the call says the big D.C. firms hold the large contractors, Rob targets mid-size ones; D.C. competitors with bid-protest sites exist)
+- Current monthly ad spend (stated): not stated
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): $150,000 (Rob stated $100,000–$250,000 for "a decent client", 00:09:05; the $150,000-over-12-months figure was proposed by the seller and confirmed by Rob, 00:09:51-00:09:58)
+- Close rate (stated): not stated (90% was stated for live-seminar attendees only, 00:05:00)
+- Referral share of cases (stated): not stated ("emails, referrals" named as the biggest source, no percentage)
+- Revenue goal (annual, one figure): $5,000,000 (Rob Malyszek, 00:16:13)
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes (all Rob Malyszek (client); timestamps from the transcript):
+1. (00:04:46) "Probably emails, referrals, emails, referrals is probably the biggest thing." — lead sources
+2. (00:05:00) "those tend to be where I have like a 90% close rate when they actually show up at one of our seminars." — seminars (channel-specific close rate)
+3. (00:10:06) "Probably averaging about one right now, maybe even a little below one in last six months because it seems to slow down a little bit." — new clients a month
+4. (00:11:32) "this year, it could be down around the $700,000, $800,000 mark, the way we're projecting it to be." — revenue
+5. (00:16:13) "I'd like to be closing in on a $5 million mark in revenue." — goal
+6. (00:18:03) "It's just a little bit of a lot of feast and famine, small company firm stuff where we're so busy we don't have time to fill the pipeline." — the cycle
+7. (00:19:41) "I'm always in connection with the client, probably 80% of the time." — owner involvement
+8. (00:22:39) "I have a hard time leaving a client within somebody else's hands." — delegation / objection
+9. (00:25:48) "right now I'm probably up to 50-50, 50% client work, 50% marketing on my days." — time split
+10. (00:26:27) "Probably just better procedures, better people in place and understanding, like managing people better. I'm a horrible manager when it comes down to it." — what is needed
+11. (00:28:09) "It's going to keep doing that for the next 5-10 years." — cost of inaction
+12. (00:29:20) "Hopefully, everything's in place and everybody's working and it's more of an automatic machine like most law firms, right?" — goals / DBM
+
+============================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+============================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: coaching/ops — Managed Operations (no product was named or priced on the call; Rob's stated pipeline gap, "Lead-gen gap stated: yes", is the second need)
+Headline KPI: Owner time on client contact — "probably 80% of the time" — said by client, 00:19:41 — "I'm always in connection with the client, probably 80% of the time."
+  KPI status: usable
+  Why this KPI: Managed Operations moves it by building hand-off systems and a leadership layer so Rob can go from 50% to 75% marketing time (his stated target).
+Supporting figures (0–3):
+  - Marketing share of Rob's time today — "50-50, 50% client work, 50% marketing on my days" — client, 00:25:48 — "right now I'm probably up to 50-50, 50% client work, 50% marketing on my days." (When busy it falls to 5%: "probably drops down to 5% where I'm doing any kind of work to fill the pipeline", 00:25:16.)
+  - New clients a month — "about one right now, maybe even a little below one in last six months" — client, 00:10:06 — "Probably averaging about one right now, maybe even a little below one in last six months because it seems to slow down a little bit."
+  - Revenue this year vs. goal — "$700,000, $800,000" projected vs. "$5 million" — client, 00:11:32 and 00:16:13 — "it could be down around the $700,000, $800,000 mark" / "I'd like to be closing in on a $5 million mark in revenue."
+Client-stated goal for this KPI: 75% of Rob's time on marketing, 25% on work — "Probably... 75% marketing, 25% work." (Rob, 00:26:00; Fathom transcribed the opening as "He's" [transcript unclear — read as "Probably it's"]; it answers the rep's question about where it needs to be for $5 million at 00:25:54.)
+KPI quotes (2–4, verbatim, client only):
+  - Rob Malyszek (client), 00:19:41: "I'm always overseeing the work. I'm always in connection with the client, probably 80% of the time." — owner involvement
+  - Rob Malyszek (client), 00:22:39: "But I have a hard time leaving a client within somebody else's hands." — delegation
+  - Rob Malyszek (client), 00:24:18: "I would have to put some systems in place to hand off or introduce people the earlier that they're going to be handed off to." — what hand-off needs
+  - Rob Malyszek (client), 00:18:03: "It's just a little bit of a lot of feast and famine, small company firm stuff where we're so busy we don't have time to fill the pipeline." — feast or famine
+Client's why (verbatim, client only): Rob Malyszek (client), 00:19:52: "You know, last 10, 15 years, I've been touching everything and I think I want to do less work." — and 00:29:20: "Hopefully, everything's in place and everybody's working and it's more of an automatic machine like most law firms, right?" Also 00:20:21: "If I could just be getting clients all year long, I think we could be at that 5 million very easily."
+Cost of inaction (verbatim, client only): Rob Malyszek (client), 00:28:09: "It's going to keep doing that for the next 5-10 years." — and 00:28:19: "Well, it's stressful. When you're going down and clients are ending and you're settling cases, you're like, oh, crap, I got to start picking this up."
+Legacy Staircase discussed: no
+Diagnosis (3–4 causes, biggest first):
+  1. Rob personally handles most client contact and can't hand clients off — evidence: "probably 80% of the time" and "I have a hard time leaving a client within somebody else's hands" — source: call: Rob Malyszek, 00:19:41 and 00:22:39 — fixed by: Managed Operations — a client hand-off process and owner-to-team transition plan, with scorecards and meeting rhythms
+     Target basis: client-stated goal of 75% marketing / 25% work (Rob, 00:26:00)
+  2. Pipeline work stops whenever client work is heavy, so new clients arrive in bursts — evidence: marketing time "drops down to 5%" when busy and is "50-50" now — source: call: Rob Malyszek, 00:25:16 and 00:25:48 — fixed by: Managed Operations — freeing Rob's time plus a repeatable weekly pipeline routine
+     Target basis: Rob's 75% marketing time goal (00:26:00)
+  3. No management systems or people management — evidence: "better procedures, better people in place and understanding, like managing people better. I'm a horrible manager" and "nine out of 10 of them don't" work as hard as he assumes (00:26:42) — source: call: Rob Malyszek, 00:26:27 and 00:26:42 — fixed by: Managed Operations — SOPs, role scorecards and accountability system, with manager coaching for Rob
+     Target basis: none — flag for seller
+  4. New-client flow depends on referrals and an old email list; about one new client a month — evidence: "emails, referrals is probably the biggest thing" and "averaging about one right now" — source: call: Rob Malyszek, 00:04:46 and 00:10:06; research: STEP 1 (observed Dec 8, 2026: no blog, contact form below the fold on malyszekconsulting.com, mobile Lighthouse 65) — fixed by: marketing (not priced or named on the call; seller to confirm whether the proposal includes a marketing line)
+     Target basis: Rob said "Now we're talking five. We're talking 10." about new clients a month (00:08:58; speaker tag unclear, the rep had just said "five to 10 new clients a month"); also the $5 million revenue goal (00:16:13). The rep's "three new clients a month" (00:17:16) was seller math only.
+Plan inputs (for each non-marketing product the call points to):
+  - Fractional CTO / AI Workforce Pro: none stated (Rob raised AI only as a reason clients need him less, 00:10:12; no repetitive tasks named)
+  - Managed Operations: "I would have to put some systems in place to hand off or introduce people the earlier that they're going to be handed off to." (Rob, 00:24:18); "I can't fully let go of a client and give it to my associates or litigation or whatever." (Rob, 00:22:49); "Probably just better procedures, better people in place and understanding, like managing people better." (Rob, 00:26:27); "They can maybe meet me once a week or once every two weeks when needed instead of daily" (Rob, 00:23:01)
+  - FCFO / bookkeeping: none stated
+Alternate KPI (if the seller changes the package): Full Service Marketing → new clients a month, "about one right now, maybe even a little below one in last six months" (Rob, 00:10:06), and a goal he echoed of five to ten a month (00:08:58, speaker tag unclear).
+Seller should confirm on the next call:
+  - Google Business Profile, review count and rating, and competitor review counts: not observed (Maps unreadable)
+  - Whether the firm runs Google Ads, Local Service Ads or Meta ads: not observed; never asked on the call
+  - Desktop PageSpeed score: not observed (mobile 65 from local Lighthouse)
+  - Which website is the firm's real one: 2malyszek.com does not serve a site (404 / self-signed cert) but is the email domain; malyszekconsulting.com is live; malyszeklaw.com and malyszek-x2.com unclear; who runs malyszek-x2.com (city landing pages)
+  - Legal/brand name and the correct address and phone (three Townsgate Road addresses and three phone numbers across listings)
+  - Close rate for leads that are not seminar attendees (only the 90% seminar figure was given), and what share of cases come from referrals
+  - Average client value: confirm $150,000 over 12 months (Rob's range was $100,000–$250,000)
+  - Exact revenue projection for 2026 (call said $700,000–$800,000; normal $1–2 million)
+  - Budget for the engagement: none stated
+  - Whether Rob wants marketing in the proposal as well as Managed Operations: he asked for help filling the pipeline, but the rep steered to operations, and no product or price was discussed
+  - Name and role of the litigation head ("Kiplandis", garbled) and what the other four of seven employees do
+  - Whether any SEO/email vendor is in place (Anthony Marotta said "SEO email marketing"; Rob did not confirm)
+  - Which Monday call: Dec 14, 10 AM Pacific per the trigger (Fathom summary says Dec 15)
+
+============================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+============================================================
+Score: 4 (low confidence — live competitor channels were not observable, so this rests on the call and a light web scan)
+Basis: Rob's own market is mid-size federal contractors, which the big D.C. firms do not serve at his rate ("$1,500 to $2,000 an hour" vs. his "$550–$650", 00:16:24 as read). Competitor firms with active bid-protest and government-contract sites are visible in search. Rob's firm has one site with a buried contact form, no blog, and a mobile Lighthouse score of 65.
+Named competitor threats (named local-to-the-market firms; no review counts verified):
+  1. Ward & Berry PLLC (Washington, D.C.) — appears first for D.C. bid-protest searches; established government-contractor practice.
+  2. Watson & Associates, LLC (Washington, D.C.) — runs dedicated SBA size-protest and bid-protest pages aimed at small contractors.
+  3. DC Federal Litigation (Washington, D.C.) — runs a government-contracts landing page covering bid protests, SBA certification and debarment defense.
+Dynamic sentence: "A score of 4 means competitors have meaningful advantages in one or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap is narrowing. Every month without action is a month they extend their lead."
+
+============================================================
+PASS 2 — VERIFICATION CHECKLIST
+============================================================
+- Every number matches observed or stated data: yes. Mobile 65 is from local Lighthouse (method stated); revenue, goals and counts are from the transcript.
+- Competitor review counts: none recorded (not observed), so none are tagged or claimed.
+- Review count/star tags: no review count or rating appears in this file (FindLaw "no reviews" is a directory note, not a Google figure).
+- Revenue split gross/net: not distinguished from gross; fee structure recorded (hourly).
+- Ad sections cover both practice areas: yes, as "not observed".
+- No "you are not running ads" statement: confirmed.
+- Profitability claims are from the transcript only: yes.
+- Competitors named are specific firms: yes.
+- PageSpeed: mobile real number; desktop not observed (stated).
+- DBM, revenue goal, close rate, average case value, call focus: recorded.
+- Primary engagement / Products discussed / Lead-gen gap: filled in format.
+- Revenue (annual, best estimate) and headcount: single values.
+- Firm identity check: matches.
+- Vendors, budget constraints: recorded as "none stated".
+- Investment inputs: filled in format; only client-stated figures or "not stated".
+- STEP 9B: headline KPI is from the call with speaker, timestamp and quote; why, cost of inaction and Legacy Staircase filled in.
+- No STEP 9B figure was computed or is UNCONFIRMED.
+- Every cause has a source and a Target basis.
