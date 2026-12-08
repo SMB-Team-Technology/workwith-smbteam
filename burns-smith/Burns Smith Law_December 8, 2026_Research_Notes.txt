@@ -1,0 +1,230 @@
+BURNS SMITH LAW — GROWTH AUDIT RESEARCH NOTES
+Sales Rep: Randy Gold (randy.gold@smbteam.com)
+Contact: Daran Burns (daran@burnssmithlaw.com / 770-956-1400)
+Proposal call (trigger proposal_call_date): 2026-12-14T20:00:00Z (December 14, 2026)
+Discovery call: a Fathom recording exists (56 minutes, "No highlights"), found via HubSpot internal notes (trigger transcript_status: outcome found, custody machine). The only call record available to this pass is the Fathom AI-summary header with NO summary content (see STEP 9).
+URL: http://burnssmithlaw.com (trigger) -> live, but returns a 301 permanent redirect to https://baslg.com/ (HTTP 200 after redirect). URL used for research: https://baslg.com/ (the firm's current site, reached by following the trigger URL's own redirect; confirmed by web search and by every directory listing, which all show baslg.com as the firm's website). The firm also runs a second, landing-page-style site at https://law.baslg.com/ (divorce/family offer; found in web search results).
+Research date: December 8, 2026
+Firm location: Canton, Georgia (Cherokee County) — 391 East Main Street, Canton, GA 30114. Other offices: Cumming, GA (Forsyth County), 418 Pirkle Ferry Rd., Ste. 104, 30040; St. Simons Island, GA (Glynn County), 301 Sea Island Rd., Ste. 19, 31522 (addresses from baslg.com/criminal/).
+HubSpot: company record unreadable (missing scope) per the trigger. The contact's company field says "Burn Smith Law" (typo); the website title/footer, Super Lawyers, Birdeye and Yelp all say "Burns Smith Law" / "Burns Smith Law, P.C.". Firm name used: Burns Smith Law.
+
+============================================================
+NOTE ON RESEARCH METHOD AND WHAT COULD NOT BE OBSERVED
+============================================================
+This pass had web fetch, web search, curl, and a headless Chromium with a locally run Lighthouse. It had no logged-in browser and could not render Google Maps or Google search pages. So these items are "not observed", not "none":
+- Google Business Profile, local 3-pack positions, and all Google review counts and ratings (firm and competitors): Google Maps cannot be read with the tools available. Every review number below comes from a third-party aggregator (Birdeye, Avvo, search-result snippets) and is tagged UNCONFIRMED. Aggregators disagree with each other (see STEP 2), which is itself a reason not to print any of them as a specific figure.
+- PageSpeed Insights (pagespeed.web.dev / the PSI API): the API returned HTTP 429 "Quota exceeded" for mobile and desktop on two attempts (December 8, 2026). The scores in STEP 1 come instead from a local Lighthouse 12.8.2 run (headless Chromium, default Lighthouse mobile and desktop settings) against https://baslg.com/. They are real measured numbers, but from a different runner than pagespeed.web.dev, so they will not match its figures exactly.
+- Google Ads and Local Service Ads: the Google results page cannot be rendered. Not observed.
+- Meta Ad Library: fetch returned HTTP 403. Not observed.
+- Yelp page: fetch returned HTTP 403; only the search-result snippet was seen.
+All of these are listed under "Seller should confirm" in STEP 9B.
+
+============================================================
+STEP 1 — WEBSITE RESEARCH (https://baslg.com/)
+============================================================
+- Website URL confirmed live: yes (fetched December 8, 2026; trigger URL burnssmithlaw.com 301-redirects to baslg.com)
+- Last redesign date or estimated age: not observed as a date. Footer reads "© 2026 Burns Smith Law"; the fetch reported a recent logo and attorney photos (dated 2025), which suggests a redesign in the last year or two. WordPress on WP Engine behind Cloudflare (from HTTP headers).
+- Mobile responsive: not tested visually. Not observed directly; the page layout suggests a responsive design.
+- Homepage headline: "Meet the Legal Experts Known for Winning."
+- CTA above fold: yes — "Our Team" and "Contact Us" buttons. Phone 770-956-1400 shown. (Criminal page CTA: "Call 770-956-1400 to learn how we can help you" and a free-consultation form.)
+- Contact form location: midsection of the homepage under a "Free Consultation" heading (not above the fold on the homepage); the contact page is /contact.
+- Live chat present: not detected on the pages fetched
+- Attorney bio present: yes — team page (/law-firm) lists 11 attorneys and 9 non-attorney staff with photos and titles (see STEP 9 team size). The homepage shows nine attorneys.
+- Video present: not found on the pages fetched
+- Blog present: yes — baslg.com/blog; most recent post "White-Collar Crimes Explained: Fraud, Embezzlement, and Financial Offenses", Nov 12, 2026. About one post a month (Jul 15, Aug 12, Sep 19, Oct 15, Nov 12, 2026), across criminal, family, divorce and juvenile topics. A newsletter page also exists (/newsletter/).
+- Spanish: header shows "¡Hablamos español!" with a link to a Spanish version of the site.
+- Second site: https://law.baslg.com/ — headline "Be Heard. Ensure Fairness. Get The Best For Your Future!"; "Free Consultation" button with phone (770) 341-4443; nav: Home, Guarantee, Key Services, 5-Star Reviews, Contact Us; contact form twice on the page; Google review screenshots shown; no blog. It is a single-offer, divorce/family landing-page-style site with a different phone number from the main site. Whether it is used as a paid-ads landing page is not observed.
+
+PageSpeed (local Lighthouse 12.8.2 run against https://baslg.com/, December 8, 2026 — see method note above; pagespeed.web.dev itself returned HTTP 429):
+- PageSpeed mobile score: 36
+- PageSpeed desktop score: 90
+
+SAVED: website section complete.
+
+============================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+============================================================
+- GBP found: yes by inference — Birdeye reports 377 Google reviews for "Burns Smith Law, PC, 391 East Main Street, Canton"; the listing itself was not opened (Google Maps cannot be read). Not observed directly.
+- Star rating: 4.6 [UNCONFIRMED — sourced from Birdeye (overall 4.6 across platforms) and a search-result summary, not independently confirmed via Google]
+- Total review count: Birdeye shows 427 reviews overall, of which Google 377, Facebook 38, Birdeye 11, Yellow Pages 1 [UNCONFIRMED — sourced from Birdeye, not independently confirmed via Google]. Other aggregator snippets seen the same day give different Google counts (211, 282, 379), so the count is not reliable. Do not print a specific number.
+- Most recent review date: not observed. Birdeye shows its newest review as "10 months ago" (Stephen Price), but that is Birdeye's own feed, not Google's.
+- Primary category: not observed (Google listing not readable). Directory categories: criminal defense, divorce & family law.
+- Photos active: not observed
+- Posts active: not observed
+- Facebook page exists: facebook.com/BurnsSmithLaw/ (found in search; contents not read).
+
+============================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+============================================================
+Google Maps / the local pack cannot be rendered with the tools available. All 3-pack results below are NOT OBSERVED. As supplementary evidence only, organic web-search results (from a search tool, not Google's local pack) for each query are listed — they are not 3-pack positions and no review counts are attached to them.
+
+Practice Area 1: Criminal Defense (incl. DUI)
+- Search 1 "criminal defense attorney Canton GA": 3-pack not observed. Organic results listed Avvo, Super Lawyers, Burns Smith Law (baslg.com/criminal/), Grisham & Poole, Law Offices of Walter L. Lutes, Law Office of Jay G. Wall, Cobb Defense.
+- Search 2 "DUI lawyer Canton GA": not run (3-pack not observable). law.baslg.com/dui/ appears in search results for the firm.
+- Search 3 "criminal defense lawyer Cherokee County GA": not run as a 3-pack; baslg.com/criminal/ (H1 "Defense Lawyers Cherokee County GA") and Grisham & Poole's Cherokee County criminal page both rank in organic results.
+
+Practice Area 2: Family Law / Divorce
+- Search 1 "divorce lawyer Canton GA Cherokee County family law": 3-pack not observed. Organic results listed Stearns-Montgomery & Proctor, Meriwether & Tharp, Speights Law, Grisham & Poole, The Mason Law Firm, Bryce Law. Burns Smith Law did NOT appear in the organic results of this particular search (the search tool's page one) — worth checking live.
+- Search 2 "child custody lawyer Canton GA": not run
+- Search 3 "family law attorney Cumming GA": not run
+
+Practice Area 3: Juvenile law (listed on the site; secondary): not searched.
+
+Seller should check the real 3-pack live for all of the above.
+
+============================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+============================================================
+Named local competitors that surfaced in the searches. None of these figures could be confirmed via Google.
+- Competitor 1: Grisham & Poole, P.C. (Canton and Jasper, GA; criminal defense and family law) — reviews: aggregator snippets disagree (248, 194 and 53 "Google" reviews) [UNCONFIRMED — sourced from search-result summaries / Birdeye / TrustAnalytica, not independently confirmed via Google] — rating: 4.9 [UNCONFIRMED — same sources]. Avvo: Scott Poole 5.0 from 20 reviews, Ross Grisham 5.0 from 30 reviews.
+- Competitor 2: The Mason Law Firm, LLC (Canton, GA; divorce and custody) — reviews: 46 [UNCONFIRMED — sourced from a search-result summary, not independently confirmed via Google] — rating: 5.0 [UNCONFIRMED — same source]. Birdeye shows 68 reviews at 4.6 across platforms.
+- Competitor 3: Law Offices of Walter L. Lutes, P.C. (Canton, GA; criminal defense) — reviews: 5 [UNCONFIRMED — sourced from TopAttorney.com, not independently confirmed via Google] — rating: 5.0 [UNCONFIRMED — same source]. Avvo: Walter Lee Lutes 4.9 from 38 reviews.
+Note: on the aggregator numbers, Burns Smith Law has MORE reviews than each of these three competitors, so none of them can be described as ahead on review count. Do not print any competitor review count as a specific figure (all UNCONFIRMED).
+
+============================================================
+STEP 5 — DIRECTORY LISTINGS
+============================================================
+- Avvo: listed (Avvo's Canton criminal-defense directory shows "Burns/Smith Law Firm": J. Daran Burns, Michael Alan Burns, Wallace W. Rogers Jr.). The fetch output was garbled on the numbers; as read, J. Daran Burns shows a low client rating with a very small number of reviews and a quoted negative review, and Michael Alan Burns shows about 4.1 stars from about 17 reviews — [numbers unclear, seller to confirm on Avvo].
+- Justia: no profile surfaced in search. Not observed.
+- FindLaw: two listings — "Burns Smith Law, P.C." at 391 E Main St, Canton (current), and a separate older listing "Burns Law Group, PC" at 181 E. Main Street, Canton, GA 30114, phone 770-956-1400, website baslg.com, Family Law only, attorneys J. Daran Burns / Laura Hoskins / Susan Zereini, 4.4 of 5 from 7 reviews. The old name and address are a NAP inconsistency (same phone and website).
+- Yelp: listing exists — "BURNS SMITH LAW - 391 E Main St, Canton" (search snippet: updated July 2026, 13 reviews; Yelp page itself returned 403, so unverified).
+- Super Lawyers: listed. The Cumming profile shows 418 Pirkle Ferry Rd, Suite 104, Cumming, GA 30040, phone 770-956-1400, practice areas Family Law / Criminal Defense / Business Litigation / Civil Litigation, and names attorneys (Jennifer N. Brannon, J. Daran Burns, Courtney Carpenter, Ryan R. Shafer). Search results say J. Daran Burns has been selected 2019–2026. A separate Canton Super Lawyers profile shows phone 706-692-2000 (a different number).
+- Birdeye: listed (see STEP 2). Facebook: page exists. MapQuest, Yahoo Local, Chamber of Commerce: listings exist (seen in search results only).
+NAP inconsistencies observed: (1) three phone numbers across the web — 770-956-1400 (main site and most directories), (770) 341-4443 (law.baslg.com), 770-341-1954 (alternate on the main site), 706-692-2000 (Super Lawyers Canton); (2) FindLaw's second listing under the old name "Burns Law Group, PC" at 181 E. Main Street; (3) the contact email domain burnssmithlaw.com redirects to baslg.com, while the firm's name still contains "Burns Smith".
+Geo-targeting landing pages: the main site has a criminal page titled "Defense Lawyers Cherokee County GA" and office addresses for Cherokee, Forsyth and Glynn counties on the same page. Dedicated per-city pages (e.g. Cumming, St. Simons Island) were not individually checked. Seller should confirm.
+
+SAVED: GBP, local SEO and directory sections complete.
+
+============================================================
+STEP 6 — GOOGLE ADS
+============================================================
+Google results pages cannot be rendered with the tools available. NOT OBSERVED for every practice area. This is not evidence either way — the firm may or may not be running search ads; the call may have covered it (not recoverable from the available record).
+
+Practice Area 1: Criminal Defense / DUI
+- Firm ads observed: not observed (could not render Google results)
+- Named local competitors running ads: not observed
+Practice Area 2: Family Law / Divorce
+- Firm ads observed: not observed (could not render Google results). The firm does run a separate landing-page-style site (law.baslg.com, single "Free Consultation" offer with a different phone number); whether it receives paid traffic is not observed.
+- Named local competitors running ads: not observed
+
+============================================================
+STEP 7 — LOCAL SERVICE ADS
+============================================================
+- Firm appears in LSA: not observed
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+
+============================================================
+STEP 8 — META ADS
+============================================================
+- Firm has active ads: not observed (Meta Ad Library returned HTTP 403 to the fetch tool). The firm does have a Facebook page (facebook.com/BurnsSmithLaw/).
+- Named local competitor 1: Grisham & Poole — not observed
+- Named local competitor 2: The Mason Law Firm — not observed
+
+SAVED: all ads sections complete (as "not observed").
+
+============================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+============================================================
+Transcript source: Fathom AI summary header only, delivered through HubSpot internal notes — NOT a full verbatim transcript, and it contains no summary content. The trigger's transcript field holds only: "AI Meeting Summary ✨ Generated by Fathom // View Recording (56 mins - No highlights)" plus a share link. So the call is known to have happened (outcome: found, about 56 minutes), but nothing said on it is available to this pass. Every call-dependent field below is "not stated". No quotes can be recorded (AI-summary rule). Nothing below was estimated from the website, HubSpot or the revenue goal.
+
+- Practice areas confirmed: not stated on the call record. From the website (not the call): Criminal Defense (incl. DUI), Divorce / Family Law, Juvenile matters; Super Lawyers also lists Business Litigation and Civil Litigation.
+- Current lead sources: not stated
+- Ads ever run: not stated
+- Firm identity check: matches. Trigger says "Burns Smith Law"; website, Super Lawyers, Birdeye and Yelp say "Burns Smith Law" / "Burns Smith Law, P.C.". (The HubSpot contact field says "Burn Smith Law", a typo; the trigger already notes this.)
+- Team size: not stated on the call. Website team page (/law-firm, December 8, 2026): 11 attorneys (J. Daran Burns, Zachary H. Smith, Courtney H. Carpenter, Andrew F. Wehunt, Robert S. Connor, Michael A. Burns Jr., Wallace W. Rogers, Jennifer N. Brannon, Ryan Shafer, Nathan Monga, LeAnne Chancey Hicks (Of Counsel)) and 9 listed non-attorney staff (firm administrator, 3 criminal paralegals, 3 domestic paralegals, an intake coordinator and translator, a criminal investigator). The fetch tool's own header said "10" staff but listed 9 names; 9 is the listed count. Seller should confirm.
+- Team size (total headcount): 20
+- Annual revenue (gross / case value): not stated
+- Annual revenue (net / take-home / collected): not stated
+- Revenue (annual, best estimate): not stated
+- Fee structure: not stated
+- Revenue goal: not stated
+- Average case value: not stated
+- Current close rate: not stated — default to 15%
+- Number of locations: 3 (website: Canton, Cumming, St. Simons Island — not from the call)
+- Spanish campaign needed: not stated on the call. Website has "¡Hablamos español!", a Spanish version, and an "Intake Coordinator & Translator". Seller to confirm.
+- Dominant buying motive: not stated (no call content)
+- Any profitability claims made by prospect: none stated
+- Any claims about case types or practice areas: none stated
+- Stated call focus / product interest: not stated — the call record has no content, so what the call was about is unknown. Do NOT default to "standard marketing/growth discovery". Seller must say what the call was about.
+- Primary engagement: not stated
+- Products discussed on call: none
+- Lead-gen gap stated: not stated — no call content
+- Existing marketing/SEO/ad vendor engagements: none stated
+- Budget constraints stated: none stated
+- Bookkeeping volume: not stated
+- Financial goals stated (for the ProfitOS slides): none stated
+
+Investment inputs — none of these were stated in the available call record:
+- Ad spend practice area: not stated — the website shows Criminal Defense and Family Law; seller to confirm which the paid ads would mainly target
+- Geo market tier: Tier 4 (Canton, Cherokee County, in the outer north Atlanta metro) [judgment, not from the call — the Scoping guide lists Atlanta itself as Tier 1; seller to confirm]
+- Market competitiveness: Medium [provisional — from STEP 1–8 only, where ads and the 3-pack were not observable]
+- Current monthly ad spend (stated): not stated
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): not stated
+- Close rate (stated): not stated
+- Referral share of cases (stated): not stated
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes: none — the call record is an AI-summary header with no content, so there are no prospect lines to quote.
+
+============================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+============================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: unknown — Primary engagement is "not stated" and no products were recorded, so no package can be justified from the call.
+Headline KPI: none — no figure from the call is available.
+  KPI status: none usable — no qualitative pain point is available either, because the Fathom record has no content
+  Why this KPI: n/a
+Supporting figures (0–3): none
+Client-stated goal for this KPI: none stated
+KPI quotes (2–4, verbatim, client only): none on the call record
+Client's why (verbatim, client only): none on the call record
+Cost of inaction (verbatim, client only): none on the call record
+Legacy Staircase discussed: no (no call record content; not placed)
+Diagnosis (3–4 causes, biggest first) — research-only and PROVISIONAL: usable only if the seller confirms the call was about marketing or website growth.
+  1. The website loads slowly on phones — evidence: Lighthouse mobile performance score 36 (desktop 90) — source: research: STEP 1, local Lighthouse 12.8.2 run against https://baslg.com/ on December 8, 2026 (pagespeed.web.dev itself was rate-limited) — fixed by: website performance work within a marketing package, if recommended
+     Target basis: none — flag for seller
+  2. The firm's name, address and phone number are inconsistent across the web — evidence: four different phone numbers seen (770-956-1400, (770) 341-4443, 770-341-1954, 706-692-2000) and a second FindLaw listing under the old name "Burns Law Group, PC" at 181 E. Main Street — source: research: STEP 5, directory pages read December 8, 2026 — fixed by: local SEO / listings cleanup within a marketing package, if recommended
+     Target basis: none — flag for seller
+Plan inputs:
+  - Fractional CTO / AI Workforce Pro: none stated
+  - Managed Operations: none stated
+  - FCFO / bookkeeping: none stated
+Alternate KPI (if the seller changes the package): none
+Seller should confirm on the next call:
+  - WHAT THE DISCOVERY CALL WAS ABOUT (marketing, coaching/ops, AI, or mixed) and which SMB Team products were discussed — the Fathom summary is empty, so no package can be recommended until this is known. Consider retrieving the recording or asking the rep (Randy Gold) for notes.
+  - Annual revenue (gross and net/collected), fee structure (flat fee / hourly / mixed), average case value, close rate, revenue goal
+  - Lead sources and any referral share; whether the firm runs or has run paid ads (Google, LSA, Meta), budget, cost per lead or case, and any existing marketing/SEO vendor contract
+  - Practice area the ads would target (criminal/DUI vs. family/divorce), and whether a Spanish campaign is wanted
+  - Dominant buying motive: what the owner (Daran Burns) wants the firm to do for his life
+  - Headcount: the team page lists 11 attorneys and 9 staff (20); confirm that is current
+  - Google Business Profile: real star rating, review count and most recent review date, primary category; real 3-pack positions for criminal/DUI and divorce/family searches in Canton, Cumming and St. Simons Island
+  - Whether the firm or competitors are running Google Ads, LSA or Meta ads (Google and Meta pages could not be read); whether law.baslg.com is a paid-ads landing page
+  - PageSpeed: re-run on pagespeed.web.dev (the API was rate-limited; the 36 mobile / 90 desktop scores are from a local Lighthouse run)
+  - Avvo numbers for J. Daran Burns and Michael Alan Burns (the fetch was garbled), and the Yelp listing (HTTP 403)
+  - Which phone number and address are current, and whether to claim/clean the old FindLaw "Burns Law Group, PC" listing
+
+============================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+============================================================
+Score: 3 — PROVISIONAL and low confidence. It rests only on what could be observed (organic search results, directory data and aggregator review counts). Ads, the 3-pack and Google review counts could not be observed, so a higher score cannot be ruled out. Seller to confirm after a live check.
+Why not higher: on aggregator numbers (all UNCONFIRMED) Burns Smith Law has more reviews than each named local competitor, an active monthly blog, a recently redesigned site, and a Super Lawyers presence (J. Daran Burns, 2019–2026 per search results).
+Named local competitor threats (reasons are observed facts only):
+  1. Grisham & Poole, P.C. — ranks in organic results for both criminal and divorce/family searches in Canton and Cherokee County; strong Avvo ratings (Scott Poole 5.0 from 20 reviews, Ross Grisham 5.0 from 30).
+  2. The Mason Law Firm, LLC — appears in organic results for divorce/custody in Canton, with a 5.0 rating on an aggregator [UNCONFIRMED].
+  3. Law Offices of Walter L. Lutes, P.C. — appears in organic results for criminal defense in Canton; Avvo 4.9 from 38 reviews.
+Matching dynamic sentence (score 1–3): "A score of 3 means no single competitor is dominating your market yet — but that will not last forever. The firms that win markets do so by moving first. Getting your systems in place now means you set the standard before someone else does."
+
+============================================================
+PASS 2 — VERIFICATION CHECKLIST (completed)
+============================================================
+- Every number matches observed data; PageSpeed scores are real measured numbers from a local Lighthouse run (method stated), not estimates.
+- Every review count and rating carries an UNCONFIRMED tag with its source; none is confirmed via Google. No competitor is cited as ahead of the prospect on reviews.
+- No ad section says the firm is not running ads: all say "not observed".
+- Competitors are specific named local firms only.
+- Primary engagement, Products discussed, Lead-gen gap, Revenue (best estimate), Team size (total headcount: website count, 20) and Firm identity check are filled in the machine-read format. Call-dependent values are "not stated" because the Fathom record is empty; nothing was estimated.
+- STEP 9B is filled in: KPI status none usable; two research-only provisional causes with sources and "Target basis: none — flag for seller".
