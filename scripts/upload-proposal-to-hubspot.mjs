@@ -89,14 +89,25 @@ async function getFolder(fetchImpl, token, folderName, create) {
   return { error: apiError(`Creating folder "${folderName}"`, made) };
 }
 
+// HubSpot's file search rejects a `name` filter of 20 or more characters
+// ("Name has a limit of 20 characters for searching"), and most
+// "<friendly-name>-proposal" names are at least that long. So list the
+// folder's .pptx files page by page and match the name exactly here.
 async function findExisting(fetchImpl, token, folderId, base) {
-  const q = new URLSearchParams({ name: base, extension: 'pptx', parentFolderIds: folderId, limit: '100' });
-  const r = await call(fetchImpl, token, 'GET', `/files/v3/files/search?${q}`);
-  if (!r.ok) return { error: apiError('Searching for the existing deck', r) };
-  const hits = (r.json?.results || []).filter(f =>
-    f && !f.archived && f.name === base && (f.extension || '').toLowerCase() === 'pptx'
-    && String(f.parentFolderId ?? folderId) === String(folderId));
-  return { file: hits[0] || null };
+  let after = null;
+  for (let page = 0; page < 50; page++) {
+    const q = new URLSearchParams({ extension: 'pptx', parentFolderIds: folderId, limit: '100' });
+    if (after) q.set('after', after);
+    const r = await call(fetchImpl, token, 'GET', `/files/v3/files/search?${q}`);
+    if (!r.ok) return { error: apiError('Searching for the existing deck', r) };
+    const hit = (r.json?.results || []).find(f =>
+      f && !f.archived && f.name === base && (f.extension || '').toLowerCase() === 'pptx'
+      && String(f.parentFolderId ?? folderId) === String(folderId));
+    if (hit) return { file: hit };
+    after = r.json?.paging?.next?.after;
+    if (!after) break;
+  }
+  return { file: null };
 }
 
 function fileLink(f) {

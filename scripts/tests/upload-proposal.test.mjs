@@ -130,3 +130,28 @@ test('lookup with no file returns an error', async () => {
   const r = await uploadProposal({ friendlyName: 'acme-law', token: 't', lookup: true, fetchImpl: hs.fetchImpl });
   assert.equal(r.ok, false);
 });
+
+test('search never sends a name filter (HubSpot caps it below 20 characters) and pages through the folder', async () => {
+  const name = 'burns-smith-proposal';
+  const existing = { id: '556', name, extension: 'pptx', parentFolderId: '77', url: FILE_URL };
+  const calls = [];
+  const json = (status, body) => ({ status, ok: true, text: async () => JSON.stringify(body) });
+  const fetchImpl = async (url, opts = {}) => {
+    const method = opts.method || 'GET';
+    calls.push({ method, url });
+    const path = url.replace('https://api.hubapi.com', '');
+    if (path.startsWith('/files/v3/folders/')) return json(200, { id: '77' });
+    if (path.startsWith('/files/v3/files/search')) {
+      const q = new URL(url).searchParams;
+      assert.equal(q.has('name'), false, 'no name filter');
+      return q.get('after') === 'p2'
+        ? json(200, { results: [existing] })
+        : json(200, { results: [{ id: '1', name: 'other-proposal', extension: 'pptx', parentFolderId: '77' }], paging: { next: { after: 'p2' } } });
+    }
+    return json(200, {});
+  };
+  const r = await uploadProposal({ friendlyName: 'burns-smith', token: 't', fetchImpl, lookup: true });
+  assert.equal(r.ok, true);
+  assert.equal(r.url, FILE_URL);
+  assert.equal(calls.filter(c => c.url.includes('/files/search')).length, 2);
+});
