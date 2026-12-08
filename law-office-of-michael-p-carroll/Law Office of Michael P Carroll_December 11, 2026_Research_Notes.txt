@@ -1,0 +1,267 @@
+LAW OFFICE OF MICHAEL P CARROLL — GROWTH AUDIT RESEARCH NOTES
+Sales Rep: Daniel Lowe (daniel.lowe@smbteam.com)
+Contact: Mike Carroll (mike@mpclaw.legal, 508-243-5618) — HubSpot contact 267073872530, company 62029110129, deal 69008920351
+Discovery Call: December 8, 2026 (Fathom recording 210830364, 51 minutes; Daniel Lowe ran it, Tony Salvatori joined for the first 3 minutes)
+Proposal Call: December 11, 2026, 11:00 AM ET (trigger proposal_call_date 2026-12-11T16:00:00Z; Mike agreed to it at 00:50:11)
+Research Date: December 8, 2026
+Friendly name: law-office-of-michael-p-carroll
+URL: https://www.mpclaw.legal/ (trigger URL; loads fine). Firm of record on the site and on Google: "Law Office of Michael P. Carroll, PC", 89 North Main Street, Suite 7, Attleboro, MA 02703, 508-222-2200.
+
+============================================================
+READ FIRST — SELLER FLAGS
+============================================================
+1. THE AI SUMMARY IN THE TRIGGER HAS TWO ERRORS. (a) It says "Paid Leads: 94.6 total (LSA 51, Performance Max 43.6)". On the call Mike read "paid leads, 102.6" with a breakdown of Google Search Ads 8, Performance Max 43.6 and LSA 51. (b) It leaves out the Google Search channel entirely. Per the full transcript, Mike read the Search campaign cost as $465 per conversion. Use the transcript figures, not the summary.
+2. FIRM REVENUE: the summary says "~$800k gross" and also "YTD ~$750k". Mike said ~$750K gross so far this year and expects to finish "slightly under $800,000 or maybe around $800,000" in card sales (00:22:26). Dollar amounts on the call were often spoken without "thousand" ("I'm around $750 for gross") and are read as thousands in context — see "transcript unclear" tags in STEP 9.
+3. THIS IS A "PROTECT MY CURRENT VENDOR" LEAD. Mike has an agency (since end of July, month-to-month, exclusive for criminal defense in his area) that runs his LSA, Performance Max, Search, SEO and website. He said "one, I want to protect the company I'm with" (00:42:49). Daniel told him SMB Team does 12-month engagements, not month-to-month (00:29:45), and "we don't technically do exclusivity" (00:43:06). Both may come up on Dec 11. His own words on why he took the call: he wants to know what else is out there. See Key prospect quotes.
+4. MIKE DOES NOT TRACK THE KEY NUMBERS. He does not know lead volume, conversion rate or cases a month ("Nope" 00:08:20; "I've never tracked it" 00:09:35), and the agency report he read had no blended cost per lead ("I'm not seeing that" 00:32:37). The deck's headline KPI therefore uses per-channel cost per lead figures he read off the agency report, not a cost per case.
+5. ACTION ITEMS FROM THE CALL (from the AI summary, confirmed by the transcript): Mike to email Daniel monthly paid / organic / LSA leads, conversions and costs for recent months; Daniel to check for a conflict with the current agency (agency name was never said on the call); Daniel to run the audit and prep findings for the Dec 11 review.
+6. PAGESPEED: pagespeed.web.dev / the PageSpeed API returned HTTP 429 (daily quota exhausted) on every attempt. The scores in STEP 1 come from a local Lighthouse 12.8.2 run (headless Chrome), NOT from pagespeed.web.dev, so they can differ from what the prospect sees there. Seller should re-run on pagespeed.web.dev before quoting a score.
+7. NOT OBSERVED: whether the LSA listing carries a "Google Screened" badge (no badge visible in the page text or in a screenshot); any Meta ads (Ad Library showed none for the firm, see STEP 8, but Mike believes "at least one or two" exist, 00:15:35); GBP Posts; Yelp/Justia pages (HTTP 403 to our fetch tool, so only search snippets were read).
+8. SEARCHES WERE RUN FROM A SERVER IP, with the town in the query text. Google's "From your IP address" showed Raleigh-Durham, NC. Local packs and LSA lineups can differ from what Mike sees on his own phone, and LSA ordering rotates between loads (a screenshot at a different moment showed Riccio Law first, a text pull showed Amit Singh first).
+
+============================================================
+STEP 1 — WEBSITE RESEARCH
+============================================================
+Method: live fetch of https://www.mpclaw.legal/ on December 8, 2026 (summarised by the fetch tool, so the exact wording below is as returned by the tool), plus Google search listings for the title tags.
+- Website URL confirmed live: yes
+- Last redesign date or estimated age: not stated on the site. Observed: modern responsive design, WebP images, footer copyright 2026, blog posts dated December 2026. Mike said the agency "built my website up" since they started at the end of July (00:07:00), so the current site is probably about 5 months old [inference — seller should confirm].
+- Mobile responsive: yes (viewport tag and adaptive images observed)
+- Homepage headline (H1): "Massachusetts Criminal Defense & OUI Attorney" (Google title tag: "Attleboro Criminal Defense & OUI Attorney")
+- CTA above fold: yes — "Call 508-222-2200" and "Request a confidential consultation"
+- Contact form location: bottom of homepage, labelled "Speak with Mike"
+- Live chat present: not observed
+- Attorney bio present: yes (J.D. New England Law | Boston, B.A. Providence College, admitted in Massachusetts 2014, U.S. District Court D. Mass. and the U.S. Supreme Court)
+- Video present: not observed
+- Blog present: yes — latest posts dated December 2026 (Clerk Magistrate Hearing, Quincy District Court, Taunton District Court, DUI defense). Mike read from the agency report that "24 new articles" were published (00:30:49).
+- Reviews shown on the site: "4.9 stars, 60 Google reviews" (Google shows 62 live, see STEP 2).
+- Practice areas on the site: OUI/DUI (11 sub-pages), Domestic Disputes (7), Criminal Defense (13), Restraining Orders, Clerk Magistrate Hearings, Drug Offenses, Motor Vehicle Crimes.
+- Geo pages: yes — see STEP 5.
+- PageSpeed (local Lighthouse 12.8.2, headless Chrome — NOT pagespeed.web.dev; see seller flag 6):
+  - PageSpeed mobile score: 76 (largest contentful paint 2.4 s, total blocking time 980 ms, layout shift 0) — local Lighthouse, mobile preset
+  - PageSpeed desktop score: 100 (largest contentful paint 0.5 s, total blocking time 0 ms, layout shift 0.002) — local Lighthouse, desktop settings. Two earlier desktop runs failed with a Chrome interstitial error; the third completed.
+
+============================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+============================================================
+Method: Google Maps listing opened live on December 8, 2026, and the same card read in Google Search results.
+- GBP found: yes — "Law Office of Michael P Carroll PC", 89 N Main St #7, Attleboro, MA 02703, (508) 222-2200, website mpclaw.legal
+- Star rating: 4.9 [confirmed via Google]
+- Total review count: 62 [confirmed via Google] (Google Maps listing and Google Search cards both show 62)
+- Most recent review date: "3 weeks ago" (Loretta McNeil, marked New), the date Google shows is relative; the next two are "Edited a month ago" and "2 months ago". Exact date not shown.
+- Primary category: "Criminal justice attorney" (Maps and local pack). The LSA card labels the firm "Criminal defense attorneys".
+- Photos active: yes (a Photos & videos section with a "By owner" tab is present; the number of photos was not read)
+- Posts active: not observed (no Posts/Updates section in the Maps panel). The "From the owner" business description was updated Nov 30, 2026 and talks about restraining orders in Bristol, Norfolk and Plymouth Counties.
+- Hours: shown as Open 24 hours, 7 days a week.
+- Mike on his reviews (00:17:45): one Google review from someone he never represented "brought me down to a 4.9". He also said "I didn't put enough emphasis on reviews" (00:18:00) and that he sends review requests (00:18:09, tag partly garbled — Daniel's reply "yeah great" follows).
+- Google's AI Overview for "criminal defense attorney attleboro ma" and "restraining order lawyer attleboro ma" named the firm (and cited its restraining order page). Observed live December 8, 2026; not guaranteed to repeat.
+
+============================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+============================================================
+Method: Google Search (headless Chrome, December 8, 2026), town in the query. Every review count/rating below was read off the Google result cards [confirmed via Google]. "Pack" = the "Businesses" map block. "LSA" = the "Sponsored ... | [town]" block at the top (see STEP 7).
+
+Practice Area 1: Criminal defense / OUI
+- Search 1 "criminal defense attorney attleboro ma": firm appears YES (pack 3rd of 4 listings; also in the LSA block) — pack: Criminal Defense Attorney Michelle L. Hubbard (sponsored, Boston, 5.0, 29 reviews) [confirmed via Google], Jason Maloney Attorney at Law (4.8, 76) [confirmed via Google], Law Office of Michael P Carroll PC (4.9, 62) [confirmed via Google], DelSignore Law (4.9, 79) [confirmed via Google]
+- Search 2 "OUI lawyer attleboro ma": firm appears YES (pack 2nd of 3; also LSA, 6th) — pack: Jason Maloney (4.8, 76), Law Office of Michael P Carroll PC (4.9, 62), DelSignore Law (4.9, 79) [all confirmed via Google]
+- Search 3 "criminal defense lawyer milford ma": firm appears NO (not in pack, not in LSA) — pack: Law Office of Melanie Soloman (4.3, 47), Law Office of Jillian N. Celozzi (5.0, 7), DeGiacomo & Mikhlin, P.C. (5.0, 1) [all confirmed via Google]. Milford District Court is one of the courts Mike named as a focus (00:46:18).
+- Search 4 "OUI attorney taunton ma": firm appears NO in the pack (LSA only, 7th of 7) — pack: Law Office of Alexander M. Nesson (5.0, 141), Percy Law Group, PC (4.9, 412), d'Oliveira & Associates, p.c. (4.9, 139) [all confirmed via Google]
+- Search 5 "criminal defense lawyer norfolk county ma": firm appears YES (pack 3rd; not in LSA) — pack: Law Offices of Milligan & Higgins (4.8, 185), Eisenstadt Law (5.0, 52), Law Office of Michael P Carroll PC (4.9, 62) [all confirmed via Google]. The firm's Norfolk page also ranks in organic results.
+
+Practice Area 2: Restraining orders / harassment prevention orders
+- Search 1 "restraining order lawyer attleboro ma": firm appears YES (pack 3rd; LSA 1st) — pack: DelSignore Law (4.9, 79), Jason Maloney (4.8, 76), Law Office of Michael P Carroll PC (4.9, 62) [all confirmed via Google]
+- Search 2 "harassment prevention order lawyer attleboro ma": no local pack returned; firm appears YES in the LSA block (1st of 2: firm 4.9 (62), Davis Law Firm P.C. 4.8 (26)) [confirmed via Google]; firm not seen in the first organic results.
+- Search 3 "restraining order attorney plymouth ma": no local pack returned; firm appears YES in the LSA block (1st of 2: firm, Conley Law PLLC 5.0 (54)) [confirmed via Google]
+
+Practice Area 3: Clerk magistrate hearings
+- Search 1 "clerk magistrate hearing attorney attleboro ma": no pack, no LSA block; firm appears NO in the first page results (the site has a dedicated clerk magistrate page, mpclaw.legal/criminal-defense/clerk-magistrate-hearings/, that Google indexes)
+- Search 2 "clerk magistrate hearing lawyer taunton ma": firm appears NO — pack: Cohen Cleary, P.C. (4.6, 106), Law Office of Alexander M. Nesson (5.0, 141), Richard A. Nunes Law (4.5, 10) [all confirmed via Google]
+- Search 3 "show cause hearing attorney milford ma": firm appears NO — pack: Law Office of Melanie Soloman (4.3, 47), Stramer Law Offices (5.0, 22), Law Office of Jillian N. Celozzi (5.0, 7) [all confirmed via Google]
+
+============================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+============================================================
+All read off Google result cards on December 8, 2026. Firm for comparison: 4.9 stars, 62 reviews [confirmed via Google].
+- Competitor 1: DelSignore Law (120 N Main St, Attleboro) — reviews: 79 [confirmed via Google] — rating: 4.9 [confirmed via Google]. In the pack for every Attleboro search; also has OUI YouTube content tied to Attleboro District Court and a Super Lawyers listing in the results.
+- Competitor 2: Jason Maloney Attorney at Law (120 N Main St, Attleboro) — reviews: 76 [confirmed via Google] — rating: 4.8 [confirmed via Google]. In the pack for every Attleboro search; own site ranks in the first organic results.
+- Competitor 3: Law Offices of Milligan & Higgins — reviews: 184 in the LSA card, 185 in the Norfolk County pack [confirmed via Google] — rating: 4.8 [confirmed via Google]. In the LSA block for Attleboro, Milford, Taunton and Norfolk County searches. Office location not checked.
+- Larger DUI-focused advertisers seen in the LSA block (not Attleboro-based as far as checked): Gilman Law P.C. (4.9, 913) and Bernard OUI Defense (4.9, 338), both [confirmed via Google]; Gilman's ad copy references a Palmer, MA office.
+- The firm has MORE reviews than Conley Law PLLC (54), Davis Law Firm P.C. (26), Law Office of Amit Singh PLLC (36), The Alber Firm (40) and Law Office of Jillian N. Celozzi (20, 7 in the map card) [all confirmed via Google]. It has FEWER than DelSignore (79), Maloney (76) and Milligan & Higgins (184). Daniel told Mike on the call that "200 or more" is the benchmark (00:18:19).
+
+============================================================
+STEP 5 — DIRECTORY LISTINGS
+============================================================
+- Avvo: found — https://www.avvo.com/attorneys/02703-ma-michael-carroll-4652006.html — Avvo rating 6.2 ("Good"), 5.0 stars from 4 reviews, profile looks claimed, address 89 North Main Street, Attleboro, MA 02703, no phone shown, offers a free 30-minute consultation. (Avvo's own review count; not Google.)
+- Justia: found — lawyers.justia.com/lawyer/michael-carroll-1663481, phone (508) 222-2200 in the search snippet. Page itself returned HTTP 403, so details beyond the snippet are not read.
+- FindLaw: not found (a "FindLaw Michael P. Carroll Attleboro" search returned no FindLaw page).
+- Yelp: found — "LAW OFFICE OF MICHAEL P CARROLL, PC", 89 N Main St, Attleboro, MA, Criminal Defense Law, "Updated November 2026" in the title. Page returned HTTP 403, so rating, review count and claimed status are not read.
+- Lawyer.com: found (lawyer.com/michael-p-carroll.html), not opened.
+- Super Lawyers, Martindale: not found for him (search returned other Attleboro attorneys, not him). Cornell LII directory: not seen for him in the results.
+- NAP consistency: where visible (site, GBP, Avvo, Justia snippet, Yelp title), name/address/phone match: 89 N(orth) Main St, Suite/#7, Attleboro, MA 02703, 508-222-2200. Avvo omits the suite number. Mike's HubSpot phone (508-243-5618) differs from the published business phone; probably his personal line — not a listing error.
+- Geo-targeting landing pages: YES. Google lists city pages for Milford, New Bedford, Plymouth, Pembroke, Norfolk, Milton, Brookline, Dedham, Newton and Quincy. The Milford page (fetched) has an H1 "Criminal Defense & OUI Lawyer in Milford, MA", roughly 3,500–4,000 words of mostly local content (court address, I-495 routes, the towns Milford District Court covers). The site menu lists 8 counties (Bristol, Norfolk, Plymouth, Worcester, Middlesex, Barnstable/Cape Cod, Dukes/Martha's Vineyard, Suffolk) and about 18 cities and towns including Boston, Quincy, Worcester and Brockton. Observation: Mike said he stays out of Metro Boston (00:45:30), yet the site targets Boston, Newton, Brookline, Dedham and Quincy. Whether the agency built those pages deliberately is not known.
+
+============================================================
+STEP 6 — GOOGLE ADS
+============================================================
+Method: 11 Google searches on December 8, 2026 (see STEP 3 list). Text ads and sponsored map listings recorded as seen. Ads framing: Mike confirmed on the call that the firm runs Google ads (LSA, Performance Max and Search, through his agency), so this section is about what showed up in my searches, not whether he advertises.
+
+Practice Area 1: Criminal defense / OUI
+- Firm ads observed: no text ad with the firm's name or domain in any of the 11 searches. The firm DOES appear in Google's LSA block (STEP 7). Mike says Search and Performance Max also run: from the agency's November report he read "Search campaigns, investment, 3720, 98 clicks, cost for conversion, 465" (00:32:41) and Performance Max 43.6 conversions at $56.01 each (00:30:32). Those campaigns did not show in my searches.
+- Named local competitors running ads: Calcagni (mass.calcagnilaw.com, text ad "Fully Staffed Defense Firm - Former Federal Prosecutor", "aggressive criminal defense attorney", 628 Pleasant Street, 5.0 with 16 reviews — seen on the Attleboro criminal defense search); Criminal Defense Attorney Michelle L. Hubbard (sponsored map listing, 132 Boylston Street, Boston, "600 Criminal Charges Dismissed - Defense of Felonies, Drug Trafficking, Sex Crimes, Superior Court, District Court" — seen on the Attleboro and Taunton searches). A national lead-gen advertiser (drunkdrivinglawyers.com) also ran DUI text ads in Taunton; excluded as non-local.
+
+Practice Area 2: Restraining orders / harassment prevention orders
+- Firm ads observed: no text ad; the firm is first in the LSA block on all three restraining order searches.
+- Named local competitors running ads: none observed on these searches (the LSA listings are Davis Law Firm P.C. and Conley Law, PLLC).
+
+Practice Area 3: Clerk magistrate hearings
+- Firm ads observed: not observed; no LSA block or text ad appeared on any of the three searches.
+- Named local competitors running ads: none observed.
+
+============================================================
+STEP 7 — LOCAL SERVICE ADS
+============================================================
+Search used: "criminal defense attorney attleboro ma" plus the restraining order, OUI and other-town searches from STEP 3.
+- Firm appears in LSA: YES on "criminal defense attorney attleboro ma" (4th of 6), "restraining order lawyer attleboro ma" (1st of 2), "harassment prevention order lawyer attleboro ma" (1st of 2), "restraining order attorney plymouth ma" (1st of 2), "OUI lawyer attleboro ma" (6th of 8), "OUI attorney taunton ma" (7th of 7). NO on "criminal defense lawyer milford ma" and "criminal defense lawyer norfolk county ma". LSA lineups rotate between page loads.
+- Google Screened: not observed (no badge visible in the page text or in a screenshot of the Attleboro results). The card shows "Flat rate pricing" and "Takes new clients" for the firm.
+- LSA review count: 62 (same as the GBP) [confirmed via Google]
+- Named local competitors in LSA: Law Offices of Milligan & Higgins (184) [confirmed via Google], Davis Law Firm P.C. (26) [confirmed via Google], Law Office of Amit Singh PLLC SINGHLAW4U (36) [confirmed via Google], Conley Law, PLLC (54) [confirmed via Google], Law Office of Jillian N. Celozzi (20) [confirmed via Google], Riccio Law (86) [confirmed via Google]; DUI searches also show Gilman Law P.C. (913) and Bernard OUI Defense (338) [both confirmed via Google]; Milford search shows Adam D. Schmaelzle (340), Contant Law (166) and Law Office of Paul R. Moraski (93) [all confirmed via Google].
+- From the call: Mike said "LSA is a necessary evil in my opinion. LSA is not reliable" (00:14:34–00:14:38), his agency disputes the bad LSA calls (00:07:24, 00:15:14), and November LSA produced 51 leads at $145.19 each (00:30:56, 00:33:00). The agency's report also said 87% of LSA calls were answered live (read as "out of 118 calls, answered 103", 00:31:00 — figures garbled, read as 103 of 118 [transcript unclear]).
+
+============================================================
+STEP 8 — META ADS
+============================================================
+Method: Meta Ad Library (facebook.com/ads/library), active ads, country United States, keyword search, December 8, 2026. The library shows pages by advertiser name and can miss ads run under a different page name (e.g. the agency's).
+- Firm has active ads: not observed. Searches for "mpclaw.legal", "Law Office of Michael P Carroll" and "Michael P. Carroll attorney" returned no ads for the firm. Mike said "Actively, no… they might have one out there… at least one or two" (00:15:23–00:15:35), so ads may exist under another page name. Seller should ask.
+- Named local competitor 1: DelSignore Law — active ads: not observed (no results)
+- Named local competitor 2: Jason Maloney Attorney at Law — active ads: not observed (no results)
+- Also checked: Milligan & Higgins, Gilman Law, Davis Law Firm — no law firm ads returned (only unrelated advertisers matching the words).
+
+============================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+============================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview)
+
+- Practice areas confirmed: criminal defense / OUI; restraining orders / harassment prevention orders; clerk magistrate hearings
+  Detail: criminal defense is the whole practice ("that's all I do is criminal", Mike Carroll (client), 00:20:08). Case types he named: OUI-type criminal work, assault allegations, restraining order (209A) and harassment prevention order (258E) hearings, and clerk magistrate hearings. The transcript garbles these as "restraining audits", "harassment prevention audits" and "clerics hearings" (00:20:10–00:20:21) [transcript unclear — read as restraining order, harassment prevention order and clerk magistrate hearings].
+- Current lead sources: LSA, Performance Max, Google Search ads and organic search, all run by his agency. "I do a lot on LSA" (Mike Carroll (client), 00:06:26). "My website, they handle my LSA, they're working on my organic leads, they're doing things, you know, the AI, they've built my website up" (Mike Carroll (client), 00:07:00). Agency November report (read by Mike): Google Search Ads 8 leads, Performance Max 43.6, LSA 51, "paid leads, 102.6", 60 tracked phone calls [transcript unclear on "60"], Google organic clicks up 1,815% year over year (2,030 clicks, up from 106), 211,000 impressions, average ranking improved "from 22.8 to 8.1", domain rating "1 to 8 since July", organic search 52% of website traffic.
+- Ads ever run: yes — Google LSA, Performance Max and Search through an agency since the end of July 2026 (00:16:39), about $15,000 a month ("I'm probably in the $15,000 range a month", Mike Carroll (client), 00:06:30). Social: "Actively, no" (00:15:23) but "at least one or two out there" (00:15:35). Result: "initially it was slow" (00:06:22); "when we initially started together, there was lots of problems" (00:16:07); now "things have improved drastically" (00:16:19–00:16:35). He tried an AI phone assistant and dropped it: "I tried an AI assistant. People don't like AI assistants." (00:08:38–00:08:40).
+- Firm identity check: matches — trigger "Law Office of Michael P Carroll"; website and Google list "Law Office of Michael P. Carroll, PC" (89 N Main St, Attleboro); transcript speaker "Mike Carroll, Esq." (Michael Carroll). Email domain mpclaw.legal matches the website.
+- Team size: solo attorney. No paralegal and no intake help: "I do not." (00:11:51), "It's all me." (00:11:53). A live answering service takes rollover calls. He is considering a 50/50 partner ("someone who would be an equal partner", 00:23:49) and possibly "a couple of associates" later (00:24:33).
+- Team size (total headcount): 1
+- Annual revenue (gross / case value): about $750K gross so far this year, finishing "slightly under $800,000 or maybe around $800,000" in credit card sales (Mike Carroll (client), 00:06:41 and 00:22:26). "$750" is read as $750K [transcript unclear — read as $750,000]. Monthly: "pulling in, depending on the month, 60, 80" [read as $60K–$80K a month, transcript unclear]; last month (November) "$77" [read as about $77K]; March "$150" [read as $150K, his best month]; December 1–8: "$22,500".
+- Annual revenue (net / take-home / collected): "close to a net, you know, before taxes of five, after expenses, operating expenses" [read as about $500,000 before taxes]; operating expenses "$250 for operating expenses, maybe a little more" [read as about $250K]; "I'm probably taking home two-thirds of what I'm bringing in" (Mike Carroll (client), 00:22:05–00:22:26).
+- Revenue (annual, best estimate): $800,000
+  (Mike's statement of expected year-end card sales, 00:22:26. About $750K gross to date per 00:06:41. Net before tax about $500K.)
+- Fee structure: flat fee — "Everything's a flat fee." (Mike Carroll (client), 00:26:12), "Occasionally a payment plan, but most of the time it's paid up front" (00:26:19), paid by card through Square (00:26:47). "I specifically don't do hourly stuff because it's a grind I don't want to deal with." (00:26:23)
+- Revenue goal: not stated as a figure. Closest: he would want to "double plus that revenue" if he brings on a 50/50 partner (00:24:07) and "in the end, I should be able to gross, if I can pick one a day up, you know, well over six figures a month" (00:10:10). No dollar goal was given, so Pass 2 should not invent one; use "not stated, use 2x current revenue" only if the template requires a number.
+- Average case value: "Most cases are in the $6,000 range" (Mike Carroll (client), 00:09:51). Restraining order, harassment prevention order and clerk magistrate hearings are $3,000 flat, one day of work (00:20:29–00:20:30). Daniel's follow-up "two or 3,000" was corrected by Mike: "No, no, no, just three." (00:37:48).
+- Current close rate: not stated — default to 15% for any projection (flag it). He does not track conversion: "Nope." (00:08:20) when asked for lead volume and conversion rate; "I've never tracked it." (00:09:35) when asked how many cases a month.
+- Number of locations: 1 (Attleboro, MA). Court coverage: Bristol, Norfolk, Plymouth, Middlesex, Worcester and some Essex Counties today (00:44:31); wants to concentrate on Milford District Court and Uxbridge (southern Worcester County), Norfolk, Bristol and Plymouth Counties (00:46:18–00:46:29); avoids Metro Boston and Lowell.
+- Spanish campaign needed: no — not mentioned
+- Dominant buying motive: Closest inference, from his own words: more profit from less work and less spend, with the same or better revenue — more of the $3,000 one-day cases, fewer junk calls and less driving, so he can work shorter days. "It's easy money. I'd be working half days every day and, you know, I'd be pulling in, I don't know, half a million dollars a year." (Mike Carroll (client), 00:21:47–00:21:57). Also "Less dollars going out by keeping revenue up, you know, the same or better." (00:27:36) and "I want to put out less and bring in more." (00:07:50). Category: firm that gives the owner more time at the same or better profit. He did not state a personal reason (family, retirement, a sale).
+- Any profitability claims made by prospect: "My profit margin is really good." (Mike Carroll (client), 00:06:08). "I'm probably taking home two-thirds of what I'm bringing in." (00:22:17–00:22:26). Net before tax about $500K [transcript unclear — read as $500,000] (00:22:05).
+- Any claims about case types or practice areas: "that's all I do is criminal" (00:20:08); "the best return for me dollar-wise is a clerics [clerk magistrate] hearing, a restraining audit [order] hearing, a harassment prevention audit [order] hearing. Those are $3,000. Those are one day, and they're done." (00:20:21–00:20:30); "I'm probably picking up a couple of those a week" for restraining orders (00:21:34); "lately… an influx, especially of the restraining orders" but "it hasn't been going on long enough to know" if the agency's targeting caused it (00:20:42–00:21:06) [restraining order wording is [transcript unclear — read as orders]].
+- Stated call focus / product interest: standard marketing / lead-quality and ad-efficiency discovery. Mike's stated purpose: "really it is getting an understanding of the product and if it makes sense for me… certainly cost comes into play as well" (00:04:39–00:05:11). Daniel said the form showed "looking for some more leads, some stuff around AI" (00:04:01, seller's reading of the form); on the call Mike rejected AI intake ("People don't like AI assistants", 00:08:40) and said lead volume is not the problem (see lead-gen gap). The call was about whether SMB Team could take over or improve his paid media (LSA, PPC, SEO, website) for lower cost and better-fit cases. No coaching, operations, finance or AI product was pitched or priced.
+- Primary engagement: marketing
+- Products discussed on call: Full Service Marketing
+  (Daniel described SMB Team as "a marketing agency that helps to run pay-per-click and LSAs, and meta-advertising, and handle websites" (00:16:41) and offered "we could put together a proposal on taking over… that part of it" (00:29:00). No tier or price was quoted. He also said SMB Team does 12-month engagements (00:29:53).)
+- Lead-gen gap stated: yes — "in an ideal world, I'm picking up one a day" (Mike Carroll (client), 00:09:37). Nuance for Pass 2: he said "things are going well as far as leads" (00:04:49) and denied lead volume was the issue (00:06:22). What he wants is more of the right cases (the $3,000 one-day matters) at lower cost and with fewer junk calls.
+- Existing marketing/SEO/ad vendor engagements: yes — one agency since the end of July 2026 (name not said on the call): "No, month-to-month. We don't have an annual contract." (Mike Carroll (client), 00:28:51). "I have an exclusive with them" for criminal defense in his area (00:28:27–00:28:39). Scope per Mike: website, LSA (including disputing bad calls), organic, "the AI", Search and Performance Max. They meet with him every two weeks (00:15:54–00:16:07). He also pays $700 a month for a live answering service as rollover: "I pay $700 a month for the rollover, and it gets me, I think, 200 minutes" (00:13:46–00:13:53).
+- Budget constraints stated: none stated as a limit. "Certainly cost comes into play as well." (Mike Carroll (client), 00:05:11). "I want to put out less and bring in more." (00:07:50).
+- Bookkeeping volume: not stated; trust account: not stated (flat fees paid up front by card through Square; no trust account was mentioned)
+- Financial goals stated (for the ProfitOS slides): none directly stated as goals. Related: (1) a bigger cushion — "I keep, like, a nice little nest egg. I mean, it's not as much as I would want, but, I mean, right now my nest egg is, you know, about 200" (Mike Carroll (client), 00:25:51–00:25:53) [read as about $200K, transcript unclear]; (2) no budget today — "I don't have a budget, you know, it's like it comes in, what I have to pay, I pay" (00:25:32); (3) growth with a partner — "if I was able to… double my revenue and bring someone on for a buck fifty… yeah, I would do it." (00:23:02) [read as about $150K, transcript unclear]. Pass 2 uses these only if Fractional CFO or Bookkeeping is recommended (not expected).
+
+Investment inputs
+- Ad spend practice area: Criminal Defense
+- Geo market tier: Tier 4 (Attleboro, MA and the Bristol / Norfolk / Plymouth County suburbs plus southern Worcester County; Mike avoids Metro Boston — Boston itself would be Tier 2)
+- Market competitiveness: Medium (several LSA advertisers per search, with neighbours at 76–79 reviews and a few at 184–913; the firm is already in the pack and LSA for Attleboro; local competitors run few text ads and no Meta ads that I could see)
+- Current monthly ad spend (stated): $15,000 (Mike Carroll, 00:06:30, "in the $15,000 range a month"; he did not say whether agency fees are included. Daniel's "$5,000 with them to handle all your stuff" at 00:36:13 was a hypothetical, not Mike's figure)
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): $145.19 (LSA, Mike reading the agency's November report, 00:33:00). Several given: Performance Max $56.01 (00:30:32), Google Search $465 per conversion (00:33:00). LSA is the largest source (51 of 102.6 paid leads). Blended CPL not reported.
+- Average case value (stated, one figure): $6,000 (Mike, 00:09:51, "most cases are in the $6,000 range"; $3,000 for the one-day hearings)
+- Close rate (stated): not stated
+- Referral share of cases (stated): not stated
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes
+1. Mike Carroll, Esq. (client), 00:07:50 — "Listen, just like anyone else, I want, I want to put out less and bring in more." (goal: lower spend, higher return)
+2. Mike Carroll, Esq. (client), 00:17:18 — "I don't want the junk calls." (lead quality — his answer to "number one opportunity")
+3. Mike Carroll, Esq. (client), 00:14:38 — "LSA is not reliable. It does not do a great job at providing the client with the right attorney." (LSA problem)
+4. Mike Carroll, Esq. (client), 00:18:51 — "You get tire kickers who are looking for legal advice." (junk calls)
+5. Mike Carroll, Esq. (client), 00:20:21 — "the best return for me dollar-wise is a clerics [clerk magistrate] hearing, a restraining audit [order] hearing, a harassment prevention audit [order] hearing. Those are $3,000. Those are one day, and they're done." (case-type focus)
+6. Mike Carroll, Esq. (client), 00:09:37 — "in an ideal world, I'm picking up one a day." (lead volume goal)
+7. Mike Carroll, Esq. (client), 00:21:48 — "I'd be working half days every day and, you know, I'd be pulling in, I don't know, half a million dollars a year." (DBM: time at the same profit)
+8. Mike Carroll, Esq. (client), 00:09:35 — "I've never tracked it." (cases a month; no tracking)
+9. Mike Carroll, Esq. (client), 00:12:47 — "if I don't pick up the phone, despite what my reviews say, whatever, they go right down the list." (intake; why he answers every call)
+10. Mike Carroll, Esq. (client), 00:26:23 — "I specifically don't do hourly stuff because it's a grind I don't want to deal with." (flat fee; ops)
+11. Mike Carroll, Esq. (client), 00:39:06 — "I'm loyal, but at the same time, I'm also smart… I can't make a good decision if I don't know what else is out there." (objection: loyalty to current agency)
+12. Mike Carroll, Esq. (client), 00:42:49 — "One, I want to protect the company I'm with." (objection)
+
+============================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+============================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: marketing — Full Service Marketing (LSA, paid search / Performance Max management, SEO and website), the only product the call pointed to.
+Headline KPI: LSA cost per lead — $145.19 — said by client (read from his agency's November report), 00:33:00 — "Google Performance Max, again, we have that 5601, and LSA was 145.19." (Mike's earlier line at 00:30:32: "Performance Max delivered 43.6 leads at $56.01 each."; PMax "5601" is read as $56.01.)
+  KPI status: usable
+  Why this KPI: LSA is the largest paid lead source in his own report (51 of 102.6 paid leads) and the one he distrusts; Full Service Marketing manages LSA and reports cost per lead and per case, so this is the number it moves.
+Supporting figures (0–3):
+  - Performance Max: 43.6 leads at $56.01 each — client, 00:30:32 — "Performance Max delivered 43.6 leads at $56.01 each."
+  - Google Search: $465 cost per conversion on 98 clicks and $3,720 invested — client, 00:32:41 — "Search campaigns, investment, 3720, 98 clicks, cost for conversion, 465." ($3,720 and $465 as read; transcript garbles the commas.)
+  - Monthly ad spend: "in the $15,000 range a month" — client, 00:06:30 — "I'm probably in the $15,000 range a month."
+Client-stated goal for this KPI: none stated as a cost figure — "I want to put out less and bring in more" (00:07:50). Cases-per-day goal: "in an ideal world, I'm picking up one a day" (00:09:37).
+KPI quotes (2–4, verbatim, client only):
+  - Mike Carroll, Esq. (client), 00:07:50 — "Listen, just like anyone else, I want, I want to put out less and bring in more." (goal)
+  - Mike Carroll, Esq. (client), 00:14:38 — "LSA is not reliable. It does not do a great job at providing the client with the right attorney." (LSA quality)
+  - Mike Carroll, Esq. (client), 00:17:18 — "I don't want the junk calls." (lead quality)
+  - Mike Carroll, Esq. (client), 00:08:20 — "Nope." (asked whether he knows lead volume and conversion rate; no tracking)
+Client's why (verbatim, client only): Mike Carroll, Esq. (client), 00:21:48 — "I'd be working half days every day and, you know, I'd be pulling in, I don't know, half a million dollars a year." — more of the easy $3,000 one-day cases would give him shorter days at the same profit. Second: Mike Carroll, Esq. (client), 00:44:39 — "I am trying to scale back from doing as much driving" — less travel to far courts.
+Cost of inaction (verbatim, client only): none on the call. Closest, about missed calls and not about doing nothing: Mike Carroll, Esq. (client), 00:12:56 — "I had somebody I called 10 minutes later, and they're like, Bye."
+Legacy Staircase discussed: no. (Daniel showed a "pyramid" of where law firms get stuck, 00:05:46–00:06:00, which is not the Legacy Staircase.)
+Diagnosis (3–4 causes, biggest first):
+  1. Nobody reports what a lead or a signed case costs across channels — evidence: Mike does not know lead volume or conversion ("Nope.", 00:08:20); no blended CPL on the agency report ("I'm not seeing that.", 00:32:37); per-channel cost per lead from the report ranges from $56.01 (Performance Max) to $145.19 (LSA) to $465 (Search) — source: call: Mike Carroll (client), 00:08:20, 00:32:37, 00:33:00 — fixed by: Full Service Marketing — call and lead tracking with cost per lead and per signed case reported monthly, and a spend split by channel.
+     Target basis: none — flag for seller (Daniel promised benchmarks "cost per lead should be less than this", 00:41:57, but gave no number on the call)
+  2. Junk and poor-fit calls from paid channels, mainly LSA — evidence: "I don't want the junk calls" (00:17:18), "You get tire kickers who are looking for legal advice" (00:18:51), "I still get bad calls" (00:14:47) — source: call: Mike Carroll (client), 00:14:38–00:18:51 — fixed by: Full Service Marketing — LSA and Search management with job-type and keyword targeting, negative keywords, dispute handling.
+     Target basis: none — flag for seller
+  3. The high-return cases are not yet proven to be what the ads produce — evidence: restraining order / harassment prevention order / clerk magistrate hearings are $3,000 and one day, he gets "a couple of those a week" (00:21:34), and "It hasn't been long enough for me to say, yes, this is, you know, this has been effective" (00:21:06) — source: call: Mike Carroll (client), 00:20:29–00:21:34 — fixed by: Full Service Marketing — campaigns and landing pages built around those case types in his target courts.
+     Target basis: client goal "in an ideal world, I'm picking up one a day" (00:09:37)
+  4. Not visible in the target courts he wants — evidence: in my live Google searches on December 8, 2026 the firm does not appear in the local pack or LSA for "criminal defense lawyer milford ma" or the clerk magistrate / show cause searches in Taunton and Milford; Milford District Court is a stated focus (00:46:18); the firm has 62 Google reviews against DelSignore Law 79, Jason Maloney 76 and Milligan & Higgins 184 — source: research: STEP 3 and STEP 4, Google searches and Google Maps read live, all [confirmed via Google] — fixed by: Full Service Marketing — local SEO, GBP and review programme, geo pages for the Milford and Uxbridge court areas.
+     Target basis: seller benchmark stated on the call — "I think our metric is you want to get 200 or more" reviews (Daniel Lowe, seller, 00:18:19)
+Plan inputs (for each non-marketing product the call points to):
+  - Fractional CTO / AI Workforce Pro: none stated. Mike tried an AI assistant for calls and rejected it ("People don't like AI assistants", 00:08:40) and wants to personally answer calls.
+  - Managed Operations: none stated. He wants no associates for now and sees a future 50/50 partner as the management person ("she's much better at that stuff with management", 00:24:42).
+  - FCFO / bookkeeping: "I don't have a budget" (00:25:32); he takes "what I need" and keeps a nest egg of "about 200" (00:25:44–00:25:53). He did not describe books as a problem.
+Alternate KPI (if the seller changes the package): FCFO / Bookkeeping → take-home "two-thirds of what I'm bringing in" — client, 00:22:17–00:22:26 (not recommended; no stated pain with books).
+Seller should confirm on the next call:
+  - Name of the current agency, its monthly fee and whether the $15,000 includes it (Daniel's "$5,000" was only an illustration). Also complete the agency conflict check from the action items.
+  - How many new cases he signs a month and from which source (paid, organic, referral). He has never tracked it. The close rate is also unknown (15% default).
+  - The agency's November report in full: the "quality calls" table was read out garbled (e.g. "Calls 57, Quality 28", "Organic SEO, Calls 25, Forms 3, Quality 10") and the "60 tracked phone calls" and "87% answered live" figures are unclear in the transcript.
+  - Whether Meta ads are running (Mike: "at least one or two", not visible in the Ad Library) and whether the agency runs under a different page name.
+  - Whether the LSA listing is Google Screened (no badge observed).
+  - Dollar figures read as thousands (gross $750K / ~$800K, net ~$500K, opex ~$250K, nest egg ~$200K, "buck fifty" ~$150K).
+  - How he would react to a 12-month commitment and to SMB Team's no-exclusivity stance, given his month-to-month, exclusive agency and "I want to protect the company I'm with."
+  - Re-run PageSpeed on pagespeed.web.dev (local Lighthouse used: mobile 76, desktop 100).
+  - Whether the partner plan (50/50 partner, possible associates) has a date; it would change capacity.
+
+============================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+============================================================
+Score: 5
+Named local competitor threats:
+  1. DelSignore Law (120 N Main St, Attleboro) — 4.9 stars with 79 Google reviews [confirmed via Google], in the local pack on every Attleboro search I ran, plus OUI video content about Attleboro District Court and a Super Lawyers listing in the results.
+  2. Jason Maloney Attorney at Law (120 N Main St, Attleboro) — 4.8 stars with 76 reviews [confirmed via Google], in the pack on every Attleboro search, and his own site ranks in the first organic results.
+  3. Law Offices of Milligan & Higgins — 4.8 stars with 184 reviews [confirmed via Google], in the LSA block on the Attleboro, Milford, Taunton and Norfolk County searches and in the Norfolk County pack.
+Why 5: the firm already holds a pack and LSA spot for Attleboro searches, and local competitors run few text ads and no Meta ads I could see. But two Attleboro rivals have more reviews, and Milligan & Higgins has about three times as many, and the firm is absent from the Milford local pack and LSA, Taunton and the clerk magistrate searches in the courts Mike wants to grow in.
+Dynamic sentence: "A score of 5 means competitors have meaningful advantages in one or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap is narrowing. Every month without action is a month they extend their lead."
+
+============================================================
+PASS 2 — VERIFICATION CHECKLIST (completed before saving)
+============================================================
+- Every number matches observed data or the transcript; all dollar figures read as thousands are tagged [transcript unclear].
+- Every competitor review count came from a live Google card and carries [confirmed via Google]; the firm (62) has fewer reviews than each of the three competitors named as threats (79, 76, 184) and more than the smaller firms listed in STEP 4 (Conley 54, Davis 26, Singh 36, Alber 40, Celozzi 20).
+- Avvo's 4 reviews and the site's "60 reviews" are labelled by source and are not Google figures.
+- No section says "you are not running ads". Mike confirmed ads on the call; Meta and text ads are written as "not observed".
+- All three practice areas have 3 searches in STEP 3 and are covered in STEP 6.
+- PageSpeed numbers are real but come from local Lighthouse, labelled as such.
+- STEP 9 machine-read lines: Primary engagement = marketing; Products discussed = Full Service Marketing; Lead-gen gap = yes; Revenue (annual, best estimate) = $800,000; Team size (total headcount) = 1.
+- STEP 9B: headline KPI is a figure said on the call with speaker, timestamp and verbatim line; none was calculated, converted or UNCONFIRMED.
