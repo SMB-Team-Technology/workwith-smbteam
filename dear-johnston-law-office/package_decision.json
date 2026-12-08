@@ -35,10 +35,10 @@
   },
   "marketing_tier": "Starter",
   "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
+  "marketing_price_bundled": 5697,
   "marketing_price_retail": 5697,
-  "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 1",
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
   "coaching_savings": 200,
@@ -47,21 +47,23 @@
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 8294,
-  "total_savings": 900,
+  "total_bundled": 5697,
+  "total_savings": null,
   "ad_spend_conservative": 6700,
   "ad_spend_aggressive": 25000,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $1,440,000 goal × 20% ÷ 12 × 0.85 geo − $4,997 fee = $15,403 → reverse math: 85.7 cases/mo ÷ 15% close × $84 benchmark blended CPL = $48,126 → capped at the $25,000 the package manages"
+    "aggressive_basis": "20% rule: $1,440,000 goal × 20% ÷ 12 × 0.85 geo − $5,697 fee = $14,703 → reverse math: 85.7 cases/mo ÷ 15% close × $84 benchmark blended CPL = $48,126 → capped at the $25,000 the package manages"
   },
   "selection_notes": [
     "Team size not stated in research notes or HubSpot — assumed 3. Please confirm headcount.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
-    "Managed Operations Tier 1 selected (team 3 — Tier 2 needs 5+)."
+    "Managed Operations Tier 1 selected (team 3 — Tier 2 needs 5+).",
+    "Seller override: removed Managed Operations Tier 1 per Slack request on 2026-12-08.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
@@ -81,20 +83,14 @@
       {
         "category": "marketing",
         "name": "Full Service Marketing — Starter",
-        "charged": 4997,
+        "charged": 5697,
         "standalone": 5697
-      },
-      {
-        "category": "coaching",
-        "name": "Managed Operations Tier 1",
-        "charged": 3297,
-        "standalone": 3497
       }
     ],
-    "monthly_total": 8294,
-    "list_total": 9194,
-    "total_savings": 900,
-    "pricing_mode": "bundled",
+    "monthly_total": 5697,
+    "list_total": 5697,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
         "product": "Full Service Marketing — Starter",
@@ -105,8 +101,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 101378,
-    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 70214,
+    "year_one_basis": "12 × $5,697/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -129,7 +125,7 @@
       "overage": null,
       "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
       "aggressive_steps": [
-        "20% rule: $1,440,000 goal × 20% ÷ 12 × 0.85 geo − $4,997 fee = $15,403",
+        "20% rule: $1,440,000 goal × 20% ÷ 12 × 0.85 geo − $5,697 fee = $14,703",
         "reverse math: 85.7 cases/mo ÷ 15% close × $84 benchmark blended CPL = $48,126",
         "capped at the $25,000 the package manages"
       ],
@@ -204,11 +200,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 4997,
+      "management_fee": 5697,
       "ad_spend_cap": 25000
     },
     "flags": [
-      "Reverse math ($48,126) is well above the 20% rule ($15,403) — the goal may be aggressive for the budget (paid ads team review).",
+      "Reverse math ($48,126) is well above the 20% rule ($14,703) — the goal may be aggressive for the budget (paid ads team review).",
       "Goal-based ad spend ($48,126) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
     ],
     "alerts": []
