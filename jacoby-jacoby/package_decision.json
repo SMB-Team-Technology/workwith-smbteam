@@ -34,35 +34,37 @@
   },
   "marketing_tier": "Growth",
   "marketing_name": "Full Service Marketing — Growth",
-  "marketing_price_bundled": 7497,
+  "marketing_price_bundled": 8997,
   "marketing_price_retail": 8997,
-  "marketing_savings": 1500,
-  "coaching_name": "Managed Operations Tier 3",
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 7497,
   "coaching_price_retail": 7997,
   "coaching_savings": 500,
-  "law_tier": "AI Workforce Pro",
-  "law_name": "AI Workforce Pro",
+  "law_tier": null,
+  "law_name": null,
   "law_price_bundled": 2437,
   "law_price_retail": null,
-  "law_seats": 12,
-  "total_bundled": 17431,
-  "total_savings": 2000,
+  "law_seats": null,
+  "total_bundled": 8997,
+  "total_savings": null,
   "ad_spend_conservative": 10000,
   "ad_spend_aggressive": 50000,
   "ad_spend_rationale": {
     "conservative_basis": "current spend stated on the call ($10,000/mo) held at launch — above the $7,700 channel floor",
-    "aggressive_basis": "20% rule: $3,600,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $82,503 → reverse math: 200 cases/mo ÷ 15% close × $200 cost per lead (stated) = $266,667 → capped at the $50,000 the package manages"
+    "aggressive_basis": "20% rule: $3,600,000 goal × 20% ÷ 12 × 1.5 geo − $8,997 fee = $81,003 → reverse math: 200 cases/mo ÷ 15% close × $200 cost per lead (stated) = $266,667 → capped at the $50,000 the package manages"
   },
   "selection_notes": [
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 12).",
     "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 7 extra × $120.",
     "Contingency-fee practice with only gross revenue stated ($1,800,000) — no net/collected figure found. Using gross as fallback, but confidence downgraded: confirm actual collected revenue with sales rep before finalizing tier.",
     "Revenue $1M–$2M: Growth tier.",
-    "Revenue $1M+, team 12: Managed Operations Tier 3 selected."
+    "Revenue $1M+, team 12: Managed Operations Tier 3 selected.",
+    "Seller override: Full Service Marketing — Growth as a stand-alone package (Managed Operations and AI Workforce Pro removed) per Slack request on December 8, 2026.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 3,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
@@ -82,26 +84,14 @@
       {
         "category": "marketing",
         "name": "Full Service Marketing — Growth",
-        "charged": 7497,
+        "charged": 8997,
         "standalone": 8997
-      },
-      {
-        "category": "coaching",
-        "name": "Managed Operations Tier 3",
-        "charged": 7497,
-        "standalone": 7997
-      },
-      {
-        "category": "law",
-        "name": "AI Workforce Pro (12 seats)",
-        "charged": 2437,
-        "standalone": null
       }
     ],
-    "monthly_total": 17431,
-    "list_total": 19431,
-    "total_savings": 2000,
-    "pricing_mode": "bundled",
+    "monthly_total": 8997,
+    "list_total": 8997,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
         "product": "Full Service Marketing — Growth",
@@ -112,8 +102,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 211022,
-    "year_one_basis": "12 × $17,431/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 109814,
+    "year_one_basis": "12 × $8,997/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -136,7 +126,7 @@
       "overage": null,
       "conservative_basis": "current spend stated on the call ($10,000/mo) held at launch — above the $7,700 channel floor",
       "aggressive_steps": [
-        "20% rule: $3,600,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $82,503",
+        "20% rule: $3,600,000 goal × 20% ÷ 12 × 1.5 geo − $8,997 fee = $81,003",
         "reverse math: 200 cases/mo ÷ 15% close × $200 cost per lead (stated) = $266,667",
         "capped at the $50,000 the package manages"
       ],
@@ -211,11 +201,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": 200,
       "max_ad_budget": null,
-      "management_fee": 7497,
+      "management_fee": 8997,
       "ad_spend_cap": 50000
     },
     "flags": [
-      "Reverse math ($266,667) is well above the 20% rule ($82,503) — the goal may be aggressive for the budget (paid ads team review).",
+      "Reverse math ($266,667) is well above the 20% rule ($81,003) — the goal may be aggressive for the budget (paid ads team review).",
       "Goal-based ad spend ($266,667) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
       "Ad spend over $25K — scoping approval required.",
       "Case value assumed ($1,500, low end of the Bankruptcy default) — confirm the real fee per case."
