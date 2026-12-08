@@ -1,0 +1,216 @@
+{
+  "confidence": "high",
+  "revenue_stated": 720000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 720000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": null,
+  "team_size_source": null,
+  "team_size_effective": 3,
+  "practice_areas_detected": [
+    "estate planning and probate",
+    "real estate (closings)",
+    "family law (michael: \"i'm going to continue to do some family law\"",
+    "estate planning / probate",
+    "real estate closings",
+    "family law (seo only per the call)",
+    "family law"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches — the transcript summary and the HubSpot company field name Dear & Johnston Law Office (PLLC), and directories show Dear & Johnston Law Office, PLLC at 919 N Mallard St, Palestine, TX. The trigger URL dear-johnston.com has no website behind it (see flags).",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 8294,
+  "total_savings": 900,
+  "ad_spend_conservative": 6700,
+  "ad_spend_aggressive": 25000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+    "aggressive_basis": "20% rule: $1,440,000 goal × 20% ÷ 12 × 0.85 geo − $4,997 fee = $15,403 → reverse math: 85.7 cases/mo ÷ 15% close × $84 benchmark blended CPL = $48,126 → capped at the $25,000 the package manages"
+  },
+  "selection_notes": [
+    "Team size not stated in research notes or HubSpot — assumed 3. Please confirm headcount.",
+    "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
+    "Managed Operations Tier 1 selected (team 3 — Tier 2 needs 5+)."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
+      }
+    ],
+    "monthly_total": 8294,
+    "list_total": 9194,
+    "total_savings": 900,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 101378,
+    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6700,
+      "aggressive": 25000,
+      "current_stated": null,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+      "aggressive_steps": [
+        "20% rule: $1,440,000 goal × 20% ÷ 12 × 0.85 geo − $4,997 fee = $15,403",
+        "reverse math: 85.7 cases/mo ÷ 15% close × $84 benchmark blended CPL = $48,126",
+        "capped at the $25,000 the package manages"
+      ],
+      "year_one_range": [
+        80400,
+        300000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team estate planning cost-per-lead benchmarks ($84 blended, +20% on the low end), 15% close rate (assumed) and a $1,400 average case (said on the call).",
+      "case_value": 1400,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 84,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 6700,
+          "leads": 66.3,
+          "cases": 9.9,
+          "revenue": 13900,
+          "return_multiple": 2.1
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 25000,
+          "leads": 296.8,
+          "cases": 44.5,
+          "revenue": 62300,
+          "return_multiple": 2.5
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Estate Planning",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 5,
+        "multiplier": 0.85,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Low",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 720000,
+      "revenue_goal": {
+        "value": 1440000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 1400,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": null,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [
+      "Reverse math ($48,126) is well above the 20% rule ($15,403) — the goal may be aggressive for the budget (paid ads team review).",
+      "Goal-based ad spend ($48,126) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
+    ],
+    "alerts": []
+  }
+}
