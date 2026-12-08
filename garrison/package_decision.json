@@ -1,0 +1,217 @@
+{
+  "confidence": "high",
+  "revenue_stated": 1000000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 1000000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 5,
+  "team_size_source": "research_notes",
+  "team_size_effective": 5,
+  "practice_areas_detected": [
+    "criminal defense and family law. \"we're criminal and",
+    "criminal defense",
+    "family law",
+    "on site: criminal defense (dui",
+    "owi",
+    "drug charges"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "MISMATCH — trigger says \"Garrison Law Firm\"",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "mixed",
+    "products_discussed": [
+      "Growth Academy",
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Growth",
+  "marketing_name": "Full Service Marketing — Growth",
+  "marketing_price_bundled": 7497,
+  "marketing_price_retail": 8997,
+  "marketing_savings": 1500,
+  "coaching_name": "Growth Academy",
+  "coaching_price_bundled": 1497,
+  "coaching_price_retail": 1497,
+  "coaching_savings": 0,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 8994,
+  "total_savings": 1500,
+  "ad_spend_conservative": 10000,
+  "ad_spend_aggressive": 50000,
+  "ad_spend_rationale": {
+    "conservative_basis": "current spend stated on the call ($10,000/mo) held at launch — above the $8,700 channel floor",
+    "aggressive_basis": "20% rule: $2,000,000 goal × 20% ÷ 12 × 0.85 geo − $7,497 fee = $20,836 → reverse math: 55.6 cases/mo ÷ 15% close × $138 benchmark blended CPL = $51,101 → capped at the $50,000 the package manages"
+  },
+  "selection_notes": [
+    "Growth Academy selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 2) — confirm tier with sales rep.",
+    "Revenue $1M–$2M: Growth tier."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Growth",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Growth",
+        "charged": 7497,
+        "standalone": 8997
+      },
+      {
+        "category": "coaching",
+        "name": "Growth Academy",
+        "charged": 1497,
+        "standalone": 1497
+      }
+    ],
+    "monthly_total": 8994,
+    "list_total": 10494,
+    "total_savings": 1500,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Growth",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 109778,
+    "year_one_basis": "12 × $8,994/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 5500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 10000,
+      "aggressive": 50000,
+      "current_stated": 10000,
+      "cap": 50000,
+      "overage": null,
+      "conservative_basis": "current spend stated on the call ($10,000/mo) held at launch — above the $8,700 channel floor",
+      "aggressive_steps": [
+        "20% rule: $2,000,000 goal × 20% ÷ 12 × 0.85 geo − $7,497 fee = $20,836",
+        "reverse math: 55.6 cases/mo ÷ 15% close × $138 benchmark blended CPL = $51,101",
+        "capped at the $50,000 the package manages"
+      ],
+      "year_one_range": [
+        120000,
+        600000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team criminal defense cost-per-lead benchmarks ($138 blended, +20% on the low end), 15% close rate (assumed) and a $3,000 case value (assumed default).",
+      "case_value": 3000,
+      "case_value_stated": false,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 138,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 10000,
+          "leads": 60.4,
+          "cases": 9.1,
+          "revenue": 27200,
+          "return_multiple": 2.7
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 50000,
+          "leads": 362.4,
+          "cases": 54.4,
+          "revenue": 163100,
+          "return_multiple": 3.3
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Criminal Defense",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 5,
+        "multiplier": 0.85,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Low",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 1000000,
+      "revenue_goal": {
+        "value": 2000000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 3000,
+        "source": "practice-area default (low end)"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": 10000,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 7497,
+      "ad_spend_cap": 50000
+    },
+    "flags": [
+      "Reverse math ($51,101) is well above the 20% rule ($20,836) — the goal may be aggressive for the budget (paid ads team review).",
+      "Goal-based ad spend ($51,101) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Ad spend over $25K — scoping approval required.",
+      "Case value assumed ($3,000, low end of the Criminal Defense default) — confirm the real fee per case."
+    ],
+    "alerts": []
+  }
+}
