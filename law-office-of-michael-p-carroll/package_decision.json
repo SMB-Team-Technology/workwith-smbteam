@@ -1,0 +1,211 @@
+{
+  "confidence": "high",
+  "revenue_stated": 800000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 800000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 1,
+  "team_size_source": "research_notes",
+  "team_size_effective": 1,
+  "practice_areas_detected": [
+    "criminal defense",
+    "oui",
+    "restraining orders",
+    "harassment prevention orders",
+    "clerk magistrate hearings",
+    "criminal defense / oui",
+    "restraining orders / harassment prevention orders"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches — trigger \"Law Office of Michael P Carroll\"; website and Google list \"Law Office of Michael P. Carroll, PC\" (89 N Main St, Attleboro); transcript speaker \"Mike Carroll, Esq.\" (Michael Carroll). Email domain mpclaw.legal matches the website.",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 8294,
+  "total_savings": 900,
+  "ad_spend_conservative": 15000,
+  "ad_spend_aggressive": 21500,
+  "ad_spend_rationale": {
+    "conservative_basis": "current spend stated on the call ($15,000/mo) held at launch — above the $8,700 channel floor",
+    "aggressive_basis": "20% rule: $1,600,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $21,670 → reverse math: 22.2 cases/mo ÷ 15% close × $145 cost per lead (stated) = $21,481"
+  },
+  "selection_notes": [
+    "Revenue $500K–$1M: Starter tier.",
+    "Managed Operations Tier 1 selected (team 1 — Tier 2 needs 5+)."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
+      }
+    ],
+    "monthly_total": 8294,
+    "list_total": 9194,
+    "total_savings": 900,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 101378,
+    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 5500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 15000,
+      "aggressive": 21500,
+      "current_stated": 15000,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "current spend stated on the call ($15,000/mo) held at launch — above the $8,700 channel floor",
+      "aggressive_steps": [
+        "20% rule: $1,600,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $21,670",
+        "reverse math: 22.2 cases/mo ÷ 15% close × $145 cost per lead (stated) = $21,481"
+      ],
+      "year_one_range": [
+        180000,
+        258000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "stated_cost_per_lead",
+      "basis": "At today's $145 cost per lead, a 15% close rate (assumed) and a $6,000 average case (said on the call).",
+      "case_value": 6000,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 138,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 15000,
+          "leads": 103.4,
+          "cases": 15.5,
+          "revenue": 93100,
+          "return_multiple": 6.2
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 21500,
+          "leads": 148.3,
+          "cases": 22.2,
+          "revenue": 133400,
+          "return_multiple": 6.2
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Criminal Defense",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 4,
+        "multiplier": 1,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 800000,
+      "revenue_goal": {
+        "value": 1600000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 6000,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": 15000,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": 145,
+      "max_ad_budget": null,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [],
+    "alerts": []
+  }
+}
