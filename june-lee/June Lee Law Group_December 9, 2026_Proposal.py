@@ -55,10 +55,10 @@ import re
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
 # Marketing package: none (AI-led call, no lead-gen gap: "I can go get cases anytime", 00:08:32)
 # Non-marketing package(s): none (people management raised at 00:46:23 but no coaching product named or priced; it is Phase 2 on the roadmap)
-# LAW package: AI Workforce Pro (20 seats) — charged $3,397/mo ($1,597 for 5 users + 15 × $120), no stand-alone price, savings $0
-# Total monthly investment: $3,397/mo · total savings: $0/mo · pricing_mode: standalone (one bundle-eligible product)
+# LAW package: AI Workforce Pro (20 seats) + Fractional CTO Level 2 — charged $8,394/mo, list $9,194/mo, savings $800/mo (Fractional CTO Level 2 added at the seller's request in the Slack thread, 2026-12-09; revenue $5M meets its $1M+ requirement)
+# Total monthly investment: $8,394/mo · total savings: $800/mo · pricing_mode: bundled
 # Setup fees: none · total $0 (one-time)
-# Year one: $40,764 (from package_decision.json → investment.year_one_total — 12 × $3,397/mo, no setup fees)
+# Year one: $100,728 (from package_decision.json → investment.year_one_total — 12 × $8,394/mo, no setup fees)
 # Ad spend: none — no paid-ads package, investment.ad_spend is null
 # Return: none — no paid-ads package, investment.return is null
 # Investment inputs used: {} (none) · flags: none
@@ -71,12 +71,12 @@ import re
 # Closing quote (slide 5): "I also owe the golden years to myself." — June Lee (client), 00:17:50
 # Legacy Staircase slide: left out — not walked through on the call
 # Plan (slide 3): Map where case work gets stuck — tied to: "I can go get cases anytime. I just need to be able to process them fast enough." · Automate the manual hand-offs — tied to Parley download/upload (Ji Song, 00:35:29), data updates (June Lee, 00:07:17), retainers as PDFs (Ji Song, 00:41:55) · Show workload across the team — tied to "it's so hard to find people around here." (00:26:43)
-# Roadmap (slide 6): Phase 1 = AI Workforce Pro · Phase 2 = Managed Operations — starts: once new hires are in and she leads a bigger team — basis: "It's the people management because I have not been an employer." (00:46:23) · Phase 3 = Fractional CTO — starts: once the team uses AI daily and wants it led for them — basis: trajectory from AI Workforce Pro (client has a fractional CFO and bookkeeper already, so FCFO / bookkeeping are left off)
+# Roadmap (slide 6): Phase 1 = AI Workforce Pro + Fractional CTO Level 2 · Phase 2 = Managed Operations — starts: once new hires are in and she leads a bigger team — basis: "It's the people management because I have not been an employer." (00:46:23) · Phase 3 = Attorney Assistant — starts: once new inquiries outgrow what the team can answer fast — basis: intake pillar (24-hour response policy, manual document handling); replaces Fractional CTO, which moved into Phase 1 (client has a fractional CFO and bookkeeper already, so FCFO / bookkeeping are left off)
 # What You Told Us (slide 1 quotes and tie lines):
 #   1. Capacity — transcript line: "I can go get cases anytime. I just need to be able to process them fast enough." — supports: AI Workforce Pro
 #   2. Hiring — transcript line: "it's so hard to find people around here." — supports: AI Workforce Pro
 # Overrides applied: none from the seller. select-package.mjs applied the call-purpose rule (AI-led call, marketing and Managed Operations Tier 3 left out); package_source = rules, confidence high, revenue $5M verified, no seller override.
-# Escalation flags: Legal AI Workforce — confirm with the sales rep that LAW delivery has launched and capacity is available · AI Workforce Pro tier not named on the call, 20 seats set from team size (20 on payroll incl. offshore; India staffer may leave) — confirm seat count · Ji Song's "$500 a month" (00:25:11) is garbled — revenue stays $5M/year (June, 00:08:21) · Research gaps: PageSpeed, Google profile, ads and local pack not observed · No review count or rating on the deck
+# Escalation flags: Legal AI Workforce — confirm with the sales rep that LAW delivery has launched and capacity is available · AI Workforce Pro tier not named on the call, 20 seats set from team size (20 on payroll incl. offshore; India staffer may leave) — confirm seat count · Fractional CTO Level 2 added at the seller's request, not discussed on the call · Ji Song's "$500 a month" (00:25:11) is garbled — revenue stays $5M/year (June, 00:08:21) · Research gaps: PageSpeed, Google profile, ads and local pack not observed · No review count or rating on the deck
 
 # Report metadata
 FIRM_NAME      = "June Lee Law Group"
@@ -150,10 +150,10 @@ PLAN = [
      "metric": "Cases per person", "target": None, "baseline": None},
 ]
 
-PLAN_NOTE = "Access for 20 users · weekly AI Implementation Session · 5M usage credits + 5M bonus credits"
+PLAN_NOTE = "20 users · weekly AI session · 2 monthly fCTO sessions · 2 automations a month"
 
 # ── Slide 4 — The Recommended Strategy ────────────────────────────
-STRATEGY_TITLE = "One Strategy: AI for Your Team"
+STRATEGY_TITLE = "AI for Your Team, Led for You"
 
 STRATEGY = [
     {"product": "AI Workforce Pro", "title": "AI Workforce", "channels": "AI workspace · Weekly implementation",
@@ -161,6 +161,11 @@ STRATEGY = [
                       "Weekly AI Implementation Session",
                       "5M usage credits plus 5M bonus credits"],
      "why": "Takes manual work off a team that is hard to grow, so cases can keep moving while you hire."},
+    {"product": "Fractional CTO Level 2", "title": "Fractional CTO", "channels": "Monthly sessions · Custom automations",
+     "deliverables": ["Two monthly 1:1 sessions with your Fractional CTO",
+                      "Up to 4 skills set up from the skills library",
+                      "Up to 2 custom automations a month"],
+     "why": "Someone else leads the AI rollout, so you are not managing it while you hire and lead a bigger team."},
 ]
 
 # ── Seller prep (never in the deck) ───────────────────────────────
@@ -168,18 +173,18 @@ SELLER_NOTES = {
     "priorities": "The KPI is the hiring plan June gave (a couple of paralegals and an attorney); AI Workforce Pro is positioned as easing it, not replacing hires. Ask: hours a week lost to manual tasks, how many paralegals AI could cover, and attorney headcount after the recent departure. June asked to speak to an immigration-firm client (00:44:10) — confirm one is available before the next call. Quotes: the key-person line (00:47:08) names a staff member, so it is not on the deck.",
     "diagnosis": "No targets on this slide: the call gave no case-volume or hours figure. The $6M goal comes from Ji Song's 'Six so is our goal' (00:25:32), a transcript read — confirm before using it. A fourth cause, no system for managing a new team (00:46:23), is left off because no coaching product is in the package; it is Phase 2 on the roadmap. Raise it and ask about interest and budget.",
     "plan": "The workload view and stalled-case alerts come from the rep's demo, so confirm scope with delivery before promising them. INS Zoom is not mentioned: confirm it has an open API (rep said 'I'd have to check', 00:32:55) before offering an integration. Parley is the firm's own AI drafting tool: ask how it should fit.",
-    "strategy": "The call named AI Workforce Pro without a tier; 20 seats follows the 20 on payroll, which includes offshore staff and one person who may leave. Confirm the seat count. Recruiting Korean-speaking paralegals and an attorney was raised (00:26:49, 00:47:25) but is not a priced product here — scope it separately.",
-    "investment": "One bundle-eligible product, so it is charged at its AI Workforce Pro price with no bundle savings and no stand-alone price to compare. No ad spend: June said she can get cases anytime and marketing was not discussed. Ask whether any marketing is wanted.",
-    "roadmap": "Phase 2 (Managed Operations) comes from June's 'I have not been an employer' (00:46:23) and wanting staff to stay (00:46:46); no tier was named, so confirm. FCFO and bookkeeping are left off because the firm already has a fractional CFO, CPA and bookkeeper. Phase 3 (Fractional CTO) is direction only — it is scoped and priced if and when the firm gets there.",
+    "strategy": "Fractional CTO Level 2 was added at the seller's request, not raised by June; tie it to her not having time to lead a rollout while hiring. The call named AI Workforce Pro without a tier; 20 seats follows the 20 on payroll, which includes offshore staff and one person who may leave. Confirm the seat count. Recruiting Korean-speaking paralegals and an attorney was raised (00:26:49, 00:47:25) but is not a priced product here — scope it separately.",
+    "investment": "AI Workforce Pro plus Fractional CTO Level 2 are priced together at the bundled price, which saves $800 a month against list. Fractional CTO Level 2 was not discussed on the call (added by the seller), so be ready to explain why a Fractional CTO fits. No ad spend: June said she can get cases anytime and marketing was not discussed. Ask whether any marketing is wanted.",
+    "roadmap": "Phase 2 (Managed Operations) comes from June's 'I have not been an employer' (00:46:23) and wanting staff to stay (00:46:46); no tier was named, so confirm. FCFO and bookkeeping are left off because the firm already has a fractional CFO, CPA and bookkeeper. Phase 3 (Attorney Assistant) is direction only, tied to the intake pillar (24-hour response policy, manual documents) — fit is unconfirmed, so confirm qualification before scoping. Fractional CTO Level 2 was added to Phase 1 at the seller's request, so it is not on the roadmap again.",
 }
 
 # ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
-    "AI Workforce Pro": "Platform access · Weekly AI Implementation Session · 10M credits",
+    "AI Workforce Pro + Fractional CTO Level 2": "AI for 20 users · 2 monthly fCTO sessions · 2 automations a month",
 }
 
 PRODUCT_DETAILS = {
-    "AI Workforce Pro": "Access to AI Workforce Pro for 20 users · Weekly AI Implementation Session · 5M usage credits + 5M bonus credits · Yearly contract",
+    "AI Workforce Pro + Fractional CTO Level 2": "Access to AI Workforce Pro for 20 users · Weekly AI Implementation Session · 5M usage credits + 5M bonus credits · Two monthly 1:1 sessions with your fCTO · Up to 4 extra 1-hour sessions (optional) · Up to 4 skills set up from the skills library · Up to 2 custom automations a month · Training videos on skills and automations · Automation report on skills and automations · Yearly contract",
 }
 
 AD_SPEND_WHY = None
@@ -192,9 +197,9 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["AI Workforce Pro"],
+     "products": ["AI Workforce Pro + Fractional CTO Level 2"],
      "items": ["AI Workforce Pro for your whole team",
-               "Weekly session to pick what to automate next",
+               "A Fractional CTO leading your AI rollout",
                "Manual steps come off your paralegals first"],
      "unlocks": "A team with room for more cases and no overtime — one step toward your 50-50."},
     {"phase": "Operational Scale", "when": "Once new hires are in and you lead a bigger team",
@@ -204,11 +209,10 @@ ROADMAP = [
                "Meeting rhythms and scorecards for the team"],
      "unlocks": "A team that is led well and wants to stay, so the firm runs without you in every decision."},
     {"phase": "Optimize", "when": "Once the team uses AI daily and wants it led for them",
-     "products": ["Fractional CTO"],
-     "items": ["A Fractional CTO leading your AI rollout",
-               "Custom automations built around your cases",
-               "Monthly sessions with your Fractional CTO"],
-     "unlocks": "AI work that is led for you, so you can stay out of the weeds and enjoy more time away."},
+     "products": ["Attorney Assistant"],
+     "items": ["An AI intake agent that answers new inquiries",
+               "Coverage when your team is offline"],
+     "unlocks": "Every inquiry gets a fast answer without pulling your people off cases, so the firm needs you less."},
 ]
 
 # ── ProfitOS slides (ignored: no Fractional CFO or Bookkeeping in the package) ──
