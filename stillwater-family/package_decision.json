@@ -38,11 +38,11 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
-  "marketing_price_retail": 5697,
-  "marketing_savings": 700,
+  "marketing_tier": "Essentials",
+  "marketing_name": "Full Service Marketing — Essentials",
+  "marketing_price_bundled": 3497,
+  "marketing_price_retail": 3797,
+  "marketing_savings": 300,
   "coaching_name": "Managed Operations Tier 1",
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
@@ -52,18 +52,19 @@
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 8294,
-  "total_savings": 900,
+  "total_bundled": 6794,
+  "total_savings": 500,
   "ad_spend_conservative": 6700,
   "ad_spend_aggressive": 6700,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $500,000 goal × 20% ÷ 12 × 1.15 geo − $4,997 fee = $4,586 → reverse math: 13.9 cases/mo ÷ 80% close × $83 benchmark blended CPL = $1,438"
+    "aggressive_basis": "20% rule: $500,000 goal × 20% ÷ 12 × 1.15 geo − $3,497 fee = $6,086 → reverse math: 13.9 cases/mo ÷ 80% close × $83 benchmark blended CPL = $1,438"
   },
   "selection_notes": [
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "Revenue under $300K: Managed Operations Tier 1 selected — approval and scoping required.",
-    "Total at conservative ad spend ($14,994/mo) is over the 35% cap ($7,292/mo on $250,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($14,994/mo) is over the 35% cap ($7,292/mo on $250,000 revenue) — review with sales rep.",
+    "Seller override: switched marketing to Full Service Marketing — Essentials per Slack request on 2026-12-09 (Managed Operations Tier 1 unchanged)."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -71,23 +72,23 @@
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
-      "amount": 1850,
+      "product": "Full Service Marketing — Essentials",
+      "label": "Video Ads Express Bootcamp",
+      "amount": 497,
       "waivable": true,
       "waived": false,
-      "charged": 1850
+      "charged": 497
     }
   ],
-  "setup_total": 1850,
+  "setup_total": 497,
   "investment": {
     "version": 1,
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
+        "name": "Full Service Marketing — Essentials",
+        "charged": 3497,
+        "standalone": 3797
       },
       {
         "category": "coaching",
@@ -96,22 +97,22 @@
         "standalone": 3497
       }
     ],
-    "monthly_total": 8294,
-    "list_total": 9194,
-    "total_savings": 900,
+    "monthly_total": 6794,
+    "list_total": 7294,
+    "total_savings": 500,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
+        "product": "Full Service Marketing — Essentials",
+        "label": "Video Ads Express Bootcamp",
+        "amount": 497,
+        "charged": 497,
         "waived": false
       }
     ],
-    "setup_total": 1850,
-    "year_one_total": 101378,
-    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 497,
+    "year_one_total": 82025,
+    "year_one_basis": "12 × $6,794/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -130,11 +131,11 @@
       "conservative": 6700,
       "aggressive": 6700,
       "current_stated": 800,
-      "cap": 25000,
+      "cap": 7500,
       "overage": null,
       "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
       "aggressive_steps": [
-        "20% rule: $500,000 goal × 20% ÷ 12 × 1.15 geo − $4,997 fee = $4,586",
+        "20% rule: $500,000 goal × 20% ÷ 12 × 1.15 geo − $3,497 fee = $6,086",
         "reverse math: 13.9 cases/mo ÷ 80% close × $83 benchmark blended CPL = $1,438"
       ],
       "year_one_range": [
@@ -180,8 +181,8 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
+      "management_fee": 3497,
+      "ad_spend_cap": 7500
     },
     "flags": [
       "Case value assumed ($3,000, low end of the Family Law default) — confirm the real fee per case.",
