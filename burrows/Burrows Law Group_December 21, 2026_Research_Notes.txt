@@ -1,0 +1,285 @@
+BURROWS LAW GROUP — GROWTH AUDIT RESEARCH NOTES (Pass 1)
+Prepared for: Jessica Burrows (HubSpot contact, jessica@burrowsatlaw.com; website lists her as Chief Financial & Strategy Officer / Family Relations Consultant, not an attorney) and "Adam" (on the call; surname not given — the website lists Adam Burrows, Managing Attorney, President & CEO)
+Sales Rep: Jacob Meissner (took over from Anthony Salvatori, SMB Team, on the Dec 9, 2026 call)
+Discovery / hand-off call: December 9, 2026 (40 seconds, Fathom). Proposal call: December 21, 2026, 20:00 UTC.
+Firm URL: https://burrowsatlaw.com/ (trigger URL; resolves — see STEP 1)
+Friendly name: burrows
+
+================================================================
+CALL FOCUS — READ FIRST
+================================================================
+THE RECORDED CALL CONTAINS NO DISCOVERY CONTENT. It is a 40-second hand-off: Anthony Salvatori (SMB Team) introduced
+Jacob Meissner, said he had already passed "the notes from our conversation" to him, and left. The rest is small talk
+(Jessica and Adam dressed up for what they thought was a formal meeting). Jacob's own discovery conversation is NOT in the
+recording. Nothing about the firm's revenue, case value, close rate, lead sources, ads, goals, pain points, budget or
+products discussed was said on the recording.
+Anthony's earlier conversation with the firm (the "notes" passed to Jacob) is not in this repo or in the materials given to
+Pass 1. Every call-derived field below is "not stated" for that reason — not because the firm said "no".
+Consequence: STEP 9 "Primary engagement" is "not stated", so select-package.mjs will recommend no package until the seller
+says what the call was about. Pass 2 must not default to a marketing pitch. Seller: please add Anthony's notes / the
+real discovery details before the deck is built (see "Seller should confirm" in STEP 9B).
+
+Research sources/tools: WebFetch (page text summarised by the fetch tool) and WebSearch — no rendered browser. The site sits
+behind a Cloudflare challenge (curl returned HTTP 403, cf-mitigated: challenge); WebFetch did return page text. Items marked
+"not observed" could not be seen through those tools.
+
+================================================================
+STEP 1 — WEBSITE RESEARCH
+================================================================
+- Website URL confirmed live: yes (https://burrowsatlaw.com/ and https://www.burrowsatlaw.com/ pages fetched 2026-12-09)
+- Last redesign date or estimated age: not observed. Blog posts dated Sept–Oct 2026 and 2024–2026 awards listed, so the site is
+  maintained. Footer copyright year: not observed (not visible in fetched text).
+- Mobile responsive: not observed visually (the fetch tool cannot render a viewport; form structure suggests a responsive build)
+- Homepage headline: "We Know When to Listen. We Know When to Lead." (Google title tag in search results reads
+  "Denton Family Law Attorney")
+- CTA above fold: yes — "Contact Us" button (links to contact page) and phone link (972) 236-7798
+- Contact form location: on the homepage; fields = name, phone, email, new/existing client, inquiry details, captcha
+  (above/below fold: not observed)
+- Live chat present: not observed
+- Attorney bio present: yes — individual profile pages for each team member
+- Video present: yes — "a short clip of the team working in the office" (play/pause control)
+- Blog present: yes — latest posts October 2026, September 2026, October 2026 (exact day not observed)
+- Offices: Flower Mound — 4401 Long Prairie Rd, Suite 500, TX 75028; Frisco — 6160 Warren Parkway, Suite 100, TX 75034
+  (a Yelp snippet and a directory also mention Southlake; not confirmed on the site). Phone on site: (972) 236-7798.
+  NOTE: the trigger lists the phone as 9723046000 — different from the site number. Seller to confirm which is current.
+- Firm history: site says "100+ years of experience" collectively; founding year not stated. Dale A. Burrows is listed as
+  Founder & Of-Counsel. Directory snippet says "over 25 years" practicing family law (aggregator, not the firm).
+- Practice areas on site: family law (divorce, child custody, modifications, property division, prenuptial/postnuptial,
+  restraining orders / domestic violence, same-sex marriage, adoption, enforcement, mediation, alimony), small business
+  formation, estate planning (wills, trusts, probate, asset protection, special needs, trust/estate litigation).
+- Geo landing pages (site map): Flower Mound, Frisco (most extensive), Lewisville, Argyle, Plano, McKinney, Southlake,
+  Little Elm (main page only), Prosper (divorce only). No Denton or Dallas city page seen in the site map, though the
+  homepage title tag says "Denton Family Law Attorney." No Spanish-language pages in the site map.
+- Team page (12 listed): Adam Burrows (Managing Attorney, President & CEO); Dr. Jessica Burrows PhD LPC CFLE (Chief Financial &
+  Strategy Officer | Family Relations Consultant); Daniel Dower (Senior Associate Attorney); Jennifer Hicks (Senior Attorney);
+  Hollie Ritchie (Associate Attorney); Vanita Aphan-Kirkland (Senior Attorney); Melissa Ruden (Board Certified Paralegal);
+  Madison Duehr (Senior Paralegal); Sara Brandt (Senior Paralegal); Christian Mathis (Firm Administrator & Intake Specialist);
+  Dale A. Burrows (Founder & Of-Counsel); Hope Henegar (Legal Intern). Count: 5 attorneys (Adam, Daniel, Jennifer, Hollie,
+  Vanita), 1 of-counsel, 1 non-attorney consultant, 3 paralegals, 1 administrator/intake, 1 intern = 12. A client review names staff (Brielle, Lily) who are not on the team page.
+- Awards on site: Super Lawyers (multiple years), Best Lawyers, Best of Denton County, Top 10 Law Firm 2025, Dallas Leaders.
+- Positioning on site: "multidisciplinary perspective" combining legal work with family-life education, financial guidance,
+  psychology and family systems.
+
+PageSpeed mobile score: NOT OBTAINED. Tried: Google PageSpeed Insights API via curl, mobile and desktop strategies. Both returned
+  HTTP 429 "Quota exceeded … Queries per day". Direct curl of the site is blocked by Cloudflare (HTTP 403 challenge). No estimate
+  recorded.
+PageSpeed desktop score: NOT OBTAINED (same cause).
+→ Seller should run pagespeed.web.dev manually if a score is wanted.
+
+================================================================
+STEP 2 — GOOGLE BUSINESS PROFILE
+================================================================
+Google Maps could not be rendered by the tools. Figures come from the TrustAnalytica aggregator, which states it is built
+from Google Maps data (page updated Oct 8, 2026).
+- GBP found: yes — Flower Mound (4401 Long Prairie Rd) and a separate Frisco listing appear in aggregator rankings.
+  Southlake GBP: not observed.
+- Star rating, Flower Mound: 4.8 [UNCONFIRMED — sourced from TrustAnalytica (a web-search snippet and the page itself), not independently confirmed via Google]
+- Total review count, Flower Mound: 188 [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google]. The same page says 176 of the reviews are Google ones [UNCONFIRMED — TrustAnalytica].
+- Star rating, Frisco: 5.0 [UNCONFIRMED — sourced from TrustAnalytica Frisco ranking (updated Nov 23, 2026), not confirmed via Google]
+- Total review count, Frisco: 28 [UNCONFIRMED — sourced from TrustAnalytica, not confirmed via Google]
+- Most recent review date: not observed (the aggregator shows "just now" — unreliable, not recorded as a date)
+- Primary category: not read off the listing. Aggregator lists "Divorce Attorney / Family Law"; Yelp lists "Divorce & Family Law".
+- Photos active: not observed on GBP (aggregator page shows 5 photos — not a GBP observation)
+- Posts active: not observed
+- Review sentiment (aggregator excerpt, not Google-confirmed): mostly praise for responsiveness and communication; one negative
+  review cited cost ("over $40,000 in legal fees in two months") and a reactive strategy. Not for client-facing use.
+
+================================================================
+STEP 3 — LOCAL 3-PACK SEARCHES
+================================================================
+LIMITATION: no rendered Google 3-pack was available. I used TrustAnalytica local-ranking pages (aggregator, "built from Google
+Maps"). Every review count below is UNCONFIRMED. The "minimum 3 searches per practice area" was NOT met — gap listed in
+STEP 9B. Estate planning has a Flower Mound page on TrustAnalytica that returned no ranked list (tried once).
+
+Practice Area 1: Family law / divorce (the firm's core area)
+- Search "divorce attorney Flower Mound TX" (TrustAnalytica, updated Oct 8, 2026): firm appears YES — rank #1 (4.8★ / 188
+  [UNCONFIRMED — TrustAnalytica]). Next in list: Little & Logue, PLLC 4.7★ / 32 [UNCONFIRMED — TrustAnalytica]; Hayes, Berry,
+  White & Vanzant LLP 5.0★ / 21 [UNCONFIRMED — TrustAnalytica]; Peace & Associates PLLC 5.0★ / 11 [UNCONFIRMED — TrustAnalytica];
+  also ranked: Beal Law Firm 4.7★ / 171, Powell Law Offices 4.9★ / 93, Themis Legal Group 4.9★ / 71 [each UNCONFIRMED — TrustAnalytica].
+  (A web-search snippet quoted Peace & Associates at 5.0★ / 115 — conflicting with 11 above; neither confirmed.)
+- Search "divorce attorney Frisco TX" (TrustAnalytica, updated Nov 23, 2026): firm appears YES — rank #9 (5.0★ / 28
+  [UNCONFIRMED — TrustAnalytica]). Top of list: Moore Family Law, P.C. 4.8★ / 114; Coker, Robb & Cannon 4.8★ / 65; Albin Oldner Law
+  4.2★ / 66 [each UNCONFIRMED — TrustAnalytica]. Web-search snippet also named Hargrave Family Law at 4.9★ / 217+ Google reviews
+  [UNCONFIRMED — firm's own marketing text via search snippet].
+- Search "divorce attorney Denton TX" (TrustAnalytica, updated Oct 8, 2026): firm appears NOT IN TOP 10 (listed at extended
+  ranks 11 and 20 for nearby locations). Top: Coker, Robb & Cannon 4.7★ / 181; Hayes, Berry, White & Vanzant 4.7★ / 144; Navarrette
+  Family Law 4.5★ / 61 [each UNCONFIRMED — TrustAnalytica].
+- Searches by other keywords (child custody, family lawyer, etc.) and live Google pack checks: not run — tools cannot render a pack.
+
+Practice Area 2: Estate planning
+- Search "estate planning attorney Flower Mound TX": not observed — TrustAnalytica page returned no ranked list; no live pack.
+- Other estate-planning keyword searches: not run.
+
+Practice Area 3: Small business formation / business law: not searched (site mentions it; no keyword data).
+
+================================================================
+STEP 4 — COMPETITOR REVIEW COUNTS
+================================================================
+All figures from TrustAnalytica ranking pages; none confirmed via Google.
+- Competitor 1: Beal Law Firm (Flower Mound) — reviews: 171 [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google] — rating: 4.7 [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google]
+- Competitor 2: Moore Family Law, P.C. (Frisco) — reviews: 114 [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google] — rating: 4.8 [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google]
+- Competitor 3: Coker, Robb & Cannon, Family Lawyers (Denton / Frisco) — reviews: 181 in Denton, 65 in Frisco [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google] — rating: 4.7 Denton / 4.8 Frisco [UNCONFIRMED — sourced from TrustAnalytica, not independently confirmed via Google]
+Context: on these unconfirmed figures the firm's Flower Mound listing (188) has MORE reviews than every Flower Mound competitor
+listed — no Flower Mound competitor is "dominating" on reviews. The gap is in Frisco (28 vs Moore 114) and Denton (not in top 10
+vs Coker Robb & Cannon 181). Do not cite any competitor as out-reviewing the firm in Flower Mound.
+
+================================================================
+STEP 5 — DIRECTORY LISTINGS
+================================================================
+- Avvo: found — Adam Lee Burrows profile (Flower Mound, Business Lawyer) and Jennifer Snyder Hicks (family lawyer, 5.0 / 10 reviews
+  per search snippet, licensed 23 years). Other attorneys not checked.
+- Justia: not checked directly (search surfaced only Justia city lists); Burrows listing not observed.
+- FindLaw: not checked directly (city divorce list surfaced; Burrows listing not observed).
+- Yelp: found — 2.6★ from 5 reviews (search snippet, Feb–Apr 2026 versions of the page; Yelp page itself returned HTTP 403). Not a Google figure.
+- Super Lawyers: awards claimed on firm site (multiple years); listing not opened.
+- State Bar of Texas: Adam Lee Burrows profile found. Frisco Chamber of Commerce member listing found.
+- Facebook page exists (facebook.com/burrowslawgroup); not opened.
+- Aggregators listing the firm: TrustAnalytica, ReachAttorneys, AllUsInjuryLawyers (lists it as "Personal Injury Attorney" —
+  a category mismatch on a third-party directory; the firm is a family law firm), LegalRank.
+- NAP consistency: Flower Mound address and phone (972) 236-7798 consistent across site, Yelp snippet and directories seen. The
+  trigger/HubSpot phone (972) 304-6000 differs. Southlake office appears in a snippet but not on the site. Not fully audited.
+- Geo-targeting landing pages for surrounding cities: yes — see STEP 1 (Flower Mound, Frisco, Lewisville, Argyle, Plano, McKinney,
+  Southlake, Little Elm, Prosper). None seen for Denton or Dallas.
+
+================================================================
+STEP 6 — GOOGLE ADS
+================================================================
+Tools cannot render Google results pages with ad slots. NOT OBSERVED for any search below; this is a tooling limit, not evidence.
+Practice Area 1: Family law / divorce
+- Firm ads observed: not observed (could not render live SERPs; the firm may or may not be running search ads)
+- Named local competitors running ads: not observed
+Practice Area 2: Estate planning
+- Firm ads observed: not observed
+- Named local competitors running ads: not observed
+→ Seller should run "divorce lawyer Flower Mound", "divorce lawyer Frisco" and "estate planning attorney Flower Mound" live.
+
+================================================================
+STEP 7 — LOCAL SERVICE ADS
+================================================================
+- Firm appears in LSA: not observed (family law is not a common LSA category; could not render results)
+- Google Screened: not observed
+- LSA review count: not observed
+- Named local competitors in LSA: not observed
+
+================================================================
+STEP 8 — META ADS
+================================================================
+- Facebook Ad Library search for "Burrows Law Group": NOT OBSERVED — the Ad Library returned HTTP 403 to the fetch tool.
+- Firm has active ads: not observed (could not load the library)
+- Named local competitor 1 / 2 ads: not observed
+→ Seller should check https://www.facebook.com/ads/library/ for the firm and for Moore Family Law, Beal Law Firm.
+
+================================================================
+STEP 9 — TRANSCRIPT EXTRACTION
+================================================================
+Transcript source: full verbatim Fathom transcript (summary used only as overview). The full transcript is a 27-line, 40-second
+hand-off with no discovery content, so almost every field below is "not stated".
+Speaker-tag note: the first three lines (00:00:00–00:00:04, "he's going to run the rest of the meeting… I've already passed the
+notes from our conversation to him… he's well aware of your situation") are tagged Jessica Burrows, but their content is the
+SMB Team rep (Anthony Salvatori) handing off — [speaker tag says Jessica Burrows — read as Anthony Salvatori]. Not used as a
+client quote.
+
+- Practice areas confirmed: not stated on the call. (Website: family law / divorce / custody; estate planning; small business formation.)
+- Current lead sources: not stated
+- Ads ever run: not stated
+- Firm identity check: matches (trigger "Burrows Law Group", website and call participants "Jessica Burrows" / "Adam" are consistent; the call never names the firm)
+- Team size: not stated on the call. Website lists 12 (5 attorneys incl. managing attorney, 1 of-counsel/founder, 1 non-attorney consultant, 3 paralegals, 1 administrator/intake, 1 intern).
+- Team size (total headcount): 12
+- Annual revenue (gross / case value): not stated
+- Annual revenue (net / take-home / collected): not stated
+- Revenue (annual, best estimate): not stated
+- Fee structure: not stated
+- Revenue goal: not stated (default rule is 2x current revenue, but current revenue is also unknown)
+- Average case value: not stated
+- Current close rate: not stated — default to 15%
+- Number of locations: 2 per website (Flower Mound, Frisco); not stated on the call
+- Spanish campaign needed: not stated (no Spanish pages on the site)
+- Dominant buying motive: none on the call (see STEP 9B). No inference attempted — nothing in the recording speaks to it.
+- Any profitability claims made by prospect: none stated
+- Any claims about case types or practice areas: none stated
+- Stated call focus / product interest: not stated. The recording is a hand-off only; the discovery content is in Anthony's earlier
+  notes and Jacob's conversation, neither of which was provided. Do NOT default to "standard marketing/growth discovery."
+- Primary engagement: not stated
+- Products discussed on call: none
+- Lead-gen gap stated: not stated
+- Existing marketing/SEO/ad vendor engagements: none stated
+- Budget constraints stated: none stated
+- Bookkeeping volume: not stated
+- Financial goals stated (for the ProfitOS slides): none stated
+
+Investment inputs (client-stated only):
+- Ad spend practice area: Family Law — chosen from the website (core practice), NOT stated on the call
+- Geo market tier: Tier 1 (Dallas–Fort Worth metro; Flower Mound/Frisco are DFW suburbs — Dallas is Tier 1 in audit-write.md)
+- Market competitiveness: Medium — from STEP 3–4 aggregator data only (many ranked family-law firms with 20–200 reviews; ads not observed)
+- Current monthly ad spend (stated): not stated
+- Current cost per signed case (stated): not stated
+- Current cost per lead (stated): not stated
+- Average case value (stated, one figure): not stated
+- Close rate (stated): not stated
+- Referral share of cases (stated): not stated
+- Revenue goal (annual, one figure): not stated
+- Maximum monthly ad budget (stated): not stated
+
+Key prospect quotes: none usable. The only prospect-side lines on the call are small talk:
+- Jessica Burrows (00:00:08–00:00:12) "You didn't tell me how casual we could be. Adam and I were in our sweatpants and we went and showered and I straightened my hair and did my makeup." — small talk
+- Jessica Burrows (00:00:24) "This is what I'm used to." — small talk
+Neither is a quote about the firm's problems or goals and neither should be used in the deck.
+
+================================================================
+STEP 9B — KPI AND DIAGNOSIS (feeds deck slides 1–3)
+================================================================
+KPI AND DIAGNOSIS (STEP 9B)
+Product focus this supports: not determinable — Primary engagement "not stated"; no products discussed on the recording.
+Headline KPI: none — no figure was said on the call by the client or the seller
+  KPI status: none usable — no qualitative pain point either; the recording has no discovery content
+  Why this KPI: n/a
+Supporting figures (0–3): none
+Client-stated goal for this KPI: none stated
+KPI quotes (2–4, verbatim, client only): none on the call
+Client's why (verbatim, client only): none on the call
+Cost of inaction (verbatim, client only): none on the call
+Legacy Staircase discussed: no
+Diagnosis (3–4 causes, biggest first): none supportable. Every cause needs a call figure or a measured research observation;
+  the call has none, PageSpeed was not obtained, and the ads / GBP / review items are UNCONFIRMED or NOT OBSERVED, which the rules
+  bar from the diagnosis. No cause is invented.
+  Research context the seller may use as questions (NOT evidence, NOT for the deck): Frisco listing has far fewer reviews than the
+  Flower Mound listing and than Frisco competitors (aggregator data); no Denton city page though the homepage title targets Denton;
+  Yelp shows a low rating from few reviews (snippet only).
+Plan inputs:
+  - Fractional CTO / AI Workforce Pro: none stated
+  - Managed Operations: none stated
+  - FCFO / bookkeeping: none stated
+Alternate KPI (if the seller changes the package): none
+Seller should confirm on the next call:
+  1. What the call and the proposal are about — marketing, Managed Operations / coaching, AI, FCFO / bookkeeping. Add Anthony Salvatori's notes from the earlier conversation to the trigger, or re-run Pass 1 once they are available.
+  2. Annual revenue (gross and net), fee structure (hourly / flat / retainer), average matter value, close rate, referral share of new clients.
+  3. Where new clients come from today, and any current or past ads / SEO vendor (and monthly spend, cost per lead / signed client).
+  4. Revenue goal, and what the owners want the firm to give them personally (time, sale, retirement) — the DBM.
+  5. Who the decision maker is: Adam Burrows (Managing Attorney / CEO) and/or Jessica Burrows (Chief Financial & Strategy Officer); confirm Adam's surname and role.
+  6. Which phone number is current: (972) 236-7798 (website) vs 972-304-6000 (HubSpot).
+  7. Whether a Southlake office exists (snippet mentions it; site lists only Flower Mound and Frisco). Confirm headcount (website lists 12; a review names staff not on the page).
+  8. Run live: PageSpeed (mobile + desktop); Google Maps review counts for the Flower Mound and Frisco listings; local 3-pack for "divorce lawyer Flower Mound / Frisco / Denton" and an estate-planning search; Google Ads and LSA presence; Meta Ad Library (firm, Moore Family Law, Beal Law Firm).
+
+================================================================
+STEP 10 — COMPETITIVE URGENCY SCORE
+================================================================
+Score: 4 / 10 — low confidence. Basis is only aggregator-ranking data (UNCONFIRMED) because ads, LSA and PageSpeed could not be observed.
+- In Flower Mound the firm leads the aggregator ranking (#1) with more reviews than any listed competitor; in Frisco it ranks #9, and in Denton it is outside the top 10.
+- Named local competitor threats:
+  1. Moore Family Law, P.C. (Frisco) — 4.8★ / 114 reviews [UNCONFIRMED — TrustAnalytica], ranked #1 in Frisco against the firm's #9 (28 reviews).
+  2. Coker, Robb & Cannon, Family Lawyers (Denton / Frisco) — 181 reviews in Denton [UNCONFIRMED — TrustAnalytica], #1 in Denton; also #2 in Frisco.
+  3. Beal Law Firm (Flower Mound) — 171 reviews [UNCONFIRMED — TrustAnalytica], the closest review count to the firm's Flower Mound listing.
+Dynamic sentence (4–6): "A score of 4 means competitors have meaningful advantages in one or more areas and are pulling ahead. You are not invisible yet — but the window to close the gap is narrowing. Every month without action is a month they extend their lead."
+Caveat for Pass 2: this score rests on unconfirmed aggregator numbers; do not print specific competitor review counts in the client deck.
+
+================================================================
+PASS 2 VERIFICATION CHECKLIST (completed)
+================================================================
+- Every review count and rating carries a verification-method tag: yes — all UNCONFIRMED (TrustAnalytica); none confirmed via Google.
+- No competitor is cited as out-reviewing the firm in Flower Mound: confirmed.
+- No section says the firm is not running ads: confirmed ("not observed" only).
+- PageSpeed: NOT OBTAINED (API quota 429; no estimate).
+- DBM, revenue goal, close rate default, average case value, call focus: recorded as "none on the call" / "not stated" with the reason.
+- Machine-read lines: Primary engagement "not stated"; Products discussed "none"; Lead-gen gap "not stated"; Revenue "not stated"; Team size (total headcount) 12 (website count).
+- Investment inputs: all "not stated" except practice area (website), geo tier and competitiveness (research) — labelled as such.
+- Nothing fabricated: everything not found is written as "not found/not observed" and listed for the seller in STEP 9B.
