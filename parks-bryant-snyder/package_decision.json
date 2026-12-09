@@ -34,30 +34,31 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Dominate",
-  "marketing_name": "Full Service Marketing — Dominate",
-  "marketing_price_bundled": 10497,
-  "marketing_price_retail": 12497,
-  "marketing_savings": 2000,
-  "coaching_name": "Managed Operations Tier 2",
-  "coaching_price_bundled": 5497,
-  "coaching_price_retail": 5997,
-  "coaching_savings": 500,
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
   "law_tier": null,
   "law_name": null,
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 15994,
-  "total_savings": 2500,
+  "total_bundled": 8294,
+  "total_savings": 900,
   "ad_spend_conservative": 6700,
-  "ad_spend_aggressive": 37500,
+  "ad_spend_aggressive": 25000,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $2,500,000 goal × 20% ÷ 12 × 1.15 geo − $10,497 fee = $37,420 → reverse math: 52.1 cases/mo ÷ 80% close × $83 benchmark blended CPL = $5,394"
+    "aggressive_basis": "20% rule: $2,500,000 goal × 20% ÷ 12 × 1.15 geo − $4,997 fee = $42,920 → reverse math: 52.1 cases/mo ÷ 80% close × $83 benchmark blended CPL = $5,394 → capped at the $25,000 the package manages"
   },
   "selection_notes": [
-    "Revenue $2M+: Dominate tier."
+    "Revenue $2M+: Dominate tier.",
+    "Seller override: switched to Full Service Marketing — Starter + Managed Operations Tier 1 per Slack request on 2026-12-09."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -65,7 +66,7 @@
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Dominate",
+      "product": "Full Service Marketing — Starter",
       "label": "AI Avatar setup",
       "amount": 1850,
       "waivable": true,
@@ -79,24 +80,24 @@
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Dominate",
-        "charged": 10497,
-        "standalone": 12497
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
       },
       {
         "category": "coaching",
-        "name": "Managed Operations Tier 2",
-        "charged": 5497,
-        "standalone": 5997
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
       }
     ],
-    "monthly_total": 15994,
-    "list_total": 18494,
-    "total_savings": 2500,
+    "monthly_total": 8294,
+    "list_total": 9194,
+    "total_savings": 900,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Dominate",
+        "product": "Full Service Marketing — Starter",
         "label": "AI Avatar setup",
         "amount": 1850,
         "charged": 1850,
@@ -104,8 +105,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 193778,
-    "year_one_basis": "12 × $15,994/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 101378,
+    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -122,18 +123,19 @@
         }
       ],
       "conservative": 6700,
-      "aggressive": 37500,
+      "aggressive": 25000,
       "current_stated": null,
-      "cap": 100000,
+      "cap": 25000,
       "overage": null,
       "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
       "aggressive_steps": [
-        "20% rule: $2,500,000 goal × 20% ÷ 12 × 1.15 geo − $10,497 fee = $37,420",
-        "reverse math: 52.1 cases/mo ÷ 80% close × $83 benchmark blended CPL = $5,394"
+        "20% rule: $2,500,000 goal × 20% ÷ 12 × 1.15 geo − $4,997 fee = $42,920",
+        "reverse math: 52.1 cases/mo ÷ 80% close × $83 benchmark blended CPL = $5,394",
+        "capped at the $25,000 the package manages"
       ],
       "year_one_range": [
         80400,
-        450000
+        300000
       ],
       "seller_set": false,
       "computed": null,
@@ -174,11 +176,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 10497,
-      "ad_spend_cap": 100000
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
     },
     "flags": [
-      "Ad spend over $25K — scoping approval required.",
+      "Goal-based ad spend ($42,920) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
       "Return table held off the deck: it projects 38.6× (above the 20× ceiling) from a $4,000 average case (stated) × 80% close rate. Confirm the average fee and close rate, then reply \"confirm the 38.6× return\" to show it, or correct the inputs."
     ],
     "alerts": [
@@ -204,10 +206,10 @@
         },
         {
           "label": "Aggressive",
-          "ad_spend": 37500,
-          "leads": 452.6,
-          "cases": 362.1,
-          "revenue": 1448400,
+          "ad_spend": 25000,
+          "leads": 301.8,
+          "cases": 241.4,
+          "revenue": 965600,
           "return_multiple": 38.6
         }
       ],
