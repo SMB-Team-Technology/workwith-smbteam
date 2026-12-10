@@ -39,12 +39,12 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
-  "marketing_price_retail": 5697,
-  "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 1",
+  "marketing_tier": "Essentials",
+  "marketing_name": "Full Service Marketing — Essentials",
+  "marketing_price_bundled": 3797,
+  "marketing_price_retail": 3797,
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
   "coaching_savings": 200,
@@ -53,67 +53,63 @@
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 8294,
-  "total_savings": 900,
+  "total_bundled": 3797,
+  "total_savings": null,
   "ad_spend_conservative": 6200,
-  "ad_spend_aggressive": 25000,
+  "ad_spend_aggressive": 7500,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-    "aggressive_basis": "20% rule: $1,600,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $35,003 → reverse math: not possible (no case value) → capped at the $25,000 the package manages"
+    "aggressive_basis": "20% rule: $1,600,000 goal × 20% ÷ 12 × 1.5 geo − $3,797 fee = $36,203 → reverse math: not possible (no case value) → capped at the $7,500 the package manages"
   },
   "selection_notes": [
     "Contingency-fee practice with only gross revenue stated ($450,000) — no net/collected figure found. Using gross as fallback, but confidence downgraded: confirm actual collected revenue with sales rep before finalizing tier.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "Managed Operations Tier 1 selected (revenue under $500K).",
-    "Total at conservative ad spend ($14,494/mo) is over the 35% cap ($13,125/mo on $450,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($14,494/mo) is over the 35% cap ($13,125/mo on $450,000 revenue) — review with sales rep.",
+    "Seller override: switched to Full Service Marketing — Essentials and removed Managed Operations per Slack request on 2026-12-10. Note: Essentials normally needs a single practice area and no PI without approval.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
-      "amount": 1850,
+      "product": "Full Service Marketing — Essentials",
+      "label": "Video Ads Express Bootcamp",
+      "amount": 497,
       "waivable": true,
       "waived": false,
-      "charged": 1850
+      "charged": 497
     }
   ],
-  "setup_total": 1850,
+  "setup_total": 497,
   "investment": {
     "version": 1,
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
-      },
-      {
-        "category": "coaching",
-        "name": "Managed Operations Tier 1",
-        "charged": 3297,
-        "standalone": 3497
+        "name": "Full Service Marketing — Essentials",
+        "charged": 3797,
+        "standalone": 3797
       }
     ],
-    "monthly_total": 8294,
-    "list_total": 9194,
-    "total_savings": 900,
-    "pricing_mode": "bundled",
+    "monthly_total": 3797,
+    "list_total": 3797,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
+        "product": "Full Service Marketing — Essentials",
+        "label": "Video Ads Express Bootcamp",
+        "amount": 497,
+        "charged": 497,
         "waived": false
       }
     ],
-    "setup_total": 1850,
-    "year_one_total": 101378,
-    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 497,
+    "year_one_total": 46061,
+    "year_one_basis": "12 × $3,797/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -130,19 +126,19 @@
         }
       ],
       "conservative": 6200,
-      "aggressive": 25000,
+      "aggressive": 7500,
       "current_stated": null,
-      "cap": 25000,
+      "cap": 7500,
       "overage": null,
       "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
       "aggressive_steps": [
-        "20% rule: $1,600,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $35,003",
+        "20% rule: $1,600,000 goal × 20% ÷ 12 × 1.5 geo − $3,797 fee = $36,203",
         "reverse math: not possible (no case value)",
-        "capped at the $25,000 the package manages"
+        "capped at the $7,500 the package manages"
       ],
       "year_one_range": [
         74400,
-        300000
+        90000
       ],
       "seller_set": false,
       "computed": null,
@@ -183,11 +179,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
+      "management_fee": 3797,
+      "ad_spend_cap": 7500
     },
     "flags": [
-      "Goal-based ad spend ($35,003) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Goal-based ad spend ($36,203) is above the $7,500 cap for Full Service Marketing — Essentials — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
       "No cost data for Other (no stated cost per case or lead, no CPL benchmark) — return projection left out."
     ],
     "alerts": []
