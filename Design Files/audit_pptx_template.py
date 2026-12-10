@@ -302,30 +302,36 @@ PROFITOS_WHY = None                                                   # FILL or 
 # ── Color palette ─────────────────────────────────────────────────
 def rgb(h): return RGBColor(int(h[0:2],16), int(h[2:4],16), int(h[4:6],16))
 
-# SMB Team brand colors (see brand book): Deep Wood Blue, Ocean Blue, Lime Green.
-NAVY        = rgb("003A59")   # Deep Wood Blue — primary brand color
-OCEAN_BLUE  = rgb("0091C9")   # brand accent — numbers, badges, kickers
-LIME_GREEN  = rgb("69CD2B")   # brand accent — small "pop" text/labels on navy
+# SMB Team 2027 brand colors (SMB_Brand_Book_2027 / SMB_Team_Slide_Template_2027).
+# Navy leads; Sage is the one accent (Sage Dark on light, Sage on Navy);
+# body text is Black, captions Navy Mid. The variable names are kept from the
+# earlier palette so every builder below picks up the new colors unchanged.
+NAVY        = rgb("003A59")   # Navy — headlines, dark slides, primary brand color
+NAVY_RAISED = rgb("144A66")   # Navy Raised — cards and panels on Navy only
+OCEAN_BLUE  = rgb("536F2B")   # Sage Dark — accent on light: numbers, badges, eyebrows
+LIME_GREEN  = rgb("95BD7F")   # Sage — accent on Navy: eyebrows, key words, rules
 WHITE       = rgb("FFFFFF")
+YELLOW      = rgb("FFD100")   # Yellow — at most one CTA element per slide, Navy text
 
-BG_WASH       = rgb("F4F7F9")   # full-bleed slide background
-GREEN       = rgb("3F8F1A")     # "Target:" lines and client goals
-CORAL       = rgb("C8553D")     # the problem numbers on the diagnosis slide
+BG_WASH       = rgb("F4F7F9")   # Mist — content slide background
+GREEN       = rgb("536F2B")     # Sage Dark — "Target:" lines and client goals
+CORAL       = rgb("003A59")     # Navy — the problem numbers (big stats are Navy;
+                                # Orange/Red are reserved for warnings and errors)
 
-DARK_TEXT   = rgb("1B2A38")   # near-black body/label text on white cards
-BODY_TEXT   = rgb("4A5C6B")   # neutral gray-blue for card copy
-SLATE       = rgb("7C8D9B")   # lighter captions (sources, retail price, services line)
-FOOTER_TEXT = rgb("8FB2C6")
-RULE_GRAY   = rgb("D9E2E8")
-SOFT_BLUE   = rgb("DCEAF3")   # "why we chose it" strips
-NAVY_TEXT_SOFT = rgb("C2D8E6")  # body copy on navy
-NAVY_RULE   = rgb("2F6F94")
+DARK_TEXT   = rgb("000000")   # Black — body and label text on light surfaces
+BODY_TEXT   = rgb("000000")   # Black — card copy
+SLATE       = rgb("4D758C")   # Navy Mid — captions, sources, list prices
+FOOTER_TEXT = rgb("4D758C")   # Navy Mid — footer line on light slides
+RULE_GRAY   = rgb("E6EBEE")   # Navy Tint — hairline dividers on white cards
+SOFT_BLUE   = rgb("E6EBEE")   # Navy Tint — "why we chose it" strips, structured panels
+NAVY_TEXT_SOFT = rgb("E6EBEE")  # Navy Tint — muted text on Navy
+NAVY_RULE   = rgb("4D758C")   # Navy Mid — dividers on Navy
 
-ROI_BG      = rgb("F0FAF4")
-ROI_GREEN   = rgb("0B6B4A")
-ROI_HILIGHT = rgb("E2F3E9")
+ROI_BG      = rgb("EDF5E8")   # Sage Tint
+ROI_GREEN   = rgb("536F2B")   # Sage Dark
+ROI_HILIGHT = rgb("EDF5E8")   # Sage Tint
 
-BUNDLE_SAVINGS_TEXT = rgb("A9D68C")   # lighter green — reads as "money saved"
+BUNDLE_SAVINGS_TEXT = rgb("95BD7F")   # Sage on Navy — reads as "money saved"
 
 # The Rollout Plan slide is built but left out of the deck until real
 # onboarding content exists — flip this to True to add it back.
@@ -501,13 +507,20 @@ PAGE = {key: i + 1 for i, key in enumerate(SLIDE_ORDER)}
 TOTAL_SLIDES = len(SLIDE_ORDER)
 INVESTMENT_PAGE = PAGE["investment"]
 
-FONT = "Poppins"
+FONT = "Poppins"           # body, labels, numbers (brand primary font)
+HEAD_FONT = "Newsreader"   # slide titles and pull quotes (brand secondary font)
+# Full-color logo for light slides — copied into each firm folder next to the script.
 LOGO_PATH = os.path.join(os.path.dirname(__file__), "smb_team_logo.png")
 # This script is copied into each firm's own folder (a sibling of "Design
 # Files/" at the repo root) to run — the logo above sits right next to it
 # because it's copied too, but fonts/ is not, so it's addressed relative to
 # the repo root instead.
 FONT_DIR = os.path.join(os.path.dirname(__file__), "..", "Design Files", "fonts")
+# White logo and the Navy gear texture for the cover live in Design Files/brand,
+# addressed the same way as fonts/.
+BRAND_DIR = os.path.join(os.path.dirname(__file__), "..", "Design Files", "brand")
+LOGO_WHITE_PATH = os.path.join(BRAND_DIR, "smb_team_logo_white.png")
+COVER_TEXTURE_PATH = os.path.join(BRAND_DIR, "texture_navy_gear.jpg")
 
 # ── Core helpers ──────────────────────────────────────────────────
 
@@ -566,20 +579,23 @@ _SHRUNK = []           # (label, from_pt, to_pt) — reported just before saving
 
 
 @lru_cache(maxsize=None)
-def _font_file(bold, italic):
-    name = "Poppins-Bold.ttf" if bold else ("Poppins-Italic.ttf" if italic else "Poppins-Regular.ttf")
+def _font_file(bold, italic, font=None):
+    if font == HEAD_FONT:
+        name = "Newsreader-Italic.ttf" if italic else "Newsreader-Regular.ttf"
+    else:
+        name = "Poppins-Bold.ttf" if bold else ("Poppins-Italic.ttf" if italic else "Poppins-Regular.ttf")
     # Measured at 1000px; widths scale linearly with point size.
     return ImageFont.truetype(os.path.join(FONT_DIR, name), 1000)
 
 
-def text_width(text, size, bold=False, italic=False):
+def text_width(text, size, bold=False, italic=False, font=None):
     """Rendered width of a single line of text, in inches."""
-    return _font_file(bold, italic).getlength(text) * size / 1000 / 72
+    return _font_file(bold, italic, font).getlength(text) * size / 1000 / 72
 
 
-def line_height(size, bold=False, italic=False):
+def line_height(size, bold=False, italic=False, font=None):
     """Single-spaced line height in inches (Poppins: ascent + descent ≈ 1.4em)."""
-    ascent, descent = _font_file(bold, italic).getmetrics()
+    ascent, descent = _font_file(bold, italic, font).getmetrics()
     return (ascent + descent) * size / 1000 / 72
 
 
@@ -589,14 +605,14 @@ def baseline_offset(size, bold=False, italic=False):
     return _INSET_Y + ascent * size / 1000 / 72
 
 
-def wrap_lines(text, size, max_w, bold=False, italic=False):
+def wrap_lines(text, size, max_w, bold=False, italic=False, font=None):
     """Greedy word wrap the way PowerPoint does it. Returns the lines."""
     lines = []
     for para in str(text).split("\n"):
         cur = ""
         for word in para.split():
             trial = f"{cur} {word}" if cur else word
-            if cur and text_width(trial, size, bold, italic) > max_w:
+            if cur and text_width(trial, size, bold, italic, font) > max_w:
                 lines.append(cur)
                 cur = word
             else:
@@ -605,7 +621,8 @@ def wrap_lines(text, size, max_w, bold=False, italic=False):
     return lines
 
 
-def fit_text(text, w, h, size, bold=False, italic=False, max_lines=None, min_size=None):
+def fit_text(text, w, h, size, bold=False, italic=False, max_lines=None, min_size=None,
+             font=None):
     """Largest size <= `size` (in _FIT_STEP steps, down to `min_size`) at which
     `text` wraps inside a w x h box. Returns (size, lines), or (None, None)
     when it doesn't fit even at min_size. A box is always allowed one line
@@ -617,21 +634,21 @@ def fit_text(text, w, h, size, bold=False, italic=False, max_lines=None, min_siz
     avail_h = h - 2 * _INSET_Y
     s = size
     while s >= min_size - 1e-6:
-        lines = wrap_lines(text, s, max_w, bold, italic)
-        fits_h = max(1, int(avail_h / line_height(s, bold, italic) + 0.15))
+        lines = wrap_lines(text, s, max_w, bold, italic, font)
+        fits_h = max(1, int(avail_h / line_height(s, bold, italic, font) + 0.15))
         allowed = min(fits_h, max_lines) if max_lines else fits_h
-        if len(lines) <= allowed and all(text_width(l, s, bold, italic) <= max_w for l in lines):
+        if len(lines) <= allowed and all(text_width(l, s, bold, italic, font) <= max_w for l in lines):
             return s, lines
         s -= _FIT_STEP
     return None, None
 
 
-def _truncate_to_fit(text, w, h, size, bold, italic, max_lines):
+def _truncate_to_fit(text, w, h, size, bold, italic, max_lines, font=None):
     words = str(text).split()
     while len(words) > 1:
         words.pop()
         trial = " ".join(words).rstrip(" ,.;:-—–·") + "…"
-        if fit_text(trial, w, h, size, bold, italic, max_lines, min_size=size)[0]:
+        if fit_text(trial, w, h, size, bold, italic, max_lines, min_size=size, font=font)[0]:
             return trial
     return words[0] if words else ""
 
@@ -639,18 +656,18 @@ def _truncate_to_fit(text, w, h, size, bold, italic, max_lines):
 def add_text(slide, text, left, top, w, h, size, color, bold=False,
              align=PP_ALIGN.LEFT, italic=False, wrap=True,
              cap_chars=None, cap_label="", fit=True, max_lines=None,
-             min_size=None, anchor=None, strike=False):
+             min_size=None, anchor=None, strike=False, font=None, spacing=None):
     from pptx.util import Emu as E, Pt as P
     if cap_chars is not None:
         text = cap(text, cap_chars, label=cap_label)
     if fit and text:
-        fitted, _ = fit_text(text, w, h, size, bold, italic, max_lines, min_size)
+        fitted, _ = fit_text(text, w, h, size, bold, italic, max_lines, min_size, font)
         if fitted is None:
             # Doesn't fit even at the smallest allowed size — keep the floor
             # size and trim at a word boundary instead of spilling the box.
             floor = min_size if min_size is not None else max(6.0, round(size * 0.75 * 2) / 2)
             original = text
-            text = _truncate_to_fit(text, w, h, floor, bold, italic, max_lines)
+            text = _truncate_to_fit(text, w, h, floor, bold, italic, max_lines, font)
             _TRUNCATED.append((cap_label or original[:24], original))
             fitted = floor
         if fitted < size:
@@ -666,11 +683,13 @@ def add_text(slide, text, left, top, w, h, size, color, bold=False,
     p.alignment = align
     run = p.add_run()
     run.text = text
-    run.font.name = FONT
+    run.font.name = font or FONT
     run.font.size = P(size)
     run.font.color.rgb = color
     run.font.bold = bold
     run.font.italic = italic
+    if spacing:   # letter spacing in hundredths of a point (eyebrows only)
+        run.font._rPr.set("spc", str(int(spacing)))
     if strike:
         run.font._rPr.set("strike", "sngStrike")
     # The size above is already the measured fit — turn PowerPoint's own
@@ -680,44 +699,52 @@ def add_text(slide, text, left, top, w, h, size, color, bold=False,
 
 
 def add_title(slide, text, w):
-    """Slide title inside the 0.92in navy header. One line at 20pt, dropping
-    a half-size at a time to 15pt; if a long firm name still doesn't fit,
-    two bottom-anchored lines from 15pt down to 12pt. Never crosses the
-    header's bottom edge at 0.92in."""
-    one_line, _ = fit_text(text, w, 0.44, 20, bold=True, max_lines=1, min_size=15)
+    """Slide title: Newsreader Regular, Navy, in the 0.92in header zone under
+    the eyebrow. One line at 24pt, dropping a half-size at a time to 18pt; if
+    a long firm name still doesn't fit, two bottom-anchored lines from 18pt
+    down to 14pt. Never crosses the header zone's bottom edge at 0.92in."""
+    one_line, _ = fit_text(text, w, 0.50, 24, max_lines=1, min_size=18, font=HEAD_FONT)
     if one_line:
-        add_text(slide, text, 0.32, 0.42, w, 0.44, one_line, WHITE, bold=True,
-                 fit=False, anchor=MSO_ANCHOR.MIDDLE)
+        add_text(slide, text, 0.32, 0.38, w, 0.50, one_line, NAVY, fit=False,
+                 anchor=MSO_ANCHOR.MIDDLE, font=HEAD_FONT)
     else:
-        add_text(slide, text, 0.32, 0.30, w, 0.60, 15, WHITE, bold=True,
-                 max_lines=2, min_size=12, anchor=MSO_ANCHOR.BOTTOM,
-                 cap_label="slide title")
+        add_text(slide, text, 0.32, 0.30, w, 0.62, 18, NAVY, max_lines=2, min_size=14,
+                 anchor=MSO_ANCHOR.BOTTOM, cap_label="slide title", font=HEAD_FONT)
+
+
+def add_eyebrow(slide, text, left, top, w, h=0.18, size=7.5, color=None, align=PP_ALIGN.LEFT,
+                label="eyebrow"):
+    """Brand eyebrow: Poppins Bold, ALL CAPS, wide tracking. Sage Dark on light
+    slides (the default), Sage on Navy."""
+    return add_text(slide, str(text).upper(), left, top, w, h, size, color or OCEAN_BLUE,
+                    bold=True, max_lines=1, cap_label=label, align=align, spacing=120)
 
 
 def add_header(slide, title, title_w, kicker="LAW FIRM GROWTH AUDIT"):
-    """Background wash, navy header, kicker and title — shared by every
-    slide. The kicker names the slide's step in the story ("THE DIAGNOSIS")
-    followed by the firm. No divider stripe under the header: the deck stays
-    quiet so it supports the rep instead of competing."""
+    """Mist background, eyebrow and Newsreader title — shared by every content
+    slide. The eyebrow names the slide's step in the story ("THE DIAGNOSIS")
+    followed by the firm. No band or divider: per the 2027 brand, light slides
+    carry a Navy headline on a neutral background."""
     add_rect(slide, 0, 0, 10, 5.625, fill=BG_WASH)
-    add_rect(slide, 0, 0, 10, 0.92, fill=NAVY)
-    add_text(slide, f"{kicker}  ·  {FIRM_NAME.upper()}",
-             0.32, 0.20, title_w, 0.18, 7.5, LIME_GREEN, bold=True,
-             max_lines=1, cap_label="header kicker")
+    add_eyebrow(slide, f"{kicker}  ·  {FIRM_NAME}", 0.32, 0.20, title_w,
+                label="header kicker")
     add_title(slide, title, title_w)
 
 
 def add_footer(slide, page, total, logo_path):
-    add_rect(slide, 0, 5.27, 10, 0.35, fill=NAVY)
+    """Full-color logo bottom left, Navy Mid footer line, page number right —
+    no band, as in the 2027 slide template."""
     if logo_path and os.path.isfile(logo_path):
         from pptx.util import Emu as E
-        slide.shapes.add_picture(logo_path,
-                                 E(int(0.30*914400)), E(int(5.33*914400)),
-                                 E(int(1.03*914400)), E(int(0.21*914400)))
-    add_text(slide, f"CONFIDENTIAL  ·  PREPARED BY {SALES_REP.upper()} | SMB TEAM",
-             1.55, 5.35, 5.40, 0.20, 7, FOOTER_TEXT)
-    add_text(slide, f"{page} / {total}", 8.40, 5.35, 1.30, 0.20, 7, FOOTER_TEXT,
-             align=PP_ALIGN.RIGHT)
+        from PIL import Image
+        lw, lh = Image.open(logo_path).size
+        h = 0.20
+        slide.shapes.add_picture(logo_path, E(int(0.30*914400)), E(int(5.34*914400)),
+                                 E(int(h * lw / lh * 914400)), E(int(h*914400)))
+    add_text(slide, f"Confidential  ·  Prepared by {SALES_REP}  |  SMB Team",
+             1.55, 5.34, 5.40, 0.22, 7, FOOTER_TEXT, anchor=MSO_ANCHOR.MIDDLE)
+    add_text(slide, f"{page} / {total}", 8.40, 5.34, 1.30, 0.22, 7, FOOTER_TEXT,
+             align=PP_ALIGN.RIGHT, anchor=MSO_ANCHOR.MIDDLE)
 
 
 _BULLET_INDENT = 0.16   # hanging indent for bullet text (in)
@@ -788,7 +815,8 @@ def add_rich_text(slide, paras, left, top, w, h, label="", anchor=None, min_scal
             big = max(runs, key=lambda r: r[1])
             s = big[1] * scale
             text = "".join(r[0] for r in runs)
-            need += len(wrap_lines(text, s, max_w, big[2], big[3])) * line_height(s)
+            bf = big[5] if len(big) > 5 else None
+            need += len(wrap_lines(text, s, max_w, big[2], big[3], bf)) * line_height(s, font=bf)
             if i:
                 need += space * scale / 72
         if need <= avail_h or scale <= min_scale:
@@ -808,10 +836,11 @@ def add_rich_text(slide, paras, left, top, w, h, label="", anchor=None, min_scal
         p = tf.paragraphs[0] if i == 0 else tf.add_paragraph()
         if i and space:
             p.space_before = P(space * scale)
-        for text, size, bold, italic, color in runs:
+        for run in runs:
+            text, size, bold, italic, color = run[:5]
             r = p.add_run()
             r.text = text
-            r.font.name = FONT
+            r.font.name = run[5] if len(run) > 5 and run[5] else FONT
             r.font.size = P(round(size * scale * 2) / 2)
             r.font.bold = bold
             r.font.italic = italic
@@ -1457,26 +1486,33 @@ def deck_date():
 
 
 def build_cover(prs):
+    """Navy with the gear texture, white logo, Sage eyebrow and a Newsreader
+    headline with one italic Sage key phrase — the 2027 template's title slide."""
+    from pptx.util import Emu as E
+    from PIL import Image
     slide = new_slide(prs)
     add_rect(slide, 0, 0, 10, 5.625, fill=NAVY)
-    add_rect(slide, 0, 5.555, 10, 0.07, fill=LIME_GREEN)
-    if LOGO_PATH and os.path.isfile(LOGO_PATH):
-        from pptx.util import Emu as E
-        from PIL import Image
-        lw, lh = Image.open(LOGO_PATH).size
-        slide.shapes.add_picture(LOGO_PATH, E(int(0.60 * 914400)), E(int(0.55 * 914400)),
-                                 E(int(1.70 * 914400)), E(int(1.70 * lh / lw * 914400)))
-    add_text(slide, "YOUR PERSONALIZED PROPOSAL", 0.60, 1.62, 8.0, 0.24, 9, LIME_GREEN,
-             bold=True, fit=False)
-    add_text(slide, COVER_NAME, 0.60, 1.90, 8.60, 1.30, 34, WHITE, bold=True,
-             max_lines=2, min_size=26)
-    add_rect(slide, 0.62, 3.30, 0.90, 0.04, fill=OCEAN_BLUE)
-    add_text(slide, FIRM_NAME, 0.60, 3.42, 8.60, 0.70, 22, NAVY_TEXT_SOFT, bold=True,
+    if os.path.isfile(COVER_TEXTURE_PATH):
+        slide.shapes.add_picture(COVER_TEXTURE_PATH, 0, 0, E(int(10 * 914400)),
+                                 E(int(5.625 * 914400)))
+    logo = LOGO_WHITE_PATH if os.path.isfile(LOGO_WHITE_PATH) else None
+    if logo:
+        lw, lh = Image.open(logo).size
+        slide.shapes.add_picture(logo, E(int(0.60 * 914400)), E(int(0.55 * 914400)),
+                                 E(int(1.50 * 914400)), E(int(1.50 * lh / lw * 914400)))
+    add_eyebrow(slide, "Your personalized proposal", 0.60, 1.55, 8.0, h=0.24, size=9,
+                color=LIME_GREEN, label="cover eyebrow")
+    # "Growth, Profit, and Freedom Roadmap": the key phrase in Newsreader Italic, Sage.
+    lead, key = "Growth, Profit, and ", "Freedom Roadmap"
+    add_rich_text(slide, [([(lead, 38, False, False, WHITE, HEAD_FONT),
+                            (key, 38, False, True, LIME_GREEN, HEAD_FONT)], 0)],
+                  0.60, 1.80, 7.20, 1.50, label="cover title", anchor=MSO_ANCHOR.TOP)
+    add_text(slide, FIRM_NAME, 0.60, 3.40, 7.20, 0.70, 20, WHITE, bold=True,
              max_lines=2, min_size=14, anchor=MSO_ANCHOR.TOP, cap_label="cover firm name")
     date = deck_date()
     add_rich_text(slide, [([("Prepared by ", 9, False, False, NAVY_TEXT_SOFT),
                             (f"{SALES_REP} | SMB Team", 9, True, False, WHITE)], 0),
-                          ([((f"{date}  ·  " if date else "") + "CONFIDENTIAL", 7.5, True, False,
+                          ([((f"{date}  ·  " if date else "") + "Confidential", 8, False, False,
                              NAVY_TEXT_SOFT)], 2)],
                   0.60, 4.45, 6.0, 0.60, label="cover prepared by")
 
@@ -1504,7 +1540,7 @@ def build_priorities(prs):
     # Left (full width with no quotes): the one number from the call.
     add_rect(slide, x, y, w, h, fill=NAVY)
     add_pill(slide, KPI_FOCUS["label"], x + 0.24, y + (0.18 if compact else 0.24), 0.27,
-             OCEAN_BLUE, max_w=w - 0.48)
+             LIME_GREEN, NAVY, max_w=w - 0.48)
     headline = KPI_FOCUS["headline"]
     if KPI_FOCUS.get("headline_is_quote"):
         headline = _quote(headline)
@@ -1571,9 +1607,9 @@ def build_priorities(prs):
                      GREEN if accent == LIME_GREEN else CORAL, bold=True, max_lines=1,
                      cap_label=f"{label} kicker")
             add_text(slide, _quote(cap(str(text).strip().strip('"“”'), 150, label)),
-                     vx + 0.18, vy + 0.34, vw - 0.36, vh - 0.42, 12, NAVY, bold=True,
-                     italic=False, max_lines=3, min_size=9, anchor=MSO_ANCHOR.MIDDLE,
-                     cap_label=label)
+                     vx + 0.18, vy + 0.34, vw - 0.36, vh - 0.42, 14, NAVY,
+                     italic=True, max_lines=3, min_size=10, anchor=MSO_ANCHOR.MIDDLE,
+                     cap_label=label, font=HEAD_FONT)   # pull quote: Newsreader Italic
 
     if KPI_FOCUS.get("kind") == "qualitative":
         note("priorities", "No usable number came out of the call, so this slide leads with the "
@@ -1588,13 +1624,14 @@ def build_priorities(prs):
 STAIR_NAMES = {1: "Law Student", 2: "Lawyer", 3: "Solo Practitioner",
                4: "Small Business Manager", 5: "Law Firm CEO", 6: "Law Firm Owner",
                7: "Freedom Entrepreneur", 8: "Wealth Multiplier"}
-STAIR_COLORS = {1: "053C5B", 2: "125072", 3: "16658D", 4: "147DAD",
-                5: "1F95C3", 6: "3DA1A4", 7: "55AC81", 8: "6DBC4E"}
-STAIR_NAVY = rgb("053A59")
-STAIR_GREEN = rgb("71BF44")
-ABYSS_RED = rgb("ED1C24")
-LEAP_GRAY = rgb("818285")
-HERE_YELLOW = rgb("FFDB4F")
+# Navy → Navy Raised → Navy Mid → Harbor Dark below the Abyss; Sage Dark above it.
+STAIR_COLORS = {1: "003A59", 2: "0B4260", 3: "144A66", 4: "34698B",
+                5: "4D758C", 6: "536F2B", 7: "536F2B", 8: "536F2B"}
+STAIR_NAVY = rgb("003A59")
+STAIR_GREEN = rgb("95BD7F")    # Sage — the climb line and goal marker
+ABYSS_RED = rgb("DA1B20")      # Red — the Abyss is the one danger state on the slide
+LEAP_GRAY = rgb("4D758C")      # Navy Mid
+HERE_YELLOW = rgb("FFD100")    # Yellow — the slide's single highlight
 
 
 def _line(slide, x1, y1, x2, y2, color, pt, dash=False, arrow=False):
@@ -1616,10 +1653,10 @@ def _line(slide, x1, y1, x2, y2, color, pt, dash=False, arrow=False):
 def build_staircase(prs):
     slide = new_slide(prs)
     add_rect(slide, 0, 0, 10, 5.625, fill=WHITE)
-    add_text(slide, f"WHERE YOU ARE  ·  {FIRM_NAME.upper()}", 0.32, 0.16, 6.0, 0.18, 7.5,
-             rgb("147DAD"), bold=True, max_lines=1, cap_label="staircase kicker")
-    add_text(slide, "LAWYER LEGACY STAIRCASE", 0.30, 0.28, 9.40, 0.52, 24, STAIR_NAVY,
-             bold=True, align=PP_ALIGN.CENTER, max_lines=1, min_size=18)
+    add_eyebrow(slide, f"Where you are  ·  {FIRM_NAME}", 0.32, 0.16, 6.0,
+                label="staircase kicker")
+    add_text(slide, "Lawyer Legacy Staircase", 0.30, 0.28, 9.40, 0.52, 26, STAIR_NAVY,
+             align=PP_ALIGN.CENTER, max_lines=1, min_size=18, font=HEAD_FONT)
 
     cur = (STAIRCASE or {}).get("current")
     goal = (STAIRCASE or {}).get("goal")
@@ -1667,9 +1704,9 @@ def build_staircase(prs):
     # The far side of the Abyss: more profit and more freedom.
     add_shape(slide, MSO_SHAPE.UP_ARROW, 7.48, tops[7][1] + 0.05, 0.34, abyss_y - tops[7][1] - 0.14,
               fill=STAIR_GREEN)
-    add_text(slide, "MORE PROFIT", 7.90, tops[7][1] + 0.02, 1.85, 0.34, 14, rgb("3F8F1A"),
+    add_text(slide, "MORE PROFIT", 7.90, tops[7][1] + 0.02, 1.85, 0.34, 14, GREEN,
              bold=True, max_lines=1, min_size=10)
-    add_text(slide, "+ MORE FREEDOM", 7.90, tops[7][1] + 0.34, 1.85, 0.34, 14, rgb("3F8F1A"),
+    add_text(slide, "+ MORE FREEDOM", 7.90, tops[7][1] + 0.34, 1.85, 0.34, 14, GREEN,
              bold=True, max_lines=1, min_size=10)
     add_text(slide, "The firm runs without you in every decision.", 7.90, tops[7][1] + 0.68,
              1.85, 0.44, 8.5, STAIR_NAVY, max_lines=2, min_size=7, cap_label="abyss above")
@@ -1689,9 +1726,9 @@ def build_staircase(prs):
                  align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, fit=False)
         add_shape(slide, MSO_SHAPE.LEFT_ARROW, px - 0.42, top + 0.09, 0.36, bar_h - 0.18, fill=fill)
     if cur:
-        marker(cur, "You Are Here!", HERE_YELLOW, rgb("114E6E"))
+        marker(cur, "You Are Here!", HERE_YELLOW, NAVY)
     if goal and goal != cur:
-        marker(goal, "Your Goal", STAIR_GREEN, WHITE)
+        marker(goal, "Your Goal", STAIR_GREEN, NAVY)
 
     note("staircase", "Optional slide: it's here because the Legacy Staircase came up on the call. "
          "Delete it if you won't walk through it." +
@@ -1763,7 +1800,7 @@ def build_plan(prs):
     for i, p in enumerate(PLAN):
         cx = 0.30 + i * (cw + gap)
         add_rect(slide, cx, y, cw, 0.62, fill=NAVY)
-        add_badge(slide, i + 1, cx + 0.14, y + 0.15, 0.32, OCEAN_BLUE)
+        add_badge(slide, i + 1, cx + 0.14, y + 0.15, 0.32, LIME_GREEN, NAVY)
         add_text(slide, p["title"], cx + 0.52, y + 0.03, cw - 0.60, 0.56, 11, WHITE,
                  bold=True, max_lines=2, min_size=8.5, anchor=MSO_ANCHOR.MIDDLE,
                  cap_label=f"PLAN[{i}] title")
@@ -2223,11 +2260,10 @@ def build_investment(prs):
     # Closing line — the owner's outcome, in their own verbatim words. Left
     # off when there's no verbatim line that isn't already on the deck.
     if CLOSING_QUOTE:
-        add_rect(slide, 0, 4.84, 10, 0.43, fill=rgb("002A41"))
-        add_rect(slide, 0, 4.84, 10, 0.02, fill=LIME_GREEN)
-        add_text(slide, _quote(CLOSING_QUOTE[0]), 0.70, 4.86, 8.60, 0.40, 9.5, NAVY_TEXT_SOFT,
-                 align=PP_ALIGN.CENTER, max_lines=1, min_size=7.5, anchor=MSO_ANCHOR.MIDDLE,
-                 cap_chars=170, cap_label="CLOSING_QUOTE")
+        # A pull quote: Newsreader Italic, Navy, on the slide's Mist background.
+        add_text(slide, _quote(CLOSING_QUOTE[0]), 0.70, 4.86, 8.60, 0.40, 12, NAVY,
+                 align=PP_ALIGN.CENTER, max_lines=1, min_size=8.5, anchor=MSO_ANCHOR.MIDDLE,
+                 cap_chars=170, cap_label="CLOSING_QUOTE", italic=True, font=HEAD_FONT)
     add_footer(slide, INVESTMENT_PAGE, TOTAL_SLIDES, LOGO_PATH)
 
 
@@ -2680,14 +2716,16 @@ POS_BUILDERS = {"pos_goals": build_pos_goals, "pos_two_sides": build_pos_two_sid
 def embed_fonts(pptx_path, font_dir):
     import zipfile, shutil, tempfile
 
-    faces = [
-        ("regular", "Poppins-Regular.ttf"),
-        ("bold",    "Poppins-Bold.ttf"),
-        ("italic",  "Poppins-Italic.ttf"),
+    families = [
+        (FONT, [("regular", "Poppins-Regular.ttf"), ("bold", "Poppins-Bold.ttf"),
+                ("italic", "Poppins-Italic.ttf")]),
+        (HEAD_FONT, [("regular", "Newsreader-Regular.ttf"), ("italic", "Newsreader-Italic.ttf")]),
     ]
-    faces = [(role, os.path.join(font_dir, fname)) for role, fname in faces
-             if os.path.isfile(os.path.join(font_dir, fname))]
-    if not faces:
+    families = [(name, [(role, os.path.join(font_dir, fname)) for role, fname in faces
+                        if os.path.isfile(os.path.join(font_dir, fname))])
+                for name, faces in families]
+    families = [(name, faces) for name, faces in families if faces]
+    if not families:
         return
 
     NS = {
@@ -2705,11 +2743,14 @@ def embed_fonts(pptx_path, font_dir):
         # 1. Copy the font binaries into ppt/fonts/
         fonts_dir = os.path.join(tmp_dir, "ppt", "fonts")
         os.makedirs(fonts_dir, exist_ok=True)
-        font_parts = []  # (role, part_filename)
-        for i, (role, src_path) in enumerate(faces, start=1):
-            part_name = f"font{i}.fntdata"
-            shutil.copyfile(src_path, os.path.join(fonts_dir, part_name))
-            font_parts.append((role, part_name))
+        font_parts = []  # (typeface, role, part_filename)
+        i = 0
+        for name, faces in families:
+            for role, src_path in faces:
+                i += 1
+                part_name = f"font{i}.fntdata"
+                shutil.copyfile(src_path, os.path.join(fonts_dir, part_name))
+                font_parts.append((name, role, part_name))
 
         # 2. Register the .fntdata extension in [Content_Types].xml
         ct_path = os.path.join(tmp_dir, "[Content_Types].xml")
@@ -2734,14 +2775,14 @@ def embed_fonts(pptx_path, font_dir):
             n[0] += 1
             return rid
 
-        rel_ids = {}
-        for role, part_name in font_parts:
+        rel_ids = {}   # typeface -> {role: rid}
+        for name, role, part_name in font_parts:
             rid = new_rid()
             rel = etree.SubElement(rels_root, f"{{{NS['pr']}}}Relationship")
             rel.set("Id", rid)
             rel.set("Type", "http://schemas.openxmlformats.org/officeDocument/2006/relationships/font")
             rel.set("Target", f"fonts/{part_name}")
-            rel_ids[role] = rid
+            rel_ids.setdefault(name, {})[role] = rid
         rels_tree.write(rels_path, xml_declaration=True, encoding="UTF-8", standalone=True)
 
         # 4. Declare the embedded font in presentation.xml and flip the
@@ -2751,15 +2792,16 @@ def embed_fonts(pptx_path, font_dir):
         pres_root = pres_tree.getroot()
         pres_root.set("embedTrueTypeFonts", "1")
 
-        embedded_font = etree.Element(f"{{{NS['p']}}}embeddedFont")
-        font_el = etree.SubElement(embedded_font, f"{{{NS['p']}}}font")
-        font_el.set("typeface", FONT)
-        for role, rid in rel_ids.items():
-            face_el = etree.SubElement(embedded_font, f"{{{NS['p']}}}{role}")
-            face_el.set(f"{{{NS['r']}}}id", rid)
-
         embedded_font_lst = etree.Element(f"{{{NS['p']}}}embeddedFontLst")
-        embedded_font_lst.append(embedded_font)
+        for name, roles in rel_ids.items():
+            embedded_font = etree.SubElement(embedded_font_lst, f"{{{NS['p']}}}embeddedFont")
+            font_el = etree.SubElement(embedded_font, f"{{{NS['p']}}}font")
+            font_el.set("typeface", name)
+            # Schema order within embeddedFont: regular, bold, italic, boldItalic.
+            for role in ("regular", "bold", "italic", "boldItalic"):
+                if role in roles:
+                    face_el = etree.SubElement(embedded_font, f"{{{NS['p']}}}{role}")
+                    face_el.set(f"{{{NS['r']}}}id", roles[role])
 
         # Schema order (CT_Presentation) requires embeddedFontLst to sit
         # after notesSz and before defaultTextStyle/custShowLst/etc.
