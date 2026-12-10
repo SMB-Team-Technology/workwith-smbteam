@@ -53,16 +53,13 @@ import re
 # ═══════════════════════════════════════════════════════════════════
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
 # Marketing package: none — AI-led call, no lead-gen need (call-purpose rule, applied by select-package.mjs)
-# Non-marketing package(s): Managed Operations Tier 3 + FCFO Partner — bundled $17,494/mo, stand-alone $18,994/mo, savings $1,500/mo
-#   (MO Tier 3 $7,497 / $7,997 + FCFO Partner / Managed Financials Level 3 $9,997 / $10,997)
-# LAW package: AI Workforce Pro (30 seats) — $1,597/mo for 5 users + 25 × $120 = $4,597/mo, no stand-alone price
-# Total monthly investment: $22,091/mo · total savings: $1,500/mo · pricing_mode: bundled
+# Non-marketing package(s): FCFO Partner — bundled $9,997/mo, stand-alone $10,997/mo, savings $1,000/mo (Managed Financials Level 3)
+# LAW package: AI Workforce Pro (30 seats) $4,597/mo + Fractional CTO Level 2 $4,997/mo = $9,594/mo bundled (no stand-alone for AIWP; seller edit Dec 10 2026: Managed Operations Tier 3 removed, FCTO Level 2 added)
+# Total monthly investment: $19,591/mo · total savings: $1,800/mo · pricing_mode: bundled
 # Setup fees: FCFO Partner Managed Financials setup $2,000 (not waivable) · total $2,000 (one-time)
-# Year one: $267,092 (12 × $22,091/mo in fees + $2,000 one-time setup; from package_decision.json → investment.year_one_total)
-# Ad spend: none — no marketing package, so no ad spend or return panels (investment.ad_spend = null, investment.return = null)
+# Year one: $237,092 (from package_decision.json → investment.year_one_total)
+# Ad spend: none — no marketing package
 # Return: none
-# Investment inputs used: none (investment.inputs empty) · flags: none
-# Why this range: not applicable (AD_SPEND_WHY = None)
 # Pillar review: Lead Gen green/not in scope — carrier-assigned work, marketing not wanted · Intake amber — no records-gathering process, falls to attorneys ·
 #   Team red — managing attorney works "double" 50–60 hrs, attorneys at a breaking point · Profit amber — "missing billing left and right", no forecast
 # KPI (slide 1): Drafting time — "it's got to be at least half of their time." — client, 00:16:22 (STEP 9B; client's own estimate, seller to confirm)
@@ -80,23 +77,21 @@ import re
 #   Capture billing and chase invoices — tied to: "missing billing left and right" (00:23:23), unpaid-invoice reminders (00:34:34) ·
 #   Forecast to back each hire — tied to: "justify what we need ... without some real numbers" (00:39:42), kickstart of 2026 books ·
 #   Track records and results — tied to: "the short answer is we don't" (00:33:16), win/loss by judge and attorney (00:33:43)
-# Roadmap (slide 6): Phase 1 = Managed Operations Tier 3 + FCFO Partner, AI Workforce Pro · Phase 2 = Fractional CTO — starts: once the AI skills are running in the practice system —
-#   basis: Fractional CTO was on the call's product list and integration with the practice system was still to confirm with CTO Eli (00:14:55) ·
+# Roadmap (slide 6): Phase 1 = FCFO Partner, AI Workforce Pro + Fractional CTO Level 2 · Phase 2 = Managed Operations — starts: once the partners want help handing off cases —
+#   basis: Managed Operations was discussed on the call; removed from the package by the seller (Dec 10) ·
 #   Phase 3 = Bookkeeping — starts: once the client wants independent checks and balances on the books — basis: "some checks and balances" (00:35:44); books are in-house today (00:35:30)
 # What You Told Us (slide 1 quotes and tie lines):
 #   1. Missed billing — transcript line: "We know that we're ... missing billing left and right." (00:23:23) — supports: AI Workforce Pro
 #   2. Justifying hires — transcript line: "justify what we need as far as attorneys and staff without some real numbers to back me up" (00:39:42) — supports: FCFO Partner
 # ProfitOS goals: 1. "justify what we need as far as attorneys and staff without some real numbers" (00:39:42) · 2. "some checks and balances" (00:35:44) · 3. "We want to add two associates in 2027." (00:25:49)
 # Overrides applied: none — package_source "rules", confidence high; call-purpose override already applied by select-package.mjs (marketing left out).
-#   Selection note kept: MO Tier 3 + FCFO Partner chosen because they were discussed on the call — confirm tier with sales rep.
+#   Package edited by the seller Dec 10 2026 (Managed Operations Tier 3 out, Fractional CTO Level 2 in).
 # Escalation flags:
 #   - FCFO Partner / Managed Financials Level 3 is priced for $2M–$4M revenue and a team up to 20; this firm is about $6M and 30 people. Over $4M needs a custom agreement — confirm with sales rep.
 #   - Legal AI Workforce (AI Workforce Pro): confirm LAW delivery has launched and capacity is available before sending. 30 seats assumed from total headcount (22 staff + 8 attorneys); AI Workforce Pro is a yearly contract.
-#   - Managed Operations Tier 3: confirm tier with sales rep (no manager layer was described on the call).
-#   - Fractional CTO was discussed on the call but is not in the package; shown as Phase 2 only.
 #   - Bookkeeping appears as Phase 3 only; above $4M it is Level 4 (custom), never priced here.
 #   - Review counts and ratings (firm and competitors) are unconfirmed in the research notes; none is used in the deck.
-#   - Total SMB fees $22,091/mo against about $500K/mo revenue — well under the 35% cap.
+#   - Total SMB fees $19,591/mo against about $500K/mo revenue — well under the 35% cap.
 
 # Report metadata
 FIRM_NAME      = "AZWCD"
@@ -159,7 +154,7 @@ DIAGNOSIS = [
      "source": "Discovery call, Nov 23"},
 ]
 
-DIAGNOSIS_FIX_LINE = "AI skills take the drafting and billing load; Managed Financials and Managed Operations add the forecast and the tracking."
+DIAGNOSIS_FIX_LINE = "AI skills take the drafting and billing load; Managed Financials adds the forecast, and the fCTO speeds up the rollout."
 
 # ── Slide 3 — The Plan ────────────────────────────────────────────
 PLAN_KICKER = "AI, finance and operations"
@@ -190,20 +185,12 @@ PLAN = [
      "metric": "Records tracked", "target": None, "baseline": "No process today"},
 ]
 
-PLAN_NOTE = "Master's Circle Growth Academy, quarterly planning with your Operations Team and the weekly AI Implementation Session."
+PLAN_NOTE = "Managed Financials, the Fractional CTO and the weekly AI Implementation Session."
 
 # ── Slide 4 — The Recommended Strategy ────────────────────────────
 STRATEGY_TITLE = "Three Pieces, One Strategy"
 
 STRATEGY = [
-    {"product": "Managed Operations Tier 3", "title": "Build the systems",
-     "channels": "Planning · Projects · Growth Academy",
-     "deliverables": ["Quarterly planning with your Operations Team",
-                      "Comprehensive project support on firm-wide work",
-                      "Up to 4 × 60-minute working sessions a month",
-                      "Master's Circle Growth Academy",
-                      "5 SMB-OS seats: meetings, goals, quarterly planning"],
-     "why": "No process tracks outstanding records, and partners can't yet hand off cases with confidence."},
     {"product": "FCFO Partner", "title": "Numbers behind hiring",
      "channels": "Forecasts · Projects · KPI dashboard",
      "deliverables": ["Monthly deep dive into your P&L and balance sheet",
@@ -219,6 +206,13 @@ STRATEGY = [
                       "10M usage credits (5M plus 5M bonus)",
                       "Pre-built Law Firm AI Skills"],
      "why": "Drafting takes at least half of attorney time (your estimate); skills write the first drafts."},
+    {"product": "Fractional CTO Level 2", "title": "Lead the AI rollout",
+     "channels": "fCTO sessions · Skills · Automations",
+     "deliverables": ["Two monthly 1:1 sessions with your fCTO",
+                      "Up to 4 skills deployed from the library a month",
+                      "Up to 2 custom automations a month",
+                      "Automation report and training videos"],
+     "why": "Your team has no time to run the AI rollout; a dedicated fCTO speeds it up."},
 ]
 
 # ── Seller prep (never in the deck) ───────────────────────────────
@@ -226,20 +220,20 @@ SELLER_NOTES = {
     "priorities": "The drafting KPI is Javier's own assumption ('it's got to be at least half of their time'), not a measured figure. Ask for the real split and the billable hourly rate (asked on the call, not answered). He said most attorneys work 50 to 60 hours a week and he works 'double that'; the AI summary said 120, so don't quote 120. The call counted eight attorneys; the website lists six. Confirm headcount before quoting seats.",
     "diagnosis": "The 5-minute draft target is your own benchmark from the call ('five minutes, if that'), not a client number; confirm it still holds before showing it. No target was set for billing, records or win/loss. Ask what 'worse than we thought' meant in the billing survey, and what carrier billing guidelines limit.",
     "plan": "The 'Billing captured' metric has no baseline or target, so it is left out of the measure row. Ask for a baseline. The overdue-invoice reminder skill for TABS was described as pre-built on the call; confirm it exists and works with their billing setup before promising it. Javier does not want to add steps for anyone, so keep the skills inside the systems they already use. Confirm the exact practice management product (client said Merus, you said 'Maris') and its API with CTO Eli.",
-    "strategy": "Fractional CTO and the integration work were discussed, but only AI Workforce Pro is priced. If the team can't run the Merus and TABS integration itself, raise Fractional CTO as the next step. Books are done in-house today and Javier asked for independent checks and balances; ask for monthly transaction count and whether there is a trust account.",
+    "strategy": "Fractional CTO Level 2 was added at the seller's request, replacing Managed Operations Tier 3. Books are done in-house today and Javier asked for independent checks and balances; ask for monthly transaction count and whether there is a trust account.",
     "investment": "On the call you mentioned a price increase at the start of next year and a December decision. AI Workforce Pro is a yearly contract. Check that the 30 seats match who will actually use it.",
-    "roadmap": "Phase 2 (Fractional CTO) and Phase 3 (Bookkeeping) are direction only, with no prices; both are scoped and priced when the firm gets there. Bookkeeping needs QuickBooks Online access and a supported legal platform.",
+    "roadmap": "Phase 2 (Managed Operations, removed from the package at the seller's request) and Phase 3 (Bookkeeping) are direction only, with no prices; both are scoped and priced when the firm gets there. Bookkeeping needs QuickBooks Online access and a supported legal platform.",
 }
 
 # ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
-    "Managed Operations Tier 3 + FCFO Partner": "Planning · Projects · Master's Circle · Forecasts · KPI dashboard",
-    "AI Workforce Pro": "30 seats · Weekly AI Implementation Session · 10M credits",
+    "FCFO Partner": "Forecasts · Projects · KPI dashboard · Profitability by attorney",
+    "AI Workforce Pro + Fractional CTO Level 2": "30 seats · Weekly AI sessions · Two fCTO sessions a month",
 }
 
 PRODUCT_DETAILS = {
-    "Managed Operations Tier 3 + FCFO Partner": "Quarterly planning with your Operations Team · Comprehensive project support on firm-wide work · Up to 4 × 60-min working sessions a month · Master's Circle Growth Academy · 5 SMB-OS seats: meetings, goals, quarterly planning · Monthly deep dive into your P&L and balance sheet · Custom quarterly roadmap of financial projects · Advanced projects: profitability and expansion models · Recurring KPI dashboard · Setup: financial baseline audit and data integration",
-    "AI Workforce Pro": "Access to AI Workforce Pro for 30 users · Weekly AI Implementation Session · 10M usage credits (5M plus 5M bonus) · Pre-built Law Firm AI Skills",
+    "FCFO Partner": "Monthly deep dive into your P&L and balance sheet · Custom quarterly roadmap of financial projects · Advanced projects: profitability and expansion models · Recurring KPI dashboard · Setup: financial baseline audit and data integration",
+    "AI Workforce Pro + Fractional CTO Level 2": "Access to AI Workforce Pro for 30 users · Weekly AI Implementation Session · 10M usage credits (5M plus 5M bonus) · Pre-built Law Firm AI Skills · Two monthly 1:1 sessions with your fCTO · Up to 4 skills deployed from the library a month · Up to 2 custom automations a month · Automation report and training videos",
 }
 
 AD_SPEND_WHY = None
@@ -252,17 +246,17 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["Managed Operations Tier 3 + FCFO Partner", "AI Workforce Pro"],
+     "products": ["FCFO Partner", "AI Workforce Pro + Fractional CTO Level 2"],
      "items": ["AI skills for drafting, billing and records",
                "A forecast and a plan behind each hire",
-               "Quarterly planning and systems for handing off cases"],
+               "A dedicated fCTO leading the AI rollout"],
      "unlocks": "A firm where partners can hand off cases and know they're managed, with balance and quality of life."},
-    {"phase": "AI Integration", "when": "Once the AI skills are running in your practice system",
-     "products": ["Fractional CTO"],
-     "items": ["A dedicated Fractional CTO leading the AI rollout",
-               "More skills deployed from the skills library",
-               "Custom automations built for your firm"],
-     "unlocks": "Deeper automation inside the systems you already use, without adding steps for your team."},
+    {"phase": "Operational Scale", "when": "Once the partners want help handing off cases",
+     "products": ["Managed Operations"],
+     "items": ["Quarterly planning with your Operations Team",
+               "Project support on firm-wide work",
+               "Working sessions to build handoff systems"],
+     "unlocks": "Systems that let partners hand off cases and know they are managed, without adding steps for the team."},
     {"phase": "Optimize", "when": "Once you want independent checks and balances on the books",
      "products": ["Bookkeeping"],
      "items": ["Every transaction categorized and reconciled",
