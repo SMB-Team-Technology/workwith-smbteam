@@ -53,17 +53,17 @@ import re
 # ═══════════════════════════════════════════════════════════════════
 
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
-# Marketing package: Full Service Marketing — Growth — bundled $7,497/mo, stand-alone $8,997/mo, savings $1,500/mo
-# Non-marketing package(s): Growth Academy Master's Circle (add-on) — bundled $2,497/mo, stand-alone $2,497/mo, savings $0/mo
+# Marketing package: Full Service Marketing — Starter — bundled $4,997/mo, stand-alone $5,697/mo, savings $700/mo
+# Non-marketing package(s): Growth Academy (add-on) — bundled $1,497/mo, stand-alone $1,497/mo, savings $0/mo
 # LAW package: none
-# Total monthly investment: $9,994/mo · total savings: $1,500/mo · pricing_mode: bundled
+# Total monthly investment: $6,494/mo · total savings: $700/mo · pricing_mode: bundled
 # Setup fees: AI Avatar setup $1,850 (not waived) · total $1,850 (one-time)
-# Year one: $121,778 (package_decision.json → investment.year_one_total)
+# Year one: $79,778 (package_decision.json → investment.year_one_total)
 # Ad spend (copied from investment.ad_spend — computed in code, never by hand):
-#   $10,000–$50,000/mo · low end: channel minimums $6,000 + $2,000 + $1,200 = $9,200; personal injury high-competition floor $10,000 · high end: 20% rule: $5,000,000 goal × 20% ÷ 12 × 1.3 geo − $7,497 fee = $100,836; reverse math: 83.3 cases/mo ÷ 15% close × $303 benchmark blended CPL = $168,380; capped at the $50,000 the package manages
-# Return (copied from investment.return): benchmark_cpl · $303 blended CPL, 15% close (assumed), $5,000 case value (assumed default) · scenarios: $10,000 → 4.1 cases → $20,600 → 2.1× ; $50,000 → 24.7 cases → $123,700 → 2.5×
-# Investment inputs used: Accident/Injury (research notes) · geo tier 2 ×1.3 (research notes) · competitiveness High (research notes) · revenue goal $5,000,000 (stated on the call) · case value $5,000 (practice-area default) · close rate 15% (default) · flags: reverse math well above the 20% rule (paid ads team review); goal-based spend above $50,000 cap, capped (tier upgrade or 15% overage fee is seller's call); ad spend over $25K — scoping approval required; case value assumed — confirm real fee per case
-# Why this range: Ad spend of $10,000–$50,000/mo is meant to turn high-intent catastrophic injury and wrongful death searches into signed cases before Morgan & Morgan and others capture them.
+#   $10,000–$25,000/mo · low end: channel minimums $6,000 + $2,000 + $1,200 = $9,200; personal injury high-competition floor $10,000 · high end: 20% rule: $5,000,000 goal × 20% ÷ 12 × 1.3 geo − $4,997 fee = $103,336; reverse math: 83.3 cases/mo ÷ 15% close × $303 benchmark blended CPL = $168,380; capped at the $25,000 the package manages
+# Return (copied from investment.return): benchmark_cpl · $303 blended CPL, 15% close (assumed), $5,000 case value (assumed default) · scenarios: $10,000 → 4.1 cases → $20,600 → 2.1× ; $25,000 → 12.4 cases → $61,900 → 2.5×
+# Investment inputs used: Accident/Injury (research notes) · geo tier 2 ×1.3 (research notes) · competitiveness High (research notes) · revenue goal $5,000,000 (stated on the call) · case value $5,000 (practice-area default) · close rate 15% (default) · flags: reverse math well above the 20% rule (paid ads team review); goal-based spend above $25,000 cap, capped (tier upgrade or 15% overage fee is seller's call); ad spend over $25K — scoping approval required; case value assumed — confirm real fee per case
+# Why this range: Ad spend of $10,000–$25,000/mo is meant to turn high-intent catastrophic injury and wrongful death searches into signed cases before Morgan & Morgan and others capture them.
 # Pillar review: Lead Gen amber — referrals plus 2060 Marketing Google Ads, no visibility into spend or signed cases · Intake amber — phones answered to ~6pm then AI, after-hours gap · Team amber — two partners, small staff, lost a junior associate, wants senior hire · Profit amber — revenue about $3M, margins not discussed
 # KPI (slide 1): Fee revenue goal — "bring in more cases to get us to that 5 million mark" — client, 00:18:27 (STEP 9B) · today "Three million?" 00:07:17
 # Diagnosis (slide 2): 1. No negligent security page — site nav (research STEP 1) + client 00:24:00 · 2. Lost in Maps after hours — call 00:27-00:31, seller observation · 3. No view of spend or signed cases — client 00:42:28 ("six grand a month with them, maybe eight" 00:41:52) · 4. Social vendor and Google Ads agency not coordinated — client 00:54:05
@@ -72,12 +72,12 @@ import re
 # Closing quote (slide 5): "within the next six months, I want to see an increase in case volume, more higher case volume" — Geoffrey Cowen (client), 00:06:39 (filler "you know" dropped)
 # Legacy Staircase slide: left out — not walked through on the call
 # Plan (slide 3): Build the case-type pages — tied to: client 00:24:00 ("probably under wrongful death") · Win the after-hours search — tied to: call 00:27:21 · Run paid ads as one program — tied to: "we pay them a lump sum, essentially." · Line up social and search — tied to: "No." 00:54:05
-# Roadmap (slide 6): Phase 1 = Full Service Marketing — Growth + Growth Academy Master's Circle · Phase 2 = Managed Operations — starts: senior associate and another staff member are in — basis: client 00:18:14 "implementing that and then also implementing probably another staff member" · Phase 3 = AI Workforce Pro — starts: phones, records and billing are steady — basis: client 00:17:00 named phones, medical records, billing as automatable
+# Roadmap (slide 6): Phase 1 = Full Service Marketing — Starter + Growth Academy · Phase 2 = Managed Operations — starts: senior associate and another staff member are in — basis: client 00:18:14 "implementing that and then also implementing probably another staff member" · Phase 3 = AI Workforce Pro — starts: phones, records and billing are steady — basis: client 00:17:00 named phones, medical records, billing as automatable
 # What You Told Us (slide 1 quotes and tie lines):
-#   1. Growth path — transcript line: "the quickest way to get there would probably be a, you know, an updated marketing campaign towards catastrophic injury, wrongful death cases" — supports: Full Service Marketing — Growth
-#   2. Case mix — transcript line: "we're not really taking on 10K, 25K case, like policy cases. We're referring those out." — supports: Full Service Marketing — Growth
-# Overrides applied: seller override via Slack (package_source rules, selection_notes "Seller override"): Full Service Marketing — Growth + Growth Academy Master's Circle. Seller asked for OmniSocial AI Content – Pro; not applied (not in priced catalog, existing-client upgrade only, needs sales-ops approval). Four Transcript-Stated Need overrides do not apply to a seller override. Note: the call also discussed Managed Operations; seller chose the Master's Circle add-on instead.
-# Escalation flags: Ad spend over $25K — scoping approval required · Personal Injury in top 40 metro (Miami–Fort Lauderdale) — approval required · Reverse math above 20% rule — paid ads team review · Goal-based ad spend above Growth cap ($50,000) — tier upgrade or 15% overage is seller's call · Case value assumed ($5,000) — confirm real fee per case · Revenue is gross fees ($3,000,000), no net figure found; confidence low — confirm collected revenue · Team size assumed 3, not confirmed · OmniSocial AI requested, not applied — sales-ops approval (72 hours) if pursued · Review counts unconfirmed — verify live before the call (none printed in the deck) · Existing vendor 2060 Marketing (contract terms unknown) — "I'm not married to them" · Dan's call claims (LSA ROI, AI avatar CPL, ChatGPT ads) were seller statements, not firm facts
+#   1. Growth path — transcript line: "the quickest way to get there would probably be a, you know, an updated marketing campaign towards catastrophic injury, wrongful death cases" — supports: Full Service Marketing — Starter
+#   2. Case mix — transcript line: "we're not really taking on 10K, 25K case, like policy cases. We're referring those out." — supports: Full Service Marketing — Starter
+# Overrides applied: seller override via Slack (package_source rules, selection_notes "Seller override"): Full Service Marketing — Starter + Growth Academy. Seller asked for OmniSocial AI Content – Pro; not applied (not in priced catalog, existing-client upgrade only, needs sales-ops approval). Four Transcript-Stated Need overrides do not apply to a seller override. Note: the call also discussed Managed Operations; seller chose the Growth Academy add-on instead.
+# Escalation flags: Ad spend over $25K — scoping approval required · Personal Injury in top 40 metro (Miami–Fort Lauderdale) — approval required · Reverse math above 20% rule — paid ads team review · Goal-based ad spend above Starter cap ($25,000) — tier upgrade or 15% overage is seller's call · Case value assumed ($5,000) — confirm real fee per case · Revenue is gross fees ($3,000,000), no net figure found; confidence low — confirm collected revenue · Team size assumed 3, not confirmed · OmniSocial AI requested, not applied — sales-ops approval (72 hours) if pursued · Review counts unconfirmed — verify live before the call (none printed in the deck) · Existing vendor 2060 Marketing (contract terms unknown) — "I'm not married to them" · Dan's call claims (LSA ROI, AI avatar CPL, ChatGPT ads) were seller statements, not firm facts
 
 # Report metadata
 FIRM_NAME      = "Cowen Edwards Trial Lawyers"
@@ -139,7 +139,7 @@ PLAN_TITLE  = "Grow Toward $5M in Fees"
 
 PLAN = [
     {"title": "Build the case-type pages", "fixes": 1,
-     "actions": ["Practice area pages for your core case types", "SEO content at launch: 50,000 words",
+     "actions": ["Practice area pages for your core case types", "SEO content at launch: 30,000 words",
                  "Website build or redesign"],
      "metric": "Case-type pages live", "target": None, "baseline": None},
     {"title": "Win the after-hours search", "fixes": 2,
@@ -149,25 +149,24 @@ PLAN = [
      "actions": ["Google PPC, LSA and Meta managed together", "Paid social with retargeting"],
      "metric": "Ad spend by channel", "target": None, "baseline": None},
     {"title": "Line up social and search", "fixes": 4,
-     "actions": ["Paid social managed beside Google Ads", "Up to 4 ad platforms launched"],
+     "actions": ["Paid social managed beside Google Ads", "Up to 3 ad platforms launched"],
      "metric": "Platforms live", "target": None, "baseline": None},
 ]
 
-PLAN_NOTE = "Growth Academy Master's Circle: weekly group coaching calls, monthly CEO Roundtables and workshop tickets."
+PLAN_NOTE = "Growth Academy: weekly group coaching calls, practice area Masterminds and workshop access."
 
 # ── Slide 4 — The Recommended Strategy ────────────────────────────
 STRATEGY_TITLE = "Two Pieces, One Strategy"
 
 STRATEGY = [
-    {"product": "Full Service Marketing — Growth", "title": "Win the cases", "channels": "Website · SEO · Google Ads · LSA · Meta",
-     "deliverables": ["Website build or redesign", "SEO content: 50,000 words at launch",
+    {"product": "Full Service Marketing — Starter", "title": "Win the cases", "channels": "Website · SEO · Google Ads · LSA · Meta",
+     "deliverables": ["Website build or redesign", "SEO content: 30,000 words at launch",
                       "Google PPC, LSA and paid social management",
                       "Done-for-you review generation", "Connected TV ads"],
      "why": "Your main case type has no page, and ads run without a view of results."},
-    {"product": "Growth Academy Master's Circle", "title": "Lead and hire", "channels": "Coaching · Roundtables · Workshops",
-     "deliverables": ["Weekly group coaching calls", "Monthly CEO Roundtables",
-                      "Monthly Marketing, Intake and Operations roundtables",
-                      "2 in-person tickets to each quarterly workshop", "Practice area Masterminds"],
+    {"product": "Growth Academy", "title": "Lead and hire", "channels": "Coaching · Masterminds · Workshops",
+     "deliverables": ["Weekly group coaching calls", "Practice area Masterminds",
+                      "1 in-person ticket to each quarterly workshop", "Unlimited virtual workshop access"],
      "why": "You're adding a senior associate and staff; this gives you peers and a weekly rhythm."},
 ]
 
@@ -176,20 +175,20 @@ SELLER_NOTES = {
     "priorities": "KPI is the $3M to $5M fee goal. The $3M came as 'Three million?' (a guess) and the six-month timing is unconfirmed: confirm collected fees, whether $5M is attorney fees, and what 'three to five' referred to. Active caseload 'probably closer to 150' is the client's estimate.",
     "diagnosis": "No cause has a numeric target from the call. The after-hours Maps drop is your screen-share observation: verify live before quoting it. Confirm the ad share inside the 2060 lump sum and their contract terms (client: 'I'm not married to them').",
     "plan": "Keep the social video vendor (client: 'That seems to be doing well'). No plan inputs for AI or Managed Operations were stated beyond the senior hire. Review counts, PageSpeed and 3-pack results were not verified: run them before the call.",
-    "strategy": "Seller override: Growth marketing + Growth Academy Master's Circle. The call also covered Managed Operations (Freedom OS). OmniSocial AI Content – Pro was requested but not applied: it's an existing-client upgrade needing sales-ops approval. Confirm 'Master's Circle' here means the add-on, not Tier 3.",
-    "investment": "Review the ad spend before sending. The high end is capped at the Growth tier's $50,000; the goal math is higher. The return table rests on assumed values (15% close rate, $5,000 case value). Ask for the real fee per case. Client said 'The financial numbers need to make sense.' Revenue is gross fees with team size assumed at 3: confirm both, and Paul Edwards' view.",
+    "strategy": "Seller override via Slack: Starter marketing ($4,997) + Growth Academy ($1,497) with the $1,850 AI Avatar setup. The call also covered Managed Operations (Freedom OS). OmniSocial AI Content – Pro was requested but not applied: it's an existing-client upgrade needing sales-ops approval. Starter's cap is $25,000 ad spend; goal math is higher.",
+    "investment": "Review the ad spend before sending. The high end is capped at the Starter tier's $25,000; the goal math is higher. The return table rests on assumed values (15% close rate, $5,000 case value). Ask for the real fee per case. Client said 'The financial numbers need to make sense.' Revenue is gross fees with team size assumed at 3: confirm both, and Paul Edwards' view.",
     "roadmap": "Phase 2 (Managed Operations) follows the client's senior-hire and staff plans. Phase 3 (AI Workforce Pro) follows the phones, records and billing work they named as automatable. Both are scoped and priced when the firm gets there.",
 }
 
 # ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
-    "Full Service Marketing — Growth": "Website · SEO · Google Ads · LSA · Meta Ads · Reviews",
-    "Growth Academy Master's Circle": "Weekly coaching calls · CEO Roundtables · Workshop tickets",
+    "Full Service Marketing — Starter": "Website · SEO · Google Ads · LSA · Meta Ads · Reviews",
+    "Growth Academy": "Weekly coaching calls · Masterminds · Workshop access",
 }
 
 PRODUCT_DETAILS = {
-    "Full Service Marketing — Growth": "Website build or redesign · SEO content: 50,000 words at launch · Ongoing SEO content after launch · Google PPC management · Local Services Ads management · Paid social management · Up to 4 ad platforms · Done-for-you review generation · Connected TV ads",
-    "Growth Academy Master's Circle": "Weekly group coaching calls · Monthly CEO Roundtables · Monthly Marketing, Intake and Operations roundtables · 2 in-person tickets to each quarterly workshop · CEO's Master's Circle session at the workshop · Unlimited virtual workshop access · Practice area Masterminds · Growth Academy Learning Portal · 5 SMB-OS seats · Private Facebook group",
+    "Full Service Marketing — Starter": "Website build or redesign · SEO content: 30,000 words at launch · Ongoing SEO content: 10,000 words after launch · Google PPC management · Local Services Ads management · Paid social management · Up to 3 ad platforms · Done-for-you review generation · Connected TV ads",
+    "Growth Academy": "Weekly group coaching calls · 1 in-person ticket to each quarterly workshop · Unlimited virtual workshop access · Practice area Masterminds · Growth Academy Learning Portal · 5 SMB-OS seats · Private Facebook group",
 }
 
 AD_SPEND_WHY = "to turn catastrophic injury searches into signed cases"
@@ -202,9 +201,9 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["Full Service Marketing — Growth", "Growth Academy Master's Circle"],
+     "products": ["Full Service Marketing — Starter", "Growth Academy"],
      "items": ["Website and SEO built around your core cases", "Google, LSA and Meta ads run as one program",
-               "Weekly coaching and CEO Roundtables"],
+               "Weekly coaching and Masterminds"],
      "unlocks": "A steadier flow of the bigger cases you want, with less time spent on the small ones."},
     {"phase": "Operational Scale", "when": "Once the senior associate and another staff member are in",
      "products": ["Managed Operations"],
