@@ -1,0 +1,114 @@
+{
+  "confidence": "low",
+  "revenue_stated": null,
+  "net_revenue_stated": null,
+  "is_contingency_practice": true,
+  "revenue_effective": 2000000,
+  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_label": "$1,000,000 - $3,000,000",
+  "revenue_verified": false,
+  "needs_revenue_confirmation": true,
+  "team_size_stated": 22,
+  "team_size_source": "research_notes",
+  "team_size_effective": 22,
+  "practice_areas_detected": [
+    "family law (majority of revenue",
+    "00:16:16)",
+    "criminal defense (00:34:38-00:36:12)",
+    "website also lists personal injury"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (Barrett Legal PLLC; Barrett Dye; website barrettlegal.us)",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "coaching/ops",
+    "products_discussed": [
+      "AI Workforce Pro (tier not specified)",
+      "Managed Operations",
+      "FCFO"
+    ],
+    "lead_gen_gap": false
+  },
+  "marketing_tier": null,
+  "marketing_name": null,
+  "marketing_price_bundled": null,
+  "marketing_price_retail": null,
+  "marketing_savings": null,
+  "coaching_name": "Managed Operations Tier 3 + FCFO Partner",
+  "coaching_price_bundled": 17494,
+  "coaching_price_retail": 18994,
+  "coaching_savings": 1500,
+  "law_tier": "AI Workforce Pro",
+  "law_name": "AI Workforce Pro",
+  "law_price_bundled": 3637,
+  "law_price_retail": null,
+  "law_seats": 22,
+  "total_bundled": 21131,
+  "total_savings": 1500,
+  "ad_spend_conservative": null,
+  "ad_spend_aggressive": null,
+  "ad_spend_rationale": null,
+  "selection_notes": [
+    "Coaching/ops-led call with no lead-gen need stated — marketing left out (call-purpose rule).",
+    "Managed Operations Tier 3 + FCFO Partner selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 3) — confirm tier with sales rep.",
+    "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 22).",
+    "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 17 extra × $120.",
+    "Revenue not stated on the call — HubSpot only has the range \"$1,000,000 - $3,000,000\". Using the midpoint ($2,000,000) for this draft only; confirm actual revenue with the prospect before locking in."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 3,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "coaching",
+      "product": "FCFO Partner",
+      "label": "Managed Financials setup",
+      "amount": 2000,
+      "waivable": false,
+      "waived": false,
+      "charged": 2000
+    }
+  ],
+  "setup_total": 2000,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 3 + FCFO Partner",
+        "charged": 17494,
+        "standalone": 18994
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro (22 seats)",
+        "charged": 3637,
+        "standalone": null
+      }
+    ],
+    "monthly_total": 21131,
+    "list_total": 22631,
+    "total_savings": 1500,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "FCFO Partner",
+        "label": "Managed Financials setup",
+        "amount": 2000,
+        "charged": 2000,
+        "waived": false
+      }
+    ],
+    "setup_total": 2000,
+    "year_one_total": 255572,
+    "year_one_basis": "12 × $21,131/mo in fees + $2,000 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": null,
+    "return": null,
+    "inputs": {},
+    "flags": [],
+    "alerts": []
+  }
+}
