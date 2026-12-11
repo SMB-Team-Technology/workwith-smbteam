@@ -35,10 +35,10 @@
   },
   "marketing_tier": "Starter",
   "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
+  "marketing_price_bundled": 5697,
   "marketing_price_retail": 5697,
-  "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 1",
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
   "coaching_savings": 200,
@@ -47,20 +47,22 @@
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 8294,
-  "total_savings": 900,
+  "total_bundled": 5697,
+  "total_savings": null,
   "ad_spend_conservative": 15000,
   "ad_spend_aggressive": 21500,
   "ad_spend_rationale": {
     "conservative_basis": "current spend stated on the call ($15,000/mo) held at launch — above the $8,700 channel floor",
-    "aggressive_basis": "20% rule: $1,600,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $21,670 → reverse math: 22.2 cases/mo ÷ 15% close × $145 cost per lead (stated) = $21,481"
+    "aggressive_basis": "20% rule: $1,600,000 goal × 20% ÷ 12 × 1 geo − $5,697 fee = $20,970 → reverse math: 22.2 cases/mo ÷ 15% close × $145 cost per lead (stated) = $21,481"
   },
   "selection_notes": [
     "Revenue $500K–$1M: Starter tier.",
-    "Managed Operations Tier 1 selected (team 1 — Tier 2 needs 5+)."
+    "Managed Operations Tier 1 selected (team 1 — Tier 2 needs 5+).",
+    "Seller override: removed Managed Operations Tier 1 per Slack request on December 11, 2026.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
@@ -80,20 +82,14 @@
       {
         "category": "marketing",
         "name": "Full Service Marketing — Starter",
-        "charged": 4997,
+        "charged": 5697,
         "standalone": 5697
-      },
-      {
-        "category": "coaching",
-        "name": "Managed Operations Tier 1",
-        "charged": 3297,
-        "standalone": 3497
       }
     ],
-    "monthly_total": 8294,
-    "list_total": 9194,
-    "total_savings": 900,
-    "pricing_mode": "bundled",
+    "monthly_total": 5697,
+    "list_total": 5697,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
         "product": "Full Service Marketing — Starter",
@@ -104,8 +100,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 101378,
-    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 70214,
+    "year_one_basis": "12 × $5,697/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -128,7 +124,7 @@
       "overage": null,
       "conservative_basis": "current spend stated on the call ($15,000/mo) held at launch — above the $8,700 channel floor",
       "aggressive_steps": [
-        "20% rule: $1,600,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $21,670",
+        "20% rule: $1,600,000 goal × 20% ÷ 12 × 1 geo − $5,697 fee = $20,970",
         "reverse math: 22.2 cases/mo ÷ 15% close × $145 cost per lead (stated) = $21,481"
       ],
       "year_one_range": [
@@ -202,7 +198,7 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": 145,
       "max_ad_budget": null,
-      "management_fee": 4997,
+      "management_fee": 5697,
       "ad_spend_cap": 25000
     },
     "flags": [],
