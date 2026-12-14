@@ -28,156 +28,59 @@
     "products_discussed": [],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_tier": null,
+  "marketing_name": null,
   "marketing_price_bundled": 4997,
   "marketing_price_retail": 5697,
   "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 2",
-  "coaching_price_bundled": 5497,
-  "coaching_price_retail": 5997,
-  "coaching_savings": 500,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3497,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 0,
   "law_tier": null,
   "law_name": null,
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 10494,
-  "total_savings": 1200,
-  "ad_spend_conservative": 6200,
-  "ad_spend_aggressive": 25000,
-  "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-    "aggressive_basis": "20% rule: $5,000,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $120,003 → reverse math: not possible (no case value) → capped at the $25,000 the package manages"
-  },
+  "total_bundled": 3497,
+  "total_savings": null,
+  "ad_spend_conservative": null,
+  "ad_spend_aggressive": null,
+  "ad_spend_rationale": null,
   "selection_notes": [
     "Coaching/ops-led call, but prospect stated a lead-gen need — marketing included.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
-    "Revenue $500K+, team 7: Managed Operations Tier 2 selected."
+    "Revenue $500K+, team 7: Managed Operations Tier 2 selected.",
+    "Seller override: Managed Operations Tier 1 only (marketing removed) per Slack request on 2026-12-14.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
-  "setup_fees": [
-    {
-      "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
-      "amount": 1850,
-      "waivable": true,
-      "waived": false,
-      "charged": 1850
-    }
-  ],
-  "setup_total": 1850,
+  "setup_fees": [],
+  "setup_total": 0,
   "investment": {
     "version": 1,
     "products": [
       {
-        "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
-      },
-      {
         "category": "coaching",
-        "name": "Managed Operations Tier 2",
-        "charged": 5497,
-        "standalone": 5997
+        "name": "Managed Operations Tier 1",
+        "charged": 3497,
+        "standalone": 3497
       }
     ],
-    "monthly_total": 10494,
-    "list_total": 11694,
-    "total_savings": 1200,
-    "pricing_mode": "bundled",
-    "setup_fees": [
-      {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
-        "waived": false
-      }
-    ],
-    "setup_total": 1850,
-    "year_one_total": 127778,
-    "year_one_basis": "12 × $10,494/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
-    "ad_spend": {
-      "channels": [
-        {
-          "channel": "Google Search",
-          "minimum": 3000
-        },
-        {
-          "channel": "Local Services Ads",
-          "minimum": 2000
-        },
-        {
-          "channel": "Meta retargeting",
-          "minimum": 1200
-        }
-      ],
-      "conservative": 6200,
-      "aggressive": 25000,
-      "current_stated": null,
-      "cap": 25000,
-      "overage": null,
-      "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-      "aggressive_steps": [
-        "20% rule: $5,000,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $120,003",
-        "reverse math: not possible (no case value)",
-        "capped at the $25,000 the package manages"
-      ],
-      "year_one_range": [
-        74400,
-        300000
-      ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
-    },
+    "monthly_total": 3497,
+    "list_total": 3497,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
+    "setup_fees": [],
+    "setup_total": 0,
+    "year_one_total": 41964,
+    "year_one_basis": "12 × $3,497/mo in fees. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": null,
     "return": null,
-    "inputs": {
-      "practice_area": {
-        "value": "Other",
-        "source": "research notes"
-      },
-      "geo_tier": {
-        "value": 1,
-        "multiplier": 1.5,
-        "source": "research notes"
-      },
-      "competitiveness": {
-        "value": "Medium",
-        "source": "research notes"
-      },
-      "spanish_campaign": false,
-      "revenue_effective": 700000,
-      "revenue_goal": {
-        "value": 5000000,
-        "source": "stated on the call"
-      },
-      "case_value": {
-        "value": 150000,
-        "source": "stated on the call"
-      },
-      "close_rate": {
-        "value": 0.15,
-        "source": "default 15%",
-        "stated": null
-      },
-      "referral_share": null,
-      "current_ad_spend": null,
-      "current_cost_per_case": null,
-      "current_cost_per_lead": null,
-      "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
-    },
-    "flags": [
-      "Goal-based ad spend ($120,003) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
-      "No cost data for Other (no stated cost per case or lead, no CPL benchmark) — return projection left out."
-    ],
+    "inputs": {},
+    "flags": [],
     "alerts": []
   }
 }
