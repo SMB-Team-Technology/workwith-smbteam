@@ -3,11 +3,11 @@
   "revenue_stated": null,
   "net_revenue_stated": null,
   "is_contingency_practice": false,
-  "revenue_effective": 1980500,
-  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_effective": 3000000,
+  "revenue_source": "seller_confirmed",
   "revenue_label": "$961K - $3M",
-  "revenue_verified": false,
-  "needs_revenue_confirmation": true,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
   "team_size_stated": null,
   "team_size_source": null,
   "team_size_effective": 3,
@@ -53,7 +53,7 @@
   "ad_spend_aggressive": 25000,
   "ad_spend_rationale": {
     "conservative_basis": "current spend stated on the call ($15,000/mo) held at launch — above the $6,200 channel floor",
-    "aggressive_basis": "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.15 geo × 1.33 Spanish − $5,697 fee = $95,275 → reverse math: 82.5 cases/mo ÷ 15% close × $75 benchmark blended CPL = $41,390 → capped at the $25,000 the package manages"
+    "aggressive_basis": "20% rule: $6,000,000 goal × 20% ÷ 12 × 1.15 geo × 1.33 Spanish − $5,697 fee = $147,253 → reverse math: 125 cases/mo ÷ 15% close × $75 benchmark blended CPL = $62,696 → capped at the $25,000 the package manages"
   },
   "selection_notes": [
     "Revenue not stated on the call — HubSpot only has the range \"$961K - $3M\". Using the midpoint ($1,980,500) for this draft only; confirm actual revenue with the prospect before locking in.",
@@ -62,7 +62,8 @@
     "Managed Operations Tier 1 selected (team 3 — Tier 2 needs 5+).",
     "Dedicated ops staff detected — confirm the Managed Operations tier with the sales rep.",
     "Seller override: Full Service Marketing — Starter only (coaching removed) per Slack request on December 14, 2026.",
-    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings.",
+    "Revenue confirmed by seller: $3,000,000."
   ],
   "pricing_mode": "standalone",
   "bundle_eligible_count": 1,
@@ -127,8 +128,8 @@
       "overage": null,
       "conservative_basis": "current spend stated on the call ($15,000/mo) held at launch — above the $6,200 channel floor",
       "aggressive_steps": [
-        "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.15 geo × 1.33 Spanish − $5,697 fee = $95,275",
-        "reverse math: 82.5 cases/mo ÷ 15% close × $75 benchmark blended CPL = $41,390",
+        "20% rule: $6,000,000 goal × 20% ÷ 12 × 1.15 geo × 1.33 Spanish − $5,697 fee = $147,253",
+        "reverse math: 125 cases/mo ÷ 15% close × $75 benchmark blended CPL = $62,696",
         "capped at the $25,000 the package manages"
       ],
       "year_one_range": [
@@ -183,9 +184,9 @@
         "source": "research notes"
       },
       "spanish_campaign": true,
-      "revenue_effective": 1980500,
+      "revenue_effective": 3000000,
       "revenue_goal": {
-        "value": 3961000,
+        "value": 6000000,
         "source": "not stated — 2× current revenue (audit-write.md)"
       },
       "case_value": {
@@ -206,7 +207,7 @@
       "ad_spend_cap": 25000
     },
     "flags": [
-      "Goal-based ad spend ($95,275) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
+      "Goal-based ad spend ($147,253) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
     ],
     "alerts": []
   }
