@@ -33,12 +33,12 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Growth",
-  "marketing_name": "Full Service Marketing — Growth",
-  "marketing_price_bundled": 7497,
-  "marketing_price_retail": 8997,
-  "marketing_savings": 1500,
-  "coaching_name": "Managed Operations Tier 1",
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 5697,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
   "coaching_savings": 200,
@@ -47,28 +47,30 @@
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 10794,
-  "total_savings": 1700,
+  "total_bundled": 5697,
+  "total_savings": null,
   "ad_spend_conservative": 15000,
-  "ad_spend_aggressive": 50000,
+  "ad_spend_aggressive": 25000,
   "ad_spend_rationale": {
     "conservative_basis": "current spend stated on the call ($15,000/mo) held at launch — above the $6,200 channel floor",
-    "aggressive_basis": "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.15 geo × 1.33 Spanish − $7,497 fee = $93,475 → reverse math: 82.5 cases/mo ÷ 15% close × $75 benchmark blended CPL = $41,390 → capped at the $50,000 the package manages"
+    "aggressive_basis": "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.15 geo × 1.33 Spanish − $5,697 fee = $95,275 → reverse math: 82.5 cases/mo ÷ 15% close × $75 benchmark blended CPL = $41,390 → capped at the $25,000 the package manages"
   },
   "selection_notes": [
     "Revenue not stated on the call — HubSpot only has the range \"$961K - $3M\". Using the midpoint ($1,980,500) for this draft only; confirm actual revenue with the prospect before locking in.",
     "Team size not stated in research notes or HubSpot — assumed 3. Please confirm headcount.",
     "Revenue $1M–$2M: Growth tier.",
     "Managed Operations Tier 1 selected (team 3 — Tier 2 needs 5+).",
-    "Dedicated ops staff detected — confirm the Managed Operations tier with the sales rep."
+    "Dedicated ops staff detected — confirm the Managed Operations tier with the sales rep.",
+    "Seller override: Full Service Marketing — Starter only (coaching removed) per Slack request on December 14, 2026.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Growth",
+      "product": "Full Service Marketing — Starter",
       "label": "AI Avatar setup",
       "amount": 1850,
       "waivable": true,
@@ -82,24 +84,18 @@
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Growth",
-        "charged": 7497,
-        "standalone": 8997
-      },
-      {
-        "category": "coaching",
-        "name": "Managed Operations Tier 1",
-        "charged": 3297,
-        "standalone": 3497
+        "name": "Full Service Marketing — Starter",
+        "charged": 5697,
+        "standalone": 5697
       }
     ],
-    "monthly_total": 10794,
-    "list_total": 12494,
-    "total_savings": 1700,
-    "pricing_mode": "bundled",
+    "monthly_total": 5697,
+    "list_total": 5697,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Growth",
+        "product": "Full Service Marketing — Starter",
         "label": "AI Avatar setup",
         "amount": 1850,
         "charged": 1850,
@@ -107,8 +103,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 131378,
-    "year_one_basis": "12 × $10,794/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 70214,
+    "year_one_basis": "12 × $5,697/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -125,19 +121,19 @@
         }
       ],
       "conservative": 15000,
-      "aggressive": 50000,
+      "aggressive": 25000,
       "current_stated": 15000,
-      "cap": 50000,
+      "cap": 25000,
       "overage": null,
       "conservative_basis": "current spend stated on the call ($15,000/mo) held at launch — above the $6,200 channel floor",
       "aggressive_steps": [
-        "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.15 geo × 1.33 Spanish − $7,497 fee = $93,475",
+        "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.15 geo × 1.33 Spanish − $5,697 fee = $95,275",
         "reverse math: 82.5 cases/mo ÷ 15% close × $75 benchmark blended CPL = $41,390",
-        "capped at the $50,000 the package manages"
+        "capped at the $25,000 the package manages"
       ],
       "year_one_range": [
         180000,
-        600000
+        300000
       ],
       "seller_set": false,
       "computed": null,
@@ -163,10 +159,10 @@
         },
         {
           "label": "Aggressive",
-          "ad_spend": 50000,
-          "leads": 664.6,
-          "cases": 99.7,
-          "revenue": 398700,
+          "ad_spend": 25000,
+          "leads": 332.3,
+          "cases": 49.8,
+          "revenue": 199400,
           "return_multiple": 8
         }
       ],
@@ -206,12 +202,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 7497,
-      "ad_spend_cap": 50000
+      "management_fee": 5697,
+      "ad_spend_cap": 25000
     },
     "flags": [
-      "Goal-based ad spend ($93,475) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
-      "Ad spend over $25K — scoping approval required."
+      "Goal-based ad spend ($95,275) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
     ],
     "alerts": []
   }
