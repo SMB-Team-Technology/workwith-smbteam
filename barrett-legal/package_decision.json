@@ -37,17 +37,17 @@
   "marketing_price_bundled": null,
   "marketing_price_retail": null,
   "marketing_savings": null,
-  "coaching_name": "Managed Operations Tier 3 + FCFO Partner",
-  "coaching_price_bundled": 17494,
-  "coaching_price_retail": 18994,
-  "coaching_savings": 1500,
-  "law_tier": "AI Workforce Pro",
-  "law_name": "AI Workforce Pro",
+  "coaching_name": "Managed Operations Tier 2 + FCFO Director",
+  "coaching_price_bundled": 10994,
+  "coaching_price_retail": 11994,
+  "coaching_savings": 1000,
+  "law_tier": null,
+  "law_name": null,
   "law_price_bundled": 3637,
   "law_price_retail": null,
-  "law_seats": 22,
-  "total_bundled": 21131,
-  "total_savings": 1500,
+  "law_seats": null,
+  "total_bundled": 10994,
+  "total_savings": 1000,
   "ad_spend_conservative": null,
   "ad_spend_aggressive": null,
   "ad_spend_rationale": null,
@@ -56,55 +56,50 @@
     "Managed Operations Tier 3 + FCFO Partner selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 3) — confirm tier with sales rep.",
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 22).",
     "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 17 extra × $120.",
-    "Revenue not stated on the call — HubSpot only has the range \"$1,000,000 - $3,000,000\". Using the midpoint ($2,000,000) for this draft only; confirm actual revenue with the prospect before locking in."
+    "Revenue not stated on the call — HubSpot only has the range \"$1,000,000 - $3,000,000\". Using the midpoint ($2,000,000) for this draft only; confirm actual revenue with the prospect before locking in.",
+    "Seller override: Managed Operations Tier 2 + FCFO Director, AI Workforce Pro dropped, per Slack request on 2026-12-14."
   ],
   "pricing_mode": "bundled",
-  "bundle_eligible_count": 3,
+  "bundle_eligible_count": 2,
   "unpriced_products": [],
   "setup_fees": [
     {
       "line": "coaching",
-      "product": "FCFO Partner",
+      "product": "FCFO Director",
       "label": "Managed Financials setup",
-      "amount": 2000,
+      "amount": 1500,
       "waivable": false,
       "waived": false,
-      "charged": 2000
+      "charged": 1500
     }
   ],
-  "setup_total": 2000,
+  "setup_total": 1500,
   "investment": {
     "version": 1,
     "products": [
       {
         "category": "coaching",
-        "name": "Managed Operations Tier 3 + FCFO Partner",
-        "charged": 17494,
-        "standalone": 18994
-      },
-      {
-        "category": "law",
-        "name": "AI Workforce Pro (22 seats)",
-        "charged": 3637,
-        "standalone": null
+        "name": "Managed Operations Tier 2 + FCFO Director",
+        "charged": 10994,
+        "standalone": 11994
       }
     ],
-    "monthly_total": 21131,
-    "list_total": 22631,
-    "total_savings": 1500,
+    "monthly_total": 10994,
+    "list_total": 11994,
+    "total_savings": 1000,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
-        "product": "FCFO Partner",
+        "product": "FCFO Director",
         "label": "Managed Financials setup",
-        "amount": 2000,
-        "charged": 2000,
+        "amount": 1500,
+        "charged": 1500,
         "waived": false
       }
     ],
-    "setup_total": 2000,
-    "year_one_total": 255572,
-    "year_one_basis": "12 × $21,131/mo in fees + $2,000 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 1500,
+    "year_one_total": 133428,
+    "year_one_basis": "12 × $10,994/mo in fees + $1,500 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": null,
     "return": null,
     "inputs": {},
