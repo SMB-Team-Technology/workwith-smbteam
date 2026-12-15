@@ -11,12 +11,12 @@ what we're recommending → what it costs.
 
 Cover   — Growth, Profit, and Freedom Roadmap (firm name, seller and date —
           filled in by the engine; no FILL values)
-LeadsOS — Vanessa's marketing slides, copied in when the package has marketing
-          (from .source-decks/LeadsOS.pptx; no FILL values)
 Slide 1 — Your Priorities, In Your Words  (the call KPI + the client's quotes)
 Slide 2 — The Diagnosis                   (the root causes behind that KPI)
 Slide 3 — The Plan                        (actions tied to causes + what we'll measure)
 Slide 4 — The Recommended Strategy        (each product: why, and its deliverables)
+Product — LeadsOS / AIWP / Managed Operations slides, copied in after slide 4
+          when the package has those products (from .source-decks/; no FILL values)
 Slide 5 — Your Investment                 (what $X/mo buys, year one, ad spend, return —
                                            every number read from package_decision.json)
 Slide 6 — What Happens Next               (the Phase 1/2/3 growth roadmap — no prices)
@@ -377,8 +377,8 @@ else:
 
 # ── LeadsOS marketing slides (copied from Vanessa's deck) ─────────
 # Any package with a marketing product gets the client-facing slides of
-# Vanessa's LeadsOS deck between the cover and the proposal (her deck leads
-# into "what we discovered + what we recommend"). The deck is a private file in
+# Vanessa's LeadsOS deck after the Recommended Strategy slide, as the detail
+# behind the marketing piece of that strategy. The deck is a private file in
 # the HubSpot "Proposal Source Decks" folder — never in this public repo — that
 # scripts/fetch-source-deck.mjs downloads to .source-decks/LeadsOS.pptx before
 # a build. Her slides are copied as they are, scaled to this deck's size; her
@@ -450,7 +450,7 @@ LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_MISSING = load_leadsos()
 # ── AI Workforce Pro / Fractional CTO slides (copied from the AIWP deck) ──
 # Any package with AI Workforce Pro (either tier) or a Fractional CTO level
 # gets the client-facing slides of the "AI Workforce Pro + FCTO" mini deck
-# after the cover (after the LeadsOS slides when both apply). Same handling
+# after the Recommended Strategy slide (after the LeadsOS slides when both apply). Same handling
 # as LeadsOS: a private file in the HubSpot "Proposal Source Decks" folder,
 # downloaded by scripts/fetch-source-deck.mjs (newest .pptx with "Workforce"
 # in its name) to .source-decks/AIWP.pptx; slides copied as they are; speaker
@@ -467,7 +467,7 @@ AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_MISSING = load_source_deck(
 
 # ── Managed Operations slides (copied from the Managed Operations deck) ──
 # Any package with a Managed Operations tier gets the client-facing slides of
-# the Managed Operations proposal deck after the cover (after the LeadsOS and
+# the Managed Operations proposal deck after the Recommended Strategy slide (after the LeadsOS and
 # AIWP slides when those apply). Same handling as LeadsOS: a private file in
 # the HubSpot "Proposal Source Decks" folder, downloaded by
 # scripts/fetch-source-deck.mjs (newest .pptx with "Managed" in its name) to
@@ -499,9 +499,14 @@ def load_managed_ops():
 MO_SRC, MO_SLIDES, MO_HELD, MO_MISSING, MO_TIER, MO_OTHER_TIERS = load_managed_ops()
 
 # Slide order. The staircase slide is optional (STAIRCASE in the FILL).
-SLIDE_ORDER = (["cover"] + [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] +
-               [f"aiwp_{n}" for n, _, _ in AIWP_SLIDES] + [f"mo_{n}" for n, _, _ in MO_SLIDES] + ["priorities"] + (["staircase"] if STAIRCASE else []) +
+# The firm's own slides (priorities → strategy) come right after the cover, so
+# the client sees from the start how the solutions answer their problems; the
+# product decks (LeadsOS, AIWP, Managed Operations) follow as the detail behind
+# that strategy, then the investment and roadmap.
+SLIDE_ORDER = (["cover", "priorities"] + (["staircase"] if STAIRCASE else []) +
                ["diagnosis", "plan", "strategy"] + (["rollout"] if SHOW_ROLLOUT else []) +
+               [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] +
+               [f"aiwp_{n}" for n, _, _ in AIWP_SLIDES] + [f"mo_{n}" for n, _, _ in MO_SLIDES] +
                ["investment", "roadmap"] + PROFITOS_SLIDES)
 PAGE = {key: i + 1 for i, key in enumerate(SLIDE_ORDER)}
 TOTAL_SLIDES = len(SLIDE_ORDER)
@@ -2839,9 +2844,6 @@ prs.slide_width  = Inches(10)
 prs.slide_height = Inches(5.625)
 
 build_cover(prs)
-build_leadsos(prs)
-build_aiwp(prs)
-build_managed_ops(prs)
 build_priorities(prs)
 if STAIRCASE:
     build_staircase(prs)
@@ -2850,6 +2852,9 @@ build_plan(prs)
 build_strategy(prs)
 if SHOW_ROLLOUT:
     build_rollout(prs)
+build_leadsos(prs)
+build_aiwp(prs)
+build_managed_ops(prs)
 build_investment(prs)
 build_roadmap(prs)
 for key in PROFITOS_SLIDES:
