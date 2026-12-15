@@ -444,9 +444,10 @@ def load_managed_ops():
 MO_SRC, MO_SLIDES, MO_HELD, MO_MISSING, MO_TIER, MO_OTHER_TIERS = load_managed_ops()
 
 # Slide order. The staircase slide is optional (STAIRCASE in the FILL).
-SLIDE_ORDER = (["cover"] + [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] +
-               [f"aiwp_{n}" for n, _, _ in AIWP_SLIDES] + [f"mo_{n}" for n, _, _ in MO_SLIDES] + ["priorities"] + (["staircase"] if STAIRCASE else []) +
+SLIDE_ORDER = (["cover", "priorities"] + (["staircase"] if STAIRCASE else []) +
                ["diagnosis", "plan", "strategy"] + (["rollout"] if SHOW_ROLLOUT else []) +
+               [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] +
+               [f"aiwp_{n}" for n, _, _ in AIWP_SLIDES] + [f"mo_{n}" for n, _, _ in MO_SLIDES] +
                ["investment", "roadmap"] + PROFITOS_SLIDES)
 PAGE = {key: i + 1 for i, key in enumerate(SLIDE_ORDER)}
 TOTAL_SLIDES = len(SLIDE_ORDER)
@@ -2748,9 +2749,6 @@ prs.slide_width  = Inches(10)
 prs.slide_height = Inches(5.625)
 
 build_cover(prs)
-build_leadsos(prs)
-build_aiwp(prs)
-build_managed_ops(prs)
 build_priorities(prs)
 if STAIRCASE:
     build_staircase(prs)
@@ -2759,6 +2757,9 @@ build_plan(prs)
 build_strategy(prs)
 if SHOW_ROLLOUT:
     build_rollout(prs)
+build_leadsos(prs)
+build_aiwp(prs)
+build_managed_ops(prs)
 build_investment(prs)
 build_roadmap(prs)
 for key in PROFITOS_SLIDES:
