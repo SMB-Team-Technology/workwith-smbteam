@@ -1,0 +1,214 @@
+{
+  "confidence": "high",
+  "revenue_stated": 500000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 500000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 8,
+  "team_size_source": "research_notes",
+  "team_size_effective": 8,
+  "practice_areas_detected": [
+    "immigration",
+    "affirmative cases only — e-2",
+    "l-1",
+    "marriage-based adjustment of status",
+    "e-3",
+    "tn",
+    "e-1",
+    "o-1a",
+    "o-1b (00:00:45"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (LMG Law Firm; Lahaina Araneta is \"the primary owner of LMG\", 00:01:52; website bio matches)",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 2",
+  "coaching_price_bundled": 5497,
+  "coaching_price_retail": 5997,
+  "coaching_savings": 500,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 10494,
+  "total_savings": 1200,
+  "ad_spend_conservative": 6200,
+  "ad_spend_aggressive": 7500,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+    "aggressive_basis": "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $7,503 → reverse math: 13.9 cases/mo ÷ 15% close × $75 benchmark blended CPL = $6,966"
+  },
+  "selection_notes": [
+    "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
+    "Revenue $500K+, team 8: Managed Operations Tier 2 selected.",
+    "Total at conservative ad spend ($16,694/mo) is over the 35% cap ($14,583/mo on $500,000 revenue) — review with sales rep."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 2",
+        "charged": 5497,
+        "standalone": 5997
+      }
+    ],
+    "monthly_total": 10494,
+    "list_total": 11694,
+    "total_savings": 1200,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 127778,
+    "year_one_basis": "12 × $10,494/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3000
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6200,
+      "aggressive": 7500,
+      "current_stated": 0,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+      "aggressive_steps": [
+        "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $7,503",
+        "reverse math: 13.9 cases/mo ÷ 15% close × $75 benchmark blended CPL = $6,966"
+      ],
+      "year_one_range": [
+        74400,
+        90000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team immigration cost-per-lead benchmarks ($75 blended, +20% on the low end), 15% close rate (assumed) and a $3,000 average case (said on the call).",
+      "case_value": 3000,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 75,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 6200,
+          "leads": 68.7,
+          "cases": 10.3,
+          "revenue": 30900,
+          "return_multiple": 5
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 7500,
+          "leads": 99.7,
+          "cases": 15,
+          "revenue": 44900,
+          "return_multiple": 6
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Immigration",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 1,
+        "multiplier": 1.5,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "High",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 500000,
+      "revenue_goal": {
+        "value": 500000,
+        "source": "stated on the call"
+      },
+      "case_value": {
+        "value": 3000,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": 0,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [],
+    "alerts": []
+  }
+}
