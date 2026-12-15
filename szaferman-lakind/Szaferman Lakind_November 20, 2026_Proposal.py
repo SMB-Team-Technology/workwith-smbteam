@@ -53,10 +53,10 @@ import re
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
 # Marketing package: none — AI-led call, no lead-gen need stated (call-purpose rule, applied in package_decision.json)
 # Non-marketing package(s): none — AI-led call, no coaching discussed (revenue rule would add Master's Circle; seller may add back)
-# LAW package: AI Workforce Pro (14 seats) — charged $2,677/mo ($1,597 for 5 users + 9 extra x $120), stand-alone price none (never quoted), savings $0
-# Total monthly investment: $2,677/mo · total savings: $0/mo · pricing_mode: standalone (1 bundle-eligible product)
+# LAW package: Fractional CTO Level 1 + AI Workforce Pro (14 seats) — bundled $5,974/mo ($3,297 FCTO L1 + $2,677 AIWP for 5 users + 9 x $120 over 5), stand-alone: FCTO L1 $3,797 (AIWP has none); savings $500/mo. Seller request (Slack, 2026-12-15): keep AIWP seats, add Fractional CTO Level 1
+# Total monthly investment: $5,974/mo · total savings: $500/mo · pricing_mode: bundled (2 bundle-eligible products)
 # Setup fees: none · total $0 (one-time)
-# Year one: $32,124 (from package_decision.json -> investment.year_one_total — 12 x $2,677/mo, no setup fees)
+# Year one: $71,688 (from package_decision.json -> investment.year_one_total — 12 x $5,974/mo, no setup fees)
 # Ad spend: none — no paid-ads package in the recommendation (investment.ad_spend null)
 # Return: none (investment.return null)
 # Investment inputs used: {} (none — no ads package) · flags: none
@@ -70,7 +70,7 @@ import re
 # Closing quote (slide 5): "if every client was so satisfied that they only referred one new client, we would double in size tomorrow." — Samuel Gaylord (client), 00:27:36 (figure of speech, not a goal — never shown as a target)
 # Legacy Staircase slide: left out — not walked through on the call
 # Plan (slide 3): Map how work moves today — tied to: "AI is ... basic drafting"/integrations "No." (00:58:50) · Automate milestone updates — tied to: "we just received all the medical records" (00:18:31) and birthday card "a week in advance" (00:18:19) · Take routine admin off staff — tied to: find a document in Outlook and file in NEOS; "stay up … as up-to-date with people" (00:20:01)
-# Roadmap (slide 6): Phase 1 = AI Workforce Pro · Phase 2 = Fractional CTO — starts: other departments join (Sam: start in his department, then introduce it to others, 00:43:47/00:44:14) — basis: the call's own plan · Phase 3 = Fractional COO — starts: referral growth keeps adding files — basis: department at capacity (00:19:35, 00:20:39); FCFO not used (no finance goals, 00:42:59)
+# Roadmap (slide 6): Phase 1 = Fractional CTO Level 1 + AI Workforce Pro · Phase 2 = Managed Operations Tier 1 — starts: other departments join (Sam: start in his department, then introduce it to others, 00:43:47/00:44:14); basis: department at capacity (00:19:35, 00:20:39) (Fractional CTO moved into Phase 1 by seller request; retired Fractional COO name replaced) · Phase 3 = FCFO Advisor — default Optimize pick once Phases 1–2 cover AI and operations; no finance goals raised on the call (00:42:59), direction only
 # What You Told Us (slide 1 quotes and tie lines):
 #   1. Automation goal — transcript line: "to create ways to organically automate easy customer service things" (00:17:50) — supports: AI Workforce Pro
 #   2. Staying current — transcript line: "falling behind on is being able to stay up, you know, as up-to-date with people as we'd want" (00:19:53) — supports: AI Workforce Pro
@@ -154,9 +154,11 @@ PLAN_NOTE = "AI Workforce Pro access for your team, with usage credits included.
 STRATEGY_TITLE = "Automating Client Service"
 
 STRATEGY = [
-    {"product": "AI Workforce Pro", "title": "Automate service", "channels": "AI agents · weekly working session",
-     "deliverables": ["Access to AI Workforce Pro for your team",
-                      "Weekly AI Implementation Session",
+    {"product": "Fractional CTO Level 1 + AI Workforce Pro", "title": "Automate service", "channels": "AI agents · Fractional CTO · weekly working session",
+     "deliverables": ["Monthly 1:1 session with your Fractional CTO",
+                      "Up to 2 library skills deployed each month",
+                      "Up to 1 custom automation each month",
+                      "AI Workforce Pro for 14 users + weekly session",
                       "10M AI credits included (5M usage + 5M bonus)"],
      "why": "Moves AI past drafting into milestone updates and routine admin that stretch your team."},
 ]
@@ -166,14 +168,14 @@ SELLER_NOTES = {
     "priorities": "The buyer is Sam's Disability Department (5 lawyers + 9 staff), not the whole firm; 2,400 files, the 40 a month and the team count are the department's or Sam's own. Sam gave no 'if nothing changes' line, so that box is left off: ask what happens to client service and referrals if nothing changes. His 'double in size tomorrow' line closes the investment slide as a figure of speech, not a goal. Ask what success looks like (hours back, response time, files per person).",
     "diagnosis": "No targets: Sam stated none. Confirm one for open files or response time before quoting a target. The 'ChatGPT only, nothing connected' point is from his own answers on the call (firm-wide private ChatGPT and Copilot already in use).",
     "plan": "The NEOS filing and milestone-trigger actions depend on the NEOS API; confirm with Eli before promising either. No plan metric has a baseline or target from the call, so the measure row shows only the KPI. Birthday and records-received emails are Sam's own examples.",
-    "strategy": "Confirm the seat count (14 = 5 lawyers + 9 staff; Sam's own list was garbled) and who needs a seat. Price is $1,597 for 5 users plus $120 for each added person. Ask whether IT must approve a tool that connects to Outlook and NEOS.",
+    "strategy": "Confirm the seat count (14 = 5 lawyers + 9 staff; Sam's own list was garbled) and who needs a seat. AI Workforce Pro is $1,597 for 5 users plus $120 for each added person; Fractional CTO Level 1 is $3,297 bundled (added at seller request, Slack 2026-12-15). Ask whether IT must approve a tool that connects to Outlook and NEOS.",
     "investment": "Sam runs proposals past his finance contact and said he can proceed if it helps the department and justifies the cost: ask who that is and what threshold applies. No ad spend: this is not a marketing proposal.",
-    "roadmap": "Phase 2 follows Sam's own plan: start in his department, then bring AI to other departments. Phase 3 is direction only; scope and price when the firm gets there. He has not raised finance goals, so FCFO is left out.",
+    "roadmap": "Phase 2 follows Sam's own plan: start in his department, then bring AI to other departments. Phase 3 (FCFO Advisor) is direction only and a default pick: Sam has not raised finance goals, so scope and price it only when the firm gets there.",
 }
 
 # ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
-    "AI Workforce Pro": "Platform access · weekly AI Implementation Session · usage credits",
+    "Fractional CTO Level 1 + AI Workforce Pro": "Monthly Fractional CTO session · AI skills · custom automation · 14 AI seats",
 }
 
 AD_SPEND_WHY = None
@@ -186,22 +188,22 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["AI Workforce Pro"],
+     "products": ["Fractional CTO Level 1 + AI Workforce Pro"],
      "items": ["Client updates sent at case milestones",
                "Routine admin handled by agents",
                "Weekly session to tune AI to your workflow"],
      "unlocks": "A department that keeps every client up to date without you chasing each update."},
     {"phase": "Operational Scale", "when": "Once other departments join in (your plan)",
-     "products": ["Fractional CTO"],
-     "items": ["A dedicated fCTO leads the AI rollout",
-               "New skills and custom automations each month",
-               "Training videos for each new skill"],
-     "unlocks": "A firm-wide AI rollout led for you, so it doesn't land on your evenings."},
+     "products": ["Managed Operations Tier 1"],
+     "items": ["Quarterly planning with your Operations Team",
+               "Project support: EOPs, scorecards, meeting rhythms",
+               "Up to 2 working sessions a month with you"],
+     "unlocks": "Systems that carry the AI rollout across departments, so it doesn't land on your evenings."},
     {"phase": "Optimize", "when": "As referral growth keeps adding files",
-     "products": ["Fractional COO"],
-     "items": ["Dedicated FCOO hours each month",
-               "Process and project work for the department"],
-     "unlocks": "A department that performs without you in every decision."},
+     "products": ["FCFO Advisor"],
+     "items": ["Monthly deep dive into the P&L and balance sheet",
+               "Red flags turned into clear priorities and goals"],
+     "unlocks": "A clear view of where profit leaks as the department grows."},
 ]
 
 # ── ProfitOS slides ───────────────────────────────────────────────
