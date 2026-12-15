@@ -53,15 +53,15 @@ import re
 # ═══════════════════════════════════════════════════════════════════
 
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
-# Marketing package: Full Service Marketing — Starter — bundled $4,997/mo, stand-alone $5,697/mo, savings $700/mo
-# Non-marketing package(s): Managed Operations Tier 1 — bundled $3,297/mo, stand-alone $3,497/mo, savings $200/mo
+# Marketing package: Full Service Marketing — Essentials — stand-alone $3,797/mo (seller request 2026-12-15: FSM Essentials only)
+# Non-marketing package(s): none (Managed Operations Tier 1 dropped by seller; moved to roadmap phase 2)
 # LAW package: none
-# Total monthly investment: $8,294/mo · total savings: $900/mo · pricing_mode: bundled
-# Setup fees: AI Avatar setup $1,850 (not waived) · total $1,850 (one-time)
-# Year one: $101,378 (12 x $8,294 + $1,850; from investment.year_one_total)
+# Total monthly investment: $3,797/mo · total savings: $0 · pricing_mode: standalone
+# Setup fees: Video Ads Express Bootcamp $497 (not waived) · total $497 (one-time)
+# Year one: $46,061 (12 x $3,797 + $497; from investment.year_one_total)
 # Ad spend (copied from investment.ad_spend):
-#   $8,700–$15,500/mo · low end: channel minimums $5,500 + $2,000 + $1,200 = $8,700 · high end: 20% rule $3,503; reverse math 16.7 cases/mo / 15% close x $138 blended CPL = $15,330
-# Return (copied from investment.return): benchmark_cpl · criminal defense CPL benchmarks, 15% close (assumed), $3,000 case (said on call) · scenarios: $8,700 -> 7.9 cases -> $23,600 -> 2.7x · $15,500 -> 16.9 cases -> $50,600 -> 3.3x
+#   $8,700/mo · channel minimums $5,500 + $2,000 + $1,200 = $8,700 · package manages up to $7,500; 15% overage fee above (investment.ad_spend)
+# Return (copied from investment.return): benchmark_cpl · criminal defense CPL benchmarks, 15% close (assumed), $3,000 case (said on call) · scenario: $8,700 -> 9.5 cases -> $28,400 -> 3.3x
 # Investment inputs used: Criminal Defense (seller-led, DUI; to confirm) · geo Tier 5 · competitiveness Low (provisional) · revenue $300,000 gross · goal not stated (2x current) · case value $3,000 (call) · close rate default 15% · flags: Reverse math ($15,330) well above 20% rule ($3,503) — paid ads team review
 # Why this range: Ad spend that turns local DUI and family searches in a small market into signed cases.
 # Pillar review: Lead Gen red — no stated lead system, referral dependence unconfirmed · Intake amber — Phil/Wendy handle it, no process stated · Team red — sole attorney + one admin, owner is the bottleneck · Profit amber — revenue known ($250K–$300K), margins not discussed
@@ -72,12 +72,12 @@ import re
 # Closing quote (slide 5): "we're trying this year to, during the winter months, work remotely two weeks a month and then be back in Dubuque two weeks." — Phil Jensen (client), 00:07:00
 # Legacy Staircase slide: left out — not walked through on the call
 # Plan (slide 3): Map the owner's week — tied to: "25 hours a week"; Automate email drafting — tied to: "automate and be more efficient"; Case-mix intake rules — tied to: real estate "lost leader"; Website for DUI/family — tied to: "more than four a month"
-# Roadmap (slide 6): Phase 1 = Full Service Marketing — Starter + Managed Operations Tier 1 · Phase 2 = AI Workforce Pro — starts: once admin and email still take the day — basis: "automate and be more efficient" · Phase 3 = Managed Financials (FCFO) — starts: once take-home is the question — basis: "maximize take-home" goal (00:13:54)
+# Roadmap (slide 6): Phase 1 = Full Service Marketing — Essentials · Phase 2 = Managed Operations Tier 1 — starts: once the pipeline is bringing cases · Phase 3 = AI Workforce Pro — starts: once admin and email still take the day
 # What You Told Us (slide 1 quotes and tie lines):
 #   1. Efficiency — transcript line: "if in the next three years, we could automate and be more efficient, and in that manner, be profitable, I'm all in." — supports: Managed Operations
 #   2. Capacity — transcript line: "three new cases would be remarkable if we could handle it." — supports: Full Service Marketing
 #   3. Team — transcript line: "it's down to just lean and mean." — supports: Managed Operations
-# Overrides applied: none. Decision file used as is (package_source rules, confidence low). Revenue under $500K Starter requirement: Starter chosen because multiple practice areas hide Essentials — seller review locked.
+# Overrides applied: seller request 2026-12-15 — package changed to FSM Essentials only (Essentials normally hidden: multiple practice areas; seller override). Managed Operations removed from package.
 # Escalation flags: Revenue $300K gross, contingency PI present, no net figure — confirm collected revenue · total at conservative ad spend ($16,994/mo) is over the 35% cap ($8,750/mo) — review with sales rep · fees alone are 33% of revenue · Starter requires $500K+ — approval · ad spend range vs 20% rule: paid ads team review · practice area for ad spend (DUI) rep-led, confirm · competitiveness and geo provisional, no SERP/GBP/ads observed · review counts unconfirmed — verify live before the call (none shown in deck)
 
 # Report metadata
@@ -101,11 +101,11 @@ KPI_FOCUS = {
 
 PROSPECT_QUOTES = [
     ("Efficiency", "if in the next three years, we could automate and be more efficient, and in that manner, be profitable, I'm all in.",
-     "AI Workforce and Managed Operations systems take on the routine work", "Phil Jensen (client), 00:12:31"),
+     "Automating the routine work comes after the pipeline is steady", "Phil Jensen (client), 00:12:31"),
     ("Capacity", "three new cases would be remarkable if we could handle it.",
-     "Marketing brings the cases; Managed Operations builds the capacity", "Phil Jensen (client), 00:23:32"),
+     "Marketing brings the cases", "Phil Jensen (client), 00:23:32"),
     ("Team", "it's down to just lean and mean.",
-     "Managed Operations makes a small team run on clear systems", "Phil Jensen (client), 00:24:47"),
+     "A steady flow of cases keeps a small team busy", "Phil Jensen (client), 00:24:47"),
 ]
 
 CLIENT_WHY = None
@@ -130,58 +130,52 @@ DIAGNOSIS = [
      "source": "Discovery call and website review"},
 ]
 
-DIAGNOSIS_FIX_LINE = "Structure for the owner's week, AI for the admin, and a site that brings the right cases."
+DIAGNOSIS_FIX_LINE = "A site and ads that bring the right cases, so the owner's week can be spent on the work that pays."
 
-PLAN_KICKER = "Operations, AI and marketing"
-PLAN_TITLE  = "Fewer Hours, Same Income"
+PLAN_KICKER = "Marketing"
+PLAN_TITLE  = "More of the Right Cases"
 
 PLAN = [
-    {"title": "Map where Phil's week goes", "fixes": 1,
-     "actions": ["Quarterly planning with your Operations Team", "Working sessions with you and Wendy"],
-     "metric": "Owner hours", "target": "25 hours a week (your goal)", "baseline": None},
-    {"title": "Automate email drafting", "fixes": 2,
-     "actions": ["Quarterly planning with your Operations Team", "Project support: workflows and meeting rhythms"],
-     "metric": "", "target": None, "baseline": None},
-    {"title": "Set rules for which cases fit", "fixes": 3,
-     "actions": ["Project support: EOPs and scorecards", "Practice area Masterminds"],
-     "metric": "", "target": None, "baseline": None},
     {"title": "Get the right cases calling", "fixes": 4,
      "actions": ["New website build with SEO content", "Google Ads, LSA and Meta retargeting"],
      "metric": "New cases a month", "target": None, "baseline": "More than four"},
+    {"title": "Let marketing carry lead work", "fixes": 1,
+     "actions": ["Done-for-you website and SEO content", "Campaigns managed for you"],
+     "metric": "Owner hours", "target": "25 hours a week (your goal)", "baseline": None},
+    {"title": "Make the site do the intake work", "fixes": 2,
+     "actions": ["Contact form and calls aimed at DUI and family cases", "Bootcamp for video ads"],
+     "metric": "", "target": None, "baseline": None},
+    {"title": "Aim ads at the cases that fit", "fixes": 3,
+     "actions": ["Ads aimed at DUI and family cases", "Local Services Ads for local searches"],
+     "metric": "", "target": None, "baseline": None},
 ]
 
-PLAN_NOTE = "Weekly Growth Academy group coaching calls, SMB-OS seats and the private Facebook group."
+PLAN_NOTE = None
 
-STRATEGY_TITLE = "Two Pieces, One Strategy"
+STRATEGY_TITLE = "One Piece, One Strategy"
 
 STRATEGY = [
-    {"product": "Managed Operations Tier 1", "title": "Run lean", "channels": "Systems · Planning · Coaching",
-     "deliverables": ["Quarterly planning with your Operations Team", "Project support: EOPs, scorecards, workflows",
-                      "Up to 2 x 60-minute working sessions a month", "Growth Academy weekly group coaching calls"],
-     "why": "Phil is the bottleneck; systems and planning let a team of two run without him in every task."},
-    {"product": "Full Service Marketing — Starter", "title": "Get the cases", "channels": "Website · SEO · Google Ads · LSA · Meta",
-     "deliverables": ["Website build or redesign", "SEO content: 30,000 words at launch", "Google Ads, LSA and Meta retargeting",
-                      "Done-for-you review generation"],
+    {"product": "Full Service Marketing — Essentials", "title": "Get the cases", "channels": "Website · SEO · Google Ads · LSA · Meta retargeting",
+     "deliverables": ["Website build or redesign", "SEO content: 20,000 words at launch", "Google Ads, LSA and Meta retargeting",
+                      "Video Ads Express Bootcamp"],
      "why": "A thin pipeline; the site and ads aim at DUI and family cases in a small local market."},
 ]
 
 SELLER_NOTES = {
     "priorities": "KPI is Phil's goal (25 hours a week at a 40-hour-a-week salary); current weekly hours were NOT stated. Ask for them. Phil's quotes are tagged to him but a few lines may be Wendy's. No cost of inaction on the call, so none is shown.",
     "diagnosis": "Admin hours and email load are not firm figures; the 'an hour a day of email' line was seller pitch math. Confirm admin share. 'More than four a month' is Phil's figure; the 3 a week target was yours, not his, so no target is drawn.",
-    "plan": "Phil's only named automation task is email drafting (your example). Phil said he is 'not overly interested in hiring anybody else'; Managed Operations would work more with Wendy. Confirm her role.",
+    "plan": "Package is FSM Essentials only at the seller's request; Managed Operations moved to roadmap phase 2.",
     "strategy": "Confirm practice area priority (DUI, divorce, probate, PI) and whether Carroll County IL is in scope. Website, GBP, reviews, ads and PageSpeed were not observed: verify live before the call.",
-    "investment": "Revenue is $250K–$300K plus PI; no net figure. The package sits above the 35% spend guide and Starter normally needs $500K+. Phil worries about adding payroll; check budget. Ad spend practice area (DUI) is rep-led; confirm.",
+    "investment": "Essentials normally needs a single practice area and this firm has several (seller override). Ad spend minimums ($8,700) exceed the $7,500 the package manages (15% fee above). Revenue is $250K–$300K plus PI; no net figure. The package sits above the 35% spend guide and Starter normally needs $500K+. Phil worries about adding payroll; check budget. Ad spend practice area (DUI) is rep-led; confirm.",
     "roadmap": "Phil's goal is maximizing take-home for about three years, not a sellable asset. Wendy pay was raised by you; handle with care.",
 }
 
 PRODUCT_LINES = {
-    "Full Service Marketing — Starter": "Website · SEO · Google Ads · LSA · Meta Ads · Review generation",
-    "Managed Operations Tier 1": "Quarterly planning · Project support · 2 working sessions a month · Growth Academy",
+    "Full Service Marketing — Essentials": "Website · SEO · Google Ads · LSA · Meta retargeting · Video Ads Express Bootcamp",
 }
 
 PRODUCT_DETAILS = {
-    "Full Service Marketing — Starter": None,
-    "Managed Operations Tier 1": "Quarterly planning with your Operations Team · Project support: EOPs, scorecards, meeting rhythms · Up to 2 × 60-min working sessions a month with you · Growth Academy weekly group coaching calls · 1 in-person ticket to each quarterly workshop · Unlimited virtual access to workshops · Practice area Masterminds with other firm owners · Growth Academy Learning Portal and training reports · 5 SMB-OS seats: meetings, goals, quarterly planning · Private Facebook group of law firm owners",
+    "Full Service Marketing — Essentials": None,
 }
 
 AD_SPEND_WHY = "to turn local DUI and family searches into signed cases"
@@ -193,17 +187,17 @@ ROADMAP_TITLE = "Your Growth Roadmap"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["Full Service Marketing — Starter", "Managed Operations Tier 1"],
-     "items": ["A system for how the firm runs each quarter", "A site and ads that bring in the right cases"],
+     "products": ["Full Service Marketing — Essentials"],
+     "items": ["A site that brings in the right cases", "Ads aimed at DUI and family cases"],
+     "unlocks": "A steady flow of the right cases to build on."},
+    {"phase": "Operational Scale", "when": "Once the cases are coming in",
+     "products": ["Managed Operations Tier 1"],
+     "items": ["A system for how the firm runs each quarter", "Project support for workflows and scorecards"],
      "unlocks": "A firm that runs on clear systems, so you can work fewer hours and do much of it remotely."},
-    {"phase": "Operational Scale", "when": "Once email and admin still fill the day",
+    {"phase": "Optimize", "when": "Once email and admin still fill the day",
      "products": ["AI Workforce Pro"],
      "items": ["AI help drafting email and routine documents", "A weekly AI implementation session"],
      "unlocks": "Routine work gets done faster, so you can be more efficient and stay profitable."},
-    {"phase": "Optimize", "when": "Once take-home pay is the question",
-     "products": ["Fractional CFO"],
-     "items": ["A clear view of where profit comes from", "Priorities set from the real numbers"],
-     "unlocks": "Know your numbers so you can plan your take-home with confidence."},
 ]
 
 PROFITOS_GOALS = []
