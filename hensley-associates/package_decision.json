@@ -29,182 +29,58 @@
     "products_discussed": [],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Dominate",
-  "marketing_name": "Full Service Marketing — Dominate",
-  "marketing_price_bundled": 10497,
-  "marketing_price_retail": 12497,
-  "marketing_savings": 2000,
+  "marketing_tier": null,
+  "marketing_name": null,
+  "marketing_price_bundled": null,
+  "marketing_price_retail": null,
+  "marketing_savings": null,
   "coaching_name": "Managed Operations Tier 1",
-  "coaching_price_bundled": 3297,
+  "coaching_price_bundled": 3497,
   "coaching_price_retail": 3497,
-  "coaching_savings": 200,
+  "coaching_savings": 0,
   "law_tier": null,
   "law_name": null,
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 13794,
-  "total_savings": 2200,
-  "ad_spend_conservative": 6700,
-  "ad_spend_aggressive": 61500,
-  "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $4,000,000 goal × 20% ÷ 12 × 1 geo − $10,497 fee = $56,170 → reverse math: 111.1 cases/mo ÷ 15% close × $83 benchmark blended CPL = $61,370"
-  },
+  "total_bundled": 3497,
+  "total_savings": null,
+  "ad_spend_conservative": null,
+  "ad_spend_aggressive": null,
+  "ad_spend_rationale": null,
   "selection_notes": [
     "Revenue $2M+: Dominate tier.",
-    "Managed Operations Tier 1 selected (team 4 — Tier 2 needs 5+)."
+    "Managed Operations Tier 1 selected (team 4 — Tier 2 needs 5+).",
+    "Existing-vendor override: Noble Marketing active and iHeartMedia taking over web/marketing Jan 1 — marketing removed; Managed Operations Tier 1 only.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
-  "setup_fees": [
-    {
-      "line": "marketing",
-      "product": "Full Service Marketing — Dominate",
-      "label": "AI Avatar setup",
-      "amount": 1850,
-      "waivable": true,
-      "waived": false,
-      "charged": 1850
-    }
-  ],
-  "setup_total": 1850,
+  "setup_fees": [],
+  "setup_total": 0,
   "investment": {
     "version": 1,
     "products": [
       {
-        "category": "marketing",
-        "name": "Full Service Marketing — Dominate",
-        "charged": 10497,
-        "standalone": 12497
-      },
-      {
         "category": "coaching",
         "name": "Managed Operations Tier 1",
-        "charged": 3297,
+        "charged": 3497,
         "standalone": 3497
       }
     ],
-    "monthly_total": 13794,
-    "list_total": 15994,
-    "total_savings": 2200,
-    "pricing_mode": "bundled",
-    "setup_fees": [
-      {
-        "product": "Full Service Marketing — Dominate",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
-        "waived": false
-      }
-    ],
-    "setup_total": 1850,
-    "year_one_total": 167378,
-    "year_one_basis": "12 × $13,794/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
-    "ad_spend": {
-      "channels": [
-        {
-          "channel": "Google Search",
-          "minimum": 3500
-        },
-        {
-          "channel": "Local Services Ads",
-          "minimum": 2000
-        },
-        {
-          "channel": "Meta retargeting",
-          "minimum": 1200
-        }
-      ],
-      "conservative": 6700,
-      "aggressive": 61500,
-      "current_stated": null,
-      "cap": 100000,
-      "overage": null,
-      "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-      "aggressive_steps": [
-        "20% rule: $4,000,000 goal × 20% ÷ 12 × 1 geo − $10,497 fee = $56,170",
-        "reverse math: 111.1 cases/mo ÷ 15% close × $83 benchmark blended CPL = $61,370"
-      ],
-      "year_one_range": [
-        80400,
-        738000
-      ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
-    },
-    "return": {
-      "method": "benchmark_cpl",
-      "basis": "SMB Team family law cost-per-lead benchmarks ($83 blended, +20% on the low end), 15% close rate (assumed) and a $3,000 case value (assumed default).",
-      "case_value": 3000,
-      "case_value_stated": false,
-      "cost_per_case": null,
-      "share_of_case_value": null,
-      "close_rate": 0.15,
-      "blended_cpl": 83,
-      "scenarios": [
-        {
-          "label": "Conservative",
-          "ad_spend": 6700,
-          "leads": 67.4,
-          "cases": 10.1,
-          "revenue": 30300,
-          "return_multiple": 4.5
-        },
-        {
-          "label": "Aggressive",
-          "ad_spend": 61500,
-          "leads": 742.3,
-          "cases": 111.3,
-          "revenue": 334000,
-          "return_multiple": 5.4
-        }
-      ],
-      "disclaimer": "Illustrative arithmetic, not a forecast."
-    },
-    "inputs": {
-      "practice_area": {
-        "value": "Family Law",
-        "source": "research notes"
-      },
-      "geo_tier": {
-        "value": 4,
-        "multiplier": 1,
-        "source": "research notes"
-      },
-      "competitiveness": {
-        "value": "Medium",
-        "source": "research notes"
-      },
-      "spanish_campaign": false,
-      "revenue_effective": 2000000,
-      "revenue_goal": {
-        "value": 4000000,
-        "source": "not stated — 2× current revenue (audit-write.md)"
-      },
-      "case_value": {
-        "value": 3000,
-        "source": "practice-area default (low end)"
-      },
-      "close_rate": {
-        "value": 0.15,
-        "source": "default 15%",
-        "stated": null
-      },
-      "referral_share": null,
-      "current_ad_spend": null,
-      "current_cost_per_case": null,
-      "current_cost_per_lead": null,
-      "max_ad_budget": null,
-      "management_fee": 10497,
-      "ad_spend_cap": 100000
-    },
-    "flags": [
-      "Ad spend over $25K — scoping approval required.",
-      "Case value assumed ($3,000, low end of the Family Law default) — confirm the real fee per case."
-    ],
+    "monthly_total": 3497,
+    "list_total": 3497,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
+    "setup_fees": [],
+    "setup_total": 0,
+    "year_one_total": 41964,
+    "year_one_basis": "12 × $3,497/mo in fees. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": null,
+    "return": null,
+    "inputs": {},
+    "flags": [],
     "alerts": []
   }
 }
