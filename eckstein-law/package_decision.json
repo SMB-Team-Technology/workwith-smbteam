@@ -1,0 +1,190 @@
+{
+  "confidence": "low",
+  "revenue_stated": null,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 500000,
+  "revenue_source": "default",
+  "revenue_label": null,
+  "revenue_verified": false,
+  "needs_revenue_confirmation": true,
+  "team_size_stated": null,
+  "team_size_source": null,
+  "team_size_effective": 3,
+  "practice_areas_detected": [
+    "(1) technology practice — privacy",
+    "security",
+    "ip",
+    "ai",
+    "\"fractional counsel\" plus an \"ops co\" delivering the back-end opera",
+    "transactions and advisory (tech and commercial contracting",
+    "privacy assessments",
+    "cybersecurity",
+    "ai governance",
+    "copyright"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (trigger \"Eckstein Law LLC\"; website \"Eckstein Law LLC\", Amyt M. Eckstein; the transcript is garbled \"Exstein Law\" in places)",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 8294,
+  "total_savings": 900,
+  "ad_spend_conservative": 6200,
+  "ad_spend_aggressive": 25000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+    "aggressive_basis": "20% rule: $10,000,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $245,003 → reverse math: not possible (no case value) → capped at the $25,000 the package manages"
+  },
+  "selection_notes": [
+    "Revenue and team size both unknown — using conservative defaults. Review with sales rep.",
+    "Team size not stated in research notes or HubSpot — assumed 3. Please confirm headcount.",
+    "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
+    "Managed Operations Tier 1 selected (team 3 — Tier 2 needs 5+)."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
+      }
+    ],
+    "monthly_total": 8294,
+    "list_total": 9194,
+    "total_savings": 900,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 101378,
+    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3000
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6200,
+      "aggressive": 25000,
+      "current_stated": null,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+      "aggressive_steps": [
+        "20% rule: $10,000,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $245,003",
+        "reverse math: not possible (no case value)",
+        "capped at the $25,000 the package manages"
+      ],
+      "year_one_range": [
+        74400,
+        300000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": null,
+    "inputs": {
+      "practice_area": {
+        "value": "Other",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 1,
+        "multiplier": 1.5,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 500000,
+      "revenue_goal": {
+        "value": 10000000,
+        "source": "stated on the call"
+      },
+      "case_value": {
+        "value": 35000,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": null,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [
+      "Goal-based ad spend ($245,003) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "No cost data for Other (no stated cost per case or lead, no CPL benchmark) — return projection left out."
+    ],
+    "alerts": []
+  }
+}
