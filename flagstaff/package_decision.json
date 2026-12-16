@@ -1,0 +1,227 @@
+{
+  "confidence": "high",
+  "revenue_stated": 2000000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 2000000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 13,
+  "team_size_source": "research_notes",
+  "team_size_effective": 13,
+  "practice_areas_detected": [
+    "estate planning (call)",
+    "website also lists elder law",
+    "business planning",
+    "estate administration"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches — trigger says \"Flagstaff Law Group\"; the website (flaglawgroup.com) and the call use \"Flag Law Group\" (FLG), Flagstaff AZ. Same firm; the deck should use the trade name the client uses.",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "mixed",
+    "products_discussed": [
+      "AI Workforce Pro (tier not specified)",
+      "FCFO",
+      "Bookkeeping",
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Dominate",
+  "marketing_name": "Full Service Marketing — Dominate",
+  "marketing_price_bundled": 10497,
+  "marketing_price_retail": 12497,
+  "marketing_savings": 2000,
+  "coaching_name": "FCFO Partner + Bookkeeping Level 3",
+  "coaching_price_bundled": 13994,
+  "coaching_price_retail": 15994,
+  "coaching_savings": 2000,
+  "law_tier": "AI Workforce Pro",
+  "law_name": "AI Workforce Pro",
+  "law_price_bundled": 2557,
+  "law_price_retail": null,
+  "law_seats": 13,
+  "total_bundled": 27048,
+  "total_savings": 4000,
+  "ad_spend_conservative": 6200,
+  "ad_spend_aggressive": 46000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+    "aggressive_basis": "20% rule: $4,000,000 goal × 20% ÷ 12 × 0.85 geo − $10,497 fee = $46,170 → reverse math: not possible (no case value)"
+  },
+  "selection_notes": [
+    "Bookkeeping Level 3 picked by revenue — transaction volume wasn't stated; confirm it with the sales rep (Level 1 ≤100/mo, Level 2 ≤250, Level 3 ≤500).",
+    "FCFO Partner + Bookkeeping Level 3 selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 3) — confirm tier with sales rep.",
+    "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 13).",
+    "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 8 extra × $120.",
+    "Revenue $2M+: Dominate tier."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 4,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Dominate",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    },
+    {
+      "line": "coaching",
+      "product": "FCFO Partner",
+      "label": "Managed Financials setup",
+      "amount": 2000,
+      "waivable": false,
+      "waived": false,
+      "charged": 2000
+    },
+    {
+      "line": "coaching",
+      "product": "Bookkeeping Level 3",
+      "label": "Bookkeeping setup",
+      "amount": 5000,
+      "waivable": false,
+      "waived": false,
+      "charged": 5000
+    }
+  ],
+  "setup_total": 8850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Dominate",
+        "charged": 10497,
+        "standalone": 12497
+      },
+      {
+        "category": "coaching",
+        "name": "FCFO Partner + Bookkeeping Level 3",
+        "charged": 13994,
+        "standalone": 15994
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro (13 seats)",
+        "charged": 2557,
+        "standalone": null
+      }
+    ],
+    "monthly_total": 27048,
+    "list_total": 31048,
+    "total_savings": 4000,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Dominate",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      },
+      {
+        "product": "FCFO Partner",
+        "label": "Managed Financials setup",
+        "amount": 2000,
+        "charged": 2000,
+        "waived": false
+      },
+      {
+        "product": "Bookkeeping Level 3",
+        "label": "Bookkeeping setup",
+        "amount": 5000,
+        "charged": 5000,
+        "waived": false
+      }
+    ],
+    "setup_total": 8850,
+    "year_one_total": 333426,
+    "year_one_basis": "12 × $27,048/mo in fees + $8,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3000
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6200,
+      "aggressive": 46000,
+      "current_stated": null,
+      "cap": 100000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+      "aggressive_steps": [
+        "20% rule: $4,000,000 goal × 20% ÷ 12 × 0.85 geo − $10,497 fee = $46,170",
+        "reverse math: not possible (no case value)"
+      ],
+      "year_one_range": [
+        74400,
+        552000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": null,
+    "inputs": {
+      "practice_area": {
+        "value": "Other",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 5,
+        "multiplier": 0.85,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 2000000,
+      "revenue_goal": {
+        "value": 4000000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 5500,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": null,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 10497,
+      "ad_spend_cap": 100000
+    },
+    "flags": [
+      "Ad spend over $25K — scoping approval required.",
+      "No cost data for Other (no stated cost per case or lead, no CPL benchmark) — return projection left out."
+    ],
+    "alerts": []
+  }
+}
