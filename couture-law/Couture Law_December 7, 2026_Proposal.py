@@ -55,11 +55,11 @@ import re
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
 # Marketing package: none — call-purpose override (AI-led call; Tara: "I'm not so much interested in your marketing help", 00:00:32) and existing-partner note (marketing partner, 00:05:50)
 # Non-marketing package(s): none (no Managed Operations / FCFO / bookkeeping discussed; selection note: add Managed Operations Tier 2 back only if the seller wants it)
-# LAW package: Fractional CTO Level 1 + AI Workforce Pro (8 seats) — bundled $5,254/mo, list (stand-alone) $5,754/mo, savings $500/mo
-#   = Fractional CTO Level 1 $3,297 (stand-alone $3,797) + AI Workforce Pro $1,957 ($1,597 for 5 users + 3 × $120; no stand-alone price)
-# Total monthly investment: $5,254/mo · total savings: $500/mo · pricing_mode: bundled (2 bundle-eligible products)
+# LAW package: Fractional CTO Level 2 + AI Workforce Pro (8 seats) — bundled $6,954/mo, list (stand-alone) $7,754/mo, savings $800/mo
+#   = Fractional CTO Level 2 $4,997 (stand-alone $5,797) + AI Workforce Pro $1,957 ($1,597 for 5 users + 3 × $120; no stand-alone price)
+# Total monthly investment: $6,954/mo · total savings: $800/mo · pricing_mode: bundled (2 bundle-eligible products)
 # Setup fees: none (Fractional CTO and AI Workforce Pro have no setup fee) · total $0 (one-time)
-# Year one: $63,048 (from package_decision.json → investment.year_one_total — 12 × $5,254/mo, no setup fees)
+# Year one: $83,448 (from package_decision.json → investment.year_one_total — 12 × $6,954/mo, no setup fees)
 # Ad spend: none — no paid-ads package, so no ad spend range and no return table (investment.ad_spend and investment.return are null)
 # Return: none (no ad spend)
 # Investment inputs used: none (no marketing) · flags: none
@@ -73,13 +73,13 @@ import re
 # Closing quote (slide 5): "I want it running agentically." — Tara Couture (client), 00:01:09
 # Legacy Staircase slide: left out — not walked through on the call
 # Plan (slide 3): 1. Automate file build-out — tied to: "ordering all the bills and records, and then following up on them if they don't come in in a timely fashion" (00:03:00) and property damage photos / declarations page (00:03:00) · 2. Let AI act without hand-offs — tied to: "Claude can do a lot of it, just not on his own" (00:04:40) and "turn into an automatic draft request and follow-up" (00:08:00) · 3. Lead the AI rollout with you — tied to: "No, that's why I need a partner." (00:10:17) · 4. Enterprise AI workspace — tied to: "we're not enterprise" (00:20:24)
-# Roadmap (slide 6): Phase 1 = Fractional CTO Level 1 + AI Workforce Pro · Phase 2 = Managed Operations Tier 2 — starts: once file build-out runs without her — basis: no next step laid out on the call, so the default Phase 2; firm meets Tier 2 ($500K+ revenue, team of 5+; team of 8) · Phase 3 = Fractional CFO — starts: once the firm runs steadily and growth needs a plan — basis: default Phase 3; nothing financial stated on the call (Tara: the metrics dashboard "is not going to be a decision maker for me", 00:22:33)
+# Roadmap (slide 6): Phase 1 = Fractional CTO Level 2 + AI Workforce Pro · Phase 2 = Managed Operations Tier 2 — starts: once file build-out runs without her — basis: no next step laid out on the call, so the default Phase 2; firm meets Tier 2 ($500K+ revenue, team of 5+; team of 8) · Phase 3 = Fractional CFO — starts: once the firm runs steadily and growth needs a plan — basis: default Phase 3; nothing financial stated on the call (Tara: the metrics dashboard "is not going to be a decision maker for me", 00:22:33)
 # What You Told Us (slide 1 quotes and tie lines):
-#   1. File build-out backlog — transcript line: "we're just, we're not able to keep up with the building a file, you know, building out a file." (00:06:35) — supports: Fractional CTO Level 1 + AI Workforce Pro
-#   2. The missing piece — transcript line: "I know how to sweep for what's missing, but like to turn that into a workflow so that the sweeps for what's missing just turn into an automatic draft request and follow-up." (00:08:00) — supports: Fractional CTO Level 1 (custom automation) + AI Workforce Pro
+#   1. File build-out backlog — transcript line: "we're just, we're not able to keep up with the building a file, you know, building out a file." (00:06:35) — supports: Fractional CTO Level 2 + AI Workforce Pro
+#   2. The missing piece — transcript line: "I know how to sweep for what's missing, but like to turn that into a workflow so that the sweeps for what's missing just turn into an automatic draft request and follow-up." (00:08:00) — supports: Fractional CTO Level 2 (custom automation) + AI Workforce Pro
 #   (Capacity line "No, that's why I need a partner." (00:10:17) not used as a card — slide 1 caps at two quote cards with why + cost of inaction; it supports diagnosis 3.)
-# Overrides applied: seller override — added Fractional CTO Level 1 alongside AI Workforce Pro (8 seats) per Slack request Dec 7, 2026 (selection_notes); used as-is. Call-purpose override already applied by select-package.mjs (marketing and coaching left out on an AI-led call). Prices copied from package_decision.json, not recomputed.
-# Escalation flags: LAW package — confirm with sales rep that LAW delivery has launched and capacity is available before the proposal goes out · Revenue unit unclear ("three to four", read as $3–4M, low end $3,000,000 used; gross vs collected and fee structure not stated — contingency PI practice, package confidence "low") · Seller override on package (FCTO Level 1 added) · Firm marketing partner (garbled, 00:05:50) not confirmed · Seller statements about enterprise agreements / zero data retention (00:19:27) and the Filevine connection (00:15:49) to be verified before they appear in a proposal · Review counts unconfirmed — none are shown in the deck
+# Overrides applied: seller override — added Fractional CTO alongside AI Workforce Pro (8 seats) per Slack request Dec 7, 2026; moved to Level 2 per Slack request Dec 16, 2026 (selection_notes); used as-is. Call-purpose override already applied by select-package.mjs (marketing and coaching left out on an AI-led call). Prices copied from package_decision.json, not recomputed.
+# Escalation flags: LAW package — confirm with sales rep that LAW delivery has launched and capacity is available before the proposal goes out · Revenue unit unclear ("three to four", read as $3–4M, low end $3,000,000 used; gross vs collected and fee structure not stated — contingency PI practice, package confidence "low") · Seller override on package (FCTO Level 2) · Firm marketing partner (garbled, 00:05:50) not confirmed · Seller statements about enterprise agreements / zero data retention (00:19:27) and the Filevine connection (00:15:49) to be verified before they appear in a proposal · Review counts unconfirmed — none are shown in the deck
 
 # Report metadata
 FIRM_NAME      = "Couture Law"
@@ -155,7 +155,7 @@ PLAN = [
                  "Custom automation to send and follow up"],
      "metric": "Tasks needing approval", "target": None, "baseline": None},
     {"title": "Lead the AI rollout with you", "fixes": 3,
-     "actions": ["Monthly 1:1 with your fCTO",
+     "actions": ["Twice-monthly 1:1s with your fCTO",
                  "Optional extra sessions",
                  "Training videos"],
      "metric": "Share of day on AI", "target": None, "baseline": "90%"},
@@ -172,11 +172,11 @@ PLAN_NOTE = "Automation report on every skill and automation, so you can see wha
 STRATEGY_TITLE = "Two Pieces, One AI Strategy"
 
 STRATEGY = [
-    {"product": "Fractional CTO Level 1", "title": "Lead the build", "channels": "Skills · Automations · Sessions",
-     "deliverables": ["One monthly 1:1 session with your fCTO",
-                      "Up to 2 extra 1-hour sessions (optional)",
-                      "Up to 2 skills set up from the skills library",
-                      "Up to 1 custom automation a month",
+    {"product": "Fractional CTO Level 2", "title": "Lead the build", "channels": "Skills · Automations · Sessions",
+     "deliverables": ["Two monthly 1:1 sessions with your fCTO",
+                      "Up to 4 extra 1-hour sessions (optional)",
+                      "Up to 4 skills set up from the skills library",
+                      "Up to 2 custom automations a month",
                       "Training videos and an automation report"],
      "why": "You need a partner to build and run the AI work so it stops landing on you."},
     {"product": "AI Workforce Pro", "title": "Run the AI team", "channels": "Enterprise workspace · 8 users",
@@ -191,19 +191,19 @@ STRATEGY = [
 SELLER_NOTES = {
     "priorities": "The KPI is Tara's own answer: 90% of her day on AI (00:10:27). Her goal is qualitative only (\"I want it running agentically\"), so no target is shown. Confirm before the call: revenue unit and basis (\"three to four\" read as $3-4M, gross or collected, fee structure), revenue goal, close rate, average case value, and who her marketing partner is (her sentence at 00:05:50 was cut off). Tara declined marketing help, so none is proposed.",
     "diagnosis": "Cause 4 (Organization plan, not enterprise) is a supporting point: she also said she is happy with her current tools (00:15:02). Do not repeat the enterprise agreement, BAA or zero data retention claims from the call (00:19:27) until verified with the vendors. No targets: she gave no figure to hit.",
-    "plan": "Her stated concern is a monthly fCTO with no specific deliverables (00:27:07), and she asked to partner with someone who has this built already (00:27:40). The plan names the tasks she listed, but verify what the Filevine connection does (read/write, notes, documents) before promising it, and confirm what Fractional CTO Level 1 covers each month (up to 1 custom automation and up to 2 skills) against the size of the file build-out. Send the case studies and testimonials promised on the call. The outbound voice agent she liked (00:04:06) is not a catalog deliverable, so it is not on the slides.",
-    "strategy": "Confirm with Randy that Legal AI Workforce delivery has launched and has capacity. The seller added Fractional CTO Level 1 in Slack on Dec 7. AI Workforce Pro is 8 seats (5 included + 3 at $120). Her call: decisions on AI are \"Just me\" (00:01:25); confirm Brent Couture's role.",
-    "investment": "$5,254/mo: Fractional CTO Level 1 plus AI Workforce Pro for 8 users, no setup fees. No prices were quoted on the call and she asked for a quote (00:27:00). AI Workforce Pro is a yearly contract. Revenue is unconfirmed (low end of \"three to four\"), so recheck the tier and the 35% cap against collected revenue.",
+    "plan": "Her stated concern is a monthly fCTO with no specific deliverables (00:27:07), and she asked to partner with someone who has this built already (00:27:40). The plan names the tasks she listed, but verify what the Filevine connection does (read/write, notes, documents) before promising it, and confirm what Fractional CTO Level 2 covers each month (up to 2 custom automations and up to 4 skills) against the size of the file build-out. Send the case studies and testimonials promised on the call. The outbound voice agent she liked (00:04:06) is not a catalog deliverable, so it is not on the slides.",
+    "strategy": "Confirm with Randy that Legal AI Workforce delivery has launched and has capacity. The seller added Fractional CTO Level 1 in Slack on Dec 7 and moved it to Level 2 on Dec 16. AI Workforce Pro is 8 seats (5 included + 3 at $120). Her call: decisions on AI are \"Just me\" (00:01:25); confirm Brent Couture's role.",
+    "investment": "$6,954/mo: Fractional CTO Level 2 plus AI Workforce Pro for 8 users, no setup fees. No prices were quoted on the call and she asked for a quote (00:27:00). AI Workforce Pro is a yearly contract. Revenue is unconfirmed (low end of \"three to four\"), so recheck the tier and the 35% cap against collected revenue.",
     "roadmap": "Phase 2 and 3 are defaults, not something raised on the call: nothing was said about managers, financials or next steps. She called the metrics dashboard \"not going to be a decision maker\" (00:22:33), so do not lean on Fractional CFO. Phases 2 and 3 are scoped and priced when the firm gets there.",
 }
 
 # ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
-    "Fractional CTO Level 1 + AI Workforce Pro": "Monthly fCTO session · Custom automation · AI Workforce Pro for 8 users",
+    "Fractional CTO Level 2 + AI Workforce Pro": "Two monthly fCTO sessions · Custom automations · AI Workforce Pro for 8 users",
 }
 
 PRODUCT_DETAILS = {
-    "Fractional CTO Level 1 + AI Workforce Pro": "One monthly 1:1 session with your fCTO · Up to 2 extra 1-hour sessions (optional) · Up to 2 skills set up from the skills library · Up to 1 custom automation a month · Training videos on skills and automations · Automation report on skills and automations · AI Workforce Pro access for 8 users · 10M usage credits (5M + 5M bonus) · Weekly AI Implementation Session",
+    "Fractional CTO Level 2 + AI Workforce Pro": "Two monthly 1:1 sessions with your fCTO · Up to 4 extra 1-hour sessions (optional) · Up to 4 skills set up from the skills library · Up to 2 custom automations a month · Training videos on skills and automations · Automation report on skills and automations · AI Workforce Pro access for 8 users · 10M usage credits (5M + 5M bonus) · Weekly AI Implementation Session",
 }
 
 AD_SPEND_WHY = None
@@ -216,7 +216,7 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["Fractional CTO Level 1 + AI Workforce Pro"],
+     "products": ["Fractional CTO Level 2 + AI Workforce Pro"],
      "items": ["A Fractional CTO leading your AI build",
                "AI skills and a custom automation for file build-out",
                "Weekly AI Implementation Session"],
