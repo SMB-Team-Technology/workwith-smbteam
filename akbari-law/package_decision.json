@@ -35,12 +35,12 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
-  "marketing_price_retail": 5697,
-  "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 1",
+  "marketing_tier": "Essentials",
+  "marketing_name": "Full Service Marketing — Essentials",
+  "marketing_price_bundled": 3797,
+  "marketing_price_retail": 3797,
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
   "coaching_savings": 200,
@@ -49,50 +49,46 @@
   "law_price_bundled": 700,
   "law_price_retail": null,
   "law_seats": 2,
-  "total_bundled": 8994,
-  "total_savings": 900,
+  "total_bundled": 4497,
+  "total_savings": null,
   "ad_spend_conservative": 6700,
-  "ad_spend_aggressive": 25000,
+  "ad_spend_aggressive": 7500,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $1,500,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $32,503 → reverse math: 41.7 cases/mo ÷ 15% close × $83 benchmark blended CPL = $23,014 → capped at the $25,000 the package manages"
+    "aggressive_basis": "20% rule: $1,500,000 goal × 20% ÷ 12 × 1.5 geo − $3,797 fee = $33,703 → reverse math: 41.7 cases/mo ÷ 15% close × $83 benchmark blended CPL = $23,014 → capped at the $7,500 the package manages"
   },
   "selection_notes": [
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro – Starter (team of 2).",
     "AI Workforce Pro – Starter discussed on call: 2 seats × $350/mo.",
     "Revenue $500K–$1M: Starter tier.",
     "Managed Operations Tier 1 selected (team 2 — Tier 2 needs 5+).",
-    "AI Workforce Pro – Starter does not count toward bundle pricing."
+    "AI Workforce Pro – Starter does not count toward bundle pricing.",
+    "Seller override: Full Service Marketing — Essentials, no Managed Operations, AI Workforce Pro – Starter 2 seats, per Slack request on 2026-12-16.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
-      "amount": 1850,
+      "product": "Full Service Marketing — Essentials",
+      "label": "Video Ads Express Bootcamp",
+      "amount": 497,
       "waivable": true,
       "waived": false,
-      "charged": 1850
+      "charged": 497
     }
   ],
-  "setup_total": 1850,
+  "setup_total": 497,
   "investment": {
     "version": 1,
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
-      },
-      {
-        "category": "coaching",
-        "name": "Managed Operations Tier 1",
-        "charged": 3297,
-        "standalone": 3497
+        "name": "Full Service Marketing — Essentials",
+        "charged": 3797,
+        "standalone": 3797
       },
       {
         "category": "law",
@@ -101,22 +97,22 @@
         "standalone": null
       }
     ],
-    "monthly_total": 8994,
-    "list_total": 9894,
-    "total_savings": 900,
-    "pricing_mode": "bundled",
+    "monthly_total": 4497,
+    "list_total": 4497,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
+        "product": "Full Service Marketing — Essentials",
+        "label": "Video Ads Express Bootcamp",
+        "amount": 497,
+        "charged": 497,
         "waived": false
       }
     ],
-    "setup_total": 1850,
-    "year_one_total": 109778,
-    "year_one_basis": "12 × $8,994/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 497,
+    "year_one_total": 54461,
+    "year_one_basis": "12 × $4,497/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -133,19 +129,19 @@
         }
       ],
       "conservative": 6700,
-      "aggressive": 25000,
+      "aggressive": 7500,
       "current_stated": 1317,
-      "cap": 25000,
+      "cap": 7500,
       "overage": null,
       "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
       "aggressive_steps": [
-        "20% rule: $1,500,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $32,503",
+        "20% rule: $1,500,000 goal × 20% ÷ 12 × 1.5 geo − $3,797 fee = $33,703",
         "reverse math: 41.7 cases/mo ÷ 15% close × $83 benchmark blended CPL = $23,014",
-        "capped at the $25,000 the package manages"
+        "capped at the $7,500 the package manages"
       ],
       "year_one_range": [
         80400,
-        300000
+        90000
       ],
       "seller_set": false,
       "computed": null,
@@ -171,10 +167,10 @@
         },
         {
           "label": "Aggressive",
-          "ad_spend": 25000,
-          "leads": 301.8,
-          "cases": 45.3,
-          "revenue": 135800,
+          "ad_spend": 7500,
+          "leads": 90.5,
+          "cases": 13.6,
+          "revenue": 40700,
           "return_multiple": 5.4
         }
       ],
@@ -214,11 +210,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
+      "management_fee": 3797,
+      "ad_spend_cap": 7500
     },
     "flags": [
-      "Goal-based ad spend ($32,503) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Goal-based ad spend ($33,703) is above the $7,500 cap for Full Service Marketing — Essentials — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
       "Case value assumed ($3,000, low end of the Family Law default) — confirm the real fee per case."
     ],
     "alerts": []
