@@ -33,25 +33,25 @@
   },
   "marketing_tier": "Starter",
   "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 5697,
+  "marketing_price_bundled": 4997,
   "marketing_price_retail": 5697,
-  "marketing_savings": 0,
-  "coaching_name": null,
-  "coaching_price_bundled": 3297,
-  "coaching_price_retail": 3497,
-  "coaching_savings": 200,
+  "marketing_savings": 700,
+  "coaching_name": "Growth Academy",
+  "coaching_price_bundled": 1497,
+  "coaching_price_retail": 1497,
+  "coaching_savings": 0,
   "law_tier": "AI Workforce Pro – Starter",
   "law_name": "AI Workforce Pro – Starter",
   "law_price_bundled": 700,
   "law_price_retail": null,
   "law_seats": 2,
-  "total_bundled": 6397,
-  "total_savings": null,
+  "total_bundled": 7194,
+  "total_savings": 700,
   "ad_spend_conservative": 6700,
   "ad_spend_aggressive": 25000,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $2,200,000 goal × 20% ÷ 12 × 1.5 geo − $5,697 fee = $49,303 → reverse math: 36.7 cases/mo ÷ 15% close × $83 benchmark blended CPL = $20,252 → capped at the $25,000 the package manages"
+    "aggressive_basis": "20% rule: $2,200,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $50,003 → reverse math: 36.7 cases/mo ÷ 15% close × $83 benchmark blended CPL = $20,252 → capped at the $25,000 the package manages"
   },
   "selection_notes": [
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro – Starter (team of 2).",
@@ -61,10 +61,11 @@
     "Managed Operations Tier 1 selected (team 2 — Tier 2 needs 5+).",
     "AI Workforce Pro – Starter does not count toward bundle pricing.",
     "Seller override: removed Managed Operations and switched marketing to Full Service Marketing — Starter per Slack request on 2026-12-16.",
-    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings.",
+    "Seller override: added Growth Academy (standard tier) and requested package pricing per Slack request on 2026-12-16."
   ],
-  "pricing_mode": "standalone",
-  "bundle_eligible_count": 1,
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
   "unpriced_products": [],
   "setup_fees": [
     {
@@ -84,8 +85,14 @@
       {
         "category": "marketing",
         "name": "Full Service Marketing — Starter",
-        "charged": 5697,
+        "charged": 4997,
         "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Growth Academy",
+        "charged": 1497,
+        "standalone": 1497
       },
       {
         "category": "law",
@@ -94,10 +101,10 @@
         "standalone": null
       }
     ],
-    "monthly_total": 6397,
-    "list_total": 6397,
-    "total_savings": 0,
-    "pricing_mode": "standalone",
+    "monthly_total": 7194,
+    "list_total": 7894,
+    "total_savings": 700,
+    "pricing_mode": "bundled",
     "setup_fees": [
       {
         "product": "Full Service Marketing — Starter",
@@ -108,8 +115,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 78614,
-    "year_one_basis": "12 × $6,397/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 88178,
+    "year_one_basis": "12 × $7,194/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -132,7 +139,7 @@
       "overage": null,
       "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
       "aggressive_steps": [
-        "20% rule: $2,200,000 goal × 20% ÷ 12 × 1.5 geo − $5,697 fee = $49,303",
+        "20% rule: $2,200,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $50,003",
         "reverse math: 36.7 cases/mo ÷ 15% close × $83 benchmark blended CPL = $20,252",
         "capped at the $25,000 the package manages"
       ],
@@ -207,11 +214,11 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 5697,
+      "management_fee": 4997,
       "ad_spend_cap": 25000
     },
     "flags": [
-      "Goal-based ad spend ($49,303) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
+      "Goal-based ad spend ($50,003) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
     ],
     "alerts": []
   }
