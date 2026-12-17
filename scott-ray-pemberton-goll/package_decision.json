@@ -33,193 +33,66 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Dominate",
-  "marketing_name": "Full Service Marketing — Dominate",
+  "marketing_tier": null,
+  "marketing_name": null,
   "marketing_price_bundled": 10497,
   "marketing_price_retail": 12497,
   "marketing_savings": 2000,
-  "coaching_name": "Managed Operations Tier 3",
-  "coaching_price_bundled": 7497,
-  "coaching_price_retail": 7997,
+  "coaching_name": "Managed Operations Tier 2",
+  "coaching_price_bundled": 5497,
+  "coaching_price_retail": 5997,
   "coaching_savings": 500,
-  "law_tier": "AI Workforce Pro",
-  "law_name": "AI Workforce Pro",
-  "law_price_bundled": 3277,
+  "law_tier": "AI Workforce Pro + Fractional CTO Level 1",
+  "law_name": "AI Workforce Pro + Fractional CTO Level 1",
+  "law_price_bundled": 6574,
   "law_price_retail": null,
   "law_seats": 19,
-  "total_bundled": 21271,
-  "total_savings": 2500,
-  "ad_spend_conservative": 6700,
-  "ad_spend_aggressive": 100000,
-  "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $8,000,000 goal × 20% ÷ 12 × 1 geo − $10,497 fee = $122,836 → reverse math: 222.2 cases/mo ÷ 15% close × $83 benchmark blended CPL = $122,740 → capped at the $100,000 the package manages"
-  },
+  "total_bundled": 12071,
+  "total_savings": 1000,
+  "ad_spend_conservative": null,
+  "ad_spend_aggressive": null,
+  "ad_spend_rationale": null,
   "selection_notes": [
     "AI-led call, but prospect stated a lead-gen need — marketing included.",
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 19).",
     "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 14 extra × $120.",
     "Revenue not stated on the call — HubSpot only has the range \"$3,000,000 - $5,000,000\". Using the midpoint ($4,000,000) for this draft only; confirm actual revenue with the prospect before locking in.",
-    "Revenue $2M+: Dominate tier."
+    "Revenue $2M+: Dominate tier.",
+    "Seller override: AI Workforce Pro (19 seats) + Fractional CTO Level 1 + Managed Operations Tier 2 per Slack request on 2026-12-17; marketing removed."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 3,
   "unpriced_products": [],
-  "setup_fees": [
-    {
-      "line": "marketing",
-      "product": "Full Service Marketing — Dominate",
-      "label": "AI Avatar setup",
-      "amount": 1850,
-      "waivable": true,
-      "waived": false,
-      "charged": 1850
-    }
-  ],
-  "setup_total": 1850,
+  "setup_fees": [],
+  "setup_total": 0,
   "investment": {
     "version": 1,
     "products": [
       {
-        "category": "marketing",
-        "name": "Full Service Marketing — Dominate",
-        "charged": 10497,
-        "standalone": 12497
-      },
-      {
         "category": "coaching",
-        "name": "Managed Operations Tier 3",
-        "charged": 7497,
-        "standalone": 7997
+        "name": "Managed Operations Tier 2",
+        "charged": 5497,
+        "standalone": 5997
       },
       {
         "category": "law",
-        "name": "AI Workforce Pro (19 seats)",
-        "charged": 3277,
+        "name": "AI Workforce Pro + Fractional CTO Level 1 (19 seats)",
+        "charged": 6574,
         "standalone": null
       }
     ],
-    "monthly_total": 21271,
-    "list_total": 23771,
-    "total_savings": 2500,
+    "monthly_total": 12071,
+    "list_total": 13071,
+    "total_savings": 1000,
     "pricing_mode": "bundled",
-    "setup_fees": [
-      {
-        "product": "Full Service Marketing — Dominate",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
-        "waived": false
-      }
-    ],
-    "setup_total": 1850,
-    "year_one_total": 257102,
-    "year_one_basis": "12 × $21,271/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
-    "ad_spend": {
-      "channels": [
-        {
-          "channel": "Google Search",
-          "minimum": 3500
-        },
-        {
-          "channel": "Local Services Ads",
-          "minimum": 2000
-        },
-        {
-          "channel": "Meta retargeting",
-          "minimum": 1200
-        }
-      ],
-      "conservative": 6700,
-      "aggressive": 100000,
-      "current_stated": 0,
-      "cap": 100000,
-      "overage": null,
-      "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-      "aggressive_steps": [
-        "20% rule: $8,000,000 goal × 20% ÷ 12 × 1 geo − $10,497 fee = $122,836",
-        "reverse math: 222.2 cases/mo ÷ 15% close × $83 benchmark blended CPL = $122,740",
-        "capped at the $100,000 the package manages"
-      ],
-      "year_one_range": [
-        80400,
-        1200000
-      ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
-    },
-    "return": {
-      "method": "benchmark_cpl",
-      "basis": "SMB Team family law cost-per-lead benchmarks ($83 blended, +20% on the low end), 15% close rate (assumed) and a $3,000 case value (assumed default).",
-      "case_value": 3000,
-      "case_value_stated": false,
-      "cost_per_case": null,
-      "share_of_case_value": null,
-      "close_rate": 0.15,
-      "blended_cpl": 83,
-      "scenarios": [
-        {
-          "label": "Conservative",
-          "ad_spend": 6700,
-          "leads": 67.4,
-          "cases": 10.1,
-          "revenue": 30300,
-          "return_multiple": 4.5
-        },
-        {
-          "label": "Aggressive",
-          "ad_spend": 100000,
-          "leads": 1207,
-          "cases": 181.1,
-          "revenue": 543200,
-          "return_multiple": 5.4
-        }
-      ],
-      "disclaimer": "Illustrative arithmetic, not a forecast."
-    },
-    "inputs": {
-      "practice_area": {
-        "value": "Family Law",
-        "source": "research notes"
-      },
-      "geo_tier": {
-        "value": 4,
-        "multiplier": 1,
-        "source": "research notes"
-      },
-      "competitiveness": {
-        "value": "Low",
-        "source": "research notes"
-      },
-      "spanish_campaign": false,
-      "revenue_effective": 4000000,
-      "revenue_goal": {
-        "value": 8000000,
-        "source": "not stated — 2× current revenue (audit-write.md)"
-      },
-      "case_value": {
-        "value": 3000,
-        "source": "practice-area default (low end)"
-      },
-      "close_rate": {
-        "value": 0.15,
-        "source": "default 15%",
-        "stated": null
-      },
-      "referral_share": null,
-      "current_ad_spend": 0,
-      "current_cost_per_case": null,
-      "current_cost_per_lead": null,
-      "max_ad_budget": null,
-      "management_fee": 10497,
-      "ad_spend_cap": 100000
-    },
-    "flags": [
-      "Goal-based ad spend ($122,836) is above the $100,000 cap for Full Service Marketing — Dominate — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
-      "Ad spend over $25K — scoping approval required.",
-      "Case value assumed ($3,000, low end of the Family Law default) — confirm the real fee per case."
-    ],
+    "setup_fees": [],
+    "setup_total": 0,
+    "year_one_total": 144852,
+    "year_one_basis": "12 × $12,071/mo in fees. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": null,
+    "return": null,
+    "inputs": {},
+    "flags": [],
     "alerts": []
   }
 }
