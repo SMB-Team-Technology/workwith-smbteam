@@ -1,0 +1,202 @@
+{
+  "confidence": "low",
+  "revenue_stated": null,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 2000000,
+  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_label": "$1,000,000 - $3,000,000",
+  "revenue_verified": false,
+  "needs_revenue_confirmation": true,
+  "team_size_stated": 13,
+  "team_size_source": "research_notes",
+  "team_size_effective": 13,
+  "practice_areas_detected": [
+    "litigation (website lists business litigation",
+    "estate litigation",
+    "construction",
+    "commercial lease",
+    "family",
+    "insurance deni"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches (Lam Legal - Trial Lawyers; Ada Lam and Najmeh/Dmytro appear on the website).",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "mixed",
+    "products_discussed": [
+      "FCFO"
+    ],
+    "lead_gen_gap": false
+  },
+  "marketing_tier": "Dominate",
+  "marketing_name": "Full Service Marketing — Dominate",
+  "marketing_price_bundled": 10497,
+  "marketing_price_retail": 12497,
+  "marketing_savings": 2000,
+  "coaching_name": "FCFO Partner",
+  "coaching_price_bundled": 9997,
+  "coaching_price_retail": 10997,
+  "coaching_savings": 1000,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 20494,
+  "total_savings": 3000,
+  "ad_spend_conservative": 6200,
+  "ad_spend_aggressive": 85500,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+    "aggressive_basis": "20% rule: $5,000,000 goal × 20% ÷ 12 × 1.15 geo − $10,497 fee = $85,336 → reverse math: not possible (no case value)"
+  },
+  "selection_notes": [
+    "FCFO Partner selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 3) — confirm tier with sales rep.",
+    "Revenue not stated on the call — HubSpot only has the range \"$1,000,000 - $3,000,000\". Using the midpoint ($2,000,000) for this draft only; confirm actual revenue with the prospect before locking in.",
+    "Revenue $2M+: Dominate tier."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Dominate",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    },
+    {
+      "line": "coaching",
+      "product": "FCFO Partner",
+      "label": "Managed Financials setup",
+      "amount": 2000,
+      "waivable": false,
+      "waived": false,
+      "charged": 2000
+    }
+  ],
+  "setup_total": 3850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Dominate",
+        "charged": 10497,
+        "standalone": 12497
+      },
+      {
+        "category": "coaching",
+        "name": "FCFO Partner",
+        "charged": 9997,
+        "standalone": 10997
+      }
+    ],
+    "monthly_total": 20494,
+    "list_total": 23494,
+    "total_savings": 3000,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Dominate",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      },
+      {
+        "product": "FCFO Partner",
+        "label": "Managed Financials setup",
+        "amount": 2000,
+        "charged": 2000,
+        "waived": false
+      }
+    ],
+    "setup_total": 3850,
+    "year_one_total": 249778,
+    "year_one_basis": "12 × $20,494/mo in fees + $3,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3000
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6200,
+      "aggressive": 85500,
+      "current_stated": null,
+      "cap": 100000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+      "aggressive_steps": [
+        "20% rule: $5,000,000 goal × 20% ÷ 12 × 1.15 geo − $10,497 fee = $85,336",
+        "reverse math: not possible (no case value)"
+      ],
+      "year_one_range": [
+        74400,
+        1026000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": null,
+    "inputs": {
+      "practice_area": {
+        "value": "Other",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 3,
+        "multiplier": 1.15,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 2000000,
+      "revenue_goal": {
+        "value": 5000000,
+        "source": "stated on the call"
+      },
+      "case_value": {
+        "value": null,
+        "source": "practice-area default (low end)"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": null,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 10497,
+      "ad_spend_cap": 100000
+    },
+    "flags": [
+      "Ad spend over $25K — scoping approval required.",
+      "No case value (stated or default) — return projection left out."
+    ],
+    "alerts": []
+  }
+}
