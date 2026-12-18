@@ -36,12 +36,12 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
-  "marketing_price_retail": 5697,
-  "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 1",
+  "marketing_tier": "Essentials",
+  "marketing_name": "Full Service Marketing — Essentials",
+  "marketing_price_bundled": 3797,
+  "marketing_price_retail": 3797,
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
   "coaching_savings": 200,
@@ -50,13 +50,13 @@
   "law_price_bundled": 700,
   "law_price_retail": null,
   "law_seats": 2,
-  "total_bundled": 8994,
-  "total_savings": 900,
+  "total_bundled": 4497,
+  "total_savings": null,
   "ad_spend_conservative": 9200,
-  "ad_spend_aggressive": 25000,
+  "ad_spend_aggressive": 9200,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200",
-    "aggressive_basis": "20% rule: $1,500,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $20,003 → reverse math: 12.8 cases/mo ÷ 15% close × $303 benchmark blended CPL = $25,772 → capped at the $25,000 the package manages"
+    "aggressive_basis": "20% rule: $1,500,000 goal × 20% ÷ 12 × 1 geo − $3,797 fee = $21,203 → reverse math: 12.8 cases/mo ÷ 15% close × $303 benchmark blended CPL = $25,772 → capped at the $7,500 the package manages"
   },
   "selection_notes": [
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro – Starter (team of 2).",
@@ -65,37 +65,33 @@
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "Revenue under $250K: Managed Operations Tier 1 selected (needs $250K+) — approval and scoping required.",
     "AI Workforce Pro – Starter does not count toward bundle pricing.",
-    "Total at conservative ad spend ($18,194/mo) is over the 35% cap ($5,833/mo on $200,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($18,194/mo) is over the 35% cap ($5,833/mo on $200,000 revenue) — review with sales rep.",
+    "Seller override: switched to Full Service Marketing — Essentials (family law, Oklahoma City, 1 location; 60-90 day plan to upgrade to Starter for motorcycle PI), removed Managed Operations Tier 1, kept AIWP Starter x2, per Slack request on 2026-12-18.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
-      "amount": 1850,
+      "product": "Full Service Marketing — Essentials",
+      "label": "Video Ads Express Bootcamp",
+      "amount": 497,
       "waivable": true,
       "waived": false,
-      "charged": 1850
+      "charged": 497
     }
   ],
-  "setup_total": 1850,
+  "setup_total": 497,
   "investment": {
     "version": 1,
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
-      },
-      {
-        "category": "coaching",
-        "name": "Managed Operations Tier 1",
-        "charged": 3297,
-        "standalone": 3497
+        "name": "Full Service Marketing — Essentials",
+        "charged": 3797,
+        "standalone": 3797
       },
       {
         "category": "law",
@@ -104,22 +100,22 @@
         "standalone": null
       }
     ],
-    "monthly_total": 8994,
-    "list_total": 9894,
-    "total_savings": 900,
-    "pricing_mode": "bundled",
+    "monthly_total": 4497,
+    "list_total": 4497,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
+        "product": "Full Service Marketing — Essentials",
+        "label": "Video Ads Express Bootcamp",
+        "amount": 497,
+        "charged": 497,
         "waived": false
       }
     ],
-    "setup_total": 1850,
-    "year_one_total": 109778,
-    "year_one_basis": "12 × $8,994/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 497,
+    "year_one_total": 54461,
+    "year_one_basis": "12 × $4,497/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -136,19 +132,22 @@
         }
       ],
       "conservative": 9200,
-      "aggressive": 25000,
+      "aggressive": 9200,
       "current_stated": 0,
-      "cap": 25000,
-      "overage": null,
+      "cap": 7500,
+      "overage": {
+        "above_cap": 1700,
+        "fee_rate": 0.15
+      },
       "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200",
       "aggressive_steps": [
-        "20% rule: $1,500,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $20,003",
+        "20% rule: $1,500,000 goal × 20% ÷ 12 × 1 geo − $3,797 fee = $21,203",
         "reverse math: 12.8 cases/mo ÷ 15% close × $303 benchmark blended CPL = $25,772",
-        "capped at the $25,000 the package manages"
+        "capped at the $7,500 the package manages"
       ],
       "year_one_range": [
         110400,
-        300000
+        110400
       ],
       "seller_set": false,
       "computed": null,
@@ -156,7 +155,7 @@
     },
     "return": {
       "method": "benchmark_cpl",
-      "basis": "SMB Team accident/injury cost-per-lead benchmarks ($303 blended, +20% on the low end), 15% close rate (assumed) and a $9,800 average case (said on the call).",
+      "basis": "SMB Team accident/injury cost-per-lead benchmarks ($303 blended), 15% close rate (assumed) and a $9,800 average case (said on the call).",
       "case_value": 9800,
       "case_value_stated": true,
       "cost_per_case": null,
@@ -165,19 +164,11 @@
       "blended_cpl": 303,
       "scenarios": [
         {
-          "label": "Conservative",
+          "label": "Recommended",
           "ad_spend": 9200,
-          "leads": 25.3,
-          "cases": 3.8,
-          "revenue": 37200,
-          "return_multiple": 4
-        },
-        {
-          "label": "Aggressive",
-          "ad_spend": 25000,
-          "leads": 82.5,
-          "cases": 12.4,
-          "revenue": 121300,
+          "leads": 30.4,
+          "cases": 4.6,
+          "revenue": 44600,
           "return_multiple": 4.9
         }
       ],
@@ -217,11 +208,12 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
+      "management_fee": 3797,
+      "ad_spend_cap": 7500
     },
     "flags": [
-      "Goal-based ad spend ($25,772) is above the $25,000 cap for Full Service Marketing — Starter — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision)."
+      "Goal-based ad spend ($25,772) is above the $7,500 cap for Full Service Marketing — Essentials — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Current spend ($9,200) is above the $7,500 cap for Full Service Marketing — Essentials — the 15% overage fee applies above the cap."
     ],
     "alerts": []
   }
