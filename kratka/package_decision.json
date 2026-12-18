@@ -38,12 +38,12 @@
   "coaching_price_bundled": 3297,
   "coaching_price_retail": 3497,
   "coaching_savings": 200,
-  "law_tier": null,
-  "law_name": null,
-  "law_price_bundled": null,
+  "law_tier": "AI Workforce Pro – Starter",
+  "law_name": "AI Workforce Pro – Starter",
+  "law_price_bundled": 350,
   "law_price_retail": null,
-  "law_seats": null,
-  "total_bundled": 10794,
+  "law_seats": 1,
+  "total_bundled": 11144,
   "total_savings": 1700,
   "ad_spend_conservative": 20000,
   "ad_spend_aggressive": 50000,
@@ -54,7 +54,9 @@
   "selection_notes": [
     "Revenue $1M–$2M: Growth tier.",
     "Managed Operations Tier 1 selected (team 1 — Tier 2 needs 5+).",
-    "Total at conservative ad spend ($30,794/mo) is over the 35% cap ($29,167/mo on $1,000,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($30,794/mo) is over the 35% cap ($29,167/mo on $1,000,000 revenue) — review with sales rep.",
+    "Seller override: added AI Workforce Pro – Starter, 1 seat per Slack request on December 18, 2026 (team of 1 → Starter).",
+    "AI Workforce Pro – Starter does not count toward bundle pricing."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -85,10 +87,16 @@
         "name": "Managed Operations Tier 1",
         "charged": 3297,
         "standalone": 3497
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro – Starter (1 seat)",
+        "charged": 350,
+        "standalone": null
       }
     ],
-    "monthly_total": 10794,
-    "list_total": 12494,
+    "monthly_total": 11144,
+    "list_total": 12844,
     "total_savings": 1700,
     "pricing_mode": "bundled",
     "setup_fees": [
@@ -101,8 +109,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 131378,
-    "year_one_basis": "12 × $10,794/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 135578,
+    "year_one_basis": "12 × $11,144/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
