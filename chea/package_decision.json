@@ -31,163 +31,67 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_tier": null,
+  "marketing_name": null,
   "marketing_price_bundled": 4997,
   "marketing_price_retail": 5697,
   "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 2",
-  "coaching_price_bundled": 5497,
-  "coaching_price_retail": 5997,
-  "coaching_savings": 500,
-  "law_tier": "AI Workforce Pro",
-  "law_name": "AI Workforce Pro",
-  "law_price_bundled": 1717,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
+  "law_tier": "Fractional CTO Level 1 + AI Workforce Pro",
+  "law_name": "Fractional CTO Level 1 + AI Workforce Pro",
+  "law_price_bundled": 4894,
   "law_price_retail": null,
-  "law_seats": 6,
-  "total_bundled": 12211,
-  "total_savings": 1200,
-  "ad_spend_conservative": 6200,
-  "ad_spend_aggressive": 16000,
-  "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-    "aggressive_basis": "20% rule: $1,250,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $15,836 → reverse math: not possible (no case value)"
-  },
+  "law_seats": 5,
+  "total_bundled": 8191,
+  "total_savings": 700,
+  "ad_spend_conservative": null,
+  "ad_spend_aggressive": null,
+  "ad_spend_rationale": null,
   "selection_notes": [
     "Growth Academy discussed — already included in Managed Operations Tier 2, not added.",
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 6).",
     "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 1 extra × $120.",
     "Revenue not stated on the call — HubSpot only has the range \"$480K-$770K\". Using the midpoint ($625,000) for this draft only; confirm actual revenue with the prospect before locking in.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
-    "Total at conservative ad spend ($18,411/mo) is over the 35% cap ($18,229/mo on $625,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($18,411/mo) is over the 35% cap ($18,229/mo on $625,000 revenue) — review with sales rep.",
+    "Seller override: Managed Operations Tier 1 + Fractional CTO Level 1 + AI Workforce Pro (5 seats), package pricing, per Slack request on 2026-12-21. Marketing removed."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 3,
   "unpriced_products": [],
-  "setup_fees": [
-    {
-      "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
-      "amount": 1850,
-      "waivable": true,
-      "waived": false,
-      "charged": 1850
-    }
-  ],
-  "setup_total": 1850,
+  "setup_fees": [],
+  "setup_total": 0,
   "investment": {
     "version": 1,
     "products": [
       {
-        "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
-      },
-      {
         "category": "coaching",
-        "name": "Managed Operations Tier 2",
-        "charged": 5497,
-        "standalone": 5997
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
       },
       {
         "category": "law",
-        "name": "AI Workforce Pro (6 seats)",
-        "charged": 1717,
+        "name": "Fractional CTO Level 1 + AI Workforce Pro (5 seats)",
+        "charged": 4894,
         "standalone": null
       }
     ],
-    "monthly_total": 12211,
-    "list_total": 13411,
-    "total_savings": 1200,
+    "monthly_total": 8191,
+    "list_total": 8891,
+    "total_savings": 700,
     "pricing_mode": "bundled",
-    "setup_fees": [
-      {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
-        "waived": false
-      }
-    ],
-    "setup_total": 1850,
-    "year_one_total": 148382,
-    "year_one_basis": "12 × $12,211/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
-    "ad_spend": {
-      "channels": [
-        {
-          "channel": "Google Search",
-          "minimum": 3000
-        },
-        {
-          "channel": "Local Services Ads",
-          "minimum": 2000
-        },
-        {
-          "channel": "Meta retargeting",
-          "minimum": 1200
-        }
-      ],
-      "conservative": 6200,
-      "aggressive": 16000,
-      "current_stated": null,
-      "cap": 25000,
-      "overage": null,
-      "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-      "aggressive_steps": [
-        "20% rule: $1,250,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $15,836",
-        "reverse math: not possible (no case value)"
-      ],
-      "year_one_range": [
-        74400,
-        192000
-      ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
-    },
+    "setup_fees": [],
+    "setup_total": 0,
+    "year_one_total": 98292,
+    "year_one_basis": "12 × $8,191/mo in fees. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": null,
     "return": null,
-    "inputs": {
-      "practice_area": {
-        "value": "Other",
-        "source": "research notes"
-      },
-      "geo_tier": {
-        "value": 4,
-        "multiplier": 1,
-        "source": "research notes"
-      },
-      "competitiveness": {
-        "value": "Medium",
-        "source": "default"
-      },
-      "spanish_campaign": false,
-      "revenue_effective": 625000,
-      "revenue_goal": {
-        "value": 1250000,
-        "source": "not stated — 2× current revenue (audit-write.md)"
-      },
-      "case_value": {
-        "value": null,
-        "source": "practice-area default (low end)"
-      },
-      "close_rate": {
-        "value": 0.15,
-        "source": "default 15%",
-        "stated": null
-      },
-      "referral_share": null,
-      "current_ad_spend": null,
-      "current_cost_per_case": null,
-      "current_cost_per_lead": null,
-      "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
-    },
-    "flags": [
-      "No case value (stated or default) — return projection left out."
-    ],
+    "inputs": {},
+    "flags": [],
     "alerts": []
   }
 }
