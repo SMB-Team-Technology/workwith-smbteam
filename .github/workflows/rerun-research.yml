@@ -44,8 +44,13 @@ jobs:
         id: resolve
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            FILE=$(git diff-tree --no-commit-id -r --name-only "${{ github.sha }}" \
-              | grep '^triggers/rerun-research/.*\.json$' | head -1)
+            # Checks every commit in the push, not just the head one (see the script).
+            FILE=$(scripts/find-push-trigger.sh triggers/rerun-research \
+              "${{ github.event.before }}" "${{ github.sha }}")
+            if [ -z "$FILE" ] || [ ! -f "$FILE" ]; then
+              echo "::error::No added/changed triggers/rerun-research/*.json in this push — nothing to re-run."
+              exit 1
+            fi
             FRIENDLY_NAME=$(jq -r '.friendly_name' "$FILE")
           else
             FRIENDLY_NAME="${{ github.event.inputs.friendly_name }}"

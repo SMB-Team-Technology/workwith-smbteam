@@ -286,6 +286,7 @@ jobs:
                suppress_pricing: \"$SUPPRESS_PRICING\" — pass suppress_pricing through as the
                literal string \"true\" or \"false\").
             2. git add ONLY that one new file, commit, push to main (pull --rebase first).
+               Push it on its own — never batch it with other firms' trigger files.
                This fires the audit-write.yml pipeline (Pass 2+3, HubSpot writeback, email,
                and the final Slack reply — all handled by that workflow).
             3. Edit \`$REVIEW_FILE\` — set \"status\" to \"locked\". git add, commit

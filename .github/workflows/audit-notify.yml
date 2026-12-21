@@ -17,12 +17,14 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0   # find-push-trigger.sh diffs the whole push
 
       - name: Find trigger file and parse inputs
         id: inputs
         run: |
-          TRIGGER_FILE=$(git diff-tree --no-commit-id -r --name-only "${{ github.sha }}" \
-            | grep '^triggers/audit-notify/.*\.json$' | head -1)
+          # Checks every commit in the push, not just the head one (see the script).
+          TRIGGER_FILE=$(scripts/find-push-trigger.sh triggers/audit-notify \
+            "${{ github.event.before }}" "${{ github.sha }}")
           if [ -z "$TRIGGER_FILE" ]; then
             # Fallback: pick the most recently modified notify trigger file
             TRIGGER_FILE=$(ls -t triggers/audit-notify/*.json 2>/dev/null | head -1)

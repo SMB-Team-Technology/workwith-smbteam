@@ -17,12 +17,14 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0   # find-push-trigger.sh diffs the whole push
 
       - name: Find trigger file and parse inputs
         id: inputs
         run: |
-          TRIGGER_FILE=$(git diff-tree --no-commit-id -r --name-only "${{ github.sha }}" \
-            | grep '^triggers/audit-hubspot/.*\.json$' | head -1)
+          # Checks every commit in the push, not just the head one (see the script).
+          TRIGGER_FILE=$(scripts/find-push-trigger.sh triggers/audit-hubspot \
+            "${{ github.event.before }}" "${{ github.sha }}")
           if [ -z "$TRIGGER_FILE" ]; then
             TRIGGER_FILE=$(ls -t triggers/audit-hubspot/*.json 2>/dev/null | head -1)
           fi

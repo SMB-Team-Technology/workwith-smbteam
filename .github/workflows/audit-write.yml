@@ -55,8 +55,13 @@ jobs:
         id: inputs
         run: |
           echo "Branch: $BRANCH · test mode: $TEST_MODE"
-          TRIGGER_FILE=$(git diff-tree --no-commit-id -r --name-only "${{ github.sha }}" \
-            | grep '^triggers/audit-write/.*\.json$' | head -1)
+          # Checks every commit in the push, not just the head one (see the script).
+          TRIGGER_FILE=$(scripts/find-push-trigger.sh triggers/audit-write \
+            "${{ github.event.before }}" "${{ github.sha }}")
+          if [ -z "$TRIGGER_FILE" ] || [ ! -f "$TRIGGER_FILE" ]; then
+            echo "::error::No added/changed triggers/audit-write/*.json in this push — nothing to build."
+            exit 1
+          fi
           echo "trigger_file=$TRIGGER_FILE"                              >> "$GITHUB_OUTPUT"
           echo "firm_name=$(jq -r '.firm_name' "$TRIGGER_FILE")"        >> "$GITHUB_OUTPUT"
           echo "friendly_name=$(jq -r '.friendly_name' "$TRIGGER_FILE")" >> "$GITHUB_OUTPUT"

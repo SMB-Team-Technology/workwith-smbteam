@@ -233,7 +233,8 @@ jobs:
             2. Increment _run (set to 2 if missing, else N+1). Update _triggered_date to today.
                Add or update 'package' field if the request specifies one.
             3. CRITICAL: git add ONLY that one trigger file, commit, push.
-               One file per commit — the pipeline uses git diff-tree | head -1.
+               One trigger file per push — the pipeline builds only the first
+               trigger it finds in a push.
                This fires the full pipeline: re-runs research and the package review in
                the firm's Slack thread; the deck is rebuilt and emailed after lock-in.
             4. Write to /tmp/summary.txt:
