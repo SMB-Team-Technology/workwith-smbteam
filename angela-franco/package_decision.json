@@ -1,0 +1,257 @@
+{
+  "confidence": "high",
+  "revenue_stated": 180000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 180000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 2,
+  "team_size_source": "research_notes",
+  "team_size_effective": 2,
+  "practice_areas_detected": [
+    "immigration (national",
+    "50 states) and family law (california only",
+    "license limit)",
+    "immigration — searches \"immigration attorney irvine\", \"immigration lawyer orange county\", \"best immigration attorney california\": not run. firm appears: not observed. competitor pack names/reviews: not observed.",
+    "family law — searches \"family law attorney irvine\", \"divorce lawyer irvine\", \"child custody attorney orange county\": not run. not observed."
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches — trigger \"Law Offices of Angela Franco\" matches the State Bar office name and the call (solo practitioner Angela Franco, immigration and family law)",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "AI Workforce Pro (tier not specified)",
+      "Growth Academy",
+      "FCFO",
+      "Bookkeeping",
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Growth Academy + FCFO Advisor + Bookkeeping Level 1",
+  "coaching_price_bundled": 6991,
+  "coaching_price_retail": 8491,
+  "coaching_savings": 1500,
+  "law_tier": "AI Workforce Pro – Starter",
+  "law_name": "AI Workforce Pro – Starter",
+  "law_price_bundled": 700,
+  "law_price_retail": null,
+  "law_seats": 2,
+  "total_bundled": 12688,
+  "total_savings": 2200,
+  "ad_spend_conservative": 6200,
+  "ad_spend_aggressive": 14000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+    "aggressive_basis": "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo × 1.33 Spanish − $4,997 fee = $11,628 → reverse math: 27.8 cases/mo ÷ 15% close × $75 benchmark blended CPL = $13,932"
+  },
+  "selection_notes": [
+    "Bookkeeping Level 1 picked by revenue — transaction volume wasn't stated; confirm it with the sales rep (Level 1 ≤100/mo, Level 2 ≤250, Level 3 ≤500).",
+    "FCFO Advisor usually needs $500,000+ revenue (using $180,000) — included because it was discussed on the call.",
+    "Growth Academy + FCFO Advisor + Bookkeeping Level 1 selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 1) — confirm tier with sales rep.",
+    "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro – Starter (team of 2).",
+    "AI Workforce Pro – Starter discussed on call: 2 seats × $350/mo.",
+    "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
+    "AI Workforce Pro – Starter does not count toward bundle pricing.",
+    "Total at conservative ad spend ($18,888/mo) is over the 35% cap ($5,250/mo on $180,000 revenue) — review with sales rep."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 4,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    },
+    {
+      "line": "coaching",
+      "product": "FCFO Advisor",
+      "label": "Managed Financials setup",
+      "amount": 1000,
+      "waivable": false,
+      "waived": false,
+      "charged": 1000
+    },
+    {
+      "line": "coaching",
+      "product": "Bookkeeping Level 1",
+      "label": "Bookkeeping setup",
+      "amount": 2000,
+      "waivable": false,
+      "waived": false,
+      "charged": 2000
+    }
+  ],
+  "setup_total": 4850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Growth Academy + FCFO Advisor + Bookkeeping Level 1",
+        "charged": 6991,
+        "standalone": 8491
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro – Starter (2 seats)",
+        "charged": 700,
+        "standalone": null
+      }
+    ],
+    "monthly_total": 12688,
+    "list_total": 14888,
+    "total_savings": 2200,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      },
+      {
+        "product": "FCFO Advisor",
+        "label": "Managed Financials setup",
+        "amount": 1000,
+        "charged": 1000,
+        "waived": false
+      },
+      {
+        "product": "Bookkeeping Level 1",
+        "label": "Bookkeeping setup",
+        "amount": 2000,
+        "charged": 2000,
+        "waived": false
+      }
+    ],
+    "setup_total": 4850,
+    "year_one_total": 157106,
+    "year_one_basis": "12 × $12,688/mo in fees + $4,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3000
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6200,
+      "aggressive": 14000,
+      "current_stated": 0,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
+      "aggressive_steps": [
+        "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo × 1.33 Spanish − $4,997 fee = $11,628",
+        "reverse math: 27.8 cases/mo ÷ 15% close × $75 benchmark blended CPL = $13,932"
+      ],
+      "year_one_range": [
+        74400,
+        168000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team immigration cost-per-lead benchmarks ($75 blended, +20% on the low end), 15% close rate (assumed) and a $1,500 average case (said on the call).",
+      "case_value": 1500,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 75,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 6200,
+          "leads": 68.7,
+          "cases": 10.3,
+          "revenue": 15500,
+          "return_multiple": 2.5
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 14000,
+          "leads": 186.1,
+          "cases": 27.9,
+          "revenue": 41900,
+          "return_multiple": 3
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Immigration",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 1,
+        "multiplier": 1.5,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": true,
+      "revenue_effective": 180000,
+      "revenue_goal": {
+        "value": 500000,
+        "source": "stated on the call"
+      },
+      "case_value": {
+        "value": 1500,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": 0,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [],
+    "alerts": []
+  }
+}
