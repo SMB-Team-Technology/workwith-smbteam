@@ -54,11 +54,11 @@ import re
 
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
 # Marketing package: none — AI-led call, no lead-gen need (call_focus.lead_gen_gap false); marketing left out
-# Non-marketing package(s): Managed Operations Tier 2 — charged $5,997/mo, stand-alone $5,997/mo, savings $0 (seller override, Slack 2026-12-17)
-# LAW package: none (law_name null; law_price_bundled 1957 in the decision file is stale from the replaced AIWP package and is not in investment.products — ignored)
-# Total monthly investment: $5,997/mo · total savings: $0/mo · pricing_mode: standalone (1 bundle-eligible product)
-# Setup fees: none (Managed Operations has no setup fee) · total $0 (one-time)
-# Year one: $71,964 (investment.year_one_total — 12 × $5,997/mo)
+# Non-marketing package(s): Managed Operations Tier 2 — charged $5,497/mo, stand-alone $5,997/mo (seller override, Slack 2026-12-17; kept in the 2026-12-21 change)
+# LAW package: Fractional CTO Level 1 + AI Workforce Pro – Starter (1 seat) — charged $3,647/mo (FCTO L1 $3,297 bundled + 1 × $350), added by seller in Slack 2026-12-21
+# Total monthly investment: $9,144/mo · total savings: $1,000/mo · pricing_mode: bundled (Managed Operations Tier 2 + Fractional CTO Level 1; AIWP Starter does not count)
+# Setup fees: none (Managed Operations and Fractional CTO have no setup fee) · total $0 (one-time)
+# Year one: $109,728 (investment.year_one_total — 12 × $9,144/mo)
 # Ad spend: none — no paid-ads package; investment.ad_spend null
 # Return: none — investment.return null
 # Investment inputs used: none (not marketing-led) · flags: none
@@ -71,11 +71,11 @@ import re
 # Closing quote (slide 5): none — the only unused outcome line is about building AI skills on Copilot, which this package does not deliver
 # Legacy Staircase slide: left out — not walked through on the call
 # Plan (slide 3): file advice by workflow — process redesign — tied to: Jacqueline 00:08:38 forwarding step · finance scorecard — tied to: Jacqueline 00:23:17 · accountability for waiting work and weekly team meeting — tied to: Jason 00:11:12, Jacqueline 00:23:06. No STEP 9B Managed Operations plan inputs ("none stated"): actions use Tier 2 process-redesign / scorecard / accountability deliverables on the pains the client named.
-# Roadmap (slide 6): Phase 1 = Managed Operations Tier 2 · Phase 2 = AI Workforce Pro — starts: once top friction tasks are ranked (the firm owes the seller a top 3–5 list, call next steps) — basis: the call's own plan (connect the firm's tools, Hector's Track 1) · Phase 3 = Fractional CFO — starts: once finance reporting is steady — basis: Jacqueline 00:23:17 finance KPI dashboarding
+# Roadmap (slide 6): Phase 1 = Managed Operations Tier 2 + Fractional CTO Level 1 + AI Workforce Pro – Starter (the package) · Phase 2 = Fractional CFO — starts: once finance reporting is steady — basis: Jacqueline 00:23:17 finance KPI dashboarding · Phase 3 = Bookkeeping — starts: once the finance view is in place and the books need to feed it — basis: QuickBooks in use (catalog Phase 3 rule; not discussed on the call)
 # What You Told Us (slide 1 quotes and tie lines):
 #   1. Email to Trello — transcript line: "we advise a lot via email… once you send it, it requires us to forward that email into Trello." (cut from start) — supports: Managed Operations Tier 2
 #   2. Disjointed tools — transcript line: "And so, like, all this stuff is disjointed." (Jason 00:14:37) — supports: Managed Operations Tier 2
-# Overrides applied: seller override (package_source rules + selection_notes "Seller override": Managed Operations Tier 2 only). Call was AI-led (AI Workforce Pro, firm said its goal is to cancel its one seat), so MO is the seller's choice, not the call's. Build as-is.
+# Overrides applied: seller override Slack 2026-12-21: added Fractional CTO Level 1 + 1 AIWP Starter seat ($350) to Managed Operations Tier 2 (selection_notes "Seller override"). Earlier: Managed Operations Tier 2 only. Call was AI-led (AI Workforce Pro, firm said its goal is to cancel its one seat), so MO is the seller's choice, not the call's. Build as-is.
 # Escalation flags: Revenue $1.2M is prior-call context (Oct 23 call), not stated on the Dec 8 call — confirm · Managed Operations Tier 2 assumes 5+ team (8 stated) and a first management layer — confirm managers exist · Review counts unconfirmed — verify live before the call (none printed) · GBP, reviews, ads, LSA, Meta not observed
 
 # Report metadata
@@ -144,33 +144,48 @@ PLAN = [
 
 PLAN_NOTE = "Growth Academy: weekly group coaching calls, workshops, Learning Portal and 5 SMB-OS seats."
 
-STRATEGY_TITLE = "One Piece, Built Around You"
+STRATEGY_TITLE = "Systems And AI, Built Around You"
 
 STRATEGY = [
     {"product": "Managed Operations Tier 2", "title": "Build the systems",
      "channels": "Projects · Sessions · Growth Academy",
      "deliverables": ["Expanded project support: process redesigns",
-                      "Scorecards per role and accountability systems",
+                      "Scorecards per role and accountability",
                       "Up to 3 × 60-min working sessions a month",
-                      "Growth Academy weekly group coaching calls",
-                      "5 SMB-OS seats: meetings, goals, quarterly planning"],
+                      "Growth Academy weekly group coaching"],
      "why": "Manual filing, reporting and follow-up are process gaps; Tier 2 builds the fixes with your team."},
+    {"product": "Fractional CTO Level 1", "title": "Lead the AI work",
+     "channels": "Monthly sessions · Skills · Automations",
+     "deliverables": ["One monthly 1:1 session with the fCTO",
+                      "Up to 2 skills deployed from the library",
+                      "Up to 1 custom automation a month",
+                      "Training videos and an automation report"],
+     "why": "Hand-filed advice and by-hand reports are tasks a Fractional CTO can automate with you."},
+    {"product": "AI Workforce Pro – Starter", "title": "Put AI to work",
+     "channels": "1 seat · Weekly implementation session",
+     "deliverables": ["Access to AI Workforce Pro for 1 user",
+                      "Weekly AI Implementation Session",
+                      "1M AI credits per user",
+                      "Month-to-month contract"],
+     "why": "A seat lets your team try AI on the routine tasks while the fCTO guides the rollout."},
 ]
 
 SELLER_NOTES = {
     "priorities": "No usable number: the client gave no hours, dollar, rate or count on the Dec 8 call, so the KPI card is a qualitative pain point. Ask for the ranked top 3-5 friction tasks (Jacqueline and Jason owe it) and the hours each takes, and annual revenue, fee structure and goal (revenue here is from the Oct 23 call, about $1.2M). The 'cost if nothing changes' line (00:18:44) is flagged clipped in the notes: confirm wording against the recording.",
     "diagnosis": "No targets: no call data supports one. The call also raised Copilot not seeing everyone's email or call transcripts; Managed Operations does not deliver that, so it is not on this slide. Raise it as part of the AI conversation.",
     "plan": "The call had no Managed Operations plan inputs. Actions use Tier 2 process redesign, scorecards and accountability on the pains the client named. No metric has a baseline or target, so the measure row shows only the KPI. Ask what a good result looks like.",
-    "strategy": "Seller chose Managed Operations Tier 2 in Slack (Dec 17), but the Dec 8 call was about AI. Jacqueline said her goal is to cancel the one AI Workforce Pro seat after the first month. Frame this as the process groundwork the AI work needs. Confirm there is a management layer for Tier 2, or consider Tier 1.",
-    "investment": "One product, so stand-alone pricing applies and there is no bundle saving. No setup fee. Revenue is unverified for this call: confirm before quoting.",
-    "roadmap": "Phase 2 (AI Workforce Pro) follows the call's own plan (connect the firm's tools to Copilot), but the client does not plan to keep the seat: confirm interest. Phase 3 (Fractional CFO) follows the finance dashboard wish. Later phases are scoped and priced when the firm gets there.",
+    "strategy": "Seller added Fractional CTO Level 1 + 1 AIWP Starter seat on Dec 21. Earlier: seller chose Managed Operations Tier 2 in Slack (Dec 17), but the Dec 8 call was about AI. Jacqueline said her goal is to cancel the one AI Workforce Pro seat after the first month. Frame this as the process groundwork the AI work needs. Confirm there is a management layer for Tier 2, or consider Tier 1.",
+    "investment": "Bundled pricing: Managed Operations Tier 2 + Fractional CTO Level 1 save $1,000/mo; the AIWP Starter seat ($350) is outside the bundle. No setup fee. Revenue is unverified for this call: confirm before quoting (Fractional CTO Level 1 needs $400K+).",
+    "roadmap": "Phase 1 is the full package. Phase 2 (Fractional CFO) follows the finance dashboard wish; Phase 3 (Bookkeeping) is the catalog default, not discussed on the call. Later phases are scoped and priced when the firm gets there.",
 }
 
 PRODUCT_LINES = {
     "Managed Operations Tier 2": "Project support · 3 monthly sessions · Growth Academy",
+    "Fractional CTO Level 1 + AI Workforce Pro – Starter": "Monthly fCTO session · 2 skills · 1 automation · 1 AIWP seat",
 }
 
 PRODUCT_DETAILS = {
+    "Fractional CTO Level 1 + AI Workforce Pro – Starter": "One monthly 1:1 session with the fCTO · Up to 2 additional 1-hour sessions · Up to 2 skills deployed from the skills library · Up to 1 custom automation · Training videos and automation report · AI Workforce Pro access (1 seat) · Weekly AI Implementation Session · 1M AI credits per user",
     "Managed Operations Tier 2": "Expanded project support: redesigns, hiring plans · Scorecards per role and accountability systems · Up to 3 × 60-min working sessions a month · Growth Academy weekly group coaching calls · 1 in-person ticket to each quarterly workshop · Unlimited virtual workshop access · Practice area Masterminds · Growth Academy Learning Portal and training reports · 5 SMB-OS seats: meetings, goals, quarterly planning · Private Facebook group",
 }
 
@@ -182,17 +197,17 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["Managed Operations Tier 2"],
-     "items": ["Redesign how advice and follow-ups are handled", "Scorecards and team meetings you review regularly", "Growth Academy coaching and workshops"],
+     "products": ["Fractional CTO Level 1 + AI Workforce Pro – Starter", "Managed Operations Tier 2"],
+     "items": ["Redesign how advice is filed", "Scorecards and regular team meetings", "AI skills and an automation with your fCTO"],
      "unlocks": "Less of your time on manual operations, and a firm that runs on clear systems."},
-    {"phase": "Operational Scale", "when": "Once your top friction tasks are ranked and documented",
-     "products": ["AI Workforce Pro"],
-     "items": ["AI Workforce Pro access for your team", "Weekly AI Implementation Session"],
-     "unlocks": "Your tools do more of the routine work, so you can step back from operations."},
-    {"phase": "Optimize", "when": "Once finance reporting is steady and you want more insight",
+    {"phase": "Operational Scale", "when": "Once finance reporting is steady and you want more insight",
      "products": ["Fractional CFO"],
      "items": ["Monthly review of your P&L and balance sheet", "Red flags turned into clear priorities and goals"],
      "unlocks": "A clear view of your numbers without building the reports by hand."},
+    {"phase": "Optimize", "when": "Once you want your books to feed that finance view",
+     "products": ["Bookkeeping"],
+     "items": ["Monthly bookkeeping done for you", "Books that feed your finance scorecard"],
+     "unlocks": "Numbers you can trust, without keeping the books yourself."},
 ]
 
 PROFITOS_GOALS = []
