@@ -46,8 +46,13 @@ jobs:
       - name: Find trigger file and parse inputs
         id: inputs
         run: |
-          TRIGGER_FILE=$(git diff-tree --no-commit-id -r --name-only "${{ github.sha }}" \
-            | grep '^triggers/audit-research/.*\.json$' | head -1)
+          # Checks every commit in the push, not just the head one (see the script).
+          TRIGGER_FILE=$(scripts/find-push-trigger.sh triggers/audit-research \
+            "${{ github.event.before }}" "${{ github.sha }}")
+          if [ -z "$TRIGGER_FILE" ] || [ ! -f "$TRIGGER_FILE" ]; then
+            echo "::error::No added/changed triggers/audit-research/*.json in this push — nothing to run."
+            exit 1
+          fi
           echo "trigger_file=$TRIGGER_FILE" >> "$GITHUB_OUTPUT"
           echo "firm_name=$(jq -r '.firm_name' "$TRIGGER_FILE")"   >> "$GITHUB_OUTPUT"
           echo "friendly_name=$(jq -r '.friendly_name' "$TRIGGER_FILE")" >> "$GITHUB_OUTPUT"

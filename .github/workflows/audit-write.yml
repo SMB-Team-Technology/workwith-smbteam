@@ -55,26 +55,12 @@ jobs:
         id: inputs
         run: |
           echo "Branch: $BRANCH · test mode: $TEST_MODE"
-          # Look at every commit in the push, not just the head one: the Slack bot
-          # sometimes pushes the trigger commit together with a later commit
-          # (e.g. the proposal_review.json status change), and reading only the
-          # head commit then finds no trigger and silently builds nothing.
-          BEFORE="${{ github.event.before }}"
-          if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] \
-             && git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
-            CHANGED=$(git diff --name-only --diff-filter=AM "$BEFORE" "${{ github.sha }}")
-          else
-            CHANGED=$(git diff-tree --no-commit-id -r --name-only --diff-filter=AM "${{ github.sha }}")
-          fi
-          TRIGGERS=$(grep '^triggers/audit-write/.*\.json$' <<< "$CHANGED" || true)
-          TRIGGER_FILE=$(head -1 <<< "$TRIGGERS")
+          # Checks every commit in the push, not just the head one (see the script).
+          TRIGGER_FILE=$(scripts/find-push-trigger.sh triggers/audit-write \
+            "${{ github.event.before }}" "${{ github.sha }}")
           if [ -z "$TRIGGER_FILE" ] || [ ! -f "$TRIGGER_FILE" ]; then
-            echo "::error::No added/changed triggers/audit-write/*.json found in this push (${BEFORE:-?}..${{ github.sha }}) — nothing to build."
+            echo "::error::No added/changed triggers/audit-write/*.json in this push — nothing to build."
             exit 1
-          fi
-          if [ "$(grep -c . <<< "$TRIGGERS")" -gt 1 ]; then
-            echo "::warning::This push has more than one audit-write trigger; only $TRIGGER_FILE is built. Re-push the others one per push:"
-            echo "$TRIGGERS"
           fi
           echo "trigger_file=$TRIGGER_FILE"                              >> "$GITHUB_OUTPUT"
           echo "firm_name=$(jq -r '.firm_name' "$TRIGGER_FILE")"        >> "$GITHUB_OUTPUT"
