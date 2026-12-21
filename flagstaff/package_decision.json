@@ -33,42 +33,43 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Dominate",
-  "marketing_name": "Full Service Marketing — Dominate",
-  "marketing_price_bundled": 10497,
-  "marketing_price_retail": 12497,
-  "marketing_savings": 2000,
+  "marketing_tier": "Growth",
+  "marketing_name": "Full Service Marketing — Growth",
+  "marketing_price_bundled": 7497,
+  "marketing_price_retail": 8997,
+  "marketing_savings": 1500,
   "coaching_name": "FCFO Partner + Bookkeeping Level 3",
   "coaching_price_bundled": 13994,
   "coaching_price_retail": 15994,
   "coaching_savings": 2000,
-  "law_tier": "AI Workforce Pro",
-  "law_name": "AI Workforce Pro",
-  "law_price_bundled": 2557,
+  "law_tier": "AI Workforce Pro + Fractional CTO Level 2",
+  "law_name": "AI Workforce Pro + Fractional CTO Level 2",
+  "law_price_bundled": 7554,
   "law_price_retail": null,
   "law_seats": 13,
-  "total_bundled": 27048,
-  "total_savings": 4000,
+  "total_bundled": 29045,
+  "total_savings": 4300,
   "ad_spend_conservative": 6200,
-  "ad_spend_aggressive": 46000,
+  "ad_spend_aggressive": 49000,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-    "aggressive_basis": "20% rule: $4,000,000 goal × 20% ÷ 12 × 0.85 geo − $10,497 fee = $46,170 → reverse math: not possible (no case value)"
+    "aggressive_basis": "20% rule: $4,000,000 goal × 20% ÷ 12 × 0.85 geo − $7,497 fee = $49,170 → reverse math: not possible (no case value)"
   },
   "selection_notes": [
     "Bookkeeping Level 3 picked by revenue — transaction volume wasn't stated; confirm it with the sales rep (Level 1 ≤100/mo, Level 2 ≤250, Level 3 ≤500).",
     "FCFO Partner + Bookkeeping Level 3 selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 3) — confirm tier with sales rep.",
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro (team of 13).",
     "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 8 extra × $120.",
-    "Revenue $2M+: Dominate tier."
+    "Revenue $2M+: Dominate tier.",
+    "Seller override: FSM Growth + FCFO Level 3 + Bookkeeping Level 3 + AI Workforce Pro (13 seats) + Fractional CTO Level 2 per Slack request on 2026-12-21."
   ],
   "pricing_mode": "bundled",
-  "bundle_eligible_count": 4,
+  "bundle_eligible_count": 5,
   "unpriced_products": [],
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Dominate",
+      "product": "Full Service Marketing — Growth",
       "label": "AI Avatar setup",
       "amount": 1850,
       "waivable": true,
@@ -100,9 +101,9 @@
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Dominate",
-        "charged": 10497,
-        "standalone": 12497
+        "name": "Full Service Marketing — Growth",
+        "charged": 7497,
+        "standalone": 8997
       },
       {
         "category": "coaching",
@@ -112,18 +113,18 @@
       },
       {
         "category": "law",
-        "name": "AI Workforce Pro (13 seats)",
-        "charged": 2557,
+        "name": "AI Workforce Pro + Fractional CTO Level 2 (13 seats)",
+        "charged": 7554,
         "standalone": null
       }
     ],
-    "monthly_total": 27048,
-    "list_total": 31048,
-    "total_savings": 4000,
+    "monthly_total": 29045,
+    "list_total": 33345,
+    "total_savings": 4300,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Dominate",
+        "product": "Full Service Marketing — Growth",
         "label": "AI Avatar setup",
         "amount": 1850,
         "charged": 1850,
@@ -145,8 +146,8 @@
       }
     ],
     "setup_total": 8850,
-    "year_one_total": 333426,
-    "year_one_basis": "12 × $27,048/mo in fees + $8,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 357390,
+    "year_one_basis": "12 × $29,045/mo in fees + $8,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -163,18 +164,18 @@
         }
       ],
       "conservative": 6200,
-      "aggressive": 46000,
+      "aggressive": 49000,
       "current_stated": null,
-      "cap": 100000,
+      "cap": 50000,
       "overage": null,
       "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
       "aggressive_steps": [
-        "20% rule: $4,000,000 goal × 20% ÷ 12 × 0.85 geo − $10,497 fee = $46,170",
+        "20% rule: $4,000,000 goal × 20% ÷ 12 × 0.85 geo − $7,497 fee = $49,170",
         "reverse math: not possible (no case value)"
       ],
       "year_one_range": [
         74400,
-        552000
+        588000
       ],
       "seller_set": false,
       "computed": null,
@@ -215,8 +216,8 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 10497,
-      "ad_spend_cap": 100000
+      "management_fee": 7497,
+      "ad_spend_cap": 50000
     },
     "flags": [
       "Ad spend over $25K — scoping approval required.",
