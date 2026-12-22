@@ -1,0 +1,209 @@
+{
+  "confidence": "low",
+  "revenue_stated": null,
+  "net_revenue_stated": null,
+  "is_contingency_practice": false,
+  "revenue_effective": 340000,
+  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_label": "$180K-$500K",
+  "revenue_verified": false,
+  "needs_revenue_confirmation": true,
+  "team_size_stated": null,
+  "team_size_source": null,
+  "team_size_effective": 3,
+  "practice_areas_detected": [
+    "estate planning — revocable living trusts (full trust + pour-over will",
+    "poa",
+    "advance healthcare directive",
+    "hipaa)",
+    "also"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "MISMATCH — trigger says \"LA | Estate Plans\" (HubSpot company shows \"Greg Ingerson\", a person's name); website laestateplans.com lists 3 offices and Medicaid planning, which Greg says he doesn't do; Avvo lists Greg Ingerson at \"La | Estate Plans\", Long Beach. Seller to confirm the website is Greg's.",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 8294,
+  "total_savings": 900,
+  "ad_spend_conservative": 6700,
+  "ad_spend_aggressive": 6700,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+    "aggressive_basis": "20% rule: $680,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $12,003 → reverse math: 31.5 cases/mo ÷ 15% close × $84 benchmark blended CPL = $17,676 → capped at the $3,000/mo the client said they can spend"
+  },
+  "selection_notes": [
+    "Revenue not stated on the call — HubSpot only has the range \"$180K-$500K\". Using the midpoint ($340,000) for this draft only; confirm actual revenue with the prospect before locking in.",
+    "Team size not stated in research notes or HubSpot — assumed 3. Please confirm headcount.",
+    "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
+    "Managed Operations Tier 1 selected (revenue under $500K).",
+    "Total at conservative ad spend ($14,994/mo) is over the 35% cap ($9,917/mo on $340,000 revenue) — review with sales rep."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
+      }
+    ],
+    "monthly_total": 8294,
+    "list_total": 9194,
+    "total_savings": 900,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 101378,
+    "year_one_basis": "12 × $8,294/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6700,
+      "aggressive": 6700,
+      "current_stated": 0,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+      "aggressive_steps": [
+        "20% rule: $680,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $12,003",
+        "reverse math: 31.5 cases/mo ÷ 15% close × $84 benchmark blended CPL = $17,676",
+        "capped at the $3,000/mo the client said they can spend"
+      ],
+      "year_one_range": [
+        80400,
+        80400
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team estate planning cost-per-lead benchmarks ($84 blended), 15% close rate (assumed) and a $1,800 average case (said on the call).",
+      "case_value": 1800,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 84,
+      "scenarios": [
+        {
+          "label": "Recommended",
+          "ad_spend": 6700,
+          "leads": 79.6,
+          "cases": 11.9,
+          "revenue": 21500,
+          "return_multiple": 3.2
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Estate Planning",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 1,
+        "multiplier": 1.5,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 340000,
+      "revenue_goal": {
+        "value": 680000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 1800,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15% — the 95% stated on the call is for a mostly-referral flow (80% referrals), not paid leads",
+        "stated": 0.95
+      },
+      "referral_share": 0.8,
+      "current_ad_spend": 0,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": 3000,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [
+      "Stated close rate (95%) not used: 80% of cases are referrals, so the return uses the 15% default for paid leads."
+    ],
+    "alerts": [
+      "Stated close rate (95%) not used: 80% of cases are referrals, so the return uses the 15% default for paid leads."
+    ]
+  }
+}
