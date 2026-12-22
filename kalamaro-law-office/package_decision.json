@@ -37,11 +37,11 @@
     ],
     "lead_gen_gap": false
   },
-  "marketing_tier": null,
-  "marketing_name": null,
-  "marketing_price_bundled": null,
-  "marketing_price_retail": null,
-  "marketing_savings": null,
+  "marketing_tier": "Essentials",
+  "marketing_name": "Full Service Marketing — Essentials",
+  "marketing_price_bundled": 3797,
+  "marketing_price_retail": 3797,
+  "marketing_savings": 0,
   "coaching_name": null,
   "coaching_price_bundled": null,
   "coaching_price_retail": null,
@@ -51,27 +51,48 @@
   "law_price_bundled": 700,
   "law_price_retail": null,
   "law_seats": 2,
-  "total_bundled": 700,
+  "total_bundled": 4497,
   "total_savings": null,
-  "ad_spend_conservative": null,
-  "ad_spend_aggressive": null,
-  "ad_spend_rationale": null,
+  "ad_spend_conservative": 6700,
+  "ad_spend_aggressive": 7500,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+    "aggressive_basis": "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo − $3,797 fee = $8,703 → reverse math: 8.3 cases/mo ÷ 70% close × $83 benchmark blended CPL = $986 → capped at the $7,500 the package manages"
+  },
   "selection_notes": [
     "AI-led call with no lead-gen need stated — marketing left out (call-purpose rule).",
     "AI-led call with no coaching discussed — coaching left out (revenue rule would add Managed Operations Tier 1; add it back if the seller wants it).",
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro – Starter (team of 2).",
     "AI Workforce Pro – Starter discussed on call: 2 seats × $350/mo.",
     "AI Workforce Pro – Starter does not count toward bundle pricing.",
-    "Total $700/mo is under the $2,497/mo minimum — review with sales rep."
+    "Total $700/mo is under the $2,497/mo minimum — review with sales rep.",
+    "Seller override: added Full Service Marketing — Essentials alongside AIWP Starter (2 seats) per Slack request (Option 2) on December 22, 2026.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
   "pricing_mode": "standalone",
-  "bundle_eligible_count": 0,
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
-  "setup_fees": [],
-  "setup_total": 0,
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Essentials",
+      "label": "Video Ads Express Bootcamp",
+      "amount": 497,
+      "waivable": true,
+      "waived": false,
+      "charged": 497
+    }
+  ],
+  "setup_total": 497,
   "investment": {
     "version": 1,
     "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Essentials",
+        "charged": 3797,
+        "standalone": 3797
+      },
       {
         "category": "law",
         "name": "AI Workforce Pro – Starter (2 seats)",
@@ -79,18 +100,131 @@
         "standalone": null
       }
     ],
-    "monthly_total": 700,
-    "list_total": 700,
+    "monthly_total": 4497,
+    "list_total": 4497,
     "total_savings": 0,
     "pricing_mode": "standalone",
-    "setup_fees": [],
-    "setup_total": 0,
-    "year_one_total": 8400,
-    "year_one_basis": "12 × $700/mo in fees. Ad spend is paid separately to Google and Meta.",
-    "ad_spend": null,
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Essentials",
+        "label": "Video Ads Express Bootcamp",
+        "amount": 497,
+        "charged": 497,
+        "waived": false
+      }
+    ],
+    "setup_total": 497,
+    "year_one_total": 54461,
+    "year_one_basis": "12 × $4,497/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6700,
+      "aggressive": 7500,
+      "current_stated": 0,
+      "cap": 7500,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+      "aggressive_steps": [
+        "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo − $3,797 fee = $8,703",
+        "reverse math: 8.3 cases/mo ÷ 70% close × $83 benchmark blended CPL = $986",
+        "capped at the $7,500 the package manages"
+      ],
+      "year_one_range": [
+        80400,
+        90000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
     "return": null,
-    "inputs": {},
-    "flags": [],
-    "alerts": []
+    "inputs": {
+      "practice_area": {
+        "value": "Family Law",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 1,
+        "multiplier": 1.5,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 250000,
+      "revenue_goal": {
+        "value": 500000,
+        "source": "stated on the call"
+      },
+      "case_value": {
+        "value": 5000,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.7,
+        "source": "stated on the call",
+        "stated": 0.7
+      },
+      "referral_share": null,
+      "current_ad_spend": 0,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 3797,
+      "ad_spend_cap": 7500
+    },
+    "flags": [
+      "Goal-based ad spend ($8,703) is above the $7,500 cap for Full Service Marketing — Essentials — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Return table held off the deck: it projects 42.2× (above the 20× ceiling) from a $5,000 average case (stated) × 70% close rate. Confirm the average fee and close rate, then reply \"confirm the 42.2× return\" to show it, or correct the inputs."
+    ],
+    "alerts": [
+      "Return table held off the deck: it projects 42.2× (above the 20× ceiling) from a $5,000 average case (stated) × 70% close rate. Confirm the average fee and close rate, then reply \"confirm the 42.2× return\" to show it, or correct the inputs."
+    ],
+    "return_held": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team family law cost-per-lead benchmarks ($83 blended, +20% on the low end), 70% close rate (said on the call) and a $5,000 average case (said on the call).",
+      "case_value": 5000,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.7,
+      "blended_cpl": 83,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 6700,
+          "leads": 67.4,
+          "cases": 47.2,
+          "revenue": 235900,
+          "return_multiple": 35.2
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 7500,
+          "leads": 90.5,
+          "cases": 63.4,
+          "revenue": 316800,
+          "return_multiple": 42.2
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast.",
+      "peak_multiple": 42.2,
+      "ceiling": 20
+    }
   }
 }
