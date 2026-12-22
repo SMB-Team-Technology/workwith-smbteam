@@ -41,17 +41,17 @@
   "marketing_price_bundled": 4997,
   "marketing_price_retail": 5697,
   "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 2",
-  "coaching_price_bundled": 5497,
-  "coaching_price_retail": 5997,
-  "coaching_savings": 500,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
   "law_tier": "AI Workforce Pro",
   "law_name": "AI Workforce Pro",
-  "law_price_bundled": 1837,
+  "law_price_bundled": 1597,
   "law_price_retail": null,
-  "law_seats": 7,
-  "total_bundled": 12331,
-  "total_savings": 1200,
+  "law_seats": 5,
+  "total_bundled": 9891,
+  "total_savings": 900,
   "ad_spend_conservative": 13500,
   "ad_spend_aggressive": 25000,
   "ad_spend_rationale": {
@@ -63,7 +63,8 @@
     "AI Workforce Pro discussed on call: $1,597/mo for 5 users + 2 extra × $120.",
     "Contingency-fee practice with only gross revenue stated ($500,000) — no net/collected figure found. Using gross as fallback, but confidence downgraded: confirm actual collected revenue with sales rep before finalizing tier.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
-    "Total at conservative ad spend ($25,831/mo) is over the 35% cap ($14,583/mo on $500,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($25,831/mo) is over the 35% cap ($14,583/mo on $500,000 revenue) — review with sales rep.",
+    "Seller override: Managed Operations Tier 2 → Tier 1 and AI Workforce Pro seats set to 5 per Slack request on 2026-12-22."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 3,
@@ -91,20 +92,20 @@
       },
       {
         "category": "coaching",
-        "name": "Managed Operations Tier 2",
-        "charged": 5497,
-        "standalone": 5997
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
       },
       {
         "category": "law",
-        "name": "AI Workforce Pro (7 seats)",
-        "charged": 1837,
+        "name": "AI Workforce Pro (5 seats)",
+        "charged": 1597,
         "standalone": null
       }
     ],
-    "monthly_total": 12331,
-    "list_total": 13531,
-    "total_savings": 1200,
+    "monthly_total": 9891,
+    "list_total": 10791,
+    "total_savings": 900,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
@@ -116,8 +117,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 149822,
-    "year_one_basis": "12 × $12,331/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 120542,
+    "year_one_basis": "12 × $9,891/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
