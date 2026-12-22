@@ -59,6 +59,14 @@ test('picks the newest matching file and ignores other decks', () => {
   assert.equal(f.id, 'b');
 });
 
+test('prefers the Client Acquisition deck, and falls back to the old LeadsOS name', async () => {
+  const old = { id: 'old', name: 'SMBTeam_LeadsOS_Client_Proposal_Deck_2027NEW', extension: 'pptx', updatedAt: '2026-12-30T00:00:00Z' };
+  const renamed = { id: 'new', name: 'SMBTeam_Client_Acquisition_Proposal_Deck_2027', extension: 'pptx', updatedAt: '2026-12-22T00:00:00Z' };
+  const fetched = async files => (await fetchSourceDeck({ token: 't', out: out(), fetchImpl: fakeHubSpot({ files }).fetchImpl })).file_id;
+  assert.equal(await fetched([old, renamed]), 'new');
+  assert.equal(await fetched([old]), 'old');
+});
+
 test('missing folder, missing file and missing token fail with a reason', async () => {
   assert.match((await fetchSourceDeck({ token: '', out: out() })).error, /HUBSPOT_TOKEN/);
   assert.match((await fetchSourceDeck({ token: 't', out: out(), fetchImpl: fakeHubSpot({ folder: false }).fetchImpl })).error, /not found/);
