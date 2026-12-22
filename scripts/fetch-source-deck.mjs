@@ -1,16 +1,22 @@
 #!/usr/bin/env node
 /**
- * Download a product source deck (e.g. Vanessa's LeadsOS marketing deck) from
+ * Download a product source deck (e.g. Vanessa's Client Acquisition marketing deck) from
  * the HubSpot file manager so the proposal deck engine can copy its slides.
  *
  * The decks live as PRIVATE files in the "Proposal Source Decks" folder — the
  * repo is public, so they are never committed. Each build downloads the
- * newest .pptx in that folder whose name contains the keyword ("LeadsOS"), so
- * a new version can be uploaded under any name ("… FINAL (2)", "v3").
+ * newest .pptx in that folder whose name contains the keyword ("Client
+ * Acquisition"), so a new version can be uploaded under any name ("… FINAL
+ * (2)", "v3"). Spaces, "_" and "-" in names count as the same. Several keywords
+ * can be given, comma-separated: the first one that matches a file wins (the
+ * marketing deck was called LeadsOS until Dec 2026, so that is the fallback).
  *
  * Usage:
- *   node scripts/fetch-source-deck.mjs                       LeadsOS → .source-decks/LeadsOS.pptx
- *   node scripts/fetch-source-deck.mjs --keyword LeadsOS --out .source-decks/LeadsOS.pptx
+ *   node scripts/fetch-source-deck.mjs                       marketing deck → .source-decks/LeadsOS.pptx
+ *   node scripts/fetch-source-deck.mjs --keyword "Client Acquisition,LeadsOS" --out .source-decks/LeadsOS.pptx
+ *
+ * The marketing deck is still saved as LeadsOS.pptx: deck scripts already
+ * committed in the firm folders read that path when they are rebuilt.
  *
  * Env: HUBSPOT_TOKEN (private app token; needs the `files` scope).
  *
@@ -41,19 +47,33 @@ function apiError(step, r) {
   return `${step} failed: HTTP ${r.status}${msg ? ` — ${msg}` : ''}${hint}`;
 }
 
-/** Newest non-archived .pptx in the folder whose name contains the keyword. */
-export function pickNewest(results, keyword, folderId) {
-  const k = keyword.toLowerCase();
+export const MARKETING_KEYWORDS = 'Client Acquisition,LeadsOS';
+
+const normalize = s => String(s || '').toLowerCase().replace(/[\s_-]+/g, ' ').trim();
+
+/**
+ * Newest non-archived .pptx in the folder whose name contains the keyword.
+ * With a comma-separated list, the first keyword that matches a file wins.
+ */
+export function pickNewest(results, keywords, folderId) {
+  for (const k of keywords.split(',').map(normalize).filter(Boolean)) {
+    const file = newestWith(results, k, folderId);
+    if (file) return file;
+  }
+  return null;
+}
+
+function newestWith(results, k, folderId) {
   const time = f => Date.parse(f.updatedAt || f.createdAt || 0) || 0;
   return (results || [])
     .filter(f => f && !f.archived && (f.extension || '').toLowerCase() === 'pptx'
-      && String(f.name || '').toLowerCase().includes(k)
+      && normalize(f.name).includes(k)
       && (f.parentFolderId == null || String(f.parentFolderId) === String(folderId)))
     .sort((a, b) => time(b) - time(a))[0] || null;
 }
 
 export async function fetchSourceDeck({
-  token, keyword = 'LeadsOS', out = '.source-decks/LeadsOS.pptx', folder = SOURCE_FOLDER, fetchImpl = fetch,
+  token, keyword = MARKETING_KEYWORDS, out = '.source-decks/LeadsOS.pptx', folder = SOURCE_FOLDER, fetchImpl = fetch,
 }) {
   if (!token) return { ok: false, error: 'HUBSPOT_TOKEN is not set' };
 
@@ -87,8 +107,8 @@ export async function fetchSourceDeck({
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const args = process.argv.slice(2);
   const opt = name => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : undefined; };
-  const keyword = opt('--keyword') || 'LeadsOS';
-  const out = opt('--out') || `.source-decks/${keyword}.pptx`;
+  const keyword = opt('--keyword') || MARKETING_KEYWORDS;
+  const out = opt('--out') || (opt('--keyword') ? `.source-decks/${keyword}.pptx` : '.source-decks/LeadsOS.pptx');
   const result = await fetchSourceDeck({ token: process.env.HUBSPOT_TOKEN, keyword, out });
   console.log(JSON.stringify(result));
   process.exit(result.ok ? 0 : 1);

@@ -15,7 +15,7 @@ Slide 1 — Your Priorities, In Your Words  (the call KPI + the client's quotes)
 Slide 2 — The Diagnosis                   (the root causes behind that KPI)
 Slide 3 — The Plan                        (actions tied to causes + what we'll measure)
 Slide 4 — The Recommended Strategy        (each product: why, and its deliverables)
-Product — LeadsOS / AIWP / Managed Operations slides, copied in after slide 4
+Product — Client Acquisition / AIWP / Managed Operations slides, copied in after slide 4
           when the package has those products (from .source-decks/; no FILL values)
 Slide 5 — Your Investment                 (what $X/mo buys, year one, ad spend, return —
                                            every number read from package_decision.json)
@@ -375,9 +375,9 @@ elif BOOKKEEPING_LEVEL:
 else:
     PROFITOS_SLIDES = []
 
-# ── LeadsOS marketing slides (copied from Vanessa's deck) ─────────
+# ── Client Acquisition slides (copied from Vanessa's deck) ─────────
 # Any package with a marketing product gets the client-facing slides of
-# Vanessa's LeadsOS deck after the Recommended Strategy slide, as the detail
+# Vanessa's Client Acquisition deck after the Recommended Strategy slide, as the detail
 # behind the marketing piece of that strategy. The deck is a private file in
 # the HubSpot "Proposal Source Decks" folder — never in this public repo — that
 # scripts/fetch-source-deck.mjs downloads to .source-decks/LeadsOS.pptx before
@@ -442,7 +442,7 @@ def load_source_deck(wanted, path, label, stop, hold=()):
 
 def load_leadsos():
     return load_source_deck(bool(load_decision().get("marketing_name")), LEADSOS_DECK,
-                            "LeadsOS", "SUPPLEMENTAL", LEADSOS_HOLD)
+                            "Client Acquisition", "SUPPLEMENTAL", LEADSOS_HOLD)
 
 
 LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_MISSING = load_leadsos()
@@ -450,8 +450,8 @@ LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_MISSING = load_leadsos()
 # ── AI Workforce Pro / Fractional CTO slides (copied from the AIWP deck) ──
 # Any package with AI Workforce Pro (either tier) or a Fractional CTO level
 # gets the client-facing slides of the "AI Workforce Pro + FCTO" mini deck
-# after the Recommended Strategy slide (after the LeadsOS slides when both apply). Same handling
-# as LeadsOS: a private file in the HubSpot "Proposal Source Decks" folder,
+# after the Recommended Strategy slide (after the Client Acquisition slides when both apply). Same handling
+# as Client Acquisition: a private file in the HubSpot "Proposal Source Decks" folder,
 # downloaded by scripts/fetch-source-deck.mjs (newest .pptx with "Workforce"
 # in its name) to .source-decks/AIWP.pptx; slides copied as they are; speaker
 # notes go to the seller prep, never into the deck.
@@ -467,8 +467,8 @@ AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_MISSING = load_source_deck(
 
 # ── Managed Operations slides (copied from the Managed Operations deck) ──
 # Any package with a Managed Operations tier gets the client-facing slides of
-# the Managed Operations proposal deck after the Recommended Strategy slide (after the LeadsOS and
-# AIWP slides when those apply). Same handling as LeadsOS: a private file in
+# the Managed Operations proposal deck after the Recommended Strategy slide (after the Client Acquisition and
+# AIWP slides when those apply). Same handling as Client Acquisition: a private file in
 # the HubSpot "Proposal Source Decks" folder, downloaded by
 # scripts/fetch-source-deck.mjs (newest .pptx with "Managed" in its name) to
 # .source-decks/ManagedOps.pptx; slides copied as they are; speaker notes
@@ -501,7 +501,7 @@ MO_SRC, MO_SLIDES, MO_HELD, MO_MISSING, MO_TIER, MO_OTHER_TIERS = load_managed_o
 # Slide order. The staircase slide is optional (STAIRCASE in the FILL).
 # The firm's own slides (priorities → strategy) come right after the cover, so
 # the client sees from the start how the solutions answer their problems; the
-# product decks (LeadsOS, AIWP, Managed Operations) follow as the detail behind
+# product decks (Client Acquisition, AIWP, Managed Operations) follow as the detail behind
 # that strategy, then the investment and roadmap.
 SLIDE_ORDER = (["cover", "priorities"] + (["staircase"] if STAIRCASE else []) +
                ["diagnosis", "plan", "strategy"] + (["rollout"] if SHOW_ROLLOUT else []) +
@@ -982,7 +982,7 @@ _SCALE_ATTRS = {"off": ("x", "y"), "chOff": ("x", "y"), "ext": ("cx", "cy"), "ch
                 "endParaRPr": ("sz", "spc", "kern"), "ln": ("w",),
                 "bodyPr": ("lIns", "tIns", "rIns", "bIns"), "spcPts": ("val",),
                 "outerShdw": ("blurRad", "dist"), "innerShdw": ("blurRad", "dist")}
-_FOOTER_NUM = re.compile(r"((?:LeadsOS for Law Firms|Managed Operations)\s*·\s*\d{4})\s*·\s*\d+\s*$")
+_FOOTER_NUM = re.compile(r"((?:(?:Client Acquisition|LeadsOS) for Law Firms|Managed Operations)\s*·\s*\d{4})\s*·\s*\d+\s*$")
 
 
 # A source slide's text takes whatever font, weight, size and color its runs
@@ -1172,7 +1172,7 @@ def build_source_slides(prs, src, slides, held, hold, missing, prefix, label, wh
 
 def build_leadsos(prs):
     build_source_slides(prs, LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_HOLD, LEADSOS_MISSING,
-                        "leadsos", "LeadsOS marketing", "Vanessa's",
+                        "leadsos", "Client Acquisition", "Vanessa's",
                         "Her client results slides are left out.")
 
 
