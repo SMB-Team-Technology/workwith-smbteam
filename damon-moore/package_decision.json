@@ -1,0 +1,243 @@
+{
+  "confidence": "low",
+  "revenue_stated": 200000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": true,
+  "revenue_effective": 200000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 3,
+  "team_size_source": "research_notes",
+  "team_size_effective": 3,
+  "practice_areas_detected": [
+    "family law",
+    "domestic relations (primary)",
+    "personal injury (spillover)",
+    "entertainment (smaller)",
+    "mediation (within famil"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "MISMATCH — trigger says \"Damon Moore\" (a person's name, HubSpot placeholder); website damonmoore.com is a personal site with no firm name; transcript gives no firm name. Seller to get the legal firm name.",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "Managed Operations",
+      "FCFO",
+      "Bookkeeping",
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 1 + FCFO Advisor + Bookkeeping Level 1",
+  "coaching_price_bundled": 8791,
+  "coaching_price_retail": 10491,
+  "coaching_savings": 1700,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 13788,
+  "total_savings": 2400,
+  "ad_spend_conservative": 6700,
+  "ad_spend_aggressive": 6700,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+    "aggressive_basis": "20% rule: $400,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $1,670 → reverse math: 6.7 cases/mo ÷ 15% close × $125 cost per lead (stated) = $5,556"
+  },
+  "selection_notes": [
+    "Bookkeeping Level 1 picked by revenue — transaction volume wasn't stated; confirm it with the sales rep (Level 1 ≤100/mo, Level 2 ≤250, Level 3 ≤500).",
+    "Managed Operations Tier 1 usually needs $250,000+ revenue (using $200,000) — included because it was discussed on the call.",
+    "FCFO Advisor usually needs $500,000+ revenue (using $200,000) — included because it was discussed on the call.",
+    "Managed Operations Tier 1 + FCFO Advisor + Bookkeeping Level 1 selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 1) — confirm tier with sales rep.",
+    "Contingency-fee practice with only gross revenue stated ($200,000) — no net/collected figure found. Using gross as fallback, but confidence downgraded: confirm actual collected revenue with sales rep before finalizing tier.",
+    "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
+    "Total at conservative ad spend ($20,488/mo) is over the 35% cap ($5,833/mo on $200,000 revenue) — review with sales rep."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 4,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    },
+    {
+      "line": "coaching",
+      "product": "FCFO Advisor",
+      "label": "Managed Financials setup",
+      "amount": 1000,
+      "waivable": false,
+      "waived": false,
+      "charged": 1000
+    },
+    {
+      "line": "coaching",
+      "product": "Bookkeeping Level 1",
+      "label": "Bookkeeping setup",
+      "amount": 2000,
+      "waivable": false,
+      "waived": false,
+      "charged": 2000
+    }
+  ],
+  "setup_total": 4850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 1 + FCFO Advisor + Bookkeeping Level 1",
+        "charged": 8791,
+        "standalone": 10491
+      }
+    ],
+    "monthly_total": 13788,
+    "list_total": 16188,
+    "total_savings": 2400,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      },
+      {
+        "product": "FCFO Advisor",
+        "label": "Managed Financials setup",
+        "amount": 1000,
+        "charged": 1000,
+        "waived": false
+      },
+      {
+        "product": "Bookkeeping Level 1",
+        "label": "Bookkeeping setup",
+        "amount": 2000,
+        "charged": 2000,
+        "waived": false
+      }
+    ],
+    "setup_total": 4850,
+    "year_one_total": 170306,
+    "year_one_basis": "12 × $13,788/mo in fees + $4,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 3500
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 6700,
+      "aggressive": 6700,
+      "current_stated": 0,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
+      "aggressive_steps": [
+        "20% rule: $400,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $1,670",
+        "reverse math: 6.7 cases/mo ÷ 15% close × $125 cost per lead (stated) = $5,556"
+      ],
+      "year_one_range": [
+        80400,
+        80400
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "stated_cost_per_lead",
+      "basis": "At today's $125 cost per lead, a 15% close rate (said on the call) and a $5,000 average case (said on the call).",
+      "case_value": 5000,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 83,
+      "scenarios": [
+        {
+          "label": "Recommended",
+          "ad_spend": 6700,
+          "leads": 53.6,
+          "cases": 8,
+          "revenue": 40200,
+          "return_multiple": 6
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Family Law",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 4,
+        "multiplier": 1,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "Medium",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 200000,
+      "revenue_goal": {
+        "value": 400000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 5000,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "stated on the call",
+        "stated": 0.15
+      },
+      "referral_share": null,
+      "current_ad_spend": 0,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": 125,
+      "max_ad_budget": null,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [
+      "Reverse math ($5,556) is well above the 20% rule ($1,670) — the goal may be aggressive for the budget (paid ads team review)."
+    ],
+    "alerts": []
+  }
+}
