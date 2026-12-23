@@ -53,14 +53,14 @@ import re
 # ═══════════════════════════════════════════════════════════════════
 
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
-# Marketing package: Full Service Marketing — Dominate — charged $12,497/mo, stand-alone $12,497/mo, savings $0
-# Non-marketing package(s): none (seller override removed Managed Operations Tier 3)
+# Marketing package: Full Service Marketing — Dominate — charged $10,497/mo, stand-alone $12,497/mo, savings $2,000
+# Non-marketing package(s): Managed Operations Tier 3 — charged $7,497/mo, stand-alone $7,997/mo (restored per seller request, Slack 2026-12-23)
 # LAW package: none
-# Total monthly investment: $12,497/mo · total savings: $0/mo · pricing_mode: standalone
+# Total monthly investment: $17,994/mo · total savings: $2,500/mo · pricing_mode: bundled
 # Setup fees: AI Avatar setup $1,850 (not waived) · total $1,850 (one-time)
-# Year one: $151,814 (12 × $12,497 + $1,850 setup; ad spend paid separately)
+# Year one: $217,778 (12 × $17,994 + $1,850 setup; ad spend paid separately)
 # Ad spend (copied from investment.ad_spend):
-#   $10,000–$100,000/mo · low end: channel minimums $6,000 + $2,000 + $1,200 = $9,200; personal injury high-competition floor $10,000 · high end: 20% rule $5,137,503 → reverse math $69,373 → capped at the $100,000 the package manages
+#   $10,000–$100,000/mo · low end: channel minimums $6,000 + $2,000 + $1,200 = $9,200; personal injury high-competition floor $10,000 · high end: 20% rule $5,139,503 → reverse math $69,373 → capped at the $100,000 the package manages
 # Return: held off the deck: 247.5× above the 20× ceiling (return_held; $500,000 stated case value × 15% default close rate)
 # Investment inputs used: practice area Accident/Injury (research notes); geo Tier 1; competitiveness High; case value $500,000 (stated); close rate 15% default; revenue goal 2× current (default); referral share 40% · flags: goal-based spend above $100,000 cap (capped; tier upgrade or 15% overage is seller's call) · ad spend over $25K · return held
 # Why this range: to put the firm in front of high-intent employment and injury searches
@@ -72,11 +72,11 @@ import re
 # Closing quote (slide 5): "I'm trying to diversify the marketing a little bit." — Teo Simonian (client), 00:01:07
 # Legacy Staircase slide: left out — not walked through on the call
 # Plan (slide 3): each action — Add channels beyond PPC — tied to: "I'm trying to diversify the marketing a little bit." · Build reviews and fix LSA — tied to: "it's not doing great, so I'm looking for a team" · Rebuild the site for search — tied to: "it's not a very SEO friendly or AI friendly… website"
-# Roadmap (slide 6): Phase 1 = Full Service Marketing — Dominate · Phase 2 = Managed Operations — starts: once the new injury venture needs its own intake team — basis: call, PI venture needs "a whole new intake team" (00:44:36) · Phase 3 = Fractional CFO — starts: once the founder wants a closer read on the bottom line — basis: "He just wants to see that bottom line move." (01:03:11)
+# Roadmap (slide 6): Phase 1 = Full Service Marketing — Dominate + Managed Operations Tier 3 · Phase 2 = Fractional CFO (FCFO) — starts: once the founder wants a closer read on the bottom line — basis: "He just wants to see that bottom line move." (01:03:11) · Phase 3 = Bookkeeping — default Optimize pick (not from the call)
 # What You Told Us (slide 1 quotes and tie lines):
 #   1. LSA — transcript line: "We are, but it's not doing great, so I'm looking for a team…" — supports: Full Service Marketing — Dominate
 #   2. Website — transcript line: "it's not a very SEO friendly or AI friendly… website" — supports: Full Service Marketing — Dominate
-# Overrides applied: seller override (Slack 2026-12-23) — Managed Operations Tier 3 removed, Dominate at stand-alone price; built as-is. Contingency firm with only gross revenue ($103M verdict figure) — revenue unverified; confidence low.
+# Overrides applied: seller request (Slack 2026-12-23) — second proposal with Dominate + Managed Operations Tier 3 (an earlier version dropped Tier 3). Contingency firm with only gross revenue ($103M verdict figure) — revenue unverified; confidence low.
 # Escalation flags: ad spend over $25K — scoping approval required · goal-based ad spend above Dominate cap — tier/overage is seller's call · return held 247.5× above 20× ceiling · ad spend needs seller review · revenue/collected figure unconfirmed · no Google access in research: review counts, PageSpeed, GBP not observed · brand guardrails (no video / AI avatars) vs Dominate's AI Avatar setup fee — confirm with rep
 
 # Report metadata
@@ -155,7 +155,7 @@ PLAN = [
 PLAN_NOTE = None
 
 # ── Slide 4 — The Recommended Strategy ────────────────────────────
-STRATEGY_TITLE = "Two Pieces, One Strategy"
+STRATEGY_TITLE = "Three Pieces, One Strategy"
 
 STRATEGY = [
     {"product": "Full Service Marketing — Dominate", "title": "Get found",
@@ -173,6 +173,14 @@ STRATEGY = [
                       "Connected TV ads (Hulu, ESPN, Disney+)",
                       "Campaigns on up to 5 platforms"],
      "why": "Over 60% of leads come from PPC, so new channels cut the risk of relying on one."},
+    {"product": "Managed Operations Tier 3", "title": "Run on structure",
+     "channels": "Projects · Working sessions · Academy",
+     "deliverables": ["Comprehensive project support, firm-wide initiatives",
+                      "New office and practice area launch plans",
+                      "Up to 4 × 60-min working sessions a month",
+                      "Master's Circle Growth Academy, with CEO Roundtables",
+                      "5 SMB-OS seats: meetings, goals, quarterly planning"],
+     "why": "The new injury venture needs its own intake team and systems; this plans and launches it."},
 ]
 
 # ── Seller prep (never in the deck) ───────────────────────────────
@@ -180,7 +188,7 @@ SELLER_NOTES = {
     "priorities": "The 60% PPC / 40% referral split is Teo's own figure (00:25:35). He first said 65 to 70, then corrected to 60/40: confirm the 40% referral share. The call gave no ad spend, CPL, cost per case or close rate: ask for them. Revenue was only 'nine figures' (the $103M was a verdict), so confirm annual revenue and headcount.",
     "diagnosis": "The 234 reviews at the flagship was your figure on the call, not verified, so it is left off the slide. Eight NY reviews was confirmed by Teo. No review target is shown: your 'eight to 150 in six months' pitch is not client-confirmed. Live review counts and LSA status per office were not observed (no Google access in research): check before the call.",
     "plan": "Brand guardrails: Teo said the firm bans video of Mr. Shegerian in ads and the brand is protective, so confirm what's allowed before pitching video or AI avatar content (Dominate carries an AI Avatar setup fee). The executive team needs website redesign examples before approving. Confirm what the SEO team already working on the new site covers, and whether another vendor is engaged.",
-    "strategy": "Teo wants the catastrophic-injury venture (Q1 2027, new CRM and intake team) as a separate proposal ('two completely separate proposals'). This deck covers marketing only. Managed Operations was removed from the package at your request.",
+    "strategy": "Teo wants the catastrophic-injury venture (Q1 2027, new CRM and intake team) as a separate proposal ('two completely separate proposals'). This is the second version, with Managed Operations Tier 3 added back at your request (the first was marketing only).",
     "investment": "Teo asked for 'a realistic budget'. The $10,000 to $100,000 ad spend range is a starting point for you to review: the spend is based on the new injury venture, and the existing employment ad spend wasn't stated. The return table is held off the deck until you confirm the inputs.",
     "roadmap": "Phase 2 points to Managed Operations for the injury venture's intake team (Teo, 00:44:36); Phase 3 to Fractional CFO, from the founder wanting to 'see that bottom line move'. The firm says its AI task force is doing well in-house, so AI products are not pitched. Later phases are scoped and priced when the firm gets there.",
 }
@@ -188,10 +196,12 @@ SELLER_NOTES = {
 # ── Slide 5 — Your Investment ─────────────────────────────────────
 PRODUCT_LINES = {
     "Full Service Marketing — Dominate": "Website · SEO · Google Ads · LSA · Paid social · Connected TV · Reviews",
+    "Managed Operations Tier 3": "Project support · Up to 4 sessions a month · Master's Circle Academy",
 }
 
 PRODUCT_DETAILS = {
     "Full Service Marketing — Dominate": "New website build or redesign · 70,000 words of SEO content at launch · 20,000 words of ongoing SEO content · Google Ads (PPC) management · Local Services Ads management · Paid social campaigns · Connected TV ads (Hulu, ESPN, Disney+) · Campaigns on up to 5 platforms · Done-for-you review requests, up to 250 a month",
+    "Managed Operations Tier 3": "Comprehensive project support, firm-wide initiatives · Org restructures, systems overhauls and rollouts · New office and practice area launch plans · Leadership team development · Up to 4 × 60-min working sessions a month · Master's Circle Growth Academy: weekly group coaching · Monthly CEO Roundtables · Monthly Marketing, Intake and Operations Roundtables · 2 in-person tickets to each quarterly workshop · Unlimited virtual workshop access",
 }
 
 AD_SPEND_WHY = "to put the firm in front of high-intent employment and injury searches"
@@ -204,19 +214,19 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["Full Service Marketing — Dominate"],
+     "products": ["Full Service Marketing — Dominate", "Managed Operations Tier 3"],
      "items": ["More lead channels beyond PPC and referrals", "More reviews and stronger Local Services Ads",
-               "A website built for search and AI search"],
+               "A website built for search and AI search",
+               "Planning and systems for the new injury venture"],
      "unlocks": "A steady flow of cases that doesn't depend on one lead source."},
-    {"phase": "Operational Scale", "when": "Once the new injury venture needs its own intake team",
-     "products": ["Managed Operations"],
-     "items": ["Quarterly planning with your Operations Team", "Intake and operations systems for the new venture",
-               "Working sessions with your leaders"],
-     "unlocks": "A new practice area that runs on its own intake, without pulling your current team away."},
-    {"phase": "Optimize", "when": "Once the founder wants a closer read on the bottom line",
-     "products": ["Fractional CFO"],
+    {"phase": "Financial Clarity", "when": "Once the founder wants a closer read on the bottom line",
+     "products": ["FCFO Advisor"],
      "items": ["Monthly review of the P&L and balance sheet", "Clear financial priorities and goals"],
      "unlocks": "A clear view of where profit moves, so growth shows up in the bottom line."},
+    {"phase": "Optimize", "when": "Once the books need to keep pace with growth",
+     "products": ["Bookkeeping"],
+     "items": ["Monthly books kept current and reconciled", "Clean numbers feeding the CFO review"],
+     "unlocks": "Reliable books behind every financial decision."},
 ]
 
 PROFITOS_GOALS = []
