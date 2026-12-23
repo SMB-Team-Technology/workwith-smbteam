@@ -498,16 +498,51 @@ def load_managed_ops():
 
 MO_SRC, MO_SLIDES, MO_HELD, MO_MISSING, MO_TIER, MO_OTHER_TIERS = load_managed_ops()
 
+# ── Supplemental slides ───────────────────────────────────────────
+# Product slides that go to one supplemental section at the very end of the
+# deck, behind a divider, instead of in the main run (Vanessa, Dec 21). A slide
+# is supplemental when its text contains one of its deck's phrases. (A source
+# deck's own "SUPPLEMENTAL" divider is something else: everything after that one
+# is left out of the proposal.)
+LEADSOS_SUPPLEMENTAL = ("/ AI IN YOUR CAMPAIGNS",)
+AIWP_SUPPLEMENTAL = ("all of our proven growth models into AI agents", "The AI Impact")
+MO_SUPPLEMENTAL = ("MANAGED OPERATIONS · THE FRAMEWORK", "MANAGED OPERATIONS · THE WORK",
+                   "MANAGED OPERATIONS · YOUR TEAM", "MANAGED OPERATIONS · THE OUTCOME",
+                   "MANAGED OPERATIONS · THE TIERS")
+
+
+def slide_has(slide, phrase):
+    """Whether a source slide's text contains the phrase (case and spacing ignored)."""
+    def norm(t):
+        return " ".join(t.replace("’", "'").split()).lower()
+    return norm(phrase) in norm(_slide_text(slide))
+
+
+def split_supplemental(slides, phrases):
+    """(main slides, supplemental slides, phrases that matched nothing)."""
+    supp = [k for k in slides if any(slide_has(k[1], p) for p in phrases)]
+    unmatched = [p for p in phrases if slides and not any(slide_has(k[1], p) for k in slides)]
+    return [k for k in slides if k not in supp], supp, unmatched
+
+
+LEADSOS_MAIN, LEADSOS_SUPP, _u1 = split_supplemental(LEADSOS_SLIDES, LEADSOS_SUPPLEMENTAL)
+AIWP_MAIN, AIWP_SUPP, _u2 = split_supplemental(AIWP_SLIDES, AIWP_SUPPLEMENTAL)
+MO_MAIN, MO_SUPP, _u3 = split_supplemental(MO_SLIDES, MO_SUPPLEMENTAL)
+SUPPLEMENTAL_UNMATCHED = _u1 + _u2 + _u3   # reported by build_supplemental
+SUPPLEMENTAL_KEYS = ([f"leadsos_{n}" for n, _, _ in LEADSOS_SUPP] + [f"aiwp_{n}" for n, _, _ in AIWP_SUPP] +
+                     [f"mo_{n}" for n, _, _ in MO_SUPP])
+
 # Slide order. The staircase slide is optional (STAIRCASE in the FILL).
 # The firm's own slides (priorities → strategy) come right after the cover, so
 # the client sees from the start how the solutions answer their problems; the
 # product decks (Client Acquisition, AIWP, Managed Operations) follow as the detail behind
-# that strategy, then the investment and roadmap.
+# that strategy, then the investment and roadmap. The supplemental section is last.
 SLIDE_ORDER = (["cover", "priorities"] + (["staircase"] if STAIRCASE else []) +
                ["diagnosis", "plan", "strategy"] + (["rollout"] if SHOW_ROLLOUT else []) +
-               [f"leadsos_{n}" for n, _, _ in LEADSOS_SLIDES] +
-               [f"aiwp_{n}" for n, _, _ in AIWP_SLIDES] + [f"mo_{n}" for n, _, _ in MO_SLIDES] +
-               ["investment", "roadmap"] + PROFITOS_SLIDES)
+               [f"leadsos_{n}" for n, _, _ in LEADSOS_MAIN] +
+               [f"aiwp_{n}" for n, _, _ in AIWP_MAIN] + [f"mo_{n}" for n, _, _ in MO_MAIN] +
+               ["investment", "roadmap"] + PROFITOS_SLIDES +
+               (["supplemental"] + SUPPLEMENTAL_KEYS if SUPPLEMENTAL_KEYS else []))
 PAGE = {key: i + 1 for i, key in enumerate(SLIDE_ORDER)}
 TOTAL_SLIDES = len(SLIDE_ORDER)
 INVESTMENT_PAGE = PAGE["investment"]
@@ -1143,41 +1178,50 @@ def copy_source_slide(prs, src_slide, scale, theme):
     return dst
 
 
-def build_source_slides(prs, src, slides, held, hold, missing, prefix, label, whose, skipped):
-    """Copy a source deck's kept slides into the deck, with seller-prep notes."""
+BUILT_SOURCE_SLIDES = {}   # {slide key: (source slide, its copy in this deck)}
+
+
+def _copy_slides(prs, src, slides, prefix, label, whose):
+    scale = prs.slide_width / src.slide_width
+    theme = _source_theme_colors(src)
+    for n, slide, title in slides:
+        key = f"{prefix}_{n}"
+        BUILT_SOURCE_SLIDES[key] = (slide, copy_source_slide(prs, slide, scale, theme))
+        SLIDE_TITLES[key] = f"{label} — {title}" if title else f"{label} slide {n}"
+        if slide.has_notes_slide:
+            text = " ".join(slide.notes_slide.notes_text_frame.text.split())
+            if text:
+                note(key, f"{whose} speaker notes (source slide {n}): {text}")
+
+
+def build_source_slides(prs, src, slides, supp, held, hold, missing, prefix, label, whose, skipped):
+    """Copy a source deck's main slides into the deck, with seller-prep notes.
+    Its supplemental slides are copied by build_supplemental, at the end."""
     if missing:
         note("cover", f"The {label} slides were left out: {missing}.")
         print(f"WARNING: {label} slides left out — {missing}.")
         return
     if not slides:
         return
-    scale = prs.slide_width / src.slide_width
-    theme = _source_theme_colors(src)
-    for n, slide, title in slides:
-        copy_source_slide(prs, slide, scale, theme)
-        key = f"{prefix}_{n}"
-        SLIDE_TITLES[key] = f"{label} — {title}" if title else f"{label} slide {n}"
-        if slide.has_notes_slide:
-            text = " ".join(slide.notes_slide.notes_text_frame.text.split())
-            if text:
-                note(key, f"{whose} speaker notes (source slide {n}): {text}")
+    _copy_slides(prs, src, slides, prefix, label, whose)
     first, last = f"{prefix}_{slides[0][0]}", f"{prefix}_{slides[-1][0]}"
     note(first, f"Slides {PAGE[first]}–{PAGE[last]} are the {label} slides, copied as they are. {skipped}"
          + (f" Held until confirmed for every client deck: source slide(s) "
             f"{', '.join(str(h) for h in held)} ({' / '.join(hold)})." if held else ""))
-    print(f"{label}: {len(slides)} slides added (source slides "
-          f"{', '.join(str(n) for n, _, _ in slides)})"
+    print(f"{label}: {len(slides) + len(supp)} slides added (source slides "
+          f"{', '.join(str(n) for n, _, _ in slides)}"
+          + (f"; supplemental: {', '.join(str(n) for n, _, _ in supp)}" if supp else "") + ")"
           + (f"; held: {', '.join(str(h) for h in held)}" if held else ""))
 
 
 def build_leadsos(prs):
-    build_source_slides(prs, LEADSOS_SRC, LEADSOS_SLIDES, LEADSOS_HELD, LEADSOS_HOLD, LEADSOS_MISSING,
+    build_source_slides(prs, LEADSOS_SRC, LEADSOS_MAIN, LEADSOS_SUPP, LEADSOS_HELD, LEADSOS_HOLD, LEADSOS_MISSING,
                         "leadsos", "Client Acquisition", "Vanessa's",
                         "Her client results slides are left out.")
 
 
 def build_aiwp(prs):
-    build_source_slides(prs, AIWP_SRC, AIWP_SLIDES, AIWP_HELD, AIWP_HOLD, AIWP_MISSING,
+    build_source_slides(prs, AIWP_SRC, AIWP_MAIN, AIWP_SUPP, AIWP_HELD, AIWP_HOLD, AIWP_MISSING,
                         "aiwp", "AI Workforce Pro / FCTO", "The AIWP deck's",
                         "Its appendix is included.")
 
@@ -1186,8 +1230,105 @@ def build_managed_ops(prs):
     skipped = (f"Only the Tier {MO_TIER} slide of its tier slides is included (source slide(s) "
                f"{', '.join(str(n) for n in MO_OTHER_TIERS)} left out)." if MO_OTHER_TIERS else
                "No tier was named, so all three tier slides are included." if not MO_TIER else "")
-    build_source_slides(prs, MO_SRC, MO_SLIDES, MO_HELD, MO_HOLD, MO_MISSING,
+    build_source_slides(prs, MO_SRC, MO_MAIN, MO_SUPP, MO_HELD, MO_HOLD, MO_MISSING,
                         "mo", "Managed Operations", "The Managed Operations deck's", skipped)
+
+
+def build_supplemental(prs):
+    """The divider and every product deck's supplemental slides, last in the deck."""
+    if SUPPLEMENTAL_UNMATCHED:
+        print("WARNING: no source slide matches these supplemental phrases (was a slide reworded or "
+              f"removed?): {'; '.join(SUPPLEMENTAL_UNMATCHED)}")
+    if not SUPPLEMENTAL_KEYS:
+        return
+    from pptx.util import Emu as E
+    slide = new_slide(prs)
+    add_rect(slide, 0, 0, 10, 5.625, fill=NAVY)
+    if os.path.isfile(COVER_TEXTURE_PATH):
+        slide.shapes.add_picture(COVER_TEXTURE_PATH, 0, 0, E(int(10 * 914400)), E(int(5.625 * 914400)))
+    add_eyebrow(slide, "Supplemental", 0.60, 1.85, 8.0, h=0.24, size=9, color=LIME_GREEN,
+                label="supplemental eyebrow")
+    add_rich_text(slide, [([("A closer ", 38, False, False, WHITE, HEAD_FONT),
+                            ("look", 38, False, True, LIME_GREEN, HEAD_FONT)], 0)],
+                  0.60, 2.10, 7.20, 0.80, label="supplemental title", anchor=MSO_ANCHOR.TOP)
+    add_text(slide, "Examples and detail behind the plan.", 0.60, 2.95, 7.20, 0.40, 14, WHITE,
+             anchor=MSO_ANCHOR.TOP, cap_label="supplemental line")
+    SLIDE_TITLES["supplemental"] = "Supplemental"
+    note("supplemental", f"Slides {PAGE[SUPPLEMENTAL_KEYS[0]]}–{PAGE[SUPPLEMENTAL_KEYS[-1]]} are extra detail, "
+         "for when a question comes up. You don't need to present them.")
+    if LEADSOS_SUPP:
+        _copy_slides(prs, LEADSOS_SRC, LEADSOS_SUPP, "leadsos", "Client Acquisition", "Vanessa's")
+    if AIWP_SUPP:
+        _copy_slides(prs, AIWP_SRC, AIWP_SUPP, "aiwp", "AI Workforce Pro / FCTO", "The AIWP deck's")
+    if MO_SUPP:
+        _copy_slides(prs, MO_SRC, MO_SUPP, "mo", "Managed Operations", "The Managed Operations deck's")
+
+
+# Plan slide links: an action whose words match a rule links to the product
+# slide in this deck that shows it. (words, product deck, phrase on the target
+# slide): the first rule whose slide is in the deck wins; an action with no
+# match, or whose slide isn't in this deck, stays plain text.
+PLAN_LINKS = (
+    (r"\b(?:EOPs?|SOPs?|scorecards?|accountability chart)\b", "mo", "MANAGED OPERATIONS · THE WORK"),
+    (r"\bSMB-OS\b|\bmeeting rhythms?\b", "mo", "MANAGED OPERATIONS · YOUR SMB-OS"),
+    (r"\bGrowth Academy\b|\bgroup coaching\b", "mo", "MANAGED OPERATIONS · THE GROUP PROGRAM"),
+    (r"\bquarterly (?:plan|planning|goals)\b|\bworking sessions?\b", "mo", "MANAGED OPERATIONS · YOUR TEAM"),
+    (r"\bSecond Opinion\b", "aiwp", "every major AI Model"),
+    (r"\blegal research\b", "aiwp", "First-pass research"),
+    (r"\bskills?\b", "aiwp", "60+ skills. 7 domains"),
+    (r"\bFractional CTO\b|\bcustom automations?\b", "aiwp", "A Chief Technology Officer"),
+    (r"\bAI Workforce Pro\b", "aiwp", "TWO WAYS TO PUT AI TO WORK"),
+    (r"\bAI avatars?\b|\bvideo ads?\b", "leadsos", "your face, without your calendar"),
+    (r"\bPPC\b|\bLSAs?\b|\bLocal Services? Ads\b|\bGoogle (?:Search )?(?:Ads|campaigns)\b",
+     "leadsos", "AI in PPC and LSAs"),
+    (r"\bGoogle Business Profile\b|\bGoogle profile\b|\bmap pack\b", "leadsos", "This is what your prospect sees"),
+    (r"\bSEO\b|\bAI search\b|\bAI answers?\b", "leadsos", "WRITTEN THE WAY CLIENTS ASK"),
+    (r"\bpaid social\b|\bretargeting\b", "leadsos", "/ BE SEEN"),
+    (r"\b(?:website|site) (?:build|redesign)\b|\bnew website\b", "leadsos", "/ STAND OUT"),
+    (r"\bcall tracking\b", "leadsos", "/ GROW"),
+)
+
+
+def plan_link_target(action):
+    """The key of the built product slide an action links to, or None."""
+    for words, prefix, phrase in PLAN_LINKS:
+        if re.search(words, action, re.I):
+            for key, (src_slide, _) in BUILT_SOURCE_SLIDES.items():
+                if key.startswith(prefix + "_") and slide_has(src_slide, phrase):
+                    return key
+    return None
+
+
+def link_plan_actions():
+    """Link the Plan slide's actions to their product slides. Runs after every
+    slide is built, since a link needs its target slide to exist."""
+    if PLAN_SLIDE is None:
+        return
+    from pptx.opc.constants import RELATIONSHIP_TYPE as RT
+    actions = {cap(a, 70) for p in PLAN for a in p["actions"][:4] if len(a) <= 70}
+    linked = []
+    for shape in _text_shapes(PLAN_SLIDE.shapes):
+        for para in shape.text_frame.paragraphs:
+            if para._p.find(f"{_A}pPr/{_A}buChar") is None or para.text not in actions:
+                continue
+            key = plan_link_target(para.text)
+            if not key:
+                continue
+            rid = PLAN_SLIDE.part.relate_to(BUILT_SOURCE_SLIDES[key][1].part, RT.SLIDE)
+            for run in para.runs:
+                run.font.underline = True
+                link = etree.SubElement(run._r.get_or_add_rPr(), _A + "hlinkClick")
+                link.set(qn("r:id"), rid)
+                link.set("action", "ppaction://hlinksldjump")
+                # Keep the text's own color instead of the theme's link blue.
+                ext = etree.SubElement(etree.SubElement(link, _A + "extLst"), _A + "ext")
+                ext.set("uri", "{A12FA001-AC4F-418D-AE19-62706E023703}")
+                ns = "http://schemas.microsoft.com/office/drawing/2018/hyperlinkcolor"
+                etree.SubElement(ext, "{%s}hlinkClr" % ns, nsmap={"ahyp": ns}).set("val", "tx")
+            linked.append(f"“{para.text}” → slide {PAGE[key]}")
+    if linked:
+        note("plan", "Underlined actions link to an example slide in this deck: " + "; ".join(linked) + ".")
+    print(f"Plan links: {len(linked)} of {sum(len(p['actions'][:4]) for p in PLAN)} actions linked")
 
 
 def write_notes(prs):
@@ -1792,8 +1933,12 @@ def build_diagnosis(prs):
 
 # ── Slide 3: The Plan ─────────────────────────────────────────────
 
+PLAN_SLIDE = None   # set by build_plan, linked by link_plan_actions
+
+
 def build_plan(prs):
-    slide = new_slide(prs)
+    global PLAN_SLIDE
+    slide = PLAN_SLIDE = new_slide(prs)
     kicker = "THE PLAN" + (f"  ·  {PLAN_KICKER.upper()}" if PLAN_KICKER else "")
     add_header(slide, PLAN_TITLE, 9.30, kicker=kicker)
 
@@ -2859,6 +3004,8 @@ build_investment(prs)
 build_roadmap(prs)
 for key in PROFITOS_SLIDES:
     POS_BUILDERS[key](prs)
+build_supplemental(prs)
+link_plan_actions()
 attribution_notes()
 write_notes(prs)
 
