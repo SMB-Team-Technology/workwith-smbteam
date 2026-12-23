@@ -1,0 +1,214 @@
+{
+  "confidence": "low",
+  "revenue_stated": null,
+  "net_revenue_stated": null,
+  "is_contingency_practice": true,
+  "revenue_effective": 1980500,
+  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_label": "$961K - $3M",
+  "revenue_verified": false,
+  "needs_revenue_confirmation": true,
+  "team_size_stated": 6,
+  "team_size_source": "research_notes",
+  "team_size_effective": 6,
+  "practice_areas_detected": [
+    "personal injury only",
+    "~99% car accidents",
+    "personal injury / car accidents"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "MISMATCH — trigger URL stanleylaw.com is a different Stanley Law; the firm in the call is stanleylawteam.com (Woodland Hills). Firm name \"Stanley Law\" matches the site/Martindale/Avvo listings; fix the URL/HubSpot domain.",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Growth",
+  "marketing_name": "Full Service Marketing — Growth",
+  "marketing_price_bundled": 7497,
+  "marketing_price_retail": 8997,
+  "marketing_savings": 1500,
+  "coaching_name": "Managed Operations Tier 2",
+  "coaching_price_bundled": 5497,
+  "coaching_price_retail": 5997,
+  "coaching_savings": 500,
+  "law_tier": null,
+  "law_name": null,
+  "law_price_bundled": null,
+  "law_price_retail": null,
+  "law_seats": null,
+  "total_bundled": 12994,
+  "total_savings": 2000,
+  "ad_spend_conservative": 13500,
+  "ad_spend_aggressive": 50000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $10,000 + $2,000 + $1,500 = $13,500",
+    "aggressive_basis": "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $91,528 → reverse math: 66 cases/mo ÷ 15% close × $343 benchmark blended CPL = $150,946 → capped at the $50,000 the package manages"
+  },
+  "selection_notes": [
+    "Revenue not stated on the call — HubSpot only has the range \"$961K - $3M\". Using the midpoint ($1,980,500) for this draft only; confirm actual revenue with the prospect before locking in.",
+    "Revenue $1M–$2M: Growth tier.",
+    "Revenue $500K+, team 6: Managed Operations Tier 2 selected (Tier 3 needs a team of 10+)."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Growth",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Growth",
+        "charged": 7497,
+        "standalone": 8997
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 2",
+        "charged": 5497,
+        "standalone": 5997
+      }
+    ],
+    "monthly_total": 12994,
+    "list_total": 14994,
+    "total_savings": 2000,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Growth",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 157778,
+    "year_one_basis": "12 × $12,994/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 10000
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1500
+        }
+      ],
+      "conservative": 13500,
+      "aggressive": 50000,
+      "current_stated": 8000,
+      "cap": 50000,
+      "overage": null,
+      "conservative_basis": "channel minimums $10,000 + $2,000 + $1,500 = $13,500",
+      "aggressive_steps": [
+        "20% rule: $3,961,000 goal × 20% ÷ 12 × 1.5 geo − $7,497 fee = $91,528",
+        "reverse math: 66 cases/mo ÷ 15% close × $343 benchmark blended CPL = $150,946",
+        "capped at the $50,000 the package manages"
+      ],
+      "year_one_range": [
+        162000,
+        600000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team MVA cost-per-lead benchmarks ($343 blended, +20% on the low end), 15% close rate (assumed) and a $5,000 case value (assumed default).",
+      "case_value": 5000,
+      "case_value_stated": false,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 343,
+      "scenarios": [
+        {
+          "label": "Conservative",
+          "ad_spend": 13500,
+          "leads": 32.8,
+          "cases": 4.9,
+          "revenue": 24600,
+          "return_multiple": 1.8
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 50000,
+          "leads": 145.8,
+          "cases": 21.9,
+          "revenue": 109300,
+          "return_multiple": 2.2
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "MVA",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 1,
+        "multiplier": 1.5,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "High",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 1980500,
+      "revenue_goal": {
+        "value": 3961000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 5000,
+        "source": "practice-area default (low end)"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": 8000,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 7497,
+      "ad_spend_cap": 50000
+    },
+    "flags": [
+      "Reverse math ($150,946) is well above the 20% rule ($91,528) — the goal may be aggressive for the budget (paid ads team review).",
+      "Goal-based ad spend ($150,946) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
+      "Ad spend over $25K — scoping approval required.",
+      "Case value assumed ($5,000, low end of the MVA default) — confirm the real fee per case."
+    ],
+    "alerts": []
+  }
+}
