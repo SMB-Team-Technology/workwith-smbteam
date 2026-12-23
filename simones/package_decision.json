@@ -3,11 +3,11 @@
   "revenue_stated": null,
   "net_revenue_stated": null,
   "is_contingency_practice": false,
-  "revenue_effective": 1980500,
-  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_effective": 2000000,
+  "revenue_source": "seller_confirmed",
   "revenue_label": "$961K - $3M",
-  "revenue_verified": false,
-  "needs_revenue_confirmation": true,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
   "team_size_stated": null,
   "team_size_source": null,
   "team_size_effective": 3,
@@ -29,187 +29,61 @@
     "products_discussed": [],
     "lead_gen_gap": false
   },
-  "marketing_tier": "Growth",
-  "marketing_name": "Full Service Marketing — Growth",
+  "marketing_tier": null,
+  "marketing_name": null,
   "marketing_price_bundled": 7497,
   "marketing_price_retail": 8997,
   "marketing_savings": 1500,
   "coaching_name": "Managed Operations Tier 1",
-  "coaching_price_bundled": 3297,
+  "coaching_price_bundled": 3497,
   "coaching_price_retail": 3497,
-  "coaching_savings": 200,
+  "coaching_savings": 0,
   "law_tier": null,
   "law_name": null,
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 10794,
-  "total_savings": 1700,
-  "ad_spend_conservative": 9200,
-  "ad_spend_aggressive": 50000,
-  "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200",
-    "aggressive_basis": "20% rule: $3,961,000 goal × 20% ÷ 12 × 1 geo − $7,497 fee = $58,520 → reverse math: 66 cases/mo ÷ 15% close × $303 benchmark blended CPL = $133,391 → capped at the $50,000 the package manages"
-  },
+  "total_bundled": 3497,
+  "total_savings": null,
+  "ad_spend_conservative": null,
+  "ad_spend_aggressive": null,
+  "ad_spend_rationale": null,
   "selection_notes": [
     "Revenue not stated on the call — HubSpot only has the range \"$961K - $3M\". Using the midpoint ($1,980,500) for this draft only; confirm actual revenue with the prospect before locking in.",
     "Team size not stated in research notes or HubSpot — assumed 3. Please confirm headcount.",
     "Revenue $1M–$2M: Growth tier.",
-    "Managed Operations Tier 1 selected (team 3 — Tier 2 needs 5+)."
+    "Managed Operations Tier 1 selected (team 3 — Tier 2 needs 5+).",
+    "Revenue confirmed by seller: $2,000,000.",
+    "Seller override: Managed Operations Tier 1 only (marketing removed) per Slack request on 2026-12-23. Seller states revenue ~$2M, goal $6M.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
-  "setup_fees": [
-    {
-      "line": "marketing",
-      "product": "Full Service Marketing — Growth",
-      "label": "AI Avatar setup",
-      "amount": 1850,
-      "waivable": true,
-      "waived": false,
-      "charged": 1850
-    }
-  ],
-  "setup_total": 1850,
+  "setup_fees": [],
+  "setup_total": 0,
   "investment": {
     "version": 1,
     "products": [
       {
-        "category": "marketing",
-        "name": "Full Service Marketing — Growth",
-        "charged": 7497,
-        "standalone": 8997
-      },
-      {
         "category": "coaching",
         "name": "Managed Operations Tier 1",
-        "charged": 3297,
+        "charged": 3497,
         "standalone": 3497
       }
     ],
-    "monthly_total": 10794,
-    "list_total": 12494,
-    "total_savings": 1700,
-    "pricing_mode": "bundled",
-    "setup_fees": [
-      {
-        "product": "Full Service Marketing — Growth",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
-        "waived": false
-      }
-    ],
-    "setup_total": 1850,
-    "year_one_total": 131378,
-    "year_one_basis": "12 × $10,794/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
-    "ad_spend": {
-      "channels": [
-        {
-          "channel": "Google Search",
-          "minimum": 6000
-        },
-        {
-          "channel": "Local Services Ads",
-          "minimum": 2000
-        },
-        {
-          "channel": "Meta retargeting",
-          "minimum": 1200
-        }
-      ],
-      "conservative": 9200,
-      "aggressive": 50000,
-      "current_stated": null,
-      "cap": 50000,
-      "overage": null,
-      "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200",
-      "aggressive_steps": [
-        "20% rule: $3,961,000 goal × 20% ÷ 12 × 1 geo − $7,497 fee = $58,520",
-        "reverse math: 66 cases/mo ÷ 15% close × $303 benchmark blended CPL = $133,391",
-        "capped at the $50,000 the package manages"
-      ],
-      "year_one_range": [
-        110400,
-        600000
-      ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
-    },
-    "return": {
-      "method": "benchmark_cpl",
-      "basis": "SMB Team accident/injury cost-per-lead benchmarks ($303 blended, +20% on the low end), 15% close rate (assumed) and a $5,000 case value (assumed default).",
-      "case_value": 5000,
-      "case_value_stated": false,
-      "cost_per_case": null,
-      "share_of_case_value": null,
-      "close_rate": 0.15,
-      "blended_cpl": 303,
-      "scenarios": [
-        {
-          "label": "Conservative",
-          "ad_spend": 9200,
-          "leads": 25.3,
-          "cases": 3.8,
-          "revenue": 19000,
-          "return_multiple": 2.1
-        },
-        {
-          "label": "Aggressive",
-          "ad_spend": 50000,
-          "leads": 165,
-          "cases": 24.7,
-          "revenue": 123700,
-          "return_multiple": 2.5
-        }
-      ],
-      "disclaimer": "Illustrative arithmetic, not a forecast."
-    },
-    "inputs": {
-      "practice_area": {
-        "value": "Accident/Injury",
-        "source": "research notes"
-      },
-      "geo_tier": {
-        "value": 4,
-        "multiplier": 1,
-        "source": "research notes"
-      },
-      "competitiveness": {
-        "value": "Medium",
-        "source": "research notes"
-      },
-      "spanish_campaign": false,
-      "revenue_effective": 1980500,
-      "revenue_goal": {
-        "value": 3961000,
-        "source": "not stated — 2× current revenue (audit-write.md)"
-      },
-      "case_value": {
-        "value": 5000,
-        "source": "practice-area default (low end)"
-      },
-      "close_rate": {
-        "value": 0.15,
-        "source": "default 15%",
-        "stated": null
-      },
-      "referral_share": null,
-      "current_ad_spend": null,
-      "current_cost_per_case": null,
-      "current_cost_per_lead": null,
-      "max_ad_budget": null,
-      "management_fee": 7497,
-      "ad_spend_cap": 50000
-    },
-    "flags": [
-      "Reverse math ($133,391) is well above the 20% rule ($58,520) — the goal may be aggressive for the budget (paid ads team review).",
-      "Goal-based ad spend ($133,391) is above the $50,000 cap for Full Service Marketing — Growth — capped. Higher spend means a tier upgrade or the 15% overage fee (seller decision).",
-      "Ad spend over $25K — scoping approval required.",
-      "Case value assumed ($5,000, low end of the Accident/Injury default) — confirm the real fee per case."
-    ],
+    "monthly_total": 3497,
+    "list_total": 3497,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
+    "setup_fees": [],
+    "setup_total": 0,
+    "year_one_total": 41964,
+    "year_one_basis": "12 × $3,497/mo in fees. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": null,
+    "return": null,
+    "inputs": {},
+    "flags": [],
     "alerts": []
   }
 }
