@@ -40,17 +40,17 @@
   "marketing_price_bundled": 4997,
   "marketing_price_retail": 5697,
   "marketing_savings": 700,
-  "coaching_name": "Growth Academy + FCFO Advisor + Bookkeeping Level 1",
-  "coaching_price_bundled": 6991,
-  "coaching_price_retail": 8491,
-  "coaching_savings": 1500,
+  "coaching_name": "Growth Academy",
+  "coaching_price_bundled": 1497,
+  "coaching_price_retail": 1497,
+  "coaching_savings": 0,
   "law_tier": "AI Workforce Pro – Starter",
   "law_name": "AI Workforce Pro – Starter",
-  "law_price_bundled": 700,
+  "law_price_bundled": 350,
   "law_price_retail": null,
-  "law_seats": 2,
-  "total_bundled": 12688,
-  "total_savings": 2200,
+  "law_seats": 1,
+  "total_bundled": 6844,
+  "total_savings": 700,
   "ad_spend_conservative": 6200,
   "ad_spend_aggressive": 14000,
   "ad_spend_rationale": {
@@ -65,10 +65,11 @@
     "AI Workforce Pro – Starter discussed on call: 2 seats × $350/mo.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "AI Workforce Pro – Starter does not count toward bundle pricing.",
-    "Total at conservative ad spend ($18,888/mo) is over the 35% cap ($5,250/mo on $180,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($18,888/mo) is over the 35% cap ($5,250/mo on $180,000 revenue) — review with sales rep.",
+    "Seller override: removed Bookkeeping and FCFO (kept Growth Academy), AIWP Starter reduced to 1 seat per Slack request on 2026-12-24."
   ],
   "pricing_mode": "bundled",
-  "bundle_eligible_count": 4,
+  "bundle_eligible_count": 2,
   "unpriced_products": [],
   "setup_fees": [
     {
@@ -79,27 +80,9 @@
       "waivable": true,
       "waived": false,
       "charged": 1850
-    },
-    {
-      "line": "coaching",
-      "product": "FCFO Advisor",
-      "label": "Managed Financials setup",
-      "amount": 1000,
-      "waivable": false,
-      "waived": false,
-      "charged": 1000
-    },
-    {
-      "line": "coaching",
-      "product": "Bookkeeping Level 1",
-      "label": "Bookkeeping setup",
-      "amount": 2000,
-      "waivable": false,
-      "waived": false,
-      "charged": 2000
     }
   ],
-  "setup_total": 4850,
+  "setup_total": 1850,
   "investment": {
     "version": 1,
     "products": [
@@ -111,20 +94,20 @@
       },
       {
         "category": "coaching",
-        "name": "Growth Academy + FCFO Advisor + Bookkeeping Level 1",
-        "charged": 6991,
-        "standalone": 8491
+        "name": "Growth Academy",
+        "charged": 1497,
+        "standalone": 1497
       },
       {
         "category": "law",
-        "name": "AI Workforce Pro – Starter (2 seats)",
-        "charged": 700,
+        "name": "AI Workforce Pro – Starter (1 seat)",
+        "charged": 350,
         "standalone": null
       }
     ],
-    "monthly_total": 12688,
-    "list_total": 14888,
-    "total_savings": 2200,
+    "monthly_total": 6844,
+    "list_total": 7544,
+    "total_savings": 700,
     "pricing_mode": "bundled",
     "setup_fees": [
       {
@@ -133,25 +116,11 @@
         "amount": 1850,
         "charged": 1850,
         "waived": false
-      },
-      {
-        "product": "FCFO Advisor",
-        "label": "Managed Financials setup",
-        "amount": 1000,
-        "charged": 1000,
-        "waived": false
-      },
-      {
-        "product": "Bookkeeping Level 1",
-        "label": "Bookkeeping setup",
-        "amount": 2000,
-        "charged": 2000,
-        "waived": false
       }
     ],
-    "setup_total": 4850,
-    "year_one_total": 157106,
-    "year_one_basis": "12 × $12,688/mo in fees + $4,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 1850,
+    "year_one_total": 83978,
+    "year_one_basis": "12 × $6,844/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
