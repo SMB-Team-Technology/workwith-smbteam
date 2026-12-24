@@ -37,10 +37,10 @@
   },
   "marketing_tier": "Essentials",
   "marketing_name": "Full Service Marketing — Essentials",
-  "marketing_price_bundled": 3497,
+  "marketing_price_bundled": 3797,
   "marketing_price_retail": 3797,
-  "marketing_savings": 300,
-  "coaching_name": "Growth Academy",
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 1497,
   "coaching_price_retail": 1497,
   "coaching_savings": 0,
@@ -49,13 +49,13 @@
   "law_price_bundled": 350,
   "law_price_retail": null,
   "law_seats": 1,
-  "total_bundled": 5344,
-  "total_savings": 300,
+  "total_bundled": 4147,
+  "total_savings": null,
   "ad_spend_conservative": 6200,
   "ad_spend_aggressive": 7500,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-    "aggressive_basis": "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo × 1.33 Spanish − $3,497 fee = $13,128 → reverse math: 27.8 cases/mo ÷ 15% close × $75 benchmark blended CPL = $13,932 → capped at the $7,500 the package manages"
+    "aggressive_basis": "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo × 1.33 Spanish − $3,797 fee = $12,828 → reverse math: 27.8 cases/mo ÷ 15% close × $75 benchmark blended CPL = $13,932 → capped at the $7,500 the package manages"
   },
   "selection_notes": [
     "Bookkeeping Level 1 picked by revenue — transaction volume wasn't stated; confirm it with the sales rep (Level 1 ≤100/mo, Level 2 ≤250, Level 3 ≤500).",
@@ -67,10 +67,12 @@
     "AI Workforce Pro – Starter does not count toward bundle pricing.",
     "Total at conservative ad spend ($18,888/mo) is over the 35% cap ($5,250/mo on $180,000 revenue) — review with sales rep.",
     "Seller override: removed Bookkeeping and FCFO (kept Growth Academy), AIWP Starter reduced to 1 seat per Slack request on 2026-12-24.",
-    "Seller override: switched to Full Service Marketing — Essentials (was Starter) per Slack request on 2026-12-24."
+    "Seller override: switched to Full Service Marketing — Essentials (was Starter) per Slack request on 2026-12-24.",
+    "Seller override: removed coaching (Growth Academy), budget is low, per Slack request on 2026-12-24.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 2,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
@@ -90,14 +92,8 @@
       {
         "category": "marketing",
         "name": "Full Service Marketing — Essentials",
-        "charged": 3497,
+        "charged": 3797,
         "standalone": 3797
-      },
-      {
-        "category": "coaching",
-        "name": "Growth Academy",
-        "charged": 1497,
-        "standalone": 1497
       },
       {
         "category": "law",
@@ -106,10 +102,10 @@
         "standalone": null
       }
     ],
-    "monthly_total": 5344,
-    "list_total": 5644,
-    "total_savings": 300,
-    "pricing_mode": "bundled",
+    "monthly_total": 4147,
+    "list_total": 4147,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
         "product": "Full Service Marketing — Essentials",
@@ -120,8 +116,8 @@
       }
     ],
     "setup_total": 497,
-    "year_one_total": 64625,
-    "year_one_basis": "12 × $5,344/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 50261,
+    "year_one_basis": "12 × $4,147/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -144,7 +140,7 @@
       "overage": null,
       "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
       "aggressive_steps": [
-        "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo × 1.33 Spanish − $3,497 fee = $13,128",
+        "20% rule: $500,000 goal × 20% ÷ 12 × 1.5 geo × 1.33 Spanish − $3,797 fee = $12,828",
         "reverse math: 27.8 cases/mo ÷ 15% close × $75 benchmark blended CPL = $13,932",
         "capped at the $7,500 the package manages"
       ],
@@ -219,7 +215,7 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": null,
       "max_ad_budget": null,
-      "management_fee": 3497,
+      "management_fee": 3797,
       "ad_spend_cap": 7500
     },
     "flags": [
