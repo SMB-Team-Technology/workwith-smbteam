@@ -34,12 +34,12 @@
     ],
     "lead_gen_gap": true
   },
-  "marketing_tier": "Starter",
-  "marketing_name": "Full Service Marketing — Starter",
-  "marketing_price_bundled": 4997,
-  "marketing_price_retail": 5697,
-  "marketing_savings": 700,
-  "coaching_name": "Managed Operations Tier 1 + FCFO Advisor + Bookkeeping Level 1",
+  "marketing_tier": "Essentials",
+  "marketing_name": "Full Service Marketing — Essentials",
+  "marketing_price_bundled": 3797,
+  "marketing_price_retail": 3797,
+  "marketing_savings": 0,
+  "coaching_name": null,
   "coaching_price_bundled": 8791,
   "coaching_price_retail": 10491,
   "coaching_savings": 1700,
@@ -48,13 +48,13 @@
   "law_price_bundled": null,
   "law_price_retail": null,
   "law_seats": null,
-  "total_bundled": 13788,
-  "total_savings": 2400,
+  "total_bundled": 3797,
+  "total_savings": null,
   "ad_spend_conservative": 6700,
   "ad_spend_aggressive": 6700,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
-    "aggressive_basis": "20% rule: $400,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $1,670 → reverse math: 6.7 cases/mo ÷ 15% close × $125 cost per lead (stated) = $5,556"
+    "aggressive_basis": "20% rule: $400,000 goal × 20% ÷ 12 × 1 geo − $3,797 fee = $2,870 → reverse math: 6.7 cases/mo ÷ 15% close × $125 cost per lead (stated) = $5,556"
   },
   "selection_notes": [
     "Bookkeeping Level 1 picked by revenue — transaction volume wasn't stated; confirm it with the sales rep (Level 1 ≤100/mo, Level 2 ≤250, Level 3 ≤500).",
@@ -63,87 +63,52 @@
     "Managed Operations Tier 1 + FCFO Advisor + Bookkeeping Level 1 selected because it was discussed on the call (revenue rule would pick Managed Operations Tier 1) — confirm tier with sales rep.",
     "Contingency-fee practice with only gross revenue stated ($200,000) — no net/collected figure found. Using gross as fallback, but confidence downgraded: confirm actual collected revenue with sales rep before finalizing tier.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
-    "Total at conservative ad spend ($20,488/mo) is over the 35% cap ($5,833/mo on $200,000 revenue) — review with sales rep."
+    "Total at conservative ad spend ($20,488/mo) is over the 35% cap ($5,833/mo on $200,000 revenue) — review with sales rep.",
+    "Seller override: propose Full Service Marketing — Essentials only for now (removed Managed Operations Tier 1, FCFO Advisor, Bookkeeping Level 1) per Slack request on 2026-12-25.",
+    "Seller override: show Managed Operations and Managed Financials (FCFO Advisor) as later roadmap phases only — not in the Phase 1 package or price — per Slack request on 2026-12-25. Firm is at $200K revenue, below usual thresholds, so tie phase starts to revenue milestones.",
+    "Only one bundle-eligible product in this package — stand-alone pricing applied, no bundle savings."
   ],
-  "pricing_mode": "bundled",
-  "bundle_eligible_count": 4,
+  "pricing_mode": "standalone",
+  "bundle_eligible_count": 1,
   "unpriced_products": [],
   "setup_fees": [
     {
       "line": "marketing",
-      "product": "Full Service Marketing — Starter",
-      "label": "AI Avatar setup",
-      "amount": 1850,
+      "product": "Full Service Marketing — Essentials",
+      "label": "Video Ads Express Bootcamp",
+      "amount": 497,
       "waivable": true,
       "waived": false,
-      "charged": 1850
-    },
-    {
-      "line": "coaching",
-      "product": "FCFO Advisor",
-      "label": "Managed Financials setup",
-      "amount": 1000,
-      "waivable": false,
-      "waived": false,
-      "charged": 1000
-    },
-    {
-      "line": "coaching",
-      "product": "Bookkeeping Level 1",
-      "label": "Bookkeeping setup",
-      "amount": 2000,
-      "waivable": false,
-      "waived": false,
-      "charged": 2000
+      "charged": 497
     }
   ],
-  "setup_total": 4850,
+  "setup_total": 497,
   "investment": {
     "version": 1,
     "products": [
       {
         "category": "marketing",
-        "name": "Full Service Marketing — Starter",
-        "charged": 4997,
-        "standalone": 5697
-      },
-      {
-        "category": "coaching",
-        "name": "Managed Operations Tier 1 + FCFO Advisor + Bookkeeping Level 1",
-        "charged": 8791,
-        "standalone": 10491
+        "name": "Full Service Marketing — Essentials",
+        "charged": 3797,
+        "standalone": 3797
       }
     ],
-    "monthly_total": 13788,
-    "list_total": 16188,
-    "total_savings": 2400,
-    "pricing_mode": "bundled",
+    "monthly_total": 3797,
+    "list_total": 3797,
+    "total_savings": 0,
+    "pricing_mode": "standalone",
     "setup_fees": [
       {
-        "product": "Full Service Marketing — Starter",
-        "label": "AI Avatar setup",
-        "amount": 1850,
-        "charged": 1850,
-        "waived": false
-      },
-      {
-        "product": "FCFO Advisor",
-        "label": "Managed Financials setup",
-        "amount": 1000,
-        "charged": 1000,
-        "waived": false
-      },
-      {
-        "product": "Bookkeeping Level 1",
-        "label": "Bookkeeping setup",
-        "amount": 2000,
-        "charged": 2000,
+        "product": "Full Service Marketing — Essentials",
+        "label": "Video Ads Express Bootcamp",
+        "amount": 497,
+        "charged": 497,
         "waived": false
       }
     ],
-    "setup_total": 4850,
-    "year_one_total": 170306,
-    "year_one_basis": "12 × $13,788/mo in fees + $4,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 497,
+    "year_one_total": 46061,
+    "year_one_basis": "12 × $3,797/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -162,11 +127,11 @@
       "conservative": 6700,
       "aggressive": 6700,
       "current_stated": 0,
-      "cap": 25000,
+      "cap": 7500,
       "overage": null,
       "conservative_basis": "channel minimums $3,500 + $2,000 + $1,200 = $6,700",
       "aggressive_steps": [
-        "20% rule: $400,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $1,670",
+        "20% rule: $400,000 goal × 20% ÷ 12 × 1 geo − $3,797 fee = $2,870",
         "reverse math: 6.7 cases/mo ÷ 15% close × $125 cost per lead (stated) = $5,556"
       ],
       "year_one_range": [
@@ -232,12 +197,16 @@
       "current_cost_per_case": null,
       "current_cost_per_lead": 125,
       "max_ad_budget": null,
-      "management_fee": 4997,
-      "ad_spend_cap": 25000
+      "management_fee": 3797,
+      "ad_spend_cap": 7500
     },
     "flags": [
-      "Reverse math ($5,556) is well above the 20% rule ($1,670) — the goal may be aggressive for the budget (paid ads team review)."
+      "Reverse math ($5,556) is well above the 20% rule ($2,870) — the goal may be aggressive for the budget (paid ads team review)."
     ],
     "alerts": []
-  }
+  },
+  "later_phase_products": [
+    "Managed Operations Tier 1",
+    "FCFO Advisor"
+  ]
 }
