@@ -54,10 +54,10 @@ import re
 # ── BUILD NOTES (internal — never shown on a slide) ──────────────
 # Marketing package: Full Service Marketing — Essentials — bundled $3,797/mo, stand-alone $3,797/mo, savings $0/mo
 # Non-marketing package(s): none in Phase 1 (Managed Operations Tier 1 and FCFO Advisor are later roadmap phases only, per seller Slack 2026-12-25)
-# LAW package: AI Workforce Pro – Starter (1 seat) — $350/mo, no stand-alone price, savings $0 (seller override, Slack 2026-12-26)
-# Total monthly investment: $4,147/mo · total savings: $0/mo · pricing_mode: standalone (1 bundle-eligible product)
+# LAW package: none (AI Workforce Pro – Starter removed to shorten the deck, seller Slack 2026-12-26)
+# Total monthly investment: $3,797/mo · total savings: $0/mo · pricing_mode: standalone (1 bundle-eligible product)
 # Setup fees: Video Ads Express Bootcamp $497 (not waived) · total $497 (one-time)
-# Year one: $50,261 (from package_decision.json → investment.year_one_total — 12 × $4,147 + $497 setup)
+# Year one: $46,061 (from package_decision.json → investment.year_one_total — 12 × $3,797 + $497 setup)
 # Ad spend (copied from investment.ad_spend — computed in code, never by hand):
 #   $6,700–$6,700/mo · low end: channel minimums $3,500 + $2,000 + $1,200 = $6,700 · high end: 20% rule $2,870; reverse math 6.7 cases/mo ÷ 15% close × $125 cost per lead (stated) = $5,556 → held at the low end
 # Return (copied from investment.return): stated_cost_per_lead · At today's $125 cost per lead, 15% close rate and $5,000 case (all said on the call) · scenarios: $6,700 → 8 cases → $40,200 → 6×
@@ -71,12 +71,12 @@ import re
 # Closing quote (slide 5): "the number one priority to me is getting this to the point where I'm able to speak to 15 prospects who are capable of paying a $5,000 retainer." — Damon Moore (client), 00:41:51
 # Legacy Staircase slide: left out — not walked through on the call
 # Plan (slide 3): each action — Bring in retainer-ready leads — tied to: "what we want is people who are capable of paying a $5,000 retainer" (STEP 9B) · Follow up on every lead — tied to: "there's no one on the team that is assigned to that particular task" · Launch a site that converts — tied to: "technically I have a website, but there's nothing on it"
-# Roadmap (slide 6): Phase 1 = Full Service Marketing — Essentials + AI Workforce Pro – Starter · Phase 2 = Managed Operations Tier 1 — starts: a second lawyer joins and takes on the day-to-day work — basis: "another lawyer that's taking on a good portion of the grunt work" (00:34:33) and Matt's call plan (marketing first, then Managed Operations) · Phase 3 = FCFO Advisor — starts: cash in reserve to bring on a new lawyer — basis: "enough cash in reserve to keep them" (00:38:12) and Matt's call plan
+# Roadmap (slide 6): Phase 1 = Full Service Marketing — Essentials · Phase 2 = Managed Operations Tier 1 — starts: a second lawyer joins and takes on the day-to-day work — basis: "another lawyer that's taking on a good portion of the grunt work" (00:34:33) and Matt's call plan (marketing first, then Managed Operations) · Phase 3 = FCFO Advisor — starts: cash in reserve to bring on a new lawyer — basis: "enough cash in reserve to keep them" (00:38:12) and Matt's call plan
 # What You Told Us (slide 1 quotes and tie lines):
-#   1. Intake — transcript line: "there's no one on the team that is assigned to that particular task." (00:24:19) — supports: AI Workforce Pro – Starter
+#   1. Intake — transcript line: "there's no one on the team that is assigned to that particular task." (00:24:19) — supports: Full Service Marketing — Essentials
 #   2. Website — transcript line: "technically I have a website, but there's nothing on it." (00:28:04) — supports: Full Service Marketing — Essentials
-# Overrides applied: seller override (Slack 2026-12-25) — Full Service Marketing — Essentials only, Managed Operations + FCFO Advisor as later phases; seller override (Slack 2026-12-26) — AI Workforce Pro – Starter, 1 seat. Essentials is used although the firm has 2 locations and several practice areas (seller override; the 4 transcript overrides don't apply).
-# Escalation flags: revenue under $300K → scoping approval required, and under $250K → confirm funds for 4 months · confidence low: contingency-fee practice, gross revenue only, confirm collected revenue · Essentials with multiple locations/practice areas (seller override) · LAW package → confirm with sales rep that LAW delivery has launched and capacity is available · total at ad spend ($10,847/mo) is over the 35% cap ($5,833/mo) → review · paid ads team review (reverse math above 20% rule) · Avvo review count UNCONFIRMED, not used on any slide — verify live before the call · firm identity MISMATCH: get the legal firm name · budget concern stated on the call ("I just don't have the budget for it", hiring) · Competitiveness not measured
+# Overrides applied: seller override (Slack 2026-12-25) — Full Service Marketing — Essentials only, Managed Operations + FCFO Advisor as later phases; seller override (Slack 2026-12-26) — Full Service Marketing — Essentials only, no AI Workforce Pro. Essentials is used although the firm has 2 locations and several practice areas (seller override; the 4 transcript overrides don't apply).
+# Escalation flags: revenue under $300K → scoping approval required, and under $250K → confirm funds for 4 months · confidence low: contingency-fee practice, gross revenue only, confirm collected revenue · Essentials with multiple locations/practice areas (seller override) · total at ad spend ($10,497/mo) is over the 35% cap ($5,833/mo) → review · paid ads team review (reverse math above 20% rule) · Avvo review count UNCONFIRMED, not used on any slide — verify live before the call · firm identity MISMATCH: get the legal firm name · budget concern stated on the call ("I just don't have the budget for it", hiring) · Competitiveness not measured
 
 # Report metadata
 FIRM_NAME      = "Damon Moore"
@@ -141,9 +141,9 @@ PLAN = [
                  "Family law SEO content: 20,000 words at launch"],
      "metric": "Cost per lead", "target": None, "baseline": "$125 (old vendor)"},
     {"title": "Follow up on every lead", "fixes": 2,
-     "actions": ["AI Workforce Pro seat for the firm",
-                 "Weekly AI Implementation Session"],
-     "metric": "Follow-up set up", "target": None, "baseline": None},
+     "actions": ["Call tracking with 2 local numbers and 150 min",
+                 "Monthly marketing strategy review"],
+     "metric": "Calls tracked", "target": None, "baseline": None},
     {"title": "Launch a site that converts", "fixes": 3,
      "actions": ["Customized template website build or redesign",
                  "1 Google profile set up and optimized"],
@@ -152,7 +152,7 @@ PLAN = [
 
 PLAN_NOTE = "Monthly marketing strategy review · call tracking with 2 local numbers · 30 min of website edits a month"
 
-STRATEGY_TITLE = "Three Pieces, One Strategy"
+STRATEGY_TITLE = "Two Pieces, One Strategy"
 
 STRATEGY = [
     {"product": "Full Service Marketing — Essentials", "title": "Get found",
@@ -168,18 +168,12 @@ STRATEGY = [
                       "Call tracking: 2 local numbers, 150 min",
                       "Monthly marketing strategy review"],
      "why": "Aims ads at family law clients who can pay a retainer, not mixed case types from a referral service."},
-    {"product": "AI Workforce Pro – Starter", "title": "Follow up faster",
-     "channels": "AI workspace · Weekly session",
-     "deliverables": ["Access to AI Workforce Pro (1 seat)",
-                      "Weekly AI Implementation Session",
-                      "1M AI credits per user"],
-     "why": "No one is assigned to intake today. This gives the firm a way to set up lead follow-up."},
 ]
 
 SELLER_NOTES = {
     "priorities": "Confirm the legal firm name (trigger is a person's name; the site has none) and current annual revenue (call said 200 to 250,000 range, likely current). The 15 leads/week figure is Damon's own math at a 15–20% close rate on old-vendor leads. He never stated a revenue goal (the Fathom summary's $500K is not supported). Ask whether the old $125 cost per lead is his ceiling: he said he'd like to get 'our kind of client' for less than 125.",
     "diagnosis": "Causes 2 and 3 have no target because none was stated. Confirm PageSpeed, GBP rating and review count, ads and competitors live before the call: none were observed in research. Intake support: ask whether Dustin or the paralegal could own follow-up.",
-    "plan": "Follow-up via the AI Workforce Pro seat comes from the package you set (follow-ups by text/email were raised by you, not Damon); confirm he sees it as the answer to the intake gap. Essentials has no intake process guidance (Starter and up only). No cost-per-lead target is on the slide: he asked for under $125 per client of his kind, so confirm before quoting it as a target.",
+    "plan": "The package is Essentials only (AI Workforce Pro removed to shorten the deck), so there is no follow-up product: ask whether Dustin or the paralegal owns intake follow-up. Essentials has no intake process guidance (Starter and up only). No cost-per-lead target is on the slide: he asked for under $125 per client of his kind, so confirm before quoting it as a target.",
     "strategy": "Essentials was set by seller override even though the firm has two locations and several practice areas. Damon would rather invest in his in-house marketer than a web vendor and resists $8–10K website quotes, so check how the included site build fits, and what Dustin will own.",
     "investment": "Ad spend is the channel-minimum low end and is flagged for paid-ads review. No monthly budget was stated, and he said he doesn't have the budget to hire two lawyers. Confirm what he can commit before the call. The return table uses his own $125 cost per lead, 15% close rate and $5,000 retainer.",
     "roadmap": "Managed Operations and Managed Financials were described by you only; no tiers or prices were discussed. Phases 2 and 3 carry no prices and no dates. Scope and price them when he gets there. Which state he hires in first (Indiana or Texas) is still open.",
@@ -187,12 +181,10 @@ SELLER_NOTES = {
 
 PRODUCT_LINES = {
     "Full Service Marketing — Essentials": "Website · SEO · Google Ads · LSA · Meta retargeting · Google profile",
-    "AI Workforce Pro – Starter": "AI workspace access · Weekly AI Implementation Session",
 }
 
 PRODUCT_DETAILS = {
     "Full Service Marketing — Essentials": "Customized template website build or redesign · 20,000 words of SEO content at launch · Campaigns on up to 3 platforms: PPC, LSA, paid social · 1 Google profile set up and optimized · Content import: up to 50 pages · 30 min of website edits a month · Call tracking: 2 local numbers, 150 min · Monthly marketing strategy review · Quarterly AI search mention tracking",
-    "AI Workforce Pro – Starter": "Access to AI Workforce Pro · Weekly AI Implementation Session · 1M AI credits per user · Month-to-month contract",
 }
 
 AD_SPEND_WHY = "to turn high-intent family law searches into signed retainer clients"
@@ -204,10 +196,10 @@ ROADMAP_TITLE = "Where This Goes From Here"
 
 ROADMAP = [
     {"phase": "Foundation", "when": "Starting now",
-     "products": ["Full Service Marketing — Essentials", "AI Workforce Pro – Starter"],
+     "products": ["Full Service Marketing — Essentials"],
      "items": ["A website and Google profile people can find",
                "Ads aimed at family law clients who can pay a retainer",
-               "A way to set up follow-up on every lead"],
+               "Call tracking so every lead is counted"],
      "unlocks": "A steady flow of retainer-ready leads, so you spend your time on clients instead of the chase."},
     {"phase": "Operational Scale", "when": "Once a second lawyer joins and takes on day-to-day work",
      "products": ["Managed Operations Tier 1"],
