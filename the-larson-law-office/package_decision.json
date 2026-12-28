@@ -39,12 +39,12 @@
   "coaching_price_bundled": 1497,
   "coaching_price_retail": 1497,
   "coaching_savings": 0,
-  "law_tier": "AI Workforce Pro – Starter",
-  "law_name": "AI Workforce Pro – Starter",
+  "law_tier": null,
+  "law_name": null,
   "law_price_bundled": 1050,
   "law_price_retail": null,
-  "law_seats": 3,
-  "total_bundled": 7544,
+  "law_seats": null,
+  "total_bundled": 6494,
   "total_savings": 700,
   "ad_spend_conservative": 6700,
   "ad_spend_aggressive": 25000,
@@ -57,7 +57,8 @@
     "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro – Starter (team of 3).",
     "AI Workforce Pro – Starter discussed on call: 3 seats × $350/mo.",
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
-    "AI Workforce Pro – Starter does not count toward bundle pricing."
+    "AI Workforce Pro – Starter does not count toward bundle pricing.",
+    "Seller override: removed AI Workforce Pro per Slack request on 2026-12-28."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -88,16 +89,10 @@
         "name": "Growth Academy",
         "charged": 1497,
         "standalone": 1497
-      },
-      {
-        "category": "law",
-        "name": "AI Workforce Pro – Starter (3 seats)",
-        "charged": 1050,
-        "standalone": null
       }
     ],
-    "monthly_total": 7544,
-    "list_total": 8244,
+    "monthly_total": 6494,
+    "list_total": 7194,
     "total_savings": 700,
     "pricing_mode": "bundled",
     "setup_fees": [
@@ -110,8 +105,8 @@
       }
     ],
     "setup_total": 1850,
-    "year_one_total": 92378,
-    "year_one_basis": "12 × $7,544/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "year_one_total": 79778,
+    "year_one_basis": "12 × $6,494/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
