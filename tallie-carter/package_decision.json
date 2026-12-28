@@ -70,11 +70,11 @@
       "label": "Video Ads Express Bootcamp",
       "amount": 497,
       "waivable": true,
-      "waived": false,
-      "charged": 497
+      "waived": true,
+      "charged": 0
     }
   ],
-  "setup_total": 497,
+  "setup_total": 0,
   "investment": {
     "version": 1,
     "products": [
@@ -94,13 +94,13 @@
         "product": "Full Service Marketing — Essentials",
         "label": "Video Ads Express Bootcamp",
         "amount": 497,
-        "charged": 497,
-        "waived": false
+        "charged": 0,
+        "waived": true
       }
     ],
-    "setup_total": 497,
-    "year_one_total": 46061,
-    "year_one_basis": "12 × $3,797/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 0,
+    "year_one_total": 45564,
+    "year_one_basis": "12 × $3,797/mo in fees. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -212,5 +212,8 @@
     "conservative": 2000,
     "aggressive": 2000,
     "note": "Seller via Slack 2026-12-28"
-  }
+  },
+  "setup_fee_waived": [
+    "Full Service Marketing — Essentials"
+  ]
 }
