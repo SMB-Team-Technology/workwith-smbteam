@@ -1,0 +1,216 @@
+{
+  "confidence": "low",
+  "revenue_stated": 50000,
+  "net_revenue_stated": null,
+  "is_contingency_practice": true,
+  "revenue_effective": 50000,
+  "revenue_source": "research_notes",
+  "revenue_label": null,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
+  "team_size_stated": 1,
+  "team_size_source": "research_notes",
+  "team_size_effective": 1,
+  "practice_areas_detected": [
+    "personal injury — motor vehicle accidents mainly",
+    "also slip and fall",
+    "dog bite",
+    "trip-and-fall mentioned (00:06:07",
+    "00:4"
+  ],
+  "hubspot_company": null,
+  "firm_identity_check": "matches — trigger \"Malibu Law Group\" = firm on malibu-law.com and in transcript (trigger URL chrisleonlaw.com is the old site; contact Chris Leon is the owner)",
+  "package_source": "rules",
+  "package_override": null,
+  "needs_seller_input": false,
+  "revenue_only_option": null,
+  "call_focus": {
+    "primary_engagement": "marketing",
+    "products_discussed": [
+      "AI Workforce Pro (tier not specified)",
+      "Managed Operations",
+      "Full Service Marketing"
+    ],
+    "lead_gen_gap": true
+  },
+  "marketing_tier": "Starter",
+  "marketing_name": "Full Service Marketing — Starter",
+  "marketing_price_bundled": 4997,
+  "marketing_price_retail": 5697,
+  "marketing_savings": 700,
+  "coaching_name": "Managed Operations Tier 1",
+  "coaching_price_bundled": 3297,
+  "coaching_price_retail": 3497,
+  "coaching_savings": 200,
+  "law_tier": "AI Workforce Pro – Starter",
+  "law_name": "AI Workforce Pro – Starter",
+  "law_price_bundled": 350,
+  "law_price_retail": null,
+  "law_seats": 1,
+  "total_bundled": 8644,
+  "total_savings": 900,
+  "ad_spend_conservative": 10000,
+  "ad_spend_aggressive": 10000,
+  "ad_spend_rationale": {
+    "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200; personal injury high-competition floor $10,000",
+    "aggressive_basis": "20% rule: $100,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $-2,497 → reverse math: 1 cases/mo ÷ 15% close × $303 benchmark blended CPL = $2,105"
+  },
+  "selection_notes": [
+    "Managed Operations Tier 1 usually needs $250,000+ revenue (using $50,000) — included because it was discussed on the call.",
+    "\"AI Workforce Pro\" named without a tier — using AI Workforce Pro – Starter (team of 1).",
+    "AI Workforce Pro – Starter discussed on call: 1 seat × $350/mo.",
+    "Contingency-fee practice with only gross revenue stated ($50,000) — no net/collected figure found. Using gross as fallback, but confidence downgraded: confirm actual collected revenue with sales rep before finalizing tier.",
+    "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
+    "AI Workforce Pro – Starter does not count toward bundle pricing.",
+    "Total at conservative ad spend ($18,644/mo) is over the 35% cap ($1,458/mo on $50,000 revenue) — review with sales rep."
+  ],
+  "pricing_mode": "bundled",
+  "bundle_eligible_count": 2,
+  "unpriced_products": [],
+  "setup_fees": [
+    {
+      "line": "marketing",
+      "product": "Full Service Marketing — Starter",
+      "label": "AI Avatar setup",
+      "amount": 1850,
+      "waivable": true,
+      "waived": false,
+      "charged": 1850
+    }
+  ],
+  "setup_total": 1850,
+  "investment": {
+    "version": 1,
+    "products": [
+      {
+        "category": "marketing",
+        "name": "Full Service Marketing — Starter",
+        "charged": 4997,
+        "standalone": 5697
+      },
+      {
+        "category": "coaching",
+        "name": "Managed Operations Tier 1",
+        "charged": 3297,
+        "standalone": 3497
+      },
+      {
+        "category": "law",
+        "name": "AI Workforce Pro – Starter (1 seat)",
+        "charged": 350,
+        "standalone": null
+      }
+    ],
+    "monthly_total": 8644,
+    "list_total": 9544,
+    "total_savings": 900,
+    "pricing_mode": "bundled",
+    "setup_fees": [
+      {
+        "product": "Full Service Marketing — Starter",
+        "label": "AI Avatar setup",
+        "amount": 1850,
+        "charged": 1850,
+        "waived": false
+      }
+    ],
+    "setup_total": 1850,
+    "year_one_total": 105578,
+    "year_one_basis": "12 × $8,644/mo in fees + $1,850 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "ad_spend": {
+      "channels": [
+        {
+          "channel": "Google Search",
+          "minimum": 6000
+        },
+        {
+          "channel": "Local Services Ads",
+          "minimum": 2000
+        },
+        {
+          "channel": "Meta retargeting",
+          "minimum": 1200
+        }
+      ],
+      "conservative": 10000,
+      "aggressive": 10000,
+      "current_stated": 0,
+      "cap": 25000,
+      "overage": null,
+      "conservative_basis": "channel minimums $6,000 + $2,000 + $1,200 = $9,200; personal injury high-competition floor $10,000",
+      "aggressive_steps": [
+        "20% rule: $100,000 goal × 20% ÷ 12 × 1.5 geo − $4,997 fee = $-2,497",
+        "reverse math: 1 cases/mo ÷ 15% close × $303 benchmark blended CPL = $2,105"
+      ],
+      "year_one_range": [
+        120000,
+        120000
+      ],
+      "seller_set": false,
+      "computed": null,
+      "needs_seller_review": true
+    },
+    "return": {
+      "method": "benchmark_cpl",
+      "basis": "SMB Team accident/injury cost-per-lead benchmarks ($303 blended), 15% close rate (assumed) and a $8,000 average case (said on the call).",
+      "case_value": 8000,
+      "case_value_stated": true,
+      "cost_per_case": null,
+      "share_of_case_value": null,
+      "close_rate": 0.15,
+      "blended_cpl": 303,
+      "scenarios": [
+        {
+          "label": "Recommended",
+          "ad_spend": 10000,
+          "leads": 33,
+          "cases": 4.9,
+          "revenue": 39600,
+          "return_multiple": 4
+        }
+      ],
+      "disclaimer": "Illustrative arithmetic, not a forecast."
+    },
+    "inputs": {
+      "practice_area": {
+        "value": "Accident/Injury",
+        "source": "research notes"
+      },
+      "geo_tier": {
+        "value": 1,
+        "multiplier": 1.5,
+        "source": "research notes"
+      },
+      "competitiveness": {
+        "value": "High",
+        "source": "research notes"
+      },
+      "spanish_campaign": false,
+      "revenue_effective": 50000,
+      "revenue_goal": {
+        "value": 100000,
+        "source": "not stated — 2× current revenue (audit-write.md)"
+      },
+      "case_value": {
+        "value": 8000,
+        "source": "stated on the call"
+      },
+      "close_rate": {
+        "value": 0.15,
+        "source": "default 15%",
+        "stated": null
+      },
+      "referral_share": null,
+      "current_ad_spend": 0,
+      "current_cost_per_case": null,
+      "current_cost_per_lead": null,
+      "max_ad_budget": null,
+      "management_fee": 4997,
+      "ad_spend_cap": 25000
+    },
+    "flags": [
+      "Reverse math ($2,105) is well above the 20% rule ($-2,497) — the goal may be aggressive for the budget (paid ads team review)."
+    ],
+    "alerts": []
+  }
+}
