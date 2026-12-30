@@ -3,11 +3,11 @@
   "revenue_stated": null,
   "net_revenue_stated": null,
   "is_contingency_practice": false,
-  "revenue_effective": 340000,
-  "revenue_source": "hubspot_annual_law_firm_revenue",
+  "revenue_effective": 750000,
+  "revenue_source": "seller_confirmed",
   "revenue_label": "$180K-$500K",
-  "revenue_verified": false,
-  "needs_revenue_confirmation": true,
+  "revenue_verified": true,
+  "needs_revenue_confirmation": false,
   "team_size_stated": null,
   "team_size_source": null,
   "team_size_effective": 3,
@@ -55,10 +55,10 @@
   "total_bundled": 6494,
   "total_savings": 700,
   "ad_spend_conservative": 6200,
-  "ad_spend_aggressive": 6500,
+  "ad_spend_aggressive": 20000,
   "ad_spend_rationale": {
     "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
-    "aggressive_basis": "20% rule: $680,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $6,336 → reverse math: not possible (no case value)"
+    "aggressive_basis": "20% rule: $1,500,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $20,003 → reverse math: not possible (no case value)"
   },
   "selection_notes": [
     "Revenue not stated on the call — HubSpot only has the range \"$180K-$500K\". Using the midpoint ($340,000) for this draft only; confirm actual revenue with the prospect before locking in.",
@@ -66,7 +66,8 @@
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
     "Managed Operations Tier 1 selected (revenue under $500K).",
     "Total at conservative ad spend ($14,494/mo) is over the 35% cap ($9,917/mo on $340,000 revenue) — review with sales rep.",
-    "Seller override: removed Managed Operations Tier 1, added Growth Academy per Slack request on December 30, 2026."
+    "Seller override: removed Managed Operations Tier 1, added Growth Academy per Slack request on December 30, 2026.",
+    "Revenue confirmed by seller: $750,000."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -131,18 +132,18 @@
         }
       ],
       "conservative": 6200,
-      "aggressive": 6500,
+      "aggressive": 20000,
       "current_stated": null,
       "cap": 25000,
       "overage": null,
       "conservative_basis": "channel minimums $3,000 + $2,000 + $1,200 = $6,200",
       "aggressive_steps": [
-        "20% rule: $680,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $6,336",
+        "20% rule: $1,500,000 goal × 20% ÷ 12 × 1 geo − $4,997 fee = $20,003",
         "reverse math: not possible (no case value)"
       ],
       "year_one_range": [
         74400,
-        78000
+        240000
       ],
       "seller_set": false,
       "computed": null,
@@ -164,9 +165,9 @@
         "source": "research notes"
       },
       "spanish_campaign": false,
-      "revenue_effective": 340000,
+      "revenue_effective": 750000,
       "revenue_goal": {
-        "value": 680000,
+        "value": 1500000,
         "source": "not stated — 2× current revenue (audit-write.md)"
       },
       "case_value": {
