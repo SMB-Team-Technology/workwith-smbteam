@@ -63,7 +63,8 @@
     "Revenue $500K–$1M: Starter tier.",
     "AI Workforce Pro – Starter does not count toward bundle pricing.",
     "Seller override: Full Service Marketing — Starter + Managed Operations Tier 1, AIWP removed, ad spend $5K, per Slack request on 2026-12-30.",
-    "Seller override: switched marketing to Full Service Marketing — Essentials per Slack request on 2026-12-30."
+    "Seller override: switched marketing to Full Service Marketing — Essentials per Slack request on 2026-12-30.",
+    "Seller override: waived the Video Ads Express Bootcamp setup fee per Slack request on 2026-12-30."
   ],
   "pricing_mode": "bundled",
   "bundle_eligible_count": 2,
@@ -75,11 +76,11 @@
       "label": "Video Ads Express Bootcamp",
       "amount": 497,
       "waivable": true,
-      "waived": false,
-      "charged": 497
+      "waived": true,
+      "charged": 0
     }
   ],
-  "setup_total": 497,
+  "setup_total": 0,
   "investment": {
     "version": 1,
     "products": [
@@ -105,13 +106,13 @@
         "product": "Full Service Marketing — Essentials",
         "label": "Video Ads Express Bootcamp",
         "amount": 497,
-        "charged": 497,
-        "waived": false
+        "charged": 0,
+        "waived": true
       }
     ],
-    "setup_total": 497,
-    "year_one_total": 82025,
-    "year_one_basis": "12 × $6,794/mo in fees + $497 one-time setup. Ad spend is paid separately to Google and Meta.",
+    "setup_total": 0,
+    "year_one_total": 81528,
+    "year_one_basis": "12 × $6,794/mo in fees. Ad spend is paid separately to Google and Meta.",
     "ad_spend": {
       "channels": [
         {
@@ -218,5 +219,8 @@
     "conservative": 5000,
     "aggressive": 5000,
     "note": "Seller via Slack 2026-12-30"
-  }
+  },
+  "setup_fee_waived": [
+    "Full Service Marketing — Essentials"
+  ]
 }
