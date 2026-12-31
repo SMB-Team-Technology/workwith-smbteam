@@ -53,11 +53,11 @@
   "law_seats": null,
   "total_bundled": 3797,
   "total_savings": null,
-  "ad_spend_conservative": 8700,
-  "ad_spend_aggressive": 8700,
+  "ad_spend_conservative": 3000,
+  "ad_spend_aggressive": 7500,
   "ad_spend_rationale": {
-    "conservative_basis": "channel minimums $5,500 + $2,000 + $1,200 = $8,700",
-    "aggressive_basis": "20% rule: $600,000 goal × 20% ÷ 12 × 1.3 geo − $3,797 fee = $9,203 → reverse math: 12.5 cases/mo ÷ 90% close × $138 benchmark blended CPL = $1,916 → capped at the $7,500 the package manages"
+    "conservative_basis": "set by the seller (Seller via Slack 2026-12-31: levels $3,000 / $6,000 / $7,500 per month) — computed range was $8,700–$8,700",
+    "aggressive_basis": "20% rule: $600,000 goal × 20% ÷ 12 × 1.3 geo − $3,797 fee = $9,203 → reverse math: 12.5 cases/mo ÷ 90% close × $138 benchmark blended CPL = $1,916 → capped at the $7,500 the package manages → replaced by the seller's range $3,000–$7,500"
   },
   "selection_notes": [
     "Revenue under $750K but multiple practice areas detected: Essentials hidden (requires single practice area) — Starter tier.",
@@ -123,27 +123,28 @@
           "minimum": 1200
         }
       ],
-      "conservative": 8700,
-      "aggressive": 8700,
+      "conservative": 3000,
+      "aggressive": 7500,
       "current_stated": 0,
       "cap": 7500,
-      "overage": {
-        "above_cap": 1200,
-        "fee_rate": 0.15
-      },
-      "conservative_basis": "channel minimums $5,500 + $2,000 + $1,200 = $8,700",
+      "overage": null,
+      "conservative_basis": "set by the seller (Seller via Slack 2026-12-31: levels $3,000 / $6,000 / $7,500 per month) — computed range was $8,700–$8,700",
       "aggressive_steps": [
         "20% rule: $600,000 goal × 20% ÷ 12 × 1.3 geo − $3,797 fee = $9,203",
         "reverse math: 12.5 cases/mo ÷ 90% close × $138 benchmark blended CPL = $1,916",
-        "capped at the $7,500 the package manages"
+        "capped at the $7,500 the package manages",
+        "replaced by the seller's range $3,000–$7,500"
       ],
       "year_one_range": [
-        104400,
-        104400
+        36000,
+        90000
       ],
-      "seller_set": false,
-      "computed": null,
-      "needs_seller_review": true
+      "seller_set": true,
+      "computed": {
+        "conservative": 8700,
+        "aggressive": 8700
+      },
+      "needs_seller_review": false
     },
     "return": null,
     "inputs": {
@@ -193,7 +194,7 @@
     ],
     "return_held": {
       "method": "benchmark_cpl",
-      "basis": "SMB Team criminal defense cost-per-lead benchmarks ($138 blended), 90% close rate (said on the call) and a $4,000 average case (said on the call).",
+      "basis": "SMB Team criminal defense cost-per-lead benchmarks ($138 blended, +20% on the low end), 90% close rate (said on the call) and a $4,000 average case (said on the call).",
       "case_value": 4000,
       "case_value_stated": true,
       "cost_per_case": null,
@@ -202,11 +203,19 @@
       "blended_cpl": 138,
       "scenarios": [
         {
-          "label": "Recommended",
-          "ad_spend": 8700,
-          "leads": 63.1,
-          "cases": 56.8,
-          "revenue": 227000,
+          "label": "Conservative",
+          "ad_spend": 3000,
+          "leads": 18.1,
+          "cases": 16.3,
+          "revenue": 65200,
+          "return_multiple": 21.7
+        },
+        {
+          "label": "Aggressive",
+          "ad_spend": 7500,
+          "leads": 54.4,
+          "cases": 48.9,
+          "revenue": 195700,
           "return_multiple": 26.1
         }
       ],
@@ -214,5 +223,10 @@
       "peak_multiple": 26.1,
       "ceiling": 20
     }
+  },
+  "ad_spend_override": {
+    "conservative": 3000,
+    "aggressive": 7500,
+    "note": "Seller via Slack 2026-12-31: levels $3,000 / $6,000 / $7,500 per month"
   }
 }
